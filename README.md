@@ -1,13 +1,23 @@
 # Schmidt Genealogy
 
-A website documenting the family history of William J Schmidt II, built from researched documents and photographs.
+A website documenting the family history of William J. Schmidt II, built from newspaper clippings, census rows, yearbooks, family trees and photographs gathered by the family.
 
-## Planned features
+The site is not meant to be found yet: every page carries a `noindex` tag and `docs/robots.txt` blocks search engines and AI crawlers. Remove both at launch.
 
-- Family tree view
-- Timeline of family events
-- Topic pages (people, places, events, sources) linked from the tree and timeline
+## Layout
 
-## Status
+| Folder | What it is |
+|---|---|
+| `docs/` | The built website, served by GitHub Pages. Generated: don't edit by hand. |
+| `site/` | Site source (`src/`: HTML, CSS, JavaScript) and build tools (`tools/`). See `site/README.md`. |
+| `data/family/` | `family.json` (people, families, places with coordinates, census) and the scripts that build it. |
+| `data/converted/` | The research notes converted to Markdown, image manifests, text read from the clippings (`ocr/`), and the scripts that made them. The full-size PNG images and the original Word and Excel files are kept off GitHub. |
+| `data/open-questions.md` | Open questions and assumptions to check. |
 
-Early planning. Source documents and images will be added as the site takes shape.
+## Rebuild the site
+
+```
+python3 -I site/tools/build.py <converted folder with images/> data/family/family.json docs
+```
+
+The converted folder must include `images/` (full-size PNGs, kept on the family laptop in `working/converted`). The map's base layers (`docs/data/basemap.json`) only need rebuilding if they change; see `site/README.md`.
