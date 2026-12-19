@@ -242,12 +242,15 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .plainlist{list-style:none;margin:8px 0 0;padding:0;font-size:15px}
 .plainlist li{padding:5px 0;border-bottom:1px solid var(--line)}
 .plainlist li:last-child{border:0}
-.decbar{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.decbar{display:flex;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
 .decbar input{flex:1;min-width:180px;accent-color:var(--gold);min-height:44px;border:0;background:transparent;padding:0}
 .decbar b{font:700 24px var(--serif);color:var(--gold);min-width:4.5em}
-.decbar button{border-color:rgba(255,255,255,.45)}
+.decbar button{border-color:rgba(255,255,255,.45);flex:none}
 .kindchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-@media(max-width:600px){.kindchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.kindchips button{flex:none}.decbar b{font-size:20px;min-width:0}.decbar input{min-width:0}.mapnote{margin-top:6px}}
+@media(max-width:600px){.kindchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.kindchips button{flex:none}.decbar b{font-size:20px;min-width:0;margin-left:auto}.decbar input{order:3;flex-basis:100%}.mapnote{margin-top:6px}}
 .kindchips button i{display:inline-block;width:12px;height:12px;border-radius:50%;border:1px solid #1b1f1c}
-.kindchips button[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.kindchips button[aria-pressed=true]{background:var(--gold);color:#1b1f1c;border-color:var(--gold)}
+#allyears[aria-pressed=true]{background:var(--gold);color:#1b1f1c;border-color:var(--gold)}
+.decbar input.idle{opacity:.45}
+.mappanel .sub{font:600 15px var(--sans);color:var(--muted);margin:14px 0 6px}
 .mapnote{font-size:14px;color:#bfc9c0!important;margin-top:14px}
