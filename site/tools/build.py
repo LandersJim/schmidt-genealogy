@@ -169,7 +169,7 @@ for p in fam['people']:
     q = {k: p[k] for k in KEEP if p.get(k) not in (None, [], {})}
     q['parents'] = [x['id'] if isinstance(x, dict) else x for x in p.get('parents', [])]
     q['children'] = [x['id'] if isinstance(x, dict) else x for x in p.get('children', [])]
-    q['images'] = [{'file': i['file'], 'link': i['link']} for i in p.get('images', []) if i['file'] in images]
+    q['images'] = [{k: i[k] for k in ('file', 'link', 'why') if i.get(k)} for i in p.get('images', []) if i['file'] in images]
     if p.get('page'):
         q['timeline'] = timeline(p['page'])
     people.append(q)

@@ -8,7 +8,7 @@ The site is not meant to be found yet: every page carries a `noindex` tag and `d
 
 | Folder | What it is |
 |---|---|
-| `docs/` | The built website, served by GitHub Pages. Generated: don't edit by hand. |
+| `docs/` | The built website. Generated: don't edit by hand. GitHub Pages serves a copy of it from the `gh-pages` branch: after changing `docs/` on main, run `git subtree split --prefix docs -b pages && git push origin pages:gh-pages`. |
 | `site/` | Site source (`src/`: HTML, CSS, JavaScript) and build tools (`tools/`). See `site/README.md`. |
 | `data/family/` | `family.json` (people, families, places with coordinates, census) and the scripts that build it. |
 | `data/converted/` | The research notes converted to Markdown, image manifests, text read from the clippings (`ocr/`), and the scripts that made them. The full-size PNG images and the original Word and Excel files are kept off GitHub. |
