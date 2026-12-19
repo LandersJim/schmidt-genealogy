@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-19, after the two family-tree PDFs were added (Jim: the trees are the source of truth).
 
-Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q66).
+Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q67).
 
 **Critical** = it changes how people connect on Dad's direct line or blocks part of the site. Everything else can wait: the site can be built with the current best guess and fixed later.
 
@@ -77,6 +77,26 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q51.** Eugene O'Shaughnessy's 1920 address, "663 Dedge Ave, Lawrenceburg": there's no Dedge Ave there today. Is it a misreading (Doge? Ridge?) of the census? *Mapped to Lawrenceburg as a town only.*
 - **Q52.** Where was St. Mary's Hospital, Cincinnati (where Elizabeth Goas Wenning died in 1917)? *Mapped to Cincinnati as a town only.*
 
+### Undated homes (the map shows them only under "All years")
+- **Q66.** These 14 homes have a place but no year. A year, or even a decade, lets the map and timeline show it at the right time. *My best guess is in italics.*
+
+- Calmer Uihlein: 3845 Earlsview Court, Cincinnati. *probably 1970s (address from his 1974 obituary)*
+- Capt. Leo Uihlein: 3514 West Eighth Street, Cincinnati. *probably 1890s-1910s (his wife died in 1915)*
+- Capt. Leo Uihlein: 1130 Winfield Place, Price Hill. *probably 1890s-1910s (his wife died in 1915)*
+- Dr. Theodore Wenning: 1960 Madison Road, Cincinnati. *probably 1960s-1970s (he died in 1977)*
+- Euphronia Uihlein: 704 Wakefield Drive, Cincinnati. *probably 1930s (she died in 1934)*
+- Julius Uihlein II: 8953 Harrison Lane, Mt. Carmel. *probably 1950s (he died in 1957)*
+- Julius Uihlein III: 1212 Meriweather Ave, Mt. Lookout. *probably 1990s-2000s (address from his 2002 obituary)*
+- Julius Uihlein III: 345 Stathem Ave, Westwood. *? (an earlier home, before Mt. Lookout?)*
+- Lawrence O'Shaughnessy: 5100 Mason Road, Memphis, TN. *after 1975 (he was on Gwynne in 1975)*
+- Rita O'Shaughnessy: The Netherland Plaza, Cincinnati. *probably 1950s (between the Phelps, 1949, and her death in 1956)*
+- Rita O'Shaughnessy: York Street, Newport, KY. *1880s-1920 (the family home; she is listed there 1900-1920)*
+- Robert Uihlein: 3640 Grandin Road, Cincinnati. *probably 1950s (he died in 1958)*
+- Rose Eckert: 6265 Rogers Park Place, Cincinnati. *probably 1960s (she died in 1970)*
+- Theodore Bruhl: 1301 John Street, Cincinnati. *1900 (same house as the 1900 census row)*
+
+**Funerals and burials:** these now use the year of death, marked as estimated in the data (Jim, 2026-12-19). Tell me only where a burial was later, as with Emma's move to St. Anne's.
+
 ### Images (from the conversion)
 - **Q30.** 99 images sat in runs that share one caption. *Pass two (2026-12-19): from the text in each image I fixed 26 captions (yearbook pages, probate papers, death certificates, and obituaries from other years). The Word doc's caption is kept in the manifests' `caption_in_word` column. The other 73 read as pieces of one clipping, so they keep the shared caption. Book Pages was done from your labels.*
 - **Q31.** 6 images have no caption at all: St. Mary's Hospital 1-2, Uihlein 28, WWI 1-3. Two captions are cut off: "The Ci" at the end of O'Shaughnessy Girls and "Th" at the end of Schmidt Uncles + Aunt.
@@ -124,6 +144,7 @@ These are in the data now. Tell me only if any is wrong.
 
 ## Resolved
 
+- Undated funerals and burials (74) use the year of death, marked as estimated. *(Jim, 2026-12-19)*
 - **Q53.** Site look: deep green and gold, newspaper serif, sepia photos. Keep it. *(Jim, 2026-12-19)*
 - **Q54.** iPhone navigation: bottom tab bar (Home, Fan, People, Clippings, More). Keep it. *(Jim, 2026-12-19)*
 - **Q55.** Fan chart default: 3 generations on phone, 5 on desktop. *(Jim, 2026-12-19)*

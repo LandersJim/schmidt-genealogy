@@ -212,10 +212,14 @@
    "funeral": {
     "place": "Sacred Heart Church",
     "source": "Cincinnati Enquirer 1/28/1923",
+    "date": "1923",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "burial": {
     "place": "St. Joseph Mausoleum",
+    "date": "1923",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -358,10 +362,14 @@
    "funeral": {
     "place": "Sacred Heart Church",
     "source": "Cincinnati Enquirer 12/20/1930",
+    "date": "1930",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "burial": {
     "place": "St. Joseph Catholic Mousoleum",
+    "date": "1930",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -1028,10 +1036,14 @@
    ],
    "funeral": {
     "place": "Church of the Nativity",
+    "date": "1961",
+    "date_estimated": "death year",
     "place_id": "nativity-church"
    },
    "burial": {
     "place": "St. Mary's Cemetery, St. Bernard",
+    "date": "1961",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -1229,10 +1241,14 @@
    ],
    "funeral": {
     "place": "Sacred Heart",
+    "date": "1930",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "burial": {
     "place": "St. Joesph Cemetery",
+    "date": "1930",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -1428,6 +1444,8 @@
    ],
    "funeral": {
     "place": "Sacred Heart Church",
+    "date": "1957",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "birth": {
@@ -1598,10 +1616,14 @@
    ],
    "funeral": {
     "place": "Sacred Heart Church",
+    "date": "1965",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
+    "date": "1965",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -1806,10 +1828,14 @@
    ],
    "funeral": {
     "place": "Church of the Annunciation",
+    "date": "1962",
+    "date_estimated": "death year",
     "place_id": "annunciation-church"
    },
    "burial": {
     "place": "St. Joseph Cemetery",
+    "date": "1962",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -2156,6 +2182,8 @@
    ],
    "funeral": {
     "place": "Church of the Nativity. Pleasant Ridge",
+    "date": "1962",
+    "date_estimated": "death year",
     "place_id": "nativity-church"
    },
    "birth": {
@@ -2468,10 +2496,14 @@
    ],
    "funeral": {
     "place": "St. Vincent Ferrer Church, Kenwood",
+    "date": "1987",
+    "date_estimated": "death year",
     "place_id": "st-vincent-ferrer-church"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
+    "date": "1987",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -2608,6 +2640,8 @@
    ],
    "funeral": {
     "place": "St. Vincent Ferrer Church, Kenwood",
+    "date": "1986",
+    "date_estimated": "death year",
     "place_id": "st-vincent-ferrer-church"
    },
    "birth": {
@@ -2980,10 +3014,14 @@
    ],
    "funeral": {
     "place": "Bellarmine",
+    "date": "1999",
+    "date_estimated": "death year",
     "place_id": "bellarmine-chapel"
    },
    "burial": {
     "place": "Jesuit Cemetery, Milford, OH",
+    "date": "1999",
+    "date_estimated": "death year",
     "place_id": "milford-novitiate"
    },
    "birth": {
@@ -3254,6 +3292,8 @@
    ],
    "funeral": {
     "place": "St Xavier High School Chapel",
+    "date": "1978",
+    "date_estimated": "death year",
     "place_id": "st-xavier-high-school"
    },
    "birth": {
@@ -4145,11 +4185,15 @@
    "funeral": {
     "place": "Bellarmine Chapel",
     "source": "The Cincinnati Enquirer 8/22/2007",
+    "date": "2007",
+    "date_estimated": "death year",
     "place_id": "bellarmine-chapel"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave",
+    "date": "2007",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -4297,11 +4341,15 @@
    ],
    "funeral": {
     "place": "Bellarmine Chapel",
+    "date": "1984",
+    "date_estimated": "death year",
     "place_id": "bellarmine-chapel"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave",
+    "date": "1984",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -4617,10 +4665,14 @@
    ],
    "funeral": {
     "place": "St. Mary's Church, Hyde Park",
+    "date": "2004",
+    "date_estimated": "death year",
     "place_id": "st-marys-church-hyde-park"
    },
    "burial": {
     "place": "Gate of Heaven Cemetery, Montgomery",
+    "date": "2004",
+    "date_estimated": "death year",
     "place_id": "gate-of-heaven-cemetery"
    },
    "birth": {
@@ -4730,6 +4782,8 @@
    ],
    "funeral": {
     "place": "Bellarmine Chapel",
+    "date": "2021",
+    "date_estimated": "death year",
     "place_id": "bellarmine-chapel"
    },
    "birth": {
@@ -4958,6 +5012,8 @@
    ],
    "funeral": {
     "place": "Sacred Heart Church",
+    "date": "1958",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "birth": {
@@ -5044,10 +5100,14 @@
    ],
    "funeral": {
     "place": "Sacred Heart Church on Marshall Ave",
+    "date": "1922",
+    "date_estimated": "death year",
     "place_id": "sacred-heart-church"
    },
    "burial": {
     "place": "St. Joseph Cemetery",
+    "date": "1922",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -7681,6 +7741,8 @@
    ],
    "burial": {
     "place": "St. Anne's Convent, Melbourne, KY",
+    "date": "1926",
+    "date_estimated": "death year",
     "place_id": "st-annes-convent"
    },
    "birth": {
@@ -7825,11 +7887,15 @@
    ],
    "funeral": {
     "place": "Immaculate Conception",
+    "date": "1923",
+    "date_estimated": "death year",
     "place_id": "immaculate-conception-newport"
    },
    "burial": {
     "place": "St. Stephen Cemetery, exhumed then buried at St. Ann's Convent",
     "source": "https://www.thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64&srpos=84&e=-------en-20--81--txt-txIN-o%27shaughnessy--------",
+    "date": "1923",
+    "date_estimated": "death year",
     "place_id": "st-annes-convent"
    },
    "birth": {
@@ -8161,6 +8227,8 @@
    ],
    "burial": {
     "place": "Greendale, Cemetery",
+    "date": "1958",
+    "date_estimated": "death year",
     "place_id": "greendale-cemetery"
    },
    "birth": {
@@ -8642,6 +8710,8 @@
    "burial": {
     "place": "All Saints Catholic Cemetery & Mausoleum, Des Plaines, IL",
     "source": "findagrave",
+    "date": "1979",
+    "date_estimated": "death year",
     "place_id": "all-saints-des-plaines"
    },
    "birth": {
@@ -9051,11 +9121,15 @@
    "funeral": {
     "place": "St. Xavier Church",
     "source": "Cincinnati Enquirer 3/11/1956",
+    "date": "1956",
+    "date_estimated": "death year",
     "place_id": "st-xavier-church"
    },
    "burial": {
     "place": "St. Anne Convent",
     "source": "findagrave.com",
+    "date": "1956",
+    "date_estimated": "death year",
     "place_id": "st-annes-convent"
    },
    "birth": {
@@ -9254,10 +9328,14 @@
    "funeral": {
     "place": "Cathedral Basilica of the Assumption in Covington",
     "source": "The Cincinnati Enquirer 8/17/1971",
+    "date": "1971",
+    "date_estimated": "death year",
     "place_id": "covington-cathedral"
    },
    "burial": {
     "place": "St Ann Convent",
+    "date": "1971",
+    "date_estimated": "death year",
     "place_id": "st-annes-convent"
    },
    "birth": {
@@ -10124,10 +10202,14 @@
    "funeral": {
     "place": "St. Lawrence Church",
     "source": "The Lawrenceburg Register 11/18/1948; The Aurora Bulletin 11/18/1948",
+    "date": "1948",
+    "date_estimated": "death year",
     "place_id": "st-lawrence-church"
    },
    "burial": {
     "place": "Greendale Cemetery, IN",
+    "date": "1948",
+    "date_estimated": "death year",
     "place_id": "greendale-cemetery"
    },
    "birth": {
@@ -11092,6 +11174,8 @@
    "burial": {
     "place": "Greendale Cemetery",
     "source": "Findagrave",
+    "date": "1961",
+    "date_estimated": "death year",
     "place_id": "greendale-cemetery"
    },
    "birth": {
@@ -11207,10 +11291,14 @@
    ],
    "funeral": {
     "place": "St Lawrence Church",
+    "date": "1982",
+    "date_estimated": "death year",
     "place_id": "st-lawrence-church"
    },
    "burial": {
     "place": "Greendale Cemetry",
+    "date": "1982",
+    "date_estimated": "death year",
     "place_id": "greendale-cemetery"
    },
    "birth": {
@@ -11630,6 +11718,8 @@
    ],
    "funeral": {
     "place": "St. Lawrence Church in Lawrenceberg",
+    "date": "1968",
+    "date_estimated": "death year",
     "place_id": "st-lawrence-church"
    },
    "birth": {
@@ -12019,6 +12109,8 @@
    ],
    "burial": {
     "place": "St. Mary Cemetery",
+    "date": "1978",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -12301,6 +12393,8 @@
    ],
    "burial": {
     "place": "St. James Cemetry in White Oak",
+    "date": "1982",
+    "date_estimated": "death year",
     "place_id": "st-james-cemetery-white-oak"
    },
    "birth": {
@@ -12450,10 +12544,14 @@
    ],
    "funeral": {
     "place": "St. James of the Valley",
+    "date": "2011",
+    "date_estimated": "death year",
     "place_id": "st-james-of-the-valley"
    },
    "burial": {
     "place": "St. James Cemetry in White Oak",
+    "date": "2011",
+    "date_estimated": "death year",
     "place_id": "st-james-cemetery-white-oak"
    },
    "birth": {
@@ -12729,11 +12827,15 @@
    ],
    "funeral": {
     "place": "St. Louis Catholic Church",
+    "date": "2011",
+    "date_estimated": "death year",
     "place_id": "st-louis-church-memphis"
    },
    "burial": {
     "place": "Memorial Park Cemetery, Memphis",
     "source": "Findagrave",
+    "date": "2011",
+    "date_estimated": "death year",
     "place_id": "memorial-park-memphis"
    },
    "birth": {
@@ -14396,6 +14498,8 @@
    ],
    "funeral": {
     "place": "Chirst the King",
+    "date": "1934",
+    "date_estimated": "death year",
     "place_id": "christ-the-king-church"
    },
    "birth": {
@@ -14725,6 +14829,8 @@
    ],
    "funeral": {
     "place": "Christ the King",
+    "date": "1974",
+    "date_estimated": "death year",
     "place_id": "christ-the-king-church"
    },
    "birth": {
@@ -15126,6 +15232,8 @@
    ],
    "funeral": {
     "place": "St. Mary's Church, Hyde Park",
+    "date": "2002",
+    "date_estimated": "death year",
     "place_id": "st-marys-church-hyde-park"
    },
    "birth": {
@@ -16300,6 +16408,8 @@
    ],
    "burial": {
     "place": "St. Josesph Cemetery",
+    "date": "1907",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -16427,10 +16537,14 @@
    ],
    "funeral": {
     "place": "St. Mary's Hospital chapel",
+    "date": "1917",
+    "date_estimated": "death year",
     "place_id": "st-marys-hospital"
    },
    "burial": {
     "place": "St. Joseph Cemetery",
+    "date": "1917",
+    "date_estimated": "death year",
     "place_id": "st-joseph-cemetery"
    },
    "birth": {
@@ -16700,10 +16814,14 @@
    "funeral": {
     "place": "Annunciation Church",
     "source": "The Zanseville Signal 26 Dec 1935",
+    "date": "1935",
+    "date_estimated": "death year",
     "place_id": "annunciation-church"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
+    "date": "1935",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -16848,6 +16966,8 @@
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave",
+    "date": "1929",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -16940,6 +17060,8 @@
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave",
+    "date": "1892",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -17004,6 +17126,8 @@
    "burial": {
     "place": "St. Mary Cemetery",
     "source": "Findagrave",
+    "date": "1882",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -17202,6 +17326,8 @@
    ],
    "funeral": {
     "place": "Bellarmine Chapel",
+    "date": "1977",
+    "date_estimated": "death year",
     "place_id": "bellarmine-chapel"
    },
    "birth": {
@@ -17298,11 +17424,15 @@
    "funeral": {
     "place": "Church of Annunciation",
     "source": "The Cincinnati Post 2/24/1915",
+    "date": "1915",
+    "date_estimated": "death year",
     "place_id": "annunciation-church"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "The Cincinnati Post 2/24/1915",
+    "date": "1915",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -17472,11 +17602,15 @@
    ],
    "funeral": {
     "place": "Our Lord Christ the King",
+    "date": "1941",
+    "date_estimated": "death year",
     "place_id": "christ-the-king-church"
    },
    "burial": {
     "place": "St. Mary's",
     "source": "Findagrave",
+    "date": "1941",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -17527,6 +17661,8 @@
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave",
+    "date": "1892",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -17845,6 +17981,8 @@
    ],
    "funeral": {
     "place": "Schott Hall Chapel, XU",
+    "date": "1981",
+    "date_estimated": "death year",
     "place_id": "xavier-university"
    },
    "birth": {
@@ -18397,6 +18535,8 @@
    "funeral": {
     "place": "St. Edward's Church",
     "source": "The Cincinnati Post 2/18/1903",
+    "date": "1903",
+    "date_estimated": "death year",
     "place_id": "st-edward-church"
    },
    "birth": {
@@ -18740,11 +18880,15 @@
    ],
    "funeral": {
     "place": "St. Andrew's Church in Milford",
+    "date": "1925",
+    "date_estimated": "death year",
     "place_id": "st-andrew-church-milford"
    },
    "burial": {
     "place": "St. Mary's Cemetery",
     "source": "Findagrave.com",
+    "date": "1925",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -18985,10 +19129,14 @@
    "funeral": {
     "place": "St. Edward Church",
     "source": "Cincinnati Post 12/15/1936",
+    "date": "1936",
+    "date_estimated": "death year",
     "place_id": "st-edward-church"
    },
    "burial": {
-    "place": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill"
+    "place": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill",
+    "date": "1936",
+    "date_estimated": "death year"
    },
    "birth": {
     "date": "1858",
@@ -19045,6 +19193,8 @@
    "burial": {
     "place": "St Mary's Cemetery",
     "source": "Findagrave",
+    "date": "1880",
+    "date_estimated": "death year",
     "place_id": "st-marys-cemetery"
    },
    "birth": {
@@ -22339,7 +22489,8 @@
    "people": [
     {
      "id": "mary-oshaughnessy-tocher",
-     "role": "burial"
+     "role": "burial",
+     "when": "1979"
     }
    ]
   },
@@ -22362,15 +22513,18 @@
    "people": [
     {
      "id": "cecilia-schmidt-tobin",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1962"
     },
     {
      "id": "william-h-wenning",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1935"
     },
     {
      "id": "alma-wenning",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1915"
     },
     {
      "id": "eleanore-tobin-bender",
@@ -22423,23 +22577,28 @@
    "people": [
     {
      "id": "fr-robert-schmidt-sj",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1999"
     },
     {
      "id": "dr-richard-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2007"
     },
     {
      "id": "peg-manchester-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1984"
     },
     {
      "id": "robert-schoettinger",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2021"
     },
     {
      "id": "dr-theodore-wenning",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1977"
     },
     {
      "id": "dr-richard-schmidt",
@@ -22568,15 +22727,18 @@
    "people": [
     {
      "id": "euphronia-rose-uihlein",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1934"
     },
     {
      "id": "h-calmer-uihlein",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1974"
     },
     {
      "id": "laura-wenning",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1941"
     },
     {
      "id": "eleanor-wenning-davies",
@@ -22810,7 +22972,8 @@
    "people": [
     {
      "id": "mother-celeste-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1971"
     }
    ]
   },
@@ -23168,7 +23331,8 @@
    "people": [
     {
      "id": "betty-schmidt-schoettinger",
-     "role": "burial"
+     "role": "burial",
+     "when": "2004"
     }
    ]
   },
@@ -23297,19 +23461,23 @@
    "people": [
     {
      "id": "victor-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1958"
     },
     {
      "id": "william-peter-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1948"
     },
     {
      "id": "eugene-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1961"
     },
     {
      "id": "florence-semrad-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1982"
     }
    ]
   },
@@ -23413,7 +23581,8 @@
    "people": [
     {
      "id": "emma-daly-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1923"
     },
     {
      "id": "james-p-tocher",
@@ -23833,7 +24002,8 @@
    "people": [
     {
      "id": "lawrence-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "2011"
     }
    ]
   },
@@ -23915,7 +24085,8 @@
    "people": [
     {
      "id": "fr-robert-schmidt-sj",
-     "role": "burial"
+     "role": "burial",
+     "when": "1999"
     },
     {
      "id": "fr-robert-schmidt-sj",
@@ -24091,11 +24262,13 @@
    "people": [
     {
      "id": "jj-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1961"
     },
     {
      "id": "elsa-wenning-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1962"
     }
    ]
   },
@@ -24904,31 +25077,38 @@
    "people": [
     {
      "id": "gerhardt-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1923"
     },
     {
      "id": "angela-nadermann-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1930"
     },
     {
      "id": "lillian-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1930"
     },
     {
      "id": "mayme-schmidt-meyer",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1957"
     },
     {
      "id": "clara-schmidt-kiefer",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1965"
     },
     {
      "id": "joseph-peter-kiefer",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1958"
     },
     {
      "id": "george-joseph-tobin",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1922"
     }
    ]
   },
@@ -24969,7 +25149,8 @@
    "people": [
     {
      "id": "charles-w-bruhl",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1925"
     }
    ]
   },
@@ -24995,19 +25176,23 @@
    "people": [
     {
      "id": "peter-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1926"
     },
     {
      "id": "emma-daly-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1923"
     },
     {
      "id": "rita-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1956"
     },
     {
      "id": "mother-celeste-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "1971"
     },
     {
      "id": "mother-celeste-oshaughnessy",
@@ -25043,11 +25228,13 @@
    "people": [
     {
      "id": "gustavus-bruhl",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1903"
     },
     {
      "id": "theodore-a-bruhl",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1936"
     }
    ]
   },
@@ -25094,11 +25281,13 @@
    "people": [
     {
      "id": "william-peter-oshaughnessy-ii",
-     "role": "burial"
+     "role": "burial",
+     "when": "1982"
     },
     {
      "id": "ruth-klein-oshaughnessy",
-     "role": "burial"
+     "role": "burial",
+     "when": "2011"
     }
    ]
   },
@@ -25118,7 +25307,8 @@
    "people": [
     {
      "id": "ruth-klein-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2011"
     }
    ]
   },
@@ -25169,31 +25359,38 @@
    "people": [
     {
      "id": "gerhardt-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1923"
     },
     {
      "id": "angela-nadermann-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1930"
     },
     {
      "id": "lillian-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1930"
     },
     {
      "id": "cecilia-schmidt-tobin",
-     "role": "burial"
+     "role": "burial",
+     "when": "1962"
     },
     {
      "id": "george-joseph-tobin",
-     "role": "burial"
+     "role": "burial",
+     "when": "1922"
     },
     {
      "id": "wilhelm-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1907"
     },
     {
      "id": "elizabeth-goas-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1917"
     }
    ]
   },
@@ -25215,15 +25412,18 @@
    "people": [
     {
      "id": "william-peter-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1948"
     },
     {
      "id": "florence-semrad-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1982"
     },
     {
      "id": "marie-celeste-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1968"
     }
    ]
   },
@@ -25243,7 +25443,8 @@
    "people": [
     {
      "id": "lawrence-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2011"
     }
    ]
   },
@@ -25289,63 +25490,78 @@
    "people": [
     {
      "id": "jj-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1961"
     },
     {
      "id": "clara-schmidt-kiefer",
-     "role": "burial"
+     "role": "burial",
+     "when": "1965"
     },
     {
      "id": "ted-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1987"
     },
     {
      "id": "dr-richard-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "2007"
     },
     {
      "id": "peg-manchester-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1984"
     },
     {
      "id": "rosemary-oshaughnessy-schmidt",
-     "role": "burial"
+     "role": "burial",
+     "when": "1978"
     },
     {
      "id": "william-h-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1935"
     },
     {
      "id": "fannie-bruhl-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1929"
     },
     {
      "id": "sylvia-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1892"
     },
     {
      "id": "gustav-bruno-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1882"
     },
     {
      "id": "alma-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1915"
     },
     {
      "id": "laura-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1941"
     },
     {
      "id": "margarette-wenning",
-     "role": "burial"
+     "role": "burial",
+     "when": "1892"
     },
     {
      "id": "charles-w-bruhl",
-     "role": "burial"
+     "role": "burial",
+     "when": "1925"
     },
     {
      "id": "oscar-bruhl",
-     "role": "burial"
+     "role": "burial",
+     "when": "1880"
     }
    ]
   },
@@ -25365,11 +25581,13 @@
    "people": [
     {
      "id": "betty-schmidt-schoettinger",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2004"
     },
     {
      "id": "julius-p-uihlein-iii",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "2002"
     }
    ]
   },
@@ -25395,7 +25613,8 @@
     },
     {
      "id": "elizabeth-goas-wenning",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1917"
     }
    ]
   },
@@ -25441,11 +25660,13 @@
    "people": [
     {
      "id": "ted-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1987"
     },
     {
      "id": "clara-schrand-schmidt",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1986"
     }
    ]
   },
@@ -25465,7 +25686,8 @@
    "people": [
     {
      "id": "rita-oshaughnessy",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1956"
     }
    ]
   },
@@ -25485,7 +25707,8 @@
    "people": [
     {
      "id": "fr-william-schmidt-sj",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1978"
     }
    ]
   },
@@ -26235,7 +26458,8 @@
    "people": [
     {
      "id": "eleanor-wenning-davies",
-     "role": "funeral"
+     "role": "funeral",
+     "when": "1981"
     }
    ]
   },

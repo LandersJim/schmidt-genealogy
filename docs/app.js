@@ -226,7 +226,7 @@ function person(id) {
   const kids = (p.children || []).map(i => P[i]).filter(Boolean).sort((a, c) => (year(a.birth?.date) || 9999) - (year(c.birth?.date) || 9999));
   const sibs = (p.siblings || []).map(i => P[i]).filter(Boolean);
   const spouses = (p.spouses || []).map(s => [P[s.id], s]).filter(x => x[0]);
-  const imgs = (p.images || []).map(i => ({...IMG[i.file], file: i.file, link: i.link})).filter(i => i.src);
+  const imgs = (p.images || []).map(i => ({...IMG[i.file], file: i.file, link: i.link, why: i.why})).filter(i => i.src);
   const have = new Set(imgs.map(i => i.file));
   Object.entries(IMG).forEach(([file, i]) => { if (!have.has(file) && (i.named || []).includes(id)) imgs.push({...i, file, link: 'named'}); });
   const pn = p.sex === 'F' ? 'her' : 'his';
@@ -280,7 +280,7 @@ function person(id) {
     </div>
   </div></section>
   ${imgs.length ? `<section class="band alt" id="clips"><div class="wrap">
-    <div class="sechead"><h2>Clippings and photos</h2><span class="muted" style="font-size:15px"><span class="badge confirmed">confirmed</span> caption matches a cited source <span class="badge likely">likely</span> from ${pn} own document <span class="badge uncertain">uncertain</span> needs a check <span class="badge named">named</span> mentioned in the text</span></div>
+    <div class="sechead"><h2>Clippings and photos</h2><span class="muted" style="font-size:15px">How sure the link is: <span class="badge confirmed">confirmed</span> <span class="badge likely">likely</span> <span class="badge uncertain">uncertain</span> <span class="badge named">named</span> in the text. Tap a clipping to see why.</span></div>
     <div class="wall">${imgs.map(clipCard).join('')}</div></div></section>` : ''}`;
   const t = document.getElementById('worldtoggle');
   if (t) t.onchange = () => document.querySelectorAll('#tl .world').forEach(li => li.hidden = !t.checked);
@@ -297,22 +297,22 @@ function placesOf(id) {
 
 function clipCard(i) {
   const who = (i.people || []).map(x => P[x.id]).filter(Boolean);
-  return `<figure class="clip" data-file="${esc(i.file)}"><img src="${esc(i.src)}" width="${i.w}" height="${i.h}" loading="lazy" alt="${esc(i.caption || 'Clipping')}">
+  return `<figure class="clip" data-file="${esc(i.file)}"${i.why ? ` data-why="${esc(i.why)}"` : ''}><img src="${esc(i.src)}" width="${i.w}" height="${i.h}" loading="lazy" alt="${esc(i.caption || 'Clipping')}">
     <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.date ? fmtDate(i.date) : '')}${i.link ? `<span class="badge ${esc(i.link)}">${esc(i.link)}</span>` : ''}
     ${i.label ? `<div>${esc(i.label)}</div>` : ''}
     ${who.length && !i.link ? `<div class="who">${who.map(x => esc(x.name.display)).join(', ')}</div>` : ''}</figcaption></figure>`;
 }
 function bindClips() {
-  view.querySelectorAll('.clip').forEach(f => f.onclick = () => openLB(f.dataset.file));
+  view.querySelectorAll('.clip').forEach(f => f.onclick = () => openLB(f.dataset.file, f.dataset.why));
 }
 const lb = document.getElementById('lb');
-function openLB(file) {
+function openLB(file, why) {
   const i = IMG[file];
   document.getElementById('lb-img').src = i.src;
   const linked = (i.people || []).filter(x => P[x.id]);
   const named = (i.named || []).filter(x => P[x] && !linked.some(y => y.id === x)).map(x => ({id: x, link: 'named'}));
   const who = [...linked, ...named].map(x => `<a href="#person-${esc(x.id)}" style="color:var(--gold)">${esc(P[x.id].name.display)}</a> <span class="badge ${esc(x.link)}" style="color:#111">${esc(x.link)}</span>`).join(', ');
-  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.label ? ' \u00b7 ' + esc(i.label) : ''}<br>${who ? 'About: ' + who : '<span style="opacity:.7">Not yet linked to anyone. The second pass will read the text.</span>'}<br><span style="opacity:.6">From ${esc(i.doc)}</span><details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
+  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.label ? ' \u00b7 ' + esc(i.label) : ''}<br>${who ? 'About: ' + who : '<span style="opacity:.7">Not yet linked to anyone. The second pass will read the text.</span>'}${why ? `<br><span style="opacity:.8">Why it\u2019s on this page: ${esc(why)}</span>` : ''}<br><span style="opacity:.6">From ${esc(i.doc)}</span><details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
   loadText().then(t => { const d = document.getElementById('lb-text'); if (t[file] && d && !lb.hidden) { d.querySelector('.ocr').textContent = t[file]; d.hidden = false; } });
   lb.hidden = false;
   document.getElementById('lb-close').focus();

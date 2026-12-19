@@ -346,11 +346,20 @@ def link(rec, name_key, kind, pid, when=None):
         g['people'].append({k: v for k, v in dict(id=pid, role=kind, when=when).items() if v})
 
 
+# Undated funerals and burials take the death year, marked estimated (Jim, 2026-12-19).
+for p in people.values():
+    dyear = ((p.get('death') or {}).get('date') or '')[:4]
+    for k in ('funeral', 'burial'):
+        rec = p.get(k)
+        if rec and not rec.get('date') and dyear:
+            rec['date'] = dyear
+            rec['date_estimated'] = 'death year'
+
 for p in people.values():
     link(p['birth'], 'place', 'birth', p['id'], (p['birth'] or {}).get('date'))
     link(p['death'], 'place', 'death', p['id'], (p['death'] or {}).get('date'))
-    link(p.get('funeral'), 'place', 'funeral', p['id'])
-    link(p.get('burial'), 'place', 'burial', p['id'])
+    link(p.get('funeral'), 'place', 'funeral', p['id'], (p.get('funeral') or {}).get('date'))
+    link(p.get('burial'), 'place', 'burial', p['id'], (p.get('burial') or {}).get('date'))
     for r in p.get('residences', []):
         link(r, 'address', r.get('kind') or 'residence', p['id'], r.get('when'))
     for c in p.get('census', []):
