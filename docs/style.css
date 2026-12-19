@@ -273,3 +273,4 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 @media(max-width:900px){.story .chapter{grid-template-columns:minmax(0,1fr)}.story .figs{flex-direction:row;overflow-x:auto}.storyfig{flex:0 0 70%}}
 .storyhead .chip,.ph .chip{color:var(--ink)}
 .instgrid{align-items:start}
+.view .pic{background-position:center top}
