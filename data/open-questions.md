@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-19, after the two family-tree PDFs were added (Jim: the trees are the source of truth).
 
-Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q67).
+Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q77).
 
 **Critical** = it changes how people connect on Dad's direct line or blocks part of the site. Everything else can wait: the site can be built with the current best guess and fixed later.
 
@@ -118,6 +118,18 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q56.** Person pages mix "In the world" events from Dad's history timeline into each life (switch to hide). Keep that on by default?
 - **Q57.** Portraits: most people have no photo, only clippings, so they get initials. I cropped portraits for Papa, Rosemary, Peter O'Shaughnessy and Dr. William H. Wenning from clippings. Do you have real family photos to add, or should I crop more faces out of clippings (yearbooks, obituaries)?
 - **Q58.** Names in the fan chart and on pages use the name people went by with their birth surname ("Elsa Wenning", "Rosemary O'Shaughnessy"). Elsa's given name in the tree is Mary; the site calls her Elsa. OK?
+
+### Story and school pages (2026-12-19)
+- **Q67.** Peter O'Shaughnessy and Emma Daly's wedding: the notes say 30 June 1874, the 2006 Cincinnati Post article says 30 July 1874. Which is right? (The story page says only "1874".)
+- **Q68.** Emma Daly's birth year: her 1923 obituary says 1856, the 2006 article says 1866. The site uses 1856.
+- **Q69.** Peter's gift to the Sisters of Divine Providence in 1908: 70 acres (Kentucky Irish American, Catholic Universe) or 73 acres (another note)? The story says "about 70 acres".
+- **Q70.** Rossville sold to Seagram in 1932 (notes) or 1933 (Victor's obituary)? The story says the papers disagree.
+- **Q71.** When did James Walsh & Co. move from Covington to Lawrenceburg? Victor's obituary seems to say about 1905, but the scan is hard to read. The 2006 article says Peter retired from distilling in 1915.
+- **Q72.** The clipping captioned "Aurora Bulletin 8/19/1921" (Eugene's file, about the brothers going back into whiskey after Seagram) must be from about 1934, since it mentions Seagram and repeal. Is the caption wrong?
+- **Q73.** J.J. and Elsa's 50th anniversary clipping is captioned "Cincinnati Post 8/4/1954" in one file and "1956" elsewhere. The wedding was 1906, so 1956 looks right.
+- **Q74.** Fr. William Schmidt entered the Milford novitiate in 1930 (his obituary and the notes) and the 1954 clipping's "1940" is a misprint. OK?
+- **Q75.** When was Fr. Don O'Shaughnessy ordained, and when did he die? A 1955 Lawrenceburg clipping seems to report the ordination; his notes run to 2010.
+- **Q76.** Summit Country Day has only one row (Mom, class of 1973). Any yearbook pages or other Summit family to add? The page is thin for now.
 
 ## Assumptions to check
 
