@@ -1,0 +1,446 @@
+"""Hand-curated facts for family.json, read from the 74 person pages (2026-12-19).
+
+Dates and places here override what the builder reads from the timeline rows.
+Anything marked guess=... is an inference, not a fact stated in the sources.
+The two family-tree PDFs (sources/family-trees.md) are the source of truth (Jim, 2026-12-19):
+where a tree year differs from the notes, the tree wins and the notes value is kept as page_says.
+"""
+TREE = 'Family tree (raw inputs, 2026-12-19)'
+JIM = 'Jim Landers, 2026-12-19'
+
+# ---------------------------------------------------------------------------
+# People. key = stable id (page ids reused; new ids for people without a page).
+# name: given / middle / surname (birth surname) / married (surname by marriage)
+# born / died: dict(date=ISO, place=..., approx=True, guess=reason, source=...)
+# ---------------------------------------------------------------------------
+P = {}
+
+
+def p(id, given, surname, middle=None, married=None, sex=None, nick=None, prefix=None, suffix=None,
+      born=None, died=None, aka=None, note=None, guess=None, religious=None, call=None):
+    P[id] = {k: v for k, v in dict(given=given, middle=middle, surname=surname, married=married, sex=sex,
+                                   nick=nick or [], prefix=prefix, suffix=suffix, born=born, died=died,
+                                   aka=aka or [], note=note, guess=guess, religious=religious, call=call).items()
+             if v not in (None, [])}
+
+
+H = 'Good Samaritan Hospital, Cincinnati, OH'
+
+# ----------------------------- Schmidt -------------------------------------
+p('gerhardt-schmidt', 'Gerhardt', 'Schmidt', sex='M', aka=['Gerhard'],
+  born=dict(place='Hannover, Lower Saxony, Germany'))
+p('angela-nadermann-schmidt', 'Angela', 'Nadermann', married='Schmidt', sex='F', aka=['Eugel', 'Angela Naderman'],
+  born=dict(place='Hannover, Germany'))
+p('jj-schmidt', 'John', 'Schmidt', middle='Joseph', sex='M', nick=['J.J.'], born=dict(date='1877', source=TREE), died=dict(place=H))
+p('lillian-schmidt', 'Lillian', 'Schmidt', middle='Elizabeth', sex='F', aka=['Elizabeth Schmidt'],
+  note='Listed as "Elizabeth" on the 1920 and 1930 censuses.')
+p('mayme-schmidt-meyer', 'Mary', 'Schmidt', married='Meyer', sex='F', nick=['Mayme'])
+p('clara-schmidt-kiefer', 'Clara', 'Schmidt', middle='R.', married='Kiefer', sex='F')
+p('cecilia-schmidt-tobin', 'Cecilia', 'Schmidt', middle='E.', married='Tobin', sex='F', aka=['Cecelia'])
+p('elsa-wenning-schmidt', 'Mary', 'Wenning', middle='Elsa', call='Elsa', married='Schmidt', sex='F', nick=['Elsa'],
+  aka=['Maria Elizabeth Wenning'], born=dict(date='1881', source=TREE),
+  died=dict(date='1962-10-27', place=H, source='Ted\'s tab gives the full date; Elsa\'s own tab says 1962'),
+  note='The family tree names her Mary Elsa Wenning. Merged with the "Maria Elizabeth Wenning" page (same birth date '
+       'in the notes, 1880-11-13); the tree has no separate Maria Elizabeth.')
+p('ted-schmidt', 'Theodore', 'Schmidt', middle='Gerard', sex='M', nick=['Ted'], died=dict(place=H))
+p('clara-schrand-schmidt', 'Clara', 'Schrand', middle='Phyllis', married='Schmidt', sex='F', died=dict(place=H))
+p('fr-robert-schmidt-sj', 'Robert', 'Schmidt', middle='William', sex='M', nick=['Bob'], prefix='Fr.', suffix='SJ',
+  religious='Jesuit priest, ordained 1942-06-17')
+p('fr-william-schmidt-sj', 'William', 'Schmidt', middle='John', sex='M', nick=['Bill'], prefix='Fr.', suffix='SJ',
+  died=dict(place='Oak Park, IL'), religious='Jesuit priest, ordained 1943-06-16 at West Baden College, IN')
+p('thomas-j-schmidt', 'Thomas', 'Schmidt', middle='Joseph', sex='M', nick=['Papa', 'Tom'])
+p('dr-richard-schmidt', 'Richard', 'Schmidt', middle='Thomas Francis', sex='M', nick=['Dick'], prefix='Dr.',
+  died=dict(place='Les Cheneaux, MI'))
+p('peg-manchester-schmidt', 'Margaret', 'Manchester', married='Schmidt', sex='F', nick=['Peg', 'Peggy'], died=dict(place=H),
+  note='The Schmidt tree shows her as "Living"; her tab records her death in 1984 (Cincinnati Enquirer 10/29/1984).')
+p('betty-schmidt-schoettinger', 'Mary', 'Schmidt', middle='Elizabeth', married='Schoettinger', sex='F', nick=['Betty'])
+p('robert-schoettinger', 'Robert', 'Schoettinger', middle='Anthony', sex='M')
+p('william-anthony-meyer', 'William', 'Meyer', middle='Anthony', sex='M', died=dict(place='Bethesda Oak Hospital, Cincinnati, OH'))
+p('joseph-peter-kiefer', 'Joseph', 'Kiefer', middle='Peter', sex='M', died=dict(place=H))
+p('george-joseph-tobin', 'George', 'Tobin', middle='Joseph', sex='M', born=dict(place='Ohio'))
+p('william-j-schmidt-ii', 'William', 'Schmidt', middle='John', suffix='II', sex='M', nick=['Dad', 'Bill'],
+  note='Grandchildren: Jack and Quincy Landers; Connor, Hannah and Elliot William Brown.')
+p('mary-beth-braeuning-schmidt', 'Mary Beth', 'Braeuning', married='Schmidt', sex='F', nick=['Mom'], aka=['Marybeth Braeuning'],
+  born=dict(date='1956', source=TREE))
+p('mary-ann-schmidt-benedict', 'Mary Anne', 'Schmidt', aka=['Mary Ann'], married='Benedict', sex='F', nick=['Sam'],
+  born=dict(date='1948-02-07', source='Rosemary\'s tab ("Sam was born", Cincinnati Post 2/12/1948)'))
+# no page
+p('tom-schmidt', 'Thomas', 'Schmidt', middle='J.', suffix='II', call='Tom', sex='M', nick=['Tom'], born=dict(date='1945-01-16', place='Connecticut',
+  source="Rosemary's tab; Papa's tab has 1945 \"Connecticut\" citing Tom's birth certificate"),
+  note="Dad's older brother. The Schmidt tree names him Thomas J Schmidt, II.")
+p('linda-diane-crider', 'Linda', 'Crider', middle='Diane', married='Schmidt', sex='F', born=dict(date='1950', source=TREE))
+p('paul-benedict', 'Paul', 'Benedict', middle='C.', sex='M', born=dict(date='1949', source=TREE), died=dict(date='2017', source=TREE))
+p('laura-schmidt', 'Laura', 'Schmidt', married='Landers', sex='F', born=dict(date='1981-06-05'))
+p('jim-landers', 'James', 'Landers', middle='David', call='Jim', sex='M', nick=['Jim'], born=dict(date='1981-04-22', source=JIM))
+p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', nick=['Jack'], born=dict(date='2009', source=JIM))
+p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M', born=dict(date='2012', source=JIM))
+p('kristen-schmidt', 'Kristen', 'Schmidt', married='Oelrich', sex='F', born=dict(date='1984-11-30'))
+p('patrick-oelrich', 'Patrick', 'Oelrich', sex='M')
+p('juliane-schmidt', 'Juliane', 'Schmidt', married='Brown', sex='F', born=dict(date='1986-02-12'))
+p('larry-brown', 'Lawrence', 'Brown', call='Larry', sex='M', nick=['Larry'])
+p('connor-brown', 'Connor', 'Brown', sex='M')
+p('hannah-brown', 'Hannah', 'Brown', sex='F')
+p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M')
+p('heinrich-nadermann', 'Heinrich', 'Nadermann', sex='M')
+p('mary-dames-nadermann', 'Mary', 'Dames', married='Nadermann', sex='F')
+p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela.',
+  guess='Implied by the 1900 census only')
+p('joseph-j-schrand', 'Joseph', 'Schrand', middle='J.', sex='M')
+p('mary-tillan-schrand', 'Mary', 'Tillan', married='Schrand', sex='F')
+p('michael-richard-schmidt', 'Michael', 'Schmidt', middle='Richard', sex='M', born=dict(date='1951'), died=dict(date='2025'))
+p('marcie-schmidt', 'Marcie', 'Schmidt', middle='M.', sex='F')
+p('raymond-manchester', 'Raymond', 'Manchester', middle='Day', sex='M', died=dict(date='1929'))
+p('minnie-keye-manchester', 'Minnie', 'Keye', married='Manchester', sex='F', died=dict(date='1964'))
+p('kristen-schmidt-brady', 'Kristen', 'Schmidt', married='Brady', sex='F')
+p('gregory-schmidt', 'Gregory', 'Schmidt', sex='M', nick=['Greg'])
+p('john-j-schmidt', 'John', 'Schmidt', middle='J.', sex='M', born=dict(date='1960-11-25'))
+p('steve-schmidt', 'Steve', 'Schmidt', sex='M')
+p('arthur-schoettinger', 'Arthur', 'Schoettinger', sex='M')
+p('marie-schoenberger-schoettinger', 'Marie', 'Schoenberger', married='Schoettinger', sex='F', aka=['Marie Schoettinger-Johnson'],
+  died=dict(date='1979', approx=True))
+p('lisa-schoettinger-habel', 'Lisa', 'Schoettinger', middle='Marie', married='Habel', sex='F', born=dict(date='1957'))
+p('laura-schoettinger-randall-tepe', 'Laura', 'Schoettinger', married='Randall-Tepe', sex='F', born=dict(date='1959'))
+p('julie-schoettinger-chimenti', 'Julie', 'Schoettinger', married='Chimenti', sex='F', born=dict(date='1961'))
+p('paul-schoettinger', 'Paul', 'Schoettinger', sex='M', born=dict(date='1962', approx=True))
+p('tressa-schoettinger-leahy', 'Tressa', 'Schoettinger', middle='Mary', married='Leahy', sex='F', born=dict(date='1964'))
+p('ted-schoettinger', 'Ted', 'Schoettinger', middle='J.', sex='M', born=dict(date='1966'))
+p('anthony-meyer', 'Anthony', 'Meyer', sex='M')
+p('bernadina-naber-meyer', 'Bernadina', 'Naber', married='Meyer', sex='F')
+p('william-anthony-meyer-jr', 'William', 'Meyer', middle='Anthony', suffix='Jr.', sex='M', born=dict(date='1912'),
+  died=dict(date='1916-05', approx=True, place='Christ Hospital, Cincinnati, OH'))
+p('paul-gerald-meyer', 'Paul', 'Meyer', middle='Gerald', sex='M', born=dict(date='1913'), died=dict(date='1978'))
+p('mary-virginia-meyer', 'Mary Virginia', 'Meyer', sex='F', born=dict(date='1918'))
+p('richard-john-meyer', 'Richard', 'Meyer', middle='John', sex='M', born=dict(date='1918'), died=dict(date='1928-07', approx=True, place=H))
+p('peter-kiefer', 'Peter', 'Kiefer', sex='M')
+p('catherine-vogel-kiefer', 'Catherine', 'Vogel', married='Kiefer', sex='F')
+p('joseph-j-kiefer', 'Joseph', 'Kiefer', middle='J.', sex='M', nick=['Joe Jr'], born=dict(date='1912'), died=dict(date='1981'))
+p('edward-gerard-kiefer', 'Edward', 'Kiefer', middle='Gerard', sex='M', nick=['Ed'], born=dict(date='1914'), died=dict(date='1992'))
+p('rosemary-agnes-kiefer', 'Rosemary', 'Kiefer', middle='Agnes', sex='F', born=dict(date='1915-06-16'), died=dict(date='1991'))
+p('helen-kiefer-kruse', 'Helen', 'Kiefer', middle='Marcia', married='Kruse', sex='F', born=dict(date='1922'), died=dict(date='1952'))
+p('john-tobin', 'John', 'Tobin', sex='M')
+p('ellen-haslam-tobin', 'Ellen', 'Haslam', married='Tobin', sex='F')
+p('eleanore-tobin-bender', 'Eleanore', 'Tobin', middle='Angela', married='Bender', sex='F', aka=['Elenora'],
+  born=dict(date='1916'), died=dict(date='1997'))
+p('arthur-c-bender', 'Arthur', 'Bender', middle='C.', sex='M')
+p('joan-vester', 'Joan', 'Vester', sex='F')
+p('michael-james-habel', 'Michael', 'Habel', middle='James', sex='M')
+p('judith-ann-spraul', 'Judith', 'Spraul', middle='Ann', sex='F')
+p('jennifer-mary-burke', 'Jennifer', 'Burke', middle='Mary', sex='F')
+
+# --------------------------- O'Shaughnessy --------------------------------
+O = "O'Shaughnessy"
+p('peter-oshaughnessy', 'Peter', O, sex='M', born=dict(place="Tullamore, King's County, Ireland"))
+p('emma-daly-oshaughnessy', 'Emma', 'Daly', married=O, sex='F', died=dict(place='Newport, KY'))
+p('victor-oshaughnessy', 'Victor', O, middle='Michael', sex='M', born=dict(place='Newport, KY'), died=dict(place=H))
+p('agnes-haverscek-oshaughnessy', 'Agnes', 'Haversiek', middle='L.', married=O, sex='F', aka=['Agnes Haverscek'],
+  born=dict(place='Lawrenceburg, IN'), died=dict(place='At home'))
+p('mary-oshaughnessy-tocher', 'Mary', O, middle='Eleanor', married='Tocher', sex='F', born=dict(place='Newport, KY'),
+  died=dict(place='Cook County, IL'))
+p('james-p-tocher', 'James', 'Tocher', middle='P.', sex='M', born=dict(place='Lexington, KY'))
+p('rita-oshaughnessy', 'Rita', O, middle='Emma', sex='F', died=dict(place=H))
+p('mother-celeste-oshaughnessy', 'Celeste', O, middle='Marie', sex='F', prefix='Mother', suffix='SDP',
+  nick=['Mother Celeste'], born=dict(place='Newport, KY'), died=dict(place="St. Luke Hospital, KY"),
+  religious='Sister of Divine Providence; entered 1906; Provincial of St. Ann\'s 1937-1965',
+  note="Not the same person as her niece Marie Celeste O'Shaughnessy (1915-1968).")
+p('rosalia-oshaughnessy-bates', 'Rosalia', O, married='Bates', sex='F', aka=['Rosalie'], born=dict(place='Newport, KY'))
+p('samuel-ogden-bates', 'Samuel', 'Bates', middle='Ogden', sex='M', born=dict(place='Ogden, AR'),
+  died=dict(place='Baptist Memorial Hospital, Memphis, TN'))
+p('john-oshaughnessy', 'John', O, sex='M', born=dict(date='1882', source=TREE))
+p('william-peter-oshaughnessy', 'William', O, middle='Peter', sex='M', born=dict(place='Newport, KY'),
+  died=dict(place='Lawrenceburg, IN'))
+p('marie-agatha-uihlein-oshaughnessy', 'Marie', 'Uihlein', middle='Agatha', married=O, sex='F', aka=['Maria'],
+  born=dict(date='1891', source=TREE), died=dict(date='1971', source=TREE))
+p('eugene-oshaughnessy', 'Eugene', O, middle='Aloysius', sex='M', born=dict(place='Newport, KY'), died=dict(place=H))
+p('florence-semrad-oshaughnessy', 'Florence', 'Semrad', middle='Emily', married=O, sex='F', aka=['Florence Simrad'],
+  born=dict(place='Chicago, IL'))
+p('marie-celeste-oshaughnessy', 'Marie Celeste', O, sex='F', nick=['Celeste'], born=dict(place='Indiana'), died=dict(place=H),
+  note="Not the same person as her aunt Mother Celeste (1882-1971).")
+p('rosemary-oshaughnessy-schmidt', 'Rosemary', O, married='Schmidt', sex='F', nick=["Dad's mother"],
+  aka=["Rita Rose Marie O'Shaughnessy"], born=dict(date='1917-02-11'), died=dict(place='At home'),
+  note='Her birth row and her mother\'s tab name her "Rita Rose Marie" at birth.')
+p('william-peter-oshaughnessy-ii', 'William', O, middle='Peter', suffix='II', sex='M', nick=['Billie', 'W.P. Jr'])
+p('ruth-klein-oshaughnessy', 'Ruth', 'Klein', middle='Hilda', married=O, sex='F')
+p('lawrence-oshaughnessy', 'Lawrence', O, middle='Victor', sex='M', nick=['Larry'], born=dict(place='Indiana'))
+p('charlotte-bracke-oshaughnessy', 'Charlotte', 'Bracke', married=O, sex='F')
+p('donald-oshaughnessy', 'Donald', O, middle='Julius', sex='M', prefix='Rev.', nick=['Don', 'Julius'], died=dict(date='2013', source=TREE),
+  note='Middle name Julius (confirmed by Jim). His parents\' tabs record his birth as "Julius is born".')
+# no page
+p('baby-oshaughnessy-1925', 'Baby', O, born=dict(date='1925-01-30', place=H), died=dict(date='1925-01-30', place=H),
+  note='Died 5 hours after birth (prematurity). Death certificate, on Marie Agatha\'s tab.')
+p('hugh-oshaughnessy', 'Hugh', O, sex='M', aka=['Hugh Shaughnessy'], died=dict(date='1875-12-03'))
+p('bridgett-mcdermott', 'Bridgett', 'McDermott', married=O, sex='F')
+p('esther-spain', 'Esther', O, married='Spain', sex='F', note='Remained in Ireland.')
+p('michael-v-daly', 'Michael', 'Daly', middle='V.', sex='M', born=dict(date='1821'), died=dict(date='1898'))
+p('mary-a-sullivan-daly', 'Mary', 'Sullivan', middle='A.', married='Daly', sex='F', born=dict(date='1835'), died=dict(date='1887'))
+p('dorothy-tocher', 'Dorothy', 'Tocher', middle='Rose Mary', married='McFaul', sex='F', aka=['Dorothy Schulz'],
+  born=dict(date='1907'), died=dict(date='2001'))
+p('marilee-mcfaul', 'Marilee', 'McFaul', sex='F')
+p('robert-mcfaul', 'Robert', 'McFaul', sex='M')
+p('james-mcfaul', 'James', 'McFaul', sex='M')
+p('martin-william-bates', 'Martin', 'Bates', middle='William', sex='M')
+p('matilda-ogden-bates', 'Matilda', 'Ogden', married='Bates', sex='F')
+p('winona-bates-tripp', 'Winona', 'Bates', middle='Miriam', married='Tripp', sex='F', born=dict(date='1911-05-18'), died=dict(date='1985'))
+p('robert-paul-oshaughnessy', 'Robert', O, middle='Paul', prefix='Capt.', suffix='MD', sex='M',
+  born=dict(date='1918-11-20', place='Chicago, IL'), died=dict(date='1987'))
+p('marion-green', 'Marion', 'Green', sex='F', note='Of Aldershot, Hants, England.')
+p('jacob-klein', 'Jacob', 'Klein', sex='M', born=dict(date='1883'), died=dict(date='1927'))
+p('mary-barbara-mendel-klein', 'Mary', 'Mendel', middle='Barbara', married='Klein', sex='F', born=dict(date='1884'), died=dict(date='1966'))
+p('mark-david-oshaughnessy', 'Mark', O, middle='David', sex='M', born=dict(date='1959'))
+p('patricia-ann-oshaughnessy', 'Patricia', O, middle='Ann', sex='F', born=dict(date='1963'))
+p('kathryn-ann-oshaughnessy', 'Kathryn', O, middle='Ann', sex='F', born=dict(date='1965'))
+p('w-peter-oshaughnessy-iii', 'W. Peter', O, suffix='III', sex='M')
+p('john-c-oshaughnessy', 'John', O, middle='C.', sex='M')
+p('michael-d-oshaughnessy', 'Michael', O, middle='D.', sex='M')
+p('daniel-joseph-oshaughnessy', 'Daniel', O, middle='Joseph', sex='M', born=dict(date='1950-09-13'))
+p('michael-lawrence-oshaughnessy', 'Michael', O, middle='Lawrence', sex='M', born=dict(date='1949'), died=dict(date='2022'),
+  note='Papa was his godfather (The Lawrenceburg Register 4/27/1950).')
+p('meg-oshaughnessy-reid', 'Margaret', O, middle='Ann', married='Reid', sex='F', nick=['Meg'])
+p('carolyn-oshaughnessy-waters', 'Carolyn', O, middle='Frances', married='Waters', sex='F', born=dict(date='1958'))
+p('maureen-oshaughnessy-rowan', 'Maureen', O, middle='Elizabeth', married='Rowan', sex='F', born=dict(date='1952'))
+
+# ------------------------------- Uihlein -----------------------------------
+p('julius-uihlein-i', 'Julius', 'Uihlein', suffix='I', sex='M', aka=['Julius Uihlein Sr'], born=dict(date='1858', source=TREE))
+p('euphronia-rose-uihlein', 'Euphronia', 'Wetterer', middle='Rose', married='Uihlein', sex='F', born=dict(date='1863', source=TREE))
+p('julius-uihlein-ii', 'Julius', 'Uihlein', suffix='II', sex='M', nick=['Julius Jr'],
+  born=dict(date='1888', source=TREE), died=dict(place='Richmond, IN'))
+p('h-calmer-uihlein', 'Henry', 'Uihlein', middle='Calmer', call='Calmer', sex='M', nick=['Calmer'], aka=['H. Calmer Uihlein', 'Henry C Uihlein'],
+  born=dict(date='1892', source=TREE))
+p('robert-f-uihlein', 'Robert', 'Uihlein', middle='F.', sex='M', born=dict(date='1894', source=TREE), died=dict(date='1958', source=TREE))
+p('rose-uihlein-eckert', 'Rose', 'Uihlein', middle='M.', married='Eckert', sex='F', born=dict(date='1897', source=TREE), died=dict(date='1970', place='Jewish Hospital', source=TREE))
+p('julius-p-uihlein-iii', 'Julius', 'Uihlein', middle='P.', suffix='III', sex='M',
+  born=dict(date='1920', approx=True, guess='From age 81 at death in 2002'))
+p('capt-leo-uihlein', 'Leo', 'Uihlein', prefix='Capt.', sex='M',
+  note='How he connects to Julius Uihlein I is not in the notes.')
+p('marie-thoman-uihlein', 'Marie', 'Thoman', married='Uihlein', sex='F', born=dict(date='1891', source=TREE), died=dict(date='1975'))
+p('paul-uihlein', 'Paul', 'Uihlein', sex='M')
+p('horace-stephen-uihlein', 'Horace', 'Uihlein', middle='Stephen', sex='M')
+p('margaret-ott-uihlein', 'Margaret', 'Ott', married='Uihlein', sex='F', born=dict(date='1906', source=TREE), died=dict(date='1997'))
+p('elizabeth-longland-uihlein', 'Elizabeth', 'Longland', married='Uihlein', sex='F', born=dict(date='1896', source=TREE), died=dict(date='1962'))
+p('howard-v-eckert', 'Howard', 'Eckert', middle='V.', suffix='Sr.', sex='M')
+p('mary-eckert-jutze', 'Mary', 'Eckert', married='Jutze', sex='F')
+p('howard-v-eckert-jr', 'Howard', 'Eckert', middle='V.', suffix='Jr.', sex='M')
+p('elizabeth-b-schuch-uihlein', 'Elizabeth', 'Schuch', middle='B.', married='Uihlein', sex='F')
+p('james-p-uihlein', 'James', 'Uihlein', middle='P.', sex='M', note='Of Fallbrook, CA.')
+p('thomas-uihlein', 'Thomas', 'Uihlein', prefix='Dr.', sex='M')
+p('agnes-uihlein', 'Agnes', '(unknown)', married='Uihlein', sex='F', died=dict(date='1915'))
+p('fred-uihlein', 'Fred', 'Uihlein', sex='M', note='Lieutenant in the Fire Department.')
+p('daisy-uihlein', 'Daisy', 'Uihlein', sex='F')
+p('catherine-uihlein-griffith', 'Catherine', 'Uihlein', married='Griffith', sex='F')
+p('rose-uihlein-goodman', 'Rose', 'Uihlein', married='Goodman', sex='F', note='Of Cleveland. Written "Goodmand" in the notes.')
+p('agnes-uihlein-timmerding', 'Agnes', 'Uihlein', married='Timmerding', sex='F', note='Of Covington.')
+
+p('philippus-uihlein', 'Philippus', 'Uihlein', sex='M', aka=['Philip'], born=dict(date='1814', source=TREE), died=dict(date='1883', source=TREE))
+p('mariae-c-thoully-uihlein', 'Mariae C.', 'Thoully', married='Uihlein', sex='F', born=dict(date='1818', source=TREE), died=dict(date='1897', source=TREE),
+  guess='Possibly the "Kate" tab in Uihlein.xlsx (Maria Catharina); not confirmed')
+p('john-wetterer', 'John', 'Wetterer', sex='M', born=dict(date='1834', source=TREE), died=dict(date='1911', source=TREE))
+p('agatha-reiser-wetterer', 'Agatha', 'Reiser', married='Wetterer', sex='F', born=dict(date='1836', source=TREE), died=dict(date='1917', source=TREE))
+
+# ------------------------------- Wenning -----------------------------------
+p('wilhelm-wenning', 'Wilhelm', 'Wenning', sex='M', aka=['William Wenning'], born=dict(place='Westfalen, Prussia'),
+  note='Baptised 1822-06-06 at Sankt Johannes, Altenberge, Westfalen.')
+p('elizabeth-goas-wenning', 'Elizabeth', 'Goas', married='Wenning', sex='F', nick=['Lizzy'], aka=['Elizett'],
+  born=dict(place='Hannover, Germany'), died=dict(place="St. Mary's Hospital, Cincinnati, OH"))
+p('william-h-wenning', 'William', 'Wenning', middle='Henry', sex='M', prefix='Dr.', suffix='Sr.', aka=['Wilhelm Heinrich Wenning'],
+  born=dict(date='1851', source=TREE))
+p('fannie-bruhl-wenning', 'Francisca', 'Bruhl', middle='Xavier', married='Wenning', sex='F', nick=['Fannie'], aka=['Francis Xavier Bruhl', 'Frances X Bruehl'])
+p('sylvia-wenning', 'Sylvia', 'Wenning', middle='Maria Magdalina', sex='F', born=dict(date='1876', source=TREE))
+p('gustav-bruno-wenning', 'Gustav', 'Wenning', middle='Bruno', sex='M', aka=['Gustave'])
+p('myra-wenning', 'Myra', 'Wenning', middle='Henrietta Charlotte', sex='F')
+p('dr-theodore-wenning', 'Theodore', 'Wenning', middle='Heinrich', prefix='Dr.', sex='M', aka=['Theodore Henry', 'Theo', 'Theodore H Wenning Jr'],
+  born=dict(place='Cincinnati, OH'), died=dict(date='1977-02', approx=True, guess='Year from the death row; month from its source, Cincinnati Post 2/14/1977'))
+p('alma-wenning', 'Alma', 'Wenning', middle='Maria', sex='F', born=dict(date='1888', source=TREE), died=dict(place='St. Petersburg, FL'))
+p('laura-wenning', 'Laura', 'Wenning', middle='Lizette', sex='F', aka=['Laura Elizabeth'])
+p('margarette-wenning', 'Margarette', 'Wenning', middle='Bernardina', sex='F')
+p('eleanor-wenning-davies', 'Eleanora', 'Wenning', middle='Maria', married='Davies', sex='F', nick=['Eleanor'], aka=['Elenor'], call='Eleanor',
+  born=dict(date='1893', source=TREE))
+p('edward-i-davies', 'Edward', 'Davies', middle='I.', sex='M', note='Of Clay Center, Kansas.')
+# no page
+p('nicolaus-wenning', 'Nicolaus', 'Wenning', middle='Joann', sex='M')
+p('gertrudis-hillebrand-wenning', 'Gertrudis', 'Hillebrand', middle='Anna', married='Wenning', sex='F')
+p('johann-heinrich-goas', 'Johann Heinrich', 'Goas', sex='M')
+p('margaret-kohrs-goas', 'Margaret', 'Kohrs', middle='Anna', married='Goas', sex='F')
+p('henriette-wenning-allard', 'Henriette', 'Wenning', married='Allard', sex='F', aka=['Henrietta'], born=dict(date='1852-01-22'), died=dict(date='1927'))
+p('charles-c-wenning', 'Charles', 'Wenning', middle='C.', sex='M', born=dict(date='1855-11-26'), died=dict(date='1941'),
+  note='Jeweler, Pennsylvania; arrested 1895 for receiving stolen jewelry.')
+p('gustave-h-wenning', 'Gustave', 'Wenning', middle='H.', sex='M', aka=['August'], born=dict(date='1858'), died=dict(date='1893'))
+p('emma-wenning', 'Emma', 'Wenning', sex='F', born=dict(date='1860'), died=dict(date='1877'))
+p('louis-wenning', 'Louis', 'Wenning', sex='M', born=dict(date='1868'), died=dict(date='1942'), note='Printer, Covington, KY.')
+
+# -------------------------------- Bruhl ------------------------------------
+p('gustavus-bruhl', 'Gustavus', 'Bruhl', middle='A.', prefix='Dr.', sex='M', aka=['Gustav'], born=dict(place='Herdorf, Prussia'),
+  died=dict(place="Theodore's house, 1301 John Street, Cincinnati, OH"))
+p('magdalena-reis-bruhl', 'Magdalena', 'Reis', married='Bruhl', sex='F', nick=['Maggie'], born=dict(place='Ohio'))
+p('leo-p-bruhl', 'Leo', 'Bruhl', middle='P.', sex='M')
+p('charles-w-bruhl', 'Charles', 'Bruhl', middle='W.', sex='M')
+p('kittie-deepe-bruhl', 'Catherine', 'Deepe', middle='Elizabeth', married='Bruhl', sex='F', nick=['Kittie'], aka=['Kittie Deppe'])
+p('theodore-a-bruhl', 'Theodore', 'Bruhl', middle='Anthony', sex='M', nick=['Theo'], died=dict(place=H))
+p('oscar-bruhl', 'Oscar', 'Bruhl', middle='Frederic', sex='M')
+# no page
+p('johann-peter-bruhl', 'Johann Peter', 'Bruhl', sex='M', aka=['Johanni Petro Bruhl', 'Johann P Brühl'], born=dict(date='1793', source=TREE), died=dict(date='1861', source=TREE))
+p('peter-r-bruehl-sr', 'Peter R.', 'Bruehl', suffix='Sr.', sex='M', born=dict(date='1765', source=TREE), died=dict(date='1853', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
+p('maria-m-roeder', 'Maria M.', 'Roeder', married='Bruehl', sex='F', born=dict(date='1771', source=TREE), died=dict(date='1807', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
+p('johannes-h-bender', 'Johannes H.', 'Bender', sex='M', born=dict(date='1769', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
+p('anna-maria-strueder', 'Anna Maria', 'Strueder', married='Bender', sex='F', born=dict(date='1778', source=TREE), died=dict(date='1817', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
+p('maria-bender-bruhl', 'Maria Margareta Catharina', 'Bender', married='Bruhl', sex='F', born=dict(date='1802', source=TREE), died=dict(date='1836', source=TREE))
+p('johann-georg-reis', 'Johann Georg', 'Reis', sex='M', aka=['Reiss'])
+p('katharina-fussel-reis', 'Katharina', 'Fussel', married='Reis', sex='F')
+p('alma-bour-bruhl', 'Anna', 'Bour', middle='C. L.', married='Bruhl', sex='F', aka=['Alma C.L. Bour'],
+  note='The tree says Anna C L Bour; the marriage row on Leo\'s tab says Alma.')
+p('phillie-feldman-bruhl', 'Phillie', 'Feldman', married='Bruhl', sex='F', died=dict(date='1884', note='Age 26'))
+p('arthur-gustav-bruhl', 'Arthur', 'Bruhl', middle='Gustav', sex='M', born=dict(date='1880'), died=dict(date='1958'))
+p('clara-bruhl-dowling', 'Clara', 'Bruhl', middle='Marie', married='Dowling', sex='F', aka=['Mrs. E.A. Dowling'],
+  born=dict(date='1887'), died=dict(date='1938'))
+p('ida-bruhl-fanger', 'Ida', 'Bruhl', middle='T.', married='Fanger', sex='F', aka=['Ida Farger'], born=dict(date='1889', source=TREE))
+p('john-fanger-jr', 'John', 'Fanger', suffix='Jr.', sex='M', aka=['John Farger, Jr'])
+p('regina-bruhl-stertsman', 'Regina', 'Bruhl', middle='H.', married='Stertsman', sex='F', born=dict(date='1895', source=TREE), died=dict(date='1935'))
+p('ruth-bruhl', 'Ruth', 'Bruhl', middle='C.', sex='F', born=dict(date='1891', source=TREE), died=dict(date='1926'))
+
+# ---------------------------------------------------------------------------
+# Unions (couples) and their children. Parents are derived from these.
+# partners: 1 or 2 ids. children: ids, or (id, guess-reason) for uncertain links.
+# ---------------------------------------------------------------------------
+U = []
+
+
+def u(a, b, children=(), married=None, place=None, source=None, order=None, ended=None, note=None, guess=None):
+    U.append({k: v for k, v in dict(partners=[x for x in (a, b) if x], children=list(children), married=married,
+                                    place=place, source=source, order=order, ended=ended, note=note, guess=guess).items()
+              if v not in (None, [])})
+
+
+# Schmidt
+u('heinrich-nadermann', 'mary-dames-nadermann', ['angela-nadermann-schmidt'])
+u('gerhardt-schmidt', 'angela-nadermann-schmidt',
+  ['jj-schmidt', 'lillian-schmidt', 'mayme-schmidt-meyer', 'clara-schmidt-kiefer', 'cecilia-schmidt-tobin',
+   ('schmidt-child-unknown', '1900 census: 6 births, 5 living; only 5 children are named')],
+  married='1874')
+u('jj-schmidt', 'elsa-wenning-schmidt',
+  ['ted-schmidt', 'fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'thomas-j-schmidt', 'dr-richard-schmidt',
+   'betty-schmidt-schoettinger'], married='1906-08-11', source='Marriage certificate')
+u('anthony-meyer', 'bernadina-naber-meyer', ['william-anthony-meyer'])
+u('william-anthony-meyer', 'mayme-schmidt-meyer',
+  ['william-anthony-meyer-jr', 'paul-gerald-meyer', 'mary-virginia-meyer', 'richard-john-meyer'],
+  married='1909-07-12', source='Marriage licence')
+u('peter-kiefer', 'catherine-vogel-kiefer', ['joseph-peter-kiefer'])
+u('joseph-peter-kiefer', 'clara-schmidt-kiefer',
+  ['joseph-j-kiefer', 'edward-gerard-kiefer', 'rosemary-agnes-kiefer', 'helen-kiefer-kruse'],
+  married='1911-06-06', source='Marriage certificate')
+u('john-tobin', 'ellen-haslam-tobin', ['george-joseph-tobin'])
+u('george-joseph-tobin', 'cecilia-schmidt-tobin', ['eleanore-tobin-bender'], married='1915-10-25', ended='1922-02-23 (his death)')
+u('eleanore-tobin-bender', 'arthur-c-bender', married='1940-04-24', place='Church of the Annunciation, Cincinnati, OH',
+  source='Cincinnati Enquirer 5/26/1940')
+u('joseph-j-schrand', 'mary-tillan-schrand', ['clara-schrand-schmidt'])
+u('ted-schmidt', 'clara-schrand-schmidt', ['michael-richard-schmidt', 'marcie-schmidt'],
+  married='1942', note="Ted's tab marks the year as approximate.")
+u('michael-richard-schmidt', 'judith-ann-spraul', married='1976', source='The Cincinnati Enquirer 6/19/1976')
+u('raymond-manchester', 'minnie-keye-manchester', ['peg-manchester-schmidt'])
+u('dr-richard-schmidt', 'peg-manchester-schmidt',
+  ['kristen-schmidt-brady', 'gregory-schmidt', 'john-j-schmidt', 'steve-schmidt'],
+  married='1948-06-03', place='Bellarmine Chapel, Xavier University, Cincinnati, OH', source='Cincinnati Enquirer 6/6/1948')
+u('gregory-schmidt', 'jennifer-mary-burke', married='1970', place="Our Lady of Lourdes Church", source='The Cincinnati Enquirer 12/1/1970')
+u('arthur-schoettinger', 'marie-schoenberger-schoettinger', ['robert-schoettinger'])
+u('robert-schoettinger', 'betty-schmidt-schoettinger',
+  ['lisa-schoettinger-habel', 'laura-schoettinger-randall-tepe', 'julie-schoettinger-chimenti', 'paul-schoettinger',
+   'tressa-schoettinger-leahy', 'ted-schoettinger'], married='1955-11-27', order=1, ended='2004-01-21 (her death)')
+u('robert-schoettinger', 'joan-vester', married='2006/2012', order=2, source='The Cincinnati Enquirer 11/4/2006',
+  note='Tab gives a range, 2006-2012.')
+u('lisa-schoettinger-habel', 'michael-james-habel', married='1979')
+u('tom-schmidt', 'linda-diane-crider', source=TREE)
+u('thomas-j-schmidt', 'rosemary-oshaughnessy-schmidt', ['tom-schmidt', 'william-j-schmidt-ii', 'mary-ann-schmidt-benedict'],
+  married='1943-03-20', source='Newspaper clip; The Lawrenceburg Press 3/19/1943', ended='1978-03-12 (her death)')
+u('mary-ann-schmidt-benedict', 'paul-benedict', married='1971-05-28', place="Mater Dei Chapel, College of Mount St. Joseph, Cincinnati, OH")
+u('william-j-schmidt-ii', 'mary-beth-braeuning-schmidt', ['laura-schmidt', 'kristen-schmidt', 'juliane-schmidt'],
+  married='1980-07-12')
+u('laura-schmidt', 'jim-landers', ['jack-landers', 'quincy-landers'], married='2008-07-12', source=JIM,
+  note='Date confirmed by Jim.')
+u('kristen-schmidt', 'patrick-oelrich', married='2007-08-11', source=JIM)
+u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-brown'], source=JIM)
+
+# O'Shaughnessy
+u('hugh-oshaughnessy', 'bridgett-mcdermott', ['peter-oshaughnessy', 'esther-spain'])
+u('michael-v-daly', 'mary-a-sullivan-daly', ['emma-daly-oshaughnessy'])
+u('peter-oshaughnessy', 'emma-daly-oshaughnessy',
+  ['victor-oshaughnessy', 'mary-oshaughnessy-tocher', 'rita-oshaughnessy', 'mother-celeste-oshaughnessy',
+   'john-oshaughnessy',
+   'rosalia-oshaughnessy-bates', 'william-peter-oshaughnessy', 'eugene-oshaughnessy'],
+  married='1874-06-30', place='Campbell County, KY', source='Campbell Co Marriage Records')
+u('victor-oshaughnessy', 'agnes-haverscek-oshaughnessy', married='1921-08-16', note='No children.')
+u('james-p-tocher', 'mary-oshaughnessy-tocher', ['dorothy-tocher'], married='1905-10-10',
+  place='Immaculate Conception Church, Newport, KY', source='Marriage certificate')
+u('dorothy-tocher', None, ['marilee-mcfaul', 'robert-mcfaul', 'james-mcfaul'],
+  note='McFaul husband not named. Listed as grandchildren on Mary Tocher\'s tab.')
+u('martin-william-bates', 'matilda-ogden-bates', ['samuel-ogden-bates'])
+u('samuel-ogden-bates', 'rosalia-oshaughnessy-bates', ['winona-bates-tripp'], married='1909-09-22',
+  place='Immaculate Conception Church, Newport, KY', source='Marriage Certificate')
+u('william-peter-oshaughnessy', 'marie-agatha-uihlein-oshaughnessy',
+  ['marie-celeste-oshaughnessy', 'rosemary-oshaughnessy-schmidt', 'william-peter-oshaughnessy-ii',
+   'lawrence-oshaughnessy', 'donald-oshaughnessy', 'baby-oshaughnessy-1925'],
+  married='1914-06-02', place='St. Francis de Sales Church', source='The Kentucky Post 6/3/1914')
+u('eugene-oshaughnessy', 'florence-semrad-oshaughnessy', ['robert-paul-oshaughnessy'], married='1917-12-22',
+  place='Cook County, IL', source='Cook Co marriage index')
+u('william-peter-oshaughnessy-ii', 'marion-green', married='1945-04-08', order=1, source='The Lawrenceberg Press 5/17/1945',
+  note='How this marriage ended is not in the notes.')
+u('jacob-klein', 'mary-barbara-mendel-klein', ['ruth-klein-oshaughnessy'])
+u('william-peter-oshaughnessy-ii', 'ruth-klein-oshaughnessy',
+  ['mark-david-oshaughnessy', 'patricia-ann-oshaughnessy', 'kathryn-ann-oshaughnessy',
+   ('w-peter-oshaughnessy-iii', "Listed as W.P. II's child; mother not stated"),
+   ('john-c-oshaughnessy', "Listed as W.P. II's child; mother not stated"),
+   ('michael-d-oshaughnessy', "Listed as W.P. II's child; mother not stated")],
+  married='1949-06-18', place='St. Monica Cathedral, Cincinnati, OH', order=2, source='The Lawrenceburg Press 6/2/1949')
+u('lawrence-oshaughnessy', 'charlotte-bracke-oshaughnessy',
+  ['michael-lawrence-oshaughnessy', 'daniel-joseph-oshaughnessy', 'maureen-oshaughnessy-rowan',
+   'carolyn-oshaughnessy-waters', 'meg-oshaughnessy-reid'],
+  married='1947-10', place='Blessed Sacrament Catholic Church', source='Lawrenceburg Press 10/2/1947')
+
+# Uihlein
+u('philippus-uihlein', 'mariae-c-thoully-uihlein', ['julius-uihlein-i'], source=TREE)
+u('john-wetterer', 'agatha-reiser-wetterer', ['euphronia-rose-uihlein'], source=TREE)
+u('julius-uihlein-i', 'euphronia-rose-uihlein',
+  ['marie-agatha-uihlein-oshaughnessy', 'julius-uihlein-ii', 'h-calmer-uihlein', 'robert-f-uihlein', 'rose-uihlein-eckert'],
+  source=TREE)
+u('julius-uihlein-ii', 'marie-thoman-uihlein', ['julius-p-uihlein-iii', 'paul-uihlein', 'horace-stephen-uihlein'])
+u('h-calmer-uihlein', 'margaret-ott-uihlein')
+u('robert-f-uihlein', 'elizabeth-longland-uihlein')
+u('howard-v-eckert', 'rose-uihlein-eckert', ['mary-eckert-jutze', 'howard-v-eckert-jr'])
+u('julius-p-uihlein-iii', 'elizabeth-b-schuch-uihlein', ['james-p-uihlein', 'thomas-uihlein'])
+u('capt-leo-uihlein', 'agnes-uihlein',
+  ['fred-uihlein', 'daisy-uihlein', 'catherine-uihlein-griffith', 'rose-uihlein-goodman', 'agnes-uihlein-timmerding'],
+  ended='1915 (her death)')
+
+# Wenning
+u('nicolaus-wenning', 'gertrudis-hillebrand-wenning', ['wilhelm-wenning'])
+u('johann-heinrich-goas', 'margaret-kohrs-goas', ['elizabeth-goas-wenning'])
+u('wilhelm-wenning', 'elizabeth-goas-wenning',
+  ['william-h-wenning', 'henriette-wenning-allard', 'charles-c-wenning', 'gustave-h-wenning', 'emma-wenning', 'louis-wenning'],
+  married='1850', source='1850, 1900 Census', ended='1907-02-24 (his death)')
+u('william-h-wenning', 'fannie-bruhl-wenning',
+  ['sylvia-wenning', 'gustav-bruno-wenning', 'elsa-wenning-schmidt', 'myra-wenning', 'dr-theodore-wenning',
+   'alma-wenning', 'laura-wenning', 'margarette-wenning', 'eleanor-wenning-davies'],
+  note='Marriage date is "?" on the tab; before 1877.', ended='1929-01-11 (her death)')
+u('eleanor-wenning-davies', 'edward-i-davies', married='1941-05', place='Christ the King Church, Cincinnati, OH',
+  source='Cincinnati Post 5/29/1941')
+
+# Bruhl
+u('peter-r-bruehl-sr', 'maria-m-roeder', ['johann-peter-bruhl'], source=TREE, guess='Marked "Potential" in the tree')
+u('johannes-h-bender', 'anna-maria-strueder', ['maria-bender-bruhl'], source=TREE, guess='Marked "Potential" in the tree')
+u('johann-peter-bruhl', 'maria-bender-bruhl', ['gustavus-bruhl'], source=TREE)
+u('johann-georg-reis', 'katharina-fussel-reis', ['magdalena-reis-bruhl'])
+u('gustavus-bruhl', 'magdalena-reis-bruhl',
+  ['leo-p-bruhl', 'fannie-bruhl-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'oscar-bruhl'],
+  married='1850-01-31', source='Marriage Record', ended='1891 (her death)')
+u('leo-p-bruhl', 'alma-bour-bruhl', married='1887-08-02', place='Cuyahoga County, OH', source='Marriage Record')
+u('charles-w-bruhl', 'phillie-feldman-bruhl', [],
+  married='1879-11-19', place="St. John's Church", order=1, source='The Cincinnati Daily Star 11/3/1879', ended='1884 (her death)')
+u('charles-w-bruhl', 'kittie-deepe-bruhl',
+  [('arthur-gustav-bruhl', 'The tree shows him as Kittie\'s son, but he was born in 1880, during Charles\'s first marriage (to Phillie Feldman)'),
+   'clara-bruhl-dowling', 'ida-bruhl-fanger', 'ruth-bruhl', 'regina-bruhl-stertsman'],
+  married='1885-04-16', place='Hamilton County, OH', order=2, source='Marriage Certificate', ended='1925-05-27 (his death)')
+u('ida-bruhl-fanger', 'john-fanger-jr', married='1909')
+
+# Pages folded into another person (alias page -> person id)
+ALIAS_PAGES = {'maria-elizabeth-wenning': 'elsa-wenning-schmidt'}
+
+# Birth/death values on a page that are wrong or ambiguous and must not be auto-read.
+SKIP_AUTO = {
+    ('marie-agatha-uihlein-oshaughnessy', 'death'): False,
+}

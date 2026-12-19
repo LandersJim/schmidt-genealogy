@@ -1,0 +1,381 @@
+{
+ "people": 74,
+ "primary": 51,
+ "spouse": 22,
+ "stubs": 1,
+ "placements": 439,
+ "unique": 412,
+ "dups": 27,
+ "cropped": 98,
+ "nocap": 6,
+ "shared": 73,
+ "fixed": 26,
+ "kinds": {
+  "cemetery record": 2,
+  "clipping or document": 355,
+  "death certificate": 4,
+  "marriage record": 1,
+  "military record": 1,
+  "photo or image (little or no text)": 29,
+  "probate record": 9,
+  "yearbook page": 11
+ },
+ "ocr_files": 412,
+ "ocr_images_naming": 283,
+ "ocr_named": 676,
+ "ocr_ambiguous": 173,
+ "unassigned": 37,
+ "unassigned_unique": 37,
+ "links": {
+  "confirmed": 174,
+  "likely": 655,
+  "uncertain": 188
+ },
+ "images_with_person": 363,
+ "tab_report": [
+  [
+   "Schmidt.xlsx",
+   "Gerhardt",
+   "converted",
+   "24 timeline rows; spouse Angela (Eugel) Nadermann Schmidt: 25 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "John",
+   "converted",
+   "50 timeline rows; spouse Elsa Wenning Schmidt: 20 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Lillian",
+   "converted",
+   "9 timeline rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Mary",
+   "converted",
+   "18 timeline rows; spouse William Anthony Meyer: 10 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Clara",
+   "converted",
+   "17 timeline rows; spouse Joseph Peter Kiefer: 14 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Cecilia",
+   "converted",
+   "18 timeline rows; spouse George Joseph Tobin: 10 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Ted",
+   "converted",
+   "32 timeline rows; spouse Clara Phyllis Schrand Schmidt: 12 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Bob",
+   "converted",
+   "46 timeline rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Bill",
+   "converted",
+   "22 timeline rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Papa",
+   "converted",
+   "21 timeline rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Dick",
+   "converted",
+   "41 timeline rows; spouse Margaret \"Peg\" Manchester Schmidt: 23 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Betty",
+   "converted",
+   "25 timeline rows; spouse Robert Anthony Schoettinger: 12 rows"
+  ],
+  [
+   "Schmidt.xlsx",
+   "Dad",
+   "converted",
+   "22 timeline rows; spouse Mary Beth Schmidt (n\u00e9e Braeuning): 2 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Peter + Emma",
+   "converted",
+   "51 timeline rows; spouse Emma Daly O'Shaughnessy: 28 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Victor",
+   "converted",
+   "37 timeline rows; spouse Agnes L. Haverscek O'Shaughnessy: 17 rows; 20 stray cells kept in conversion notes"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Mary",
+   "converted",
+   "20 timeline rows; spouse James P. Tocher: 11 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Rita",
+   "converted",
+   "39 timeline rows; 17 stray cells kept in conversion notes"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Celeste",
+   "converted",
+   "40 timeline rows; 15 stray cells kept in conversion notes"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Rosalia",
+   "converted",
+   "28 timeline rows; spouse Samuel Ogden Bates: 19 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "John",
+   "converted",
+   "1 timeline rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "William Peter",
+   "converted",
+   "28 timeline rows; spouse Marie Agatha Uihlein O'Shaughnessy: 15 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Eugene",
+   "converted",
+   "44 timeline rows; spouse Florence Emily Semrad O'Shaughnessy: 18 rows; 24 stray cells kept in conversion notes"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Marie Celeste",
+   "converted",
+   "40 timeline rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Rosemary",
+   "converted",
+   "38 timeline rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "William",
+   "converted",
+   "27 timeline rows; spouse Ruth Klein O'Shaughnessy: 11 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Larry",
+   "converted",
+   "29 timeline rows; spouse Charlotte Bracke O'Shaughnessy: 9 rows"
+  ],
+  [
+   "O_Shaughnessy.xlsx",
+   "Don",
+   "converted",
+   "23 timeline rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "Wilhelm",
+   "converted",
+   "22 timeline rows; spouse Elizabeth \"Lizzy\" Goas Wenning: 19 rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "William H",
+   "converted",
+   "41 timeline rows; spouse Francisca \"Fannie\" Xavier Bruhl Wenning: 22 rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "Other kids",
+   "converted",
+   "5 people on one tab, split into separate pages"
+  ],
+  [
+   "Wenning.xlsx",
+   "Elsa Schmidt",
+   "skipped",
+   "Pointer only (\"See JJSchmidt\") plus one cell \"449 Riddle Road\"; Elsa is on the Schmidt.xlsx \"John\" tab"
+  ],
+  [
+   "Wenning.xlsx",
+   "Theodore",
+   "converted",
+   "13 timeline rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "Alma",
+   "converted",
+   "10 timeline rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "Laura",
+   "converted",
+   "18 timeline rows"
+  ],
+  [
+   "Wenning.xlsx",
+   "Eleanor",
+   "converted",
+   "33 timeline rows; spouse Edward I. Davies: 1 rows"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Gustavus",
+   "converted",
+   "48 timeline rows; spouse Magdalena Reis Bruhl: 13 rows"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Leo",
+   "converted",
+   "6 timeline rows"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Francis",
+   "skipped",
+   "Pointer only (\"See William Wenning\"); Fannie is on the Wenning.xlsx \"William H\" tab"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Charles W",
+   "converted",
+   "25 timeline rows; spouse Catherine \"Kittie\" Elizabeth Deepe Bruhl: 7 rows"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Theodore A",
+   "converted",
+   "12 timeline rows"
+  ],
+  [
+   "Bruhl.xlsx",
+   "Oscar",
+   "converted",
+   "4 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Philip",
+   "skipped",
+   "Empty tab"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Kate",
+   "skipped",
+   "Empty tab"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Juilius I",
+   "converted",
+   "3 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Leo",
+   "converted",
+   "3 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Maria",
+   "skipped",
+   "Empty tab"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Euphronia Rose",
+   "converted",
+   "4 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Calmer",
+   "converted",
+   "7 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Robert F",
+   "converted",
+   "3 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Rose M",
+   "converted",
+   "2 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Julius II",
+   "converted",
+   "3 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Marie Agatha",
+   "skipped",
+   "Stub: only the fragment \"Mai\"; her notes are on the O_Shaughnessy.xlsx \"William Peter\" tab"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Julius P III",
+   "converted",
+   "8 timeline rows"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Julius H",
+   "skipped",
+   "Empty tab"
+  ],
+  [
+   "Uihlein.xlsx",
+   "Paul",
+   "skipped",
+   "Empty tab"
+  ]
+ ],
+ "unassigned_by_doc": {
+  "book-pages": 1,
+  "bruhl": 2,
+  "gerhardt-schmidt": 1,
+  "oshaughnessy-brothers": 5,
+  "oshaughnessy-girls": 3,
+  "schmidt": 3,
+  "schmidt-uncles-and-aunt": 9,
+  "uihlein": 6,
+  "wenning": 7
+ },
+ "undated_flags": 9,
+ "approx_flags": 96,
+ "rows": 1387
+}

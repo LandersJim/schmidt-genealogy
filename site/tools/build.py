@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Build the static genealogy site.
+
+Usage: python3 -I tools/build.py <converted_dir> <family_json> <out_dir>
+
+Reads the pass-one conversion (person pages, image manifest, historical
+timeline) and family.json, then writes:
+  out/data/site.json   everything the pages need (people, images, history)
+  out/img/...          web-sized JPEG copies of every image
+  out/*.html|css|js    copied from src/
+Nothing under <converted_dir> is changed.
+"""
+import csv, json, re, shutil, sys
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+conv, fam_path, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+MAX_W, MAX_H = 1000, 1800
+
+fam = json.loads(fam_path.read_text())
+
+# ---------- timelines from the person pages ----------
+def md_table(md, heading):
+    m = re.search(r'^## ' + re.escape(heading) + r'\s*$(.*?)(?=^## |\Z)', md, re.M | re.S)
+    if not m:
+        return []
+    rows = [l for l in m.group(1).splitlines() if l.startswith('|')]
+    if len(rows) < 3:
+        return []
+    head = [c.strip() for c in rows[0].strip('|').split('|')]
+    res = []
+    for l in rows[2:]:
+        cells = [c.strip() for c in l.strip().strip('|').split('|')]
+        res.append(dict(zip(head, cells)))
+    return res
+
+def clean_date(d):
+    d = d.strip()
+    approx = d.endswith('~')
+    d = d.rstrip('~').strip()
+    return d, approx
+
+def timeline(page):
+    p = conv / page
+    if not p.exists():
+        return []
+    rows = []
+    for r in md_table(p.read_text(), 'Timeline'):
+        d, approx = clean_date(r.get('Date', ''))
+        ev = r.get('Event', '').strip()
+        if not ev and not r.get('Source'):
+            continue
+        src = r.get('Source', '').strip()
+        rows.append({k: v for k, v in {
+            'date': d if d != '?' else '', 'approx': approx or None,
+            'as_written': r.get('As written', '').strip() or None,
+            'age': r.get('Age', '').strip() or None,
+            'event': ev, 'source': src or None}.items() if v})
+    return rows
+
+hist = []
+# the history table sits under the H1, so read its rows directly
+for l in (conv / 'context/historical-timeline.md').read_text().splitlines():
+    if l.startswith('| ') and not l.startswith('| Date') :
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c) >= 3 and re.match(r'\d{4}', c[0]):
+            d, _ = clean_date(c[0])
+            hist.append({'date': d, 'event': c[2], 'source': c[3] if len(c) > 3 and c[3] else None})
+
+# ---------- images ----------
+PAPERS = [
+    (r'enqu', 'Cincinnati Enquirer'), (r'cincinnati post|^(the )?post\b', 'Cincinnati Post'),
+    (r'kentucky post', 'Kentucky Post'), (r'lawrence\w* press|^tlp\b', 'Lawrenceburg Press'),
+    (r'lawrence\w* register', 'Lawrenceburg Register'), (r'dearborn', 'Dearborn County Register'),
+    (r'catholic telegraph', 'Catholic Telegraph'), (r'daily star', 'Cincinnati Daily Star'),
+    (r'commercial tribune', 'Commercial Tribune'), (r'times.star|times star', 'Cincinnati Times-Star'),
+    (r'xu |xavier|musketeer', 'Xavier yearbook'), (r'st\.? x', 'St. Xavier High School'),
+    (r'family ?search|ancestry|census|certificate', 'Records'),
+]
+MONTHS = {m: i + 1 for i, m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
+
+def parse_caption(c):
+    low = c.lower()
+    paper = next((name for pat, name in PAPERS if re.search(pat, low)), None)
+    if not paper and c and '://' not in c:
+        # fall back to the words before the date, e.g. "The Lexington Herald 6/7/1914"
+        head = re.split(r'\s\d|,', c)[0].strip()
+        if 3 < len(head) < 40:
+            paper = re.sub(r'^The ', '', head)
+    elif '://' in (c or ''):
+        paper = 'Web'
+    date = None
+    m = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})', c)
+    if m:
+        date = f'{m[3]}-{int(m[1]):02d}-{int(m[2]):02d}'
+    else:
+        m = re.search(r'(\d{1,2}) ([A-Za-z]{3})\w* (\d{4})', c)
+        if m and m[2].lower() in MONTHS:
+            date = f'{m[3]}-{MONTHS[m[2].lower()]:02d}-{int(m[1]):02d}'
+        else:
+            m = re.search(r'\b(1[789]\d\d|20\d\d)\b', c)
+            if m:
+                date = m[1]
+    return paper, date
+
+people_by_img = {}
+for p in fam['people']:
+    for im in p.get('images', []):
+        people_by_img.setdefault(im['file'], []).append({'id': p['id'], 'link': im['link']})
+
+(out / 'img').mkdir(parents=True, exist_ok=True)
+images, texts = {}, {}
+for r in csv.DictReader(open(conv / 'manifests/all-images.csv')):
+    if r['duplicate_of_earlier'] == 'True':
+        continue
+    f = r['file']
+    src = conv / f
+    dst = out / 'img' / Path(f).relative_to('images').with_suffix('.jpg')
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+        im = Image.open(src)
+        if im.mode in ('RGBA', 'LA', 'P'):
+            im = im.convert('RGBA')
+            bg = Image.new('RGB', im.size, 'white')
+            bg.paste(im, mask=im.split()[-1])
+            im = bg
+        else:
+            im = im.convert('RGB')
+        im.thumbnail((MAX_W, MAX_H), Image.LANCZOS)
+        im.save(dst, 'JPEG', quality=72, optimize=True, progressive=True)
+    w, h = Image.open(dst).size
+    paper, date = parse_caption(r['caption'])
+    kind = r.get('kind', '')
+    kind = ('photo' if kind.startswith('photo') else 'yearbook' if kind.startswith('yearbook')
+            else 'clipping' if kind.startswith('clipping') else 'record' if kind else None)
+    named = [x.split(' (')[0] for x in (r.get('named_in_text') or '').split(';') if x.strip()]
+    if r.get('ocr_text') and (conv / r['ocr_text']).exists():
+        t = ' '.join((conv / r['ocr_text']).read_text(errors='ignore').split())
+        if t:
+            texts[f] = t
+    images[f] = {k: v for k, v in {
+        'src': str(dst.relative_to(out)), 'w': w, 'h': h,
+        'caption': r['caption'] or None, 'label': r['label'] or None,
+        'paper': paper, 'date': date, 'topic': r['topic'] or None,
+        'doc': r['source_doc'], 'people': people_by_img.get(f), 'kind': kind,
+        'named': [n.strip() for n in named if n.strip()] or None}.items() if v}
+
+# ---------- portraits (hand-picked crops) ----------
+portraits = {}
+for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
+    if pid.startswith('_') or not (conv / cfg['file']).exists():
+        continue
+    im = Image.open(conv / cfg['file']).convert('RGB')
+    l, t, r, b = cfg['box']
+    im = im.crop((int(l * im.width), int(t * im.height), int(r * im.width), int(b * im.height)))
+    im.thumbnail((480, 640), Image.LANCZOS)
+    dst = out / 'img/portraits' / f'{pid}.jpg'
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    im.save(dst, 'JPEG', quality=80, optimize=True)
+    portraits[pid] = {'src': str(dst.relative_to(out)), 'caption': cfg.get('caption'), 'from': cfg['file']}
+
+# ---------- people ----------
+KEEP = ['id', 'name', 'nicknames', 'also_known_as', 'sex', 'family', 'birth', 'death', 'funeral',
+        'burial', 'parents', 'spouses', 'children', 'siblings', 'residences', 'census', 'schools',
+        'religious_life', 'note', 'guess', 'stub']
+people = []
+for p in fam['people']:
+    q = {k: p[k] for k in KEEP if p.get(k) not in (None, [], {})}
+    q['parents'] = [x['id'] if isinstance(x, dict) else x for x in p.get('parents', [])]
+    q['children'] = [x['id'] if isinstance(x, dict) else x for x in p.get('children', [])]
+    q['images'] = [{'file': i['file'], 'link': i['link']} for i in p.get('images', []) if i['file'] in images]
+    if p.get('page'):
+        q['timeline'] = timeline(p['page'])
+    people.append(q)
+
+site = {'generated': fam['meta']['generated'], 'people': people,
+        'families': fam['families'], 'images': images, 'history': hist, 'portraits': portraits,
+        'places': [{k: pl.get(k) for k in ('id', 'name', 'kind', 'area', 'lat', 'lng', 'precision', 'people')}
+                   for pl in fam['places'] if pl.get('lat') is not None]}
+(out / 'data').mkdir(parents=True, exist_ok=True)
+(out / 'data/text.json').write_text(json.dumps(texts, ensure_ascii=False, separators=(',', ':')))
+(out / 'data/site.json').write_text(json.dumps(site, ensure_ascii=False, separators=(',', ':')))
+
+shutil.copytree(ROOT / 'src', out, dirs_exist_ok=True)
+print(f'{len(people)} people, {len(images)} images, {len(hist)} history rows -> {out}')

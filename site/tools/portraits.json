@@ -1,0 +1,7 @@
+{
+  "_note": "Portrait crops: person id -> source image (under converted/) and crop box as fractions [left, top, right, bottom].",
+  "thomas-j-schmidt": {"file": "images/papa/papa-02.png", "box": [0, 0, 1, 0.86], "caption": "Xavier yearbook, 1935"},
+  "rosemary-oshaughnessy-schmidt": {"file": "images/photos/photos-09.png", "box": [0.31, 0.16, 0.67, 0.53], "caption": "Atlantic City, Press-Union photo"},
+  "peter-oshaughnessy": {"file": "images/peter-oshaughnessy/peter-oshaughnessy-02.png", "box": [0.675, 0.22, 0.98, 0.375], "caption": "Courtesy of St. Anne Convent"},
+  "william-h-wenning": {"file": "images/wenning/wenning-10.png", "box": [0.04, 0.25, 0.98, 0.63], "caption": "Obituary portrait"}
+}

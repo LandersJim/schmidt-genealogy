@@ -1,0 +1,4 @@
+source_doc,doc_slug,position,file,duplicate_of_earlier,caption,caption_in_word,label,caption_basis,kind,ocr_text,named_in_text,caption_links,cropped_in_word,crop,width,height,original_media,sha256,people,topic
+WWI.docx,wwi,1,images/wwi/wwi-01.png,False,,,,none,military record,ocr/wwi/wwi-01.txt,,,False,,1108,1160,word/media/image2.png,80524f624ed8c9b0d73126b624d3cd680537fe4aca029708ff9d85efc8883856,eugene-oshaughnessy (likely),World War I
+WWI.docx,wwi,2,images/wwi/wwi-02.png,False,,,,none,clipping or document,ocr/wwi/wwi-02.txt,,,False,,744,936,word/media/image1.png,43022ad2326d5e9885acf5332902e28f30e9065b66861df3c45f4894f404d1d1,eugene-oshaughnessy (likely),World War I
+WWI.docx,wwi,3,images/wwi/wwi-03.png,False,,,,none,clipping or document,ocr/wwi/wwi-03.txt,,,False,,746,922,word/media/image3.png,a322097aeaa91c633f7aa8e338b56ca376017216803113df94112f18d781cea0,eugene-oshaughnessy (likely),World War I
