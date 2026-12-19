@@ -65,56 +65,87 @@ function ancestors(rootId, gens) {
   return slots;
 }
 
-function drawFan(svg, rootId, gens, onPick, selected) {
+function drawFan(svg, rootId, gens, onPick, selected, desc = false) {
   const W = svg.clientWidth || 600;
-  const R = W / 2 - 4, cx = W / 2, cy = R + 4, H = R + 14;
-  const r0 = R * (gens >= 5 ? 0.14 : 0.17);
+  const R = W / 2 - 4, cx = W / 2, cy = R + 4;
+  const r0 = R * (gens >= 5 ? 0.14 : 0.17) * (desc ? 1.12 : 1);
   const wt = [0, 1, 1, 1.1, 1.45, 1.6].slice(1, gens + 1), tot = wt.reduce((a, b) => a + b, 0);
   const ring = g => { let r = r0; for (let i = 1; i < g; i++) r += (R - r0) * wt[i - 1] / tot; return [r, (R - r0) * wt[g - 1] / tot]; };
+  // descendant rings: a bit deeper than the first ancestor rings, so names fit
+  const dw = Math.min(R - r0, Math.max((R - r0) * 0.5, ring(1)[1] * 3.2));
+  const H = desc ? cy + r0 + dw + 8 : R + 14;
   const slots = ancestors(rootId, gens);
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   svg.setAttribute('height', H);
   const pt = (r, a) => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
   const arc = (ri, ro, a0, a1) => {
     const [x0, y0] = pt(ro, a0), [x1, y1] = pt(ro, a1), [x2, y2] = pt(ri, a1), [x3, y3] = pt(ri, a0);
-    return `M${x0},${y0}A${ro},${ro} 0 0 1 ${x1},${y1}L${x2},${y2}A${ri},${ri} 0 0 0 ${x3},${y3}Z`;
+    const big = a1 - a0 > Math.PI ? 1 : 0;
+    return `M${x0},${y0}A${ro},${ro} 0 ${big} 1 ${x1},${y1}L${x2},${y2}A${ri},${ri} 0 ${big} 0 ${x3},${y3}Z`;
   };
   const fit = (s, n) => s.length <= n ? s : s.slice(0, Math.max(1, n - 1)) + '\u2026';
+  // one wedge: person p in ring [ri, ri+w] between angles a0 < a1; extra = a last small line
+  const wedge = (id, ri, w, a0, a1, fill, extra, solid) => {
+    const p = P[id], ro = ri + w, rm = ri + w / 2, span = a1 - a0, am = (a0 + a1) / 2;
+    let deg = (am * 180 / Math.PI) % 360; if (deg < 0) deg += 360;
+    const lower = deg < 180;
+    const L = rm * span, tangent = L > w * 1.25;
+    const [tx, ty] = pt(rm, am);
+    const rot = lower ? (tangent ? deg - 90 : (deg > 90 ? deg + 180 : deg)) : (tangent ? deg + 90 : (deg < 270 ? deg + 180 : deg));
+    const room = tangent ? L * 0.9 : w * 0.9, depth = tangent ? w : L;
+    const fs = Math.max(11, Math.min(15, tangent ? w / 3.6 : L * 0.42, room / 6));
+    const chars = Math.floor(room / (fs * 0.53));
+    let lines = [];
+    if (p) {
+      const nm = fanName(p), yrs = extra || lifeYears(p);
+      const parts = nm.split(' ');
+      if (depth > fs * 3.4 && parts.length > 1) lines = [fit(parts.slice(0, -1).join(' '), chars), fit(parts.at(-1), chars)];
+      else lines = [fit(nm.length <= chars ? nm : parts[0].replace(/\.$/, '') === parts[0] ? parts[0] : parts.slice(0, 2).join(' '), chars)];
+      if (yrs && depth > fs * (lines.length + 1) * 1.15) lines.push(fit(yrs, Math.floor(room / (fs * 0.48))));
+    } else if (depth > fs * 1.3 && !desc) lines = ['Unknown'];
+    const lh = fs * 1.1, y0 = -((lines.length - 1) * lh) / 2, nb = p && lines.length > 1 ? lines.length - 1 : -1;
+    const txt = lines.map((s, i) => `<tspan x="0" y="${(y0 + i * lh).toFixed(1)}" ${i === nb && (s === lifeYears(p) || extra) ? 'font-weight="400" opacity=".8"' : 'font-weight="600"'}>${esc(s)}</tspan>`).join('');
+    return `<g class="slot ${p ? (p.stub && !solid ? 'stub' : '') : 'empty'} ${id && id === selected ? 'sel' : ''}" ${p ? `data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(fullName(p))}"` : ''}>
+      <path d="${arc(ri, ro, a0, a1)}" style="fill:${p ? fill : 'transparent'}"/>
+      <text transform="translate(${tx.toFixed(1)},${ty.toFixed(1)}) rotate(${rot.toFixed(1)})" text-anchor="middle" dominant-baseline="middle" font-size="${fs.toFixed(1)}">${txt}</text></g>`;
+  };
   let out = '';
   for (let g = 1; g <= gens; g++) {
-    const count = 2 ** g, span = Math.PI / count, [ri, w] = ring(g), ro = ri + w, rm = ri + w / 2;
+    const count = 2 ** g, span = Math.PI / count, [ri, w] = ring(g);
     for (let k = 0; k < count; k++) {
-      const n = count + k, id = slots[n], p = P[id];
-      const a0 = Math.PI + k * span, a1 = a0 + span, am = (a0 + a1) / 2, deg = am * 180 / Math.PI;
       const line = g === 1 ? 0 : Math.floor(k / 2 ** (g - 2)) + 1;
-      const fill = g === 1 ? 'light-dark(#efe8d6,#4b5a50)' : `var(--l${line})`;
-      const L = rm * span, tangent = L > w * 1.25;
-      const [tx, ty] = pt(rm, am);
-      const rot = tangent ? deg + 90 : (deg < 270 ? deg + 180 : deg);
-      const room = tangent ? L * 0.9 : w * 0.9, depth = tangent ? w : L;
-      let fs = Math.max(11, Math.min(15, tangent ? w / 3.6 : L * 0.42, room / 6));
-      const chars = Math.floor(room / (fs * 0.53));
-      let lines = [];
-      if (p) {
-        const nm = fanName(p), yrs = lifeYears(p);
-        const parts = nm.split(' ');
-        if (depth > fs * 3.4 && parts.length > 1) lines = [fit(parts.slice(0, -1).join(' '), chars), fit(parts.at(-1), chars)];
-        else lines = [fit(nm.length <= chars ? nm : parts[0].replace(/\.$/, '') === parts[0] ? parts[0] : parts.slice(0, 2).join(' '), chars)];
-        if (yrs && depth > fs * (lines.length + 1) * 1.15) lines.push(yrs);
-      } else if (depth > fs * 1.3) lines = ['Unknown'];
-      const lh = fs * 1.1, y0 = -((lines.length - 1) * lh) / 2;
-      const txt = lines.map((s, i) => `<tspan x="0" y="${(y0 + i * lh).toFixed(1)}" ${i === lines.length - 1 && p && lines.length > 1 && s === lifeYears(p) ? 'font-weight="400" opacity=".8"' : 'font-weight="600"'}>${esc(s)}</tspan>`).join('');
-      out += `<g class="slot ${p ? (p.stub ? 'stub' : '') : 'empty'} ${id && id === selected ? 'sel' : ''}" ${p ? `data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(fullName(p))}"` : ''}>
-        <path d="${arc(ri, ro, a0, a1)}" style="fill:${p ? fill : 'transparent'}"/>
-        <text transform="translate(${tx.toFixed(1)},${ty.toFixed(1)}) rotate(${rot.toFixed(1)})" text-anchor="middle" dominant-baseline="middle" font-size="${fs.toFixed(1)}">${txt}</text></g>`;
+      const a0 = Math.PI + k * span;
+      out += wedge(slots[count + k], ri, w, a0, a0 + span, g === 1 ? 'light-dark(#efe8d6,#4b5a50)' : `var(--l${line})`);
     }
   }
   const root = P[rootId];
   const cfs = Math.max(12, Math.min(18, r0 / 5));
+  const spouse = desc && (root.spouses || []).map(x => P[x.id]).find(Boolean);
+  if (desc) {
+    // lower half: children (with their spouses) and grandchildren, oldest on the left
+    const kids = (root.children || []).map(id => P[id]).filter(Boolean).sort((a, b) => (a.birth?.date || '9').localeCompare(b.birth?.date || '9'));
+    const pets = k => (window.PETS || []).filter(x => x.owner === k.id).map(x => P[x.id]);
+    const share = kids.map(() => 1); // each daughter gets an equal slice
+    const totS = share.reduce((a, b) => a + b, 0) || 1;
+    const w1 = dw * 0.5, w2 = dw - w1;
+    let at = Math.PI;
+    kids.forEach((k, i) => {
+      const span = Math.PI * share[i] / totS, a0 = at - span, a1 = at;
+      const sp = (k.spouses || []).map(x => P[x.id]).filter(Boolean)[0];
+      out += wedge(k.id, r0, w1, a0, a1, 'var(--d1)', sp ? '& ' + sp.name.display.split(' ')[0] : '', true);
+      const gk = [...(k.children || []).map(id => P[id]).filter(Boolean).sort((a, b) => (a.birth?.date || '9').localeCompare(b.birth?.date || '9')), ...pets(k)];
+      gk.forEach((c, j) => { const s2 = span / gk.length, b1 = a1 - j * s2; out += wedge(c.id, r0 + w1, w2, b1 - s2, b1, c.pet ? 'var(--d3)' : 'var(--d2)', c.pet ? '\u{1F43E} ' + c.pet.kind : '', true); });
+      at = a0;
+    });
+  }
   out += `<g class="center slot ${rootId === selected ? 'sel' : ''}" data-id="${esc(rootId)}" tabindex="0" role="button" aria-label="${esc(fullName(root))}">
     <path d="M${cx - r0},${cy}A${r0},${r0} 0 0 1 ${cx + r0},${cy}Z" style="fill:var(--gold)"/>
     <text x="${cx}" y="${cy - r0 * 0.5}" text-anchor="middle" font-size="${cfs}" font-weight="700" style="fill:#1b1f1c">${esc(fanName(root).split(' ')[0])}</text>
     <text x="${cx}" y="${cy - r0 * 0.5 + cfs * 1.15}" text-anchor="middle" font-size="${cfs * 0.85}" style="fill:#1b1f1c">${esc(lifeYears(root))}</text></g>`;
+  if (spouse) out += `<g class="center slot ${spouse.id === selected ? 'sel' : ''}" data-id="${esc(spouse.id)}" tabindex="0" role="button" aria-label="${esc(fullName(spouse))}">
+    <path d="M${cx + r0},${cy}A${r0},${r0} 0 0 1 ${cx - r0},${cy}Z" style="fill:var(--d0)"/>
+    <text x="${cx}" y="${cy + r0 * 0.42}" text-anchor="middle" font-size="${cfs}" font-weight="700" style="fill:#1b1f1c">${esc(fanName(spouse).split(' ').slice(0, -1).join(' ') || fanName(spouse))}</text>
+    <text x="${cx}" y="${cy + r0 * 0.42 + cfs * 1.15}" text-anchor="middle" font-size="${cfs * 0.85}" style="fill:#1b1f1c">${esc(lifeYears(spouse))}</text></g>`;
   svg.innerHTML = out;
   svg.onclick = e => { const g = e.target.closest('[data-id]'); if (g) onPick(g.dataset.id); };
   svg.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { const g = e.target.closest('[data-id]'); if (g) { e.preventDefault(); onPick(g.dataset.id); } } };
@@ -137,6 +168,7 @@ function home() {
     ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
+    ['#family', 'Bill\u2019s family', 'Mary Beth, their daughters and grandchildren, and a page for each of them to write Bill a note.', null],
     ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, and three Jesuit priests.', pick('images/jj-schmidt/jj-schmidt-05.png')],
     ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
@@ -156,7 +188,7 @@ function home() {
   </section>
   <section class="band"><div class="wrap">
     <div class="sechead"><h2>Ways in</h2></div>
-    <div class="views">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}"><span class="pic" style="${img ? `background-image:url('${esc(img)}')` : 'background:var(--green)'}">${img ? '' : '<svg class="fan" id="cardfan" aria-hidden="true" style="padding:10px 18px 0"></svg>'}</span><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
+    <div class="views">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}"><span class="pic" style="${img ? `background-image:url('${esc(img)}')` : 'background:var(--green)'}">${img ? '' : `<svg class="fan" id="${h === '#family' ? 'famcard' : 'cardfan'}" aria-hidden="true" style="padding:${h === '#family' ? '6px 0' : '10px 18px 0'}"></svg>`}</span><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>
   <section class="band alt"><div class="wrap">
     <div class="sechead"><h2>Faces of the family</h2><a href="#people">Everyone \u2192</a></div>
@@ -166,9 +198,9 @@ function home() {
     <div class="sechead"><h2>Coming after the first version</h2></div>
     <div class="later">${LATER.map(([t]) => `<span>${t}</span>`).join('')}</div>
   </div></section>`;
-  const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan');
+  const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan'), f3 = document.getElementById('famcard');
   const go = id => location.hash = 'person-' + id;
-  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go); if (f2) drawFan(f2, ROOT_ID, 3, () => location.hash = 'fan'); };
+  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, true); if (f3) drawFan(f3, ROOT_ID, 2, () => location.hash = 'family', null, true); if (f2) drawFan(f2, ROOT_ID, 3, () => location.hash = 'fan'); };
   observe([f1, f2].filter(Boolean), draw);
 }
 
@@ -185,7 +217,7 @@ function fan(rootId) {
   rootId = root.id;
   let gens = innerWidth < 600 ? 3 : innerWidth < 1000 ? 4 : 5, sel = rootId;
   view.innerHTML = `<section class="fanpage band"><div class="wrap">
-    <h1>${esc(root.name.display)}\u2019s ancestors</h1>
+    <h1>${rootId === ROOT_ID ? 'Bill\u2019s family' : esc(root.name.display) + '\u2019s ancestors'}</h1>${rootId === ROOT_ID ? '<p style="margin:-6px 0 12px;color:#dfe5dd">His ancestors fan out above. Below are Mary Beth, their daughters, and their grandchildren.</p>' : ''}
     <div class="gens" role="group" aria-label="Generations shown">Generations
       ${[3, 4, 5].map(n => `<button data-g="${n}" aria-pressed="${n === gens}">${n}</button>`).join('')}
       ${rootId !== ROOT_ID ? `<a class="btn" style="margin-left:auto" href="#fan">Back to Dad</a>` : ''}</div>
@@ -194,7 +226,7 @@ function fan(rootId) {
   </div></section>`;
   const svg = document.getElementById('bigfan'), card = document.getElementById('fancard');
   const pick = id => { sel = id; draw(); showCard(id); };
-  const draw = () => drawFan(svg, rootId, gens, pick, sel);
+  const draw = () => drawFan(svg, rootId, gens, pick, sel, rootId === ROOT_ID);
   function showCard(id) {
     const p = P[id];
     const kids = (p.children || []).length, clips = (p.images || []).length;
@@ -219,6 +251,7 @@ function fan(rootId) {
 
 function person(id) {
   const p = P[id];
+  if (p?.pet) return family();
   if (!p) { view.innerHTML = `<section class="band wrap"><h1>Not found</h1><p><a href="#people">See everyone</a></p></section>`; return; }
   const pt = portrait(p);
   const b = year(p.birth?.date), d = year(p.death?.date);
@@ -508,6 +541,76 @@ function story(id) {
   bindClips();
 }
 
+/* ---------- Bill's family and notes to him ---------- */
+function familyOf() {
+  const root = P[ROOT_ID];
+  const wife = (root.spouses || []).map(x => P[x.id]).find(Boolean);
+  const byAge = (a, b) => (a.birth?.date || '9').localeCompare(b.birth?.date || '9');
+  const kids = (root.children || []).map(id => P[id]).filter(Boolean).sort(byAge).map(k => ({k,
+    sp: (k.spouses || []).map(x => [P[x.id], x]).filter(x => x[0]),
+    gk: (k.children || []).map(id => P[id]).filter(Boolean).sort(byAge)}));
+  return {root, wife, kids, writers: [wife, ...kids.flatMap(b => [b.k, ...b.sp.map(x => x[0]), ...b.gk])].filter(Boolean)};
+}
+function family() {
+  const {root, wife, kids, writers} = familyOf();
+  const ws = root.spouses?.[0];
+  view.innerHTML = `<section class="band ph"><div class="wrap famhero"><div>
+      <p class="kicker"><span class="draftflag">DRAFT</span></p>
+      <h1>Bill\u2019s family</h1>
+      <p>Everything else on this site looks back. This page looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren so far.</p>
+      <div class="btns"><a class="btn solid" href="#fan">Open the full fan chart</a><a class="btn" href="#notes">Notes for Bill</a></div></div>
+    <div class="fanbox"><svg class="fan" id="famfan" role="img" aria-label="Fan chart: Bill's ancestors above, his descendants below"></svg></div></div></section>
+  <section class="band"><div class="wrap pgrid"><div>
+    <h2>Bill and Mary Beth</h2>
+    <div class="chips">${chip(root)}${chip(wife)}</div>
+    ${ws?.married ? `<p class="muted" style="margin-top:8px">Married ${esc(fmtDate(ws.married))}.</p>` : ''}
+    <h2 style="margin-top:28px">Their daughters</h2>
+    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
+      <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
+      <div class="chips">${sp.map(([s]) => chip(s, 'son-in-law')).join('')}${gk.map(c => chip(c)).join('')}${(window.PETS || []).filter(x => x.owner === k.id).map(x => `<span class="chip"><span class="av">\u{1F43E}</span><span>${esc(x.name)}<small>${esc(x.note)}</small></span></span>`).join('')}</div></div>`).join('')}
+  </div><div>
+    <h2>Notes for Bill</h2>
+    <p>Each person in the family will have a page to write Bill a message: a memory, a thank-you, a story he told. The words come later. These are the empty pages, ready for them.</p>
+    <div class="notes">${writers.map(noteCard).join('')}</div>
+  </div></div></section>`;
+  const svg = document.getElementById('famfan');
+  const draw = () => drawFan(svg, ROOT_ID, svg.clientWidth < 520 ? 3 : 4, id => location.hash = 'person-' + id, null, true);
+  requestAnimationFrame(draw);
+}
+const noteCard = p => `<a class="note" href="#note-${esc(p.id)}">${av(p)}<span><b>${esc(p.name.display)}</b><small>Message coming</small></span></a>`;
+function notes() {
+  const {writers} = familyOf();
+  view.innerHTML = `<section class="band ph"><div class="wrap"><p class="kicker"><span class="draftflag">DRAFT</span></p><h1>Notes for Bill</h1>
+    <p>One page for each person in Bill\u2019s family to write him a message. They are empty for now.</p></div></section>
+  <section class="band"><div class="wrap"><div class="notes">${writers.map(noteCard).join('')}</div>
+  <p style="margin-top:20px"><a href="#family">\u2190 Bill\u2019s family</a></p></div></section>`;
+}
+function note(id) {
+  const {root, writers} = familyOf();
+  const p = writers.find(w => w.id === id);
+  if (!p) return notes();
+  const i = writers.indexOf(p), prev = writers[i - 1], next = writers[i + 1];
+  const rel = relTo(p);
+  view.innerHTML = `<section class="band ph"><div class="wrap"><p class="kicker"><a href="#notes">Notes for Bill</a> \u00b7 <span class="draftflag">DRAFT</span></p>
+    <div class="row" style="display:flex;gap:16px;align-items:center">${av(p, 'av big')}<div><h1 style="margin:0">From ${esc(p.name.display)}</h1><p style="margin:2px 0 0;color:#dfe5dd">${esc(rel)}</p></div></div></div></section>
+  <section class="band"><div class="wrap"><div class="letter">
+    <p style="font-family:'Libre Caslon Text',Georgia,serif;font-size:20px;margin-top:0">Dear ${p.id === (root.spouses?.[0]?.id) ? 'Bill' : rel.startsWith('Grand') ? 'Grandpa' : rel.startsWith('Daughter') ? 'Dad' : 'Bill'},</p>
+    <div class="placeholder">${esc(p.name.display.split(' ')[0])}\u2019s message will go here. It can be a few lines or a few pages, and it can include a photo.</div>
+    <p class="muted" style="margin-top:14px">Space for a photo, and for the date it was written.</p></div>
+    <div style="display:flex;justify-content:space-between;gap:12px;margin-top:20px">${prev ? `<a href="#note-${esc(prev.id)}">\u2190 ${esc(prev.name.display)}</a>` : '<span></span>'}${next ? `<a href="#note-${esc(next.id)}">${esc(next.name.display)} \u2192</a>` : ''}</div>
+  </div></section>`;
+}
+function relTo(p) {
+  const root = P[ROOT_ID];
+  if ((root.spouses || []).some(x => x.id === p.id)) return 'Wife';
+  if ((root.children || []).includes(p.id)) return 'Daughter';
+  const kid = (root.children || []).map(id => P[id]).find(k => (k.children || []).includes(p.id));
+  if (kid) return `Grand${p.sex === 'F' ? 'daughter' : p.sex === 'M' ? 'son' : 'child'}, ${kid.name.display.split(' ')[0]}\u2019s ${p.sex === 'F' ? 'daughter' : p.sex === 'M' ? 'son' : 'child'}`;
+  const via = (root.children || []).map(id => P[id]).find(k => (k.spouses || []).some(x => x.id === p.id));
+  if (via) return `Son-in-law, married to ${via.name.display.split(' ')[0]}`;
+  return '';
+}
+
 /* ---------- map ---------- */
 const PKIND = {home: ['Homes', '#e3ad3b'], church: ['Churches', '#7fb6d1'], cemetery: ['Cemeteries', '#b99acb'], hospital: ['Hospitals', '#e39a7c'], school: ['Schools', '#9cc788'], other: ['Towns and areas', '#cfc8b4']};
 const kindOf = pl => ({residence: 'home', church: 'church', religious: 'church', cemetery: 'cemetery', hospital: 'hospital', school: 'school'}[pl.kind] || 'other');
@@ -715,7 +818,7 @@ function later() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>What is in the first version, and what comes after.</p></div></section>
   <section class="band"><div class="wrap">
     <h2>In the first version</h2>
-    <div class="views" style="margin-bottom:36px">${[['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses and more.'], ['#people', 'Everyone', 'All people, by family line.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views" style="margin-bottom:36px">${[['#family', 'Bill\u2019s family', 'His wife, daughters and grandchildren, and notes for Bill.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses and more.'], ['#people', 'Everyone', 'All people, by family line.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
     <h2>Coming later</h2>
     <ul class="list cards">${LATER.map(([t, d]) => `<li><b>${t}</b><br><span class="muted">${d}</span></li>`).join('')}</ul>
@@ -730,12 +833,14 @@ function route() {
   else if (h.startsWith('map-')) { map(h.slice(4)); nav = 'map'; }
   else if (h.startsWith('inst-')) { inst(h.slice(5)); nav = 'schools'; }
   else if (h.startsWith('story-')) { story(h.slice(6)); nav = 'stories'; }
-  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, later}[h] || home)();
+  else if (h.startsWith('note-')) { note(h.slice(5)); nav = 'family'; }
+  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, family, notes, later}[h] || home)();
+  if (nav === 'notes') nav = 'family';
   if (nav === 'xavier') nav = 'schools';
   const inMore = ['map', 'schools', 'stories'].includes(nav);
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (inMore && a.closest('.tabs') && a.dataset.nav === 'later')));
   const it = h.startsWith('inst-') && INSTS.find(i => i.id === h.slice(5)), sy = h.startsWith('story-') && STORIES.find(i => i.id === h.slice(6));
-  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'St. Xavier' : ({fan: 'Fan chart', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
+  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'St. Xavier' : ({fan: 'Fan chart', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', family: 'Bill\u2019s family', later: 'More'}[nav]);
   document.title = name && nav !== 'home' ? `${name} \u00b7 Schmidt family history` : 'Schmidt family history';
   scrollTo(0, 0);
 }
@@ -753,6 +858,7 @@ async function load() {
   }
   S = JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
   S.people.forEach(p => P[p.id] = p);
+  (window.PETS || []).forEach(x => { P[x.id] = {id: x.id, pet: x, name: {display: x.name}, stub: false}; });
   IMG = Object.fromEntries(Object.entries(S.images));
   addEventListener('hashchange', route);
   let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (document.getElementById('mapsvg') && window.d3 && BASE) drawMap(); }, 200); });
