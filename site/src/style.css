@@ -254,3 +254,22 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .decbar input.idle{opacity:.45}
 .mappanel .sub{font:600 15px var(--sans);color:var(--muted);margin:14px 0 6px}
 .mapnote{font-size:14px;color:#bfc9c0!important;margin-top:14px}
+
+/* schools, parishes and stories */
+.kicker{margin:0 0 6px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.kicker a{color:var(--gold)}
+.ph p a{color:var(--gold)}
+.instgrid{margin-bottom:34px}
+.storyhead .dek{font-size:clamp(18px,2.2vw,22px);max-width:46em;color:#dfe5dd}
+.storyhead .chips{margin-top:16px}
+.storychip{padding-left:14px}
+.story .chapter{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,4vw,44px);padding:10px 0 26px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.story .chapter:last-of-type{border-bottom:0}
+.story .prose p{font-family:'Libre Caslon Text',Georgia,serif;font-size:18px;line-height:1.7;max-width:38em}
+.story .figs{display:flex;flex-direction:column;gap:16px}
+.storyfig{margin:0;cursor:zoom-in}
+.storyfig img{width:100%;height:auto;max-height:520px;object-fit:contain;object-position:top;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.storyfig figcaption{font-size:14px;color:var(--muted);margin-top:4px}
+@media(max-width:900px){.story .chapter{grid-template-columns:minmax(0,1fr)}.story .figs{flex-direction:row;overflow-x:auto}.storyfig{flex:0 0 70%}}
+.storyhead .chip,.ph .chip{color:var(--ink)}
+.instgrid{align-items:start}

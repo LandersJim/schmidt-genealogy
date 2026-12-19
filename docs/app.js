@@ -1,5 +1,6 @@
 /* Schmidt family site: one page, views chosen by the URL hash.
-   #home, #fan (Dad), #fan-<id>, #person-<id>, #people, #wall, #map, #xavier, #later
+   #home, #fan (Dad), #fan-<id>, #person-<id>, #people, #wall, #map, #map-<place>, #schools, #inst-<id> (#xavier),
+   #stories, #story-<id>, #later. Hand-written school and story text is in content.js
    All data comes from data/site.json, built by tools/build.py. */
 {
 const ROOT_ID = 'william-j-schmidt-ii';
@@ -10,7 +11,7 @@ const LATER = [
   ['Family tree','A classic top-down tree with spouses, children and cousins, alongside the fan chart.'],
   ['Timeline and history','A person\u2019s life laid beside what was happening in Cincinnati and the world.'],
   ['Census snapshots','Who lived in each household in 1850 through 1950, street by street.'],
-  ['Story pages','Longer pieces: the ice cream company, the distillery, the Wright Field years.'],
+  ['More story pages','Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, Celeste the art teacher.'],
   ['How am I related?','Pick two people and see the path between them.'],
   ['Faces gallery','Every portrait from the clippings, cropped and matched to a person.'],
 ];
@@ -136,7 +137,8 @@ function home() {
     ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
-    ['#xavier', 'Schools and parishes', 'St. Xavier, the Jesuits, and the parishes the family filled for 150 years.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
+    ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, and three Jesuit priests.', pick('images/jj-schmidt/jj-schmidt-05.png')],
+    ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
   view.innerHTML = `
   <section class="hero band"><div>
@@ -250,7 +252,6 @@ function person(id) {
     ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>In the world</b>${esc(r.event)}</div></li>`
     : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${esc(r.event || '(no description in the notes)')}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`).join('');
 
-  const isX = s => /\bXU\b|xavier|st\.? ?x\b/i.test(s);
   view.innerHTML = `
   <section class="phead band">
     ${pt ? `<figure class="portrait" style="margin:0"><img src="${esc(pt.src)}" alt="Portrait of ${esc(fullName(p))}" title="${esc(pt.caption || '')}"></figure>` : `<div class="portrait mono" aria-hidden="true">${esc(initials(p))}</div>`}
@@ -274,7 +275,9 @@ function person(id) {
       ${spouses.length ? `<div><h3>Married</h3><div class="chips">${spouses.map(([s, x]) => chip(s, x.married ? 'm. ' + fmtDate(x.married) : '')).join('')}</div></div>` : ''}
       ${kids.length ? `<div><h3>Children</h3><div class="chips">${kids.map(x => chip(x)).join('')}</div></div>` : ''}
       ${sibs.length ? `<div><h3>Brothers and sisters</h3><div class="chips">${sibs.map(x => chip(x)).join('')}</div></div>` : ''}
-      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${isX(s.text + (s.source || '')) ? ` <a href="#xavier">Xavier page \u2192</a>` : ''}</p>${s.source ? `<p class="muted">${esc(s.source)}</p>` : ''}</div>`).join('')}</div></div>` : ''}
+      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''))))}</p>${s.source ? `<p class="muted">${esc(s.source)}</p>` : ''}</div>`).join('')}</div></div>` : ''}
+      ${storyLinks(storiesOf(id))}
+      ${instsOf(id).length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${instsOf(id).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(roles)}</small></span></a>`).join('')}</div></div>` : ''}
       ${(p.census || []).length ? `<div><h3>In the census</h3><div class="cards">${p.census.map(c => `<div class="card"><div class="k">${esc(c.year)}</div><p>${c.age ? `Age ${esc(c.age)}. ` : ''}${esc(c.text)}</p></div>`).join('')}</div></div>` : ''}
     </div>
@@ -380,20 +383,128 @@ function people() {
   render('');
 }
 
-function xavier() {
-  const isX = s => /\bXU\b|xavier|st\.? ?x\b|athen/i.test(s || '');
-  const hist = S.history.filter(h => isX(h.event));
-  const who = S.people.map(p => [p, (p.schools || []).filter(s => isX(s.text + ' ' + (s.source || '')))]).filter(x => x[1].length)
-    .sort((a, c) => (year(a[0].birth?.date) || 0) - (year(c[0].birth?.date) || 0));
-  const clips = Object.entries(IMG).filter(([f, i]) => /Xavier|St\. Xavier/.test(i.paper || '') || /xavier/i.test(i.topic || '') || /st-x-church|photos-0[23]/.test(f)).map(([file, i]) => ({...i, file}));
-  view.innerHTML = `<section class="band ph"><div class="wrap soon"><div><h1>St. Xavier</h1>
-    <p>Church, college and high school on Sycamore Street, later Xavier University in Avondale and St. X in Finneytown. Generations of the family studied, played and taught here.</p>
-    <p style="color:var(--gold);font-weight:600">${who.length} people in the notes went to Xavier or St. X.</p></div>
-    <div class="soonpic" style="background-image:url('${esc(IMG['images/st-x-church-and-college/st-x-church-and-college-01.png']?.src || '')}')" role="img" aria-label="St. Xavier Church and College"></div></div></section>
-  <section class="band"><div class="wrap pgrid"><div><h2>Family at Xavier</h2><div class="cards">${who.map(([p, s]) => `<div class="card"><a href="#person-${esc(p.id)}"><b>${esc(p.name.display)}</b></a> <span class="muted">${esc(lifeYears(p))}</span>${s.map(x => `<p>${x.date ? `<b>${esc(year(x.date))}</b> ` : ''}${esc(x.text)}</p>`).join('')}</div>`).join('')}</div></div>
-  <div><h2>Through the years</h2><ol class="tl">${hist.map(h => `<li><span class="yr">${year(h.date)}</span><div class="ev">${esc(h.event)}</div></li>`).join('')}</ol>
-  <p class="muted" style="font-size:15px">Parish pages (Sacred Heart, Immaculate Conception, St. Mary\u2019s, the Cathedral Basilica) will follow the same layout.</p></div></div></section>
-  ${clips.length ? `<section class="band alt"><div class="wrap"><h2>Yearbooks and photos</h2><div class="wall">${clips.map(clipCard).join('')}</div></div></section>` : ''}`;
+const xavier = () => inst('xavier');
+
+/* ---------- schools, parishes and institutions ---------- */
+const INSTS = window.INST || [], STORIES = window.STORIES || [];
+const IGROUPS = [['school', 'Schools'], ['parish', 'Parishes'], ['religious', 'Jesuit houses and convents'], ['care', 'Hospitals and charities']];
+const ROLEWORD = {funeral: /funeral|mass/i, burial: /buri/i, marriage: /marri|wed/i, death: /died|death/i, birth: /born|birth/i};
+const rowText = r => (r.event || '') + ' ' + (r.source || '');
+const instHit = (ins, txt) => ins.rx.test(txt) && !(ins.not && ins.not.test(txt));
+const _irows = {};
+function instRows(ins) {
+  if (_irows[ins.id]) return _irows[ins.id];
+  const rows = [];
+  S.people.forEach(p => (p.timeline || []).forEach(r => { if (instHit(ins, rowText(r))) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null}); }));
+  (ins.places || []).forEach(pid => {
+    const pl = S.places.find(x => x.id === pid);
+    (pl?.people || []).forEach(e => {
+      const p = P[e.id]; if (!p) return;
+      const w = ROLEWORD[e.role];
+      if (rows.some(r => r.p === p && (!w || w.test(r.event || '')))) return;
+      rows.push({p, date: e.when, event: `${ROLE[e.role] || e.role}: ${pl.name}`, source: null});
+    });
+  });
+  rows.sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
+  return (_irows[ins.id] = rows);
+}
+function instImgs(ins, text) {
+  return Object.entries(IMG).filter(([f, i]) => (ins.docs || []).includes(i.doc) || (ins.paper && ins.paper.test(i.paper || '')) || (ins.ocr && text && ins.ocr.test(text[f] || '')))
+    .map(([file, i]) => ({...i, file}));
+}
+const instsOf = id => INSTS.filter(ins => instRows(ins).some(r => r.p.id === id));
+const storiesOf = id => STORIES.filter(st => st.people.includes(id));
+const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
+function peopleChips(rows) {
+  const by = new Map();
+  rows.forEach(r => by.set(r.p, (by.get(r.p) || 0) + 1));
+  return [...by].sort((a, b) => (year(a[0].birth?.date) || 9999) - (year(b[0].birth?.date) || 9999))
+    .map(([p, n]) => chip(p, `${n} record${n > 1 ? 's' : ''}`)).join('');
+}
+const storyLinks = list => list.length ? `<div><h3>Stories</h3><div class="chips">${list.map(st => `<a class="chip storychip" href="#story-${esc(st.id)}"><span>${esc(st.title)}<small>${esc(st.years)}</small></span></a>`).join('')}</div></div>` : '';
+
+function schools() {
+  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>Schools, parishes and more</h1>
+    <p>The schools the family went to, the parishes where they were married and buried, the Jesuit houses and convents where three priests and a Mother Provincial spent their lives, and the hospitals and charities they supported.</p></div></section>
+  <section class="band"><div class="wrap">${IGROUPS.map(([g, t]) => `<h2>${t}</h2><div class="views instgrid">${INSTS.filter(i => i.group === g).map(ins => {
+      const rows = instRows(ins), n = new Set(rows.map(r => r.p)).size, img = ins.pic && IMG[ins.pic]?.src;
+      return `<a class="view" href="#inst-${esc(ins.id)}" style="grid-template-rows:${img ? '150px ' : ''}auto">${img ? `<span class="pic" style="background-image:url('${esc(img)}')"></span>` : ''}<div class="t"><h3>${esc(ins.name)}</h3><p>${esc(ins.where)}</p><p style="color:var(--link);margin-top:6px">${n} ${n === 1 ? 'person' : 'people'}, ${rows.length} record${rows.length === 1 ? '' : 's'}</p></div></a>`;
+    }).join('')}</div>`).join('')}
+    <h2>Other churches on the map</h2>
+    <p class="muted">Churches where one or two family members were married or buried. Each opens on the map.</p>
+    <div class="chips">${S.places.filter(pl => ['church', 'religious', 'cemetery'].includes(pl.kind) && !INSTS.some(i => (i.places || []).includes(pl.id))).sort((a, b) => a.name.localeCompare(b.name))
+      .map(pl => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${pl.people.length} record${pl.people.length > 1 ? 's' : ''}</small></span></a>`).join('')}</div>
+  </div></section>`;
+}
+
+async function inst(id) {
+  const ins = INSTS.find(i => i.id === id);
+  if (!ins) return schools();
+  const rows = instRows(ins);
+  const hist = ins.hist ? S.history.filter(h => ins.hist.test(h.event)) : [];
+  const tl = [...rows.map(r => ({...r, k: 'f'})), ...hist.map(h => ({...h, k: 'w'}))].sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
+  const img = ins.pic && IMG[ins.pic]?.src;
+  const pls = (ins.places || []).map(pid => S.places.find(x => x.id === pid)).filter(Boolean);
+  const sts = STORIES.filter(st => st.insts.includes(id));
+  const tlHtml = list => `<ol class="tl">${list.map(r => r.k === 'w' ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>At the school</b>${esc(r.event)}</div></li>` : rowLi(r)).join('')}</ol>`;
+  const body = ins.houses
+    ? ins.houses.map(([h, d, rx]) => { const sub = rows.filter(r => rx.test(rowText(r))); return sub.length ? `<h3 style="margin-top:22px">${esc(h)}</h3><p class="muted" style="margin:0 0 6px">${esc(d)}</p><ol class="tl">${sub.map(r => rowLi(r)).join('')}</ol>` : ''; }).join('')
+    : tlHtml(tl);
+  view.innerHTML = `<section class="band ph"><div class="wrap ${img ? 'soon' : ''}"><div>
+      <p class="kicker"><a href="#schools">Schools, parishes and more</a></p>
+      <h1>${esc(ins.name)}</h1><p style="color:#dfe5dd;margin-top:-6px">${esc(ins.where)}</p>
+      ${ins.about.map(a => `<p>${a}</p>`).join('')}
+      <p style="color:var(--gold);font-weight:600">${new Set(rows.map(r => r.p)).size} people, ${rows.length} records in the family notes.</p></div>
+      ${img ? `<div class="soonpic" style="background-image:url('${esc(img)}')" role="img" aria-label="${esc(ins.name)}"></div>` : ''}</div></section>
+  <section class="band"><div class="wrap pgrid">
+    <div><h2>Through the years</h2>${rows.length ? body : '<p class="muted">No rows in the notes yet.</p>'}</div>
+    <div class="fam">
+      ${storyLinks(sts)}
+      ${rows.length ? `<div><h3>Family here</h3><div class="chips">${peopleChips(rows)}</div></div>` : ''}
+      ${pls.length ? `<div><h3>On the map</h3><div class="chips">${pls.map(pl => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(pl.area || '')}</small></span></a>`).join('')}</div></div>` : ''}
+    </div></div></section>
+  <section class="band alt" id="instclips" hidden><div class="wrap"><div class="sechead"><h2>Clippings, yearbooks and photos</h2><span class="muted" id="instn"></span></div><div class="wall"></div></div></section>`;
+  const text = (ins.ocr ? await loadText() : null);
+  if (location.hash.slice(1) !== 'inst-' + id && !(id === 'xavier' && location.hash === '#xavier')) return;
+  const clips = instImgs(ins, text).sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
+  if (clips.length) {
+    const sec = document.getElementById('instclips');
+    sec.hidden = false; sec.querySelector('.wall').innerHTML = clips.map(clipCard).join('');
+    document.getElementById('instn').textContent = `${clips.length} item${clips.length > 1 ? 's' : ''}, oldest first`;
+    bindClips();
+  }
+}
+
+/* ---------- stories ---------- */
+function storyMd(s) {
+  return s.replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, id, t) => P[id] ? `<a href="#person-${id}">${t}</a>` : t)
+    .replace(/\{\{([a-z0-9-]+)\|([^}]+)\}\}/g, (m, id, t) => `<a href="#inst-${id}">${t}</a>`)
+    .replace(/<<([a-z0-9-]+)\|([^>]+)>>/g, (m, id, t) => `<a href="#story-${id}">${t}</a>`);
+}
+function stories() {
+  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>Stories</h1><p>Longer pieces drawn from the clippings and notes. Each one links to the people, places and papers it comes from.</p></div></section>
+  <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(IMG[st.hero]?.src || '')}')"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
+  <p class="muted" style="margin-top:24px">More to come: Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, and Celeste the art teacher.</p></div></section>`;
+}
+function story(id) {
+  const st = STORIES.find(s => s.id === id);
+  if (!st) return stories();
+  const shown = new Set(st.chapters.flatMap(c => c.imgs || []));
+  const ids = new Set(st.people);
+  const more = Object.entries(IMG).filter(([f, i]) => !shown.has(f) && (i.people || []).some(x => ids.has(x.id) && x.link === 'confirmed'))
+    .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'jesuits' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy'].includes(x.id)))
+    .sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
+  const fig = f => IMG[f] ? `<figure class="clip storyfig" data-file="${esc(f)}"><img src="${esc(IMG[f].src)}" width="${IMG[f].w}" height="${IMG[f].h}" loading="lazy" alt="${esc(IMG[f].caption || '')}"><figcaption>${esc(IMG[f].caption || '')}</figcaption></figure>` : '';
+  view.innerHTML = `<section class="band ph storyhead"><div class="wrap">
+      <p class="kicker"><a href="#stories">Stories</a> \u00b7 ${esc(st.years)}</p>
+      <h1>${esc(st.title)}</h1><p class="dek">${esc(st.dek)}</p>
+      <div class="chips">${st.people.map(pid => chip(P[pid])).join('')}</div></div></section>
+  <section class="band"><div class="wrap story">
+    ${st.chapters.map(c => `<div class="chapter"><div class="prose"><h2>${esc(c.h)}</h2>${c.text.map(t => `<p>${storyMd(t)}</p>`).join('')}</div><div class="figs">${(c.imgs || []).map(fig).join('')}</div></div>`).join('')}
+    <div class="fam" style="margin-top:28px">${st.insts.length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${st.insts.map(i => INSTS.find(x => x.id === i)).filter(Boolean).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
+    ${storyLinks(STORIES.filter(s => s !== st))}</div>
+  </div></section>
+  ${more.length ? `<section class="band alt"><div class="wrap"><div class="sechead"><h2>More from the files</h2><span class="muted">${more.length} clippings and records about the people in this story, oldest first</span></div><div class="wall">${more.map(clipCard).join('')}</div></div></section>` : ''}`;
   bindClips();
 }
 
@@ -593,6 +704,7 @@ function showPlace(gr, scroll) {
     ev = [...ev].sort((a, b) => (year(a.when) || 9999) - (year(b.when) || 9999));
     return `<div class="placeblock"><h3 style="margin:0 0 2px">${esc(pl.name)}</h3>
       <div class="muted" style="font-size:14px">${esc(PKIND[kindOf(pl)][0].replace(/s$/, ''))}${pl.area ? ' \u00b7 ' + esc(pl.area) : ''}${['town', 'county', 'state', 'region'].includes(pl.precision) ? ' \u00b7 pinned at the town for now' : pl.precision === 'neighborhood' ? ' \u00b7 pinned at the neighborhood' : ''}</div>
+      ${INSTS.filter(i => (i.places || []).includes(pl.id)).map(i => `<p style="margin:6px 0 0"><a href="#inst-${esc(i.id)}">${esc(i.name)} page \u2192</a></p>`).join('')}
       <ul class="plainlist">${ev.map(e => P[e.id] ? `<li><a href="#person-${esc(e.id)}">${esc(P[e.id].name.display)}</a> <span class="muted">${esc(ROLE[e.role] || e.role)}${e.when ? ' ' + esc(fmtDate(e.when)) : ''}</span></li>` : '').join('')}</ul></div>`;
   }).join('') + `<p style="margin:10px 0 0"><button id="mapback">${mapState.decade ? `Back to the ${mapState.decade}s` : 'All places'}</button></p>`;
   document.getElementById('mapback').onclick = () => { mapState.sel = null; mapCtx.render(); };
@@ -603,7 +715,7 @@ function later() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>What is in the first version, and what comes after.</p></div></section>
   <section class="band"><div class="wrap">
     <h2>In the first version</h2>
-    <div class="views" style="margin-bottom:36px">${[['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#xavier', 'Schools and parishes', 'Starting with St. Xavier.'], ['#people', 'Everyone', 'All people, by family line.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views" style="margin-bottom:36px">${[['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses and more.'], ['#people', 'Everyone', 'All people, by family line.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
     <h2>Coming later</h2>
     <ul class="list cards">${LATER.map(([t, d]) => `<li><b>${t}</b><br><span class="muted">${d}</span></li>`).join('')}</ul>
@@ -616,10 +728,14 @@ function route() {
   if (h.startsWith('person-')) { person(h.slice(7)); nav = 'people'; }
   else if (h.startsWith('fan-')) { fan(h.slice(4)); nav = 'fan'; }
   else if (h.startsWith('map-')) { map(h.slice(4)); nav = 'map'; }
-  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, later}[h] || home)();
-  if (['map', 'xavier'].includes(nav) && innerWidth <= 900) nav = nav; // highlighted in the More sheet
-  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (nav !== 'home' && ['map', 'xavier'].includes(nav) && a.closest('.tabs') && a.dataset.nav === 'later')));
-  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : ({fan: 'Fan chart', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', xavier: 'St. Xavier', later: 'More'}[nav]);
+  else if (h.startsWith('inst-')) { inst(h.slice(5)); nav = 'schools'; }
+  else if (h.startsWith('story-')) { story(h.slice(6)); nav = 'stories'; }
+  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, later}[h] || home)();
+  if (nav === 'xavier') nav = 'schools';
+  const inMore = ['map', 'schools', 'stories'].includes(nav);
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (inMore && a.closest('.tabs') && a.dataset.nav === 'later')));
+  const it = h.startsWith('inst-') && INSTS.find(i => i.id === h.slice(5)), sy = h.startsWith('story-') && STORIES.find(i => i.id === h.slice(6));
+  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'St. Xavier' : ({fan: 'Fan chart', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
   document.title = name && nav !== 'home' ? `${name} \u00b7 Schmidt family history` : 'Schmidt family history';
   scrollTo(0, 0);
 }
