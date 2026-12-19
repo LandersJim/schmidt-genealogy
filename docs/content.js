@@ -158,3 +158,8 @@ window.STORIES = [
         'In May 1971 all three priests stood together at the altar. Papa\u2019s daughter [[mary-ann-schmidt-benedict|Mary Anne]] married Paul Benedict in the Mater Dei Chapel at {{msj|Mount St. Joseph}}. The Cincinnati Enquirer noted that Fr. William performed the ceremony, \u201cassisted by the Rev. Robert W. Schmidt and the Rev. Donald J. O\u2019Shaughnessy, all uncles of the bride.\u201d']},
     ]},
 ];
+
+/* Pets shown in the lower half of Bill's fan chart (not people, so they have no page) */
+window.PETS = [
+  {id: 'pet-molly', name: 'Molly', kind: 'dog', owner: 'kristen-schmidt', note: 'Kristen and Pat\u2019s dog'},
+];
