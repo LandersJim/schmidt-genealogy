@@ -410,8 +410,9 @@ const MAPVIEWS = {
 const TOWNS = [['Cincinnati', -84.512, 39.1031, -46, -14], ['Covington', -84.5086, 39.0837, -34, 22], ['Newport', -84.4958, 39.0914, 38, 18], ['Lawrenceburg', -84.8499, 39.0909],
   ['Fort Thomas', -84.4472, 39.0751], ['Milford', -84.2944, 39.1753], ['Greendale', -84.8641, 39.1126], ['Memphis', -90.049, 35.1495], ['Chicago', -87.6298, 41.8781],
   ['Tullamore', -7.4889, 53.2739], ['Hannover', 9.732, 52.3759, 14, -14], ['Altenberge', 7.465, 52.0453], ['Herdorf', 7.9542, 50.7767], ['Lexington', -84.5037, 38.0406], ['Zanesville', -82.0132, 39.9403]];
-let BASE = null, mapState = {view: 'local', decade: null, kinds: new Set(Object.keys(PKIND)), sel: null};
+let BASE = null, mapState = {view: 'local', decade: null, kinds: new Set(), sel: null}; // empty kinds = everything
 const loadScript = src => new Promise((ok, no) => { if (window.d3) return ok(); const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = no; document.head.append(e); });
+const MINDEC = 1820, MAXDEC = 2020;
 
 async function map(selId) {
   view.innerHTML = `<section class="band ph mapband"><div class="wrap">
@@ -421,9 +422,13 @@ async function map(selId) {
     </div>
     <div class="maplayout"><div><div class="mapbox"><svg id="mapsvg" role="img" aria-label="Map of family places"><text x="20" y="40" fill="#dfe5dd">Loading the map\u2026</text></svg>
       <div class="zoombtns"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">\u2212</button></div></div>
-    <div class="decbar"><button id="play" aria-label="Play through the decades">\u25B6 Play</button>
-      <input type="range" id="dec" min="1840" max="2030" step="10" value="${mapState.decade || 2030}" aria-label="Decade"><b id="declabel"></b></div>
-    <div class="kindchips">${Object.entries(PKIND).map(([k, [n, c]]) => `<button data-k="${k}" aria-pressed="${mapState.kinds.has(k)}"><i style="background:${c}"></i>${n}</button>`).join('')}</div>
+      <div class="decbar">
+        <button id="play" aria-label="Play through the decades">\u25B6 Play</button>
+        <button id="allyears" aria-pressed="true">All years</button>
+        <input type="range" id="dec" min="${MINDEC}" max="${MAXDEC}" step="10" value="${mapState.decade || 1900}" aria-label="Decade">
+        <b id="declabel"></b>
+      </div>
+      <div class="kindchips" role="group" aria-label="Show"><button data-k="" id="kall">All kinds</button>${Object.entries(PKIND).map(([k, [n, c]]) => `<button data-k="${k}"><i style="background:${c}"></i>${n}</button>`).join('')}</div>
       </div>
       <aside class="fancard mappanel" id="mappanel" aria-live="polite"></aside></div>
     <p class="mapnote">Most pins sit at the town or neighborhood for now. Exact street addresses are being looked up next. Base map: US Census Bureau and Natural Earth.</p>
@@ -435,28 +440,34 @@ async function map(selId) {
   if (!view.querySelector('#mapsvg')) return;
   if (selId) {
     const pl = S.places.find(p => p.id === selId);
-    if (pl) { mapState.sel = `${pl.lat.toFixed(3)},${pl.lng.toFixed(3)}`; mapState.view = pl.lng > -20 ? 'europe' : (pl.lng > -85.2 && pl.lng < -84 && pl.lat > 38.8 && pl.lat < 39.5) ? 'local' : 'us'; }
+    if (pl) { mapState.sel = `${pl.lat.toFixed(3)},${pl.lng.toFixed(3)}`; mapState.decade = null; mapState.kinds.clear(); mapState.view = pl.lng > -20 ? 'europe' : (pl.lng > -85.2 && pl.lng < -84 && pl.lat > 38.8 && pl.lat < 39.5) ? 'local' : 'us'; }
   }
   drawMap();
 }
 
+// Places grouped by pin position, keeping only the records that pass the kind and decade filters.
 function mapGroups() {
+  const d = mapState.decade, ks = mapState.kinds;
   const g = {};
   S.places.forEach(pl => {
+    if (ks.size && !ks.has(kindOf(pl))) return;
+    const ev = pl.people.filter(e => !d || (year(e.when) >= d && year(e.when) < d + 10));
+    if (!ev.length) return;
     const key = `${pl.lat.toFixed(3)},${pl.lng.toFixed(3)}`;
-    (g[key] ||= {key, lat: pl.lat, lng: pl.lng, places: []}).places.push(pl);
+    (g[key] ||= {key, lat: pl.lat, lng: pl.lng, places: []}).places.push({pl, ev});
   });
   return Object.values(g).map(x => {
-    const ev = x.places.flatMap(pl => pl.people.map(e => ({...e, pl})));
-    const kinds = {}; x.places.forEach(pl => kinds[kindOf(pl)] = (kinds[kindOf(pl)] || 0) + pl.people.length);
-    return {...x, ev, people: new Set(ev.map(e => e.id)), kind: Object.entries(kinds).sort((a, b) => b[1] - a[1])[0][0], kinds: Object.keys(kinds)};
-  });
+    const kinds = {};
+    x.places.forEach(({pl, ev}) => kinds[kindOf(pl)] = (kinds[kindOf(pl)] || 0) + ev.length);
+    return {...x, people: new Set(x.places.flatMap(p => p.ev.map(e => e.id))), kind: Object.entries(kinds).sort((a, b) => b[1] - a[1])[0][0]};
+  }).sort((a, b) => b.people.size - a.people.size);
 }
 
+let mapCtx = null;
 function drawMap() {
   const svgEl = document.getElementById('mapsvg');
   if (!svgEl) return;
-  const W = svgEl.parentElement.clientWidth, H = Math.round(W < 600 ? W * 1.05 : Math.min(620, W * 0.68));
+  const W = svgEl.parentElement.clientWidth, H = Math.round(W < 600 ? W * 1.2 : Math.min(620, W * 0.68));
   const svg = d3.select(svgEl).attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   svg.selectAll('*').remove();
   const v = MAPVIEWS[mapState.view];
@@ -471,98 +482,121 @@ function drawMap() {
   const pinLayer = root.append('g');
   const labels = root.append('g').attr('class', 'labels');
   if (mapState.view === 'local') labels.selectAll('text.cty').data(BASE.counties.features).join('text').attr('class', 'cty')
-    .attr('transform', f => `translate(${path.centroid(f)})`).text(f => f.properties.name + (f.id.startsWith('39') || f.id.startsWith('18') ? ' Co.' : ' Co.'));
-  const town = labels.selectAll('text.town').data(TOWNS).join('text').attr('class', 'town').attr('transform', t => `translate(${proj([t[1], t[2]])})`).attr('dx', t => t[3] || 0).attr('dy', t => t[4] ?? -14).text(t => t[0]);
+    .attr('transform', f => `translate(${path.centroid(f)})`).text(f => f.properties.name + ' Co.');
+  labels.selectAll('text.town').data(TOWNS).join('text').attr('class', 'town').attr('transform', t => `translate(${proj([t[1], t[2]])})`).text(t => t[0]);
   const riverAt = mapState.view === 'local' ? proj([-84.66, 39.075]) : mapState.view === 'us' ? proj([-87.2, 37.75]) : null;
   if (riverAt) labels.append('text').attr('class', 'rivlab').attr('transform', `translate(${riverAt})`).text('Ohio River');
 
-  const groups = mapGroups();
-  const dec = mapState.decade;
-  const yr = e => year(e.when);
-  const active = gr => { const d = mapState.decade; return gr.kinds.some(k => mapState.kinds.has(k)) && (!d || gr.ev.some(e => yr(e) >= d && yr(e) < d + 10)); };
-  const rad = gr => 4 + 2.4 * Math.sqrt(gr.people.size);
-  const pts = pinLayer.selectAll('g').data(groups.sort((a, b) => b.people.size - a.people.size)).join('g')
-    .attr('class', gr => `pin ${active(gr) ? '' : 'off'} ${gr.key === mapState.sel ? 'sel' : ''}`)
-    .attr('transform', gr => `translate(${proj([gr.lng, gr.lat])})`)
-    .attr('tabindex', gr => active(gr) ? 0 : null).attr('role', 'button').attr('aria-label', gr => gr.places.map(p => p.name).join('; '));
-  pts.append('circle').attr('r', rad).attr('fill', gr => PKIND[gr.kind][1]);
-  pts.filter(gr => gr.places.length > 1).append('text').attr('class', 'n').attr('dy', '0.35em').text(gr => gr.places.length);
-  const pick = gr => { mapState.sel = gr.key; pts.classed('sel', d => d.key === gr.key); showPlace(gr); };
-  pts.on('click', (e, gr) => { if (active(gr)) pick(gr); }).on('keydown', (e, gr) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(gr); } });
-
-  const zoom = d3.zoom().scaleExtent([1, 60]).on('zoom', e => {
-    const k = e.transform.k;
-    root.attr('transform', e.transform);
-    pts.attr('transform', gr => `translate(${proj([gr.lng, gr.lat])}) scale(${1 / k})`);
-    labels.selectAll('text').attr('font-size', function () { return (this.classList.contains('cty') ? 13 : this.classList.contains('rivlab') ? 14 : 14) / k; }).attr('dx', function (t) { return this.classList.contains('town') ? (t[3] || 0) / k : 0; }).attr('dy', function (t) { return this.classList.contains('town') ? (t[4] ?? -14) / k : 0; })
-      .attr('opacity', function () { return this.classList.contains('cty') ? (k > 2.5 ? 0 : 1) : 1; });
-  });
+  let k = 1;
+  const sizeLabels = () => labels.selectAll('text')
+    .attr('font-size', function () { return (this.classList.contains('cty') ? 13 : 14) / k; })
+    .attr('dx', function (t) { return this.classList.contains('town') ? (t[3] || 0) / k : 0; })
+    .attr('dy', function (t) { return this.classList.contains('town') ? (t[4] ?? -14) / k : 0; })
+    .attr('opacity', function () { return this.classList.contains('cty') && k > 2.5 ? 0 : 1; });
+  const placePins = () => pinLayer.selectAll('g.pin').attr('transform', gr => `translate(${proj([gr.lng, gr.lat])}) scale(${1 / k})`);
+  const zoom = d3.zoom().scaleExtent([1, 60]).on('zoom', e => { k = e.transform.k; root.attr('transform', e.transform); placePins(); sizeLabels(); });
   svg.call(zoom).on('dblclick.zoom', null);
-  labels.selectAll('text').attr('font-size', function () { return this.classList.contains('cty') ? 13 : 14; });
+  sizeLabels();
   document.getElementById('zin').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.8);
   document.getElementById('zout').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.8);
 
-  const shown = groups.filter(active);
-  document.getElementById('mapcount').textContent = `${shown.reduce((a, g) => a + g.places.length, 0)} places${dec ? ` in the ${dec}s` : ''}`;
-  document.getElementById('declabel').textContent = dec ? `${dec}s` : 'All years';
-  const sel = groups.find(g => g.key === mapState.sel);
-  if (sel) {
-    showPlace(sel);
-    if (mapState.view === 'local' && sel.places.length) svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(2).translate(...proj([sel.lng, sel.lat]).map(x => -x)));
-  } else mapIntro(groups);
+  function render() {
+    const groups = mapGroups();
+    const rad = gr => 4 + 2.4 * Math.sqrt(gr.people.size);
+    const pts = pinLayer.selectAll('g.pin').data(groups, gr => gr.key).join(enter => {
+      const g = enter.append('g').attr('class', 'pin').attr('tabindex', 0).attr('role', 'button');
+      g.append('circle'); g.append('text').attr('class', 'n').attr('dy', '0.35em');
+      return g;
+    });
+    pts.attr('aria-label', gr => gr.places.map(p => p.pl.name).join('; ')).classed('sel', gr => gr.key === mapState.sel);
+    pts.select('circle').attr('r', rad).attr('fill', gr => PKIND[gr.kind][1]);
+    pts.select('text').text(gr => gr.places.length > 1 ? gr.places.length : '');
+    pts.on('click', (e, gr) => { mapState.sel = gr.key; pts.classed('sel', d => d.key === gr.key); showPlace(gr, true); })
+      .on('keydown', (e, gr) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mapState.sel = gr.key; pts.classed('sel', d => d.key === gr.key); showPlace(gr, true); } });
+    placePins();
+
+    const d = mapState.decade;
+    const nPlaces = groups.reduce((a, g) => a + g.places.length, 0), nPeople = new Set(groups.flatMap(g => [...g.people])).size;
+    document.getElementById('mapcount').textContent = `${nPlaces} place${nPlaces === 1 ? '' : 's'}, ${nPeople} ${nPeople === 1 ? 'person' : 'people'}${d ? ` in the ${d}s` : ''}`;
+    document.getElementById('declabel').textContent = d ? `${d}s` : 'All years';
+    document.getElementById('allyears').setAttribute('aria-pressed', !d);
+    document.getElementById('dec').classList.toggle('idle', !d);
+    view.querySelectorAll('.kindchips button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k ? mapState.kinds.has(b.dataset.k) : !mapState.kinds.size));
+    const sel = groups.find(g => g.key === mapState.sel);
+    if (sel) showPlace(sel); else if (d) decadeSummary(groups); else mapIntro();
+    return groups;
+  }
+  mapCtx = {render};
+  render();
+  const sel0 = mapGroups().find(g => g.key === mapState.sel);
+  if (sel0 && mapState.view === 'local') svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(2).translate(...proj([sel0.lng, sel0.lat]).map(x => -x)));
 
   view.querySelectorAll('.seg button').forEach(b => b.onclick = () => { mapState.view = b.dataset.v; mapState.sel = null; view.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawMap(); });
+  // Kinds: first tap shows only that kind, later taps add or remove; "All kinds" (or removing the last) shows everything.
   view.querySelectorAll('.kindchips button').forEach(b => b.onclick = () => {
-    const k = b.dataset.k; mapState.kinds.has(k) ? mapState.kinds.delete(k) : mapState.kinds.add(k);
-    b.setAttribute('aria-pressed', mapState.kinds.has(k)); restyle();
+    const kd = b.dataset.k;
+    if (!kd) mapState.kinds.clear();
+    else if (mapState.kinds.has(kd)) mapState.kinds.delete(kd);
+    else mapState.kinds.add(kd);
+    render();
   });
   const range = document.getElementById('dec');
-  range.oninput = () => { mapState.decade = +range.value >= 2030 ? null : +range.value; restyle(); };
+  range.oninput = () => { stopPlay(); mapState.decade = +range.value; render(); };
+  document.getElementById('allyears').onclick = () => { stopPlay(); mapState.decade = null; render(); };
   document.getElementById('play').onclick = playDecades;
-  function restyle() {
-    const d = mapState.decade;
-    pts.classed('off', gr => !active(gr)).attr('tabindex', gr => active(gr) ? 0 : null);
-    const sh = groups.filter(active);
-    document.getElementById('mapcount').textContent = `${sh.reduce((a, g) => a + g.places.length, 0)} places${d ? ` in the ${d}s` : ''}`;
-    document.getElementById('declabel').textContent = d ? `${d}s` : 'All years';
-  }
-  drawMap.restyle = restyle;
 }
 
 let playTimer = null;
+function stopPlay() {
+  if (playTimer) { clearInterval(playTimer); playTimer = null; }
+  const b = document.getElementById('play');
+  if (b) b.textContent = '\u25B6 Play';
+}
 function playDecades() {
+  if (playTimer) { stopPlay(); return; }
   const btn = document.getElementById('play'), range = document.getElementById('dec');
-  if (playTimer) { clearInterval(playTimer); playTimer = null; btn.textContent = '\u25B6 Play'; return; }
+  // only decades that have dated records
+  const ds = [...new Set(S.places.flatMap(pl => pl.people.map(e => year(e.when)).filter(Boolean).map(y => Math.floor(y / 10) * 10)))].filter(x => x >= MINDEC && x <= MAXDEC).sort();
+  let i = mapState.decade ? Math.max(0, ds.indexOf(mapState.decade) + 1) : 0;
+  if (i >= ds.length) i = 0;
   btn.textContent = '\u275A\u275A Pause';
-  let d = 1840;
   const step = () => {
-    if (!document.getElementById('dec')) { clearInterval(playTimer); playTimer = null; return; }
-    mapState.decade = d; range.value = d; drawMap.restyle();
-    d += 10;
-    if (d > 2020) { clearInterval(playTimer); playTimer = null; btn.textContent = '\u25B6 Play'; }
+    if (!document.getElementById('dec')) { stopPlay(); return; }
+    if (i >= ds.length) { stopPlay(); mapState.decade = null; mapCtx.render(); return; } // finished: back to all years
+    mapState.decade = ds[i++]; mapState.sel = null; range.value = mapState.decade; mapCtx.render();
   };
-  step(); playTimer = setInterval(step, 1300);
+  step(); playTimer = setInterval(step, 1600);
 }
 
-function mapIntro(groups) {
+function mapIntro() {
   const top = [...S.places].sort((a, b) => new Set(b.people.map(e => e.id)).size - new Set(a.people.map(e => e.id)).size).slice(0, 8);
   const n = S.places.reduce((a, p) => a + p.people.length, 0);
   document.getElementById('mappanel').innerHTML = `<h3 style="margin-top:0">${S.places.length} places, ${n} records</h3>
-    <p style="font-size:15px">Tap a pin to see who was born, married, lived, worshipped or was buried there. Use Play to watch the family move decade by decade.</p>
-    <h3 style="font:600 15px var(--sans);color:var(--muted);margin:14px 0 6px">Named most often</h3>
+    <p style="font-size:15px">Tap a pin to see who was born, married, lived, worshipped or was buried there. Pick a decade, or press Play to step through them and see where the family was at each point.</p>
+    <h3 class="sub">Named most often</h3>
     <ul class="plainlist">${top.map(p => `<li><a href="#map-${esc(p.id)}">${esc(p.name)}</a> <span class="muted">${new Set(p.people.map(e => e.id)).size} people</span></li>`).join('')}</ul>`;
 }
 
-function showPlace(gr) {
+function decadeSummary(groups) {
+  const d = mapState.decade;
+  const rows = groups.flatMap(g => g.places.flatMap(({pl, ev}) => ev.map(e => ({e, pl})))).filter(r => P[r.e.id])
+    .sort((a, b) => (a.e.when || '').localeCompare(b.e.when || ''));
+  document.getElementById('mappanel').innerHTML = `<h3 style="margin-top:0">The ${d}s</h3>
+    ${rows.length ? `<ul class="plainlist">${rows.map(({e, pl}) => `<li><b>${esc(year(e.when))}</b> <a href="#person-${esc(e.id)}">${esc(P[e.id].name.display)}</a> <span class="muted">${esc((ROLE[e.role] || e.role).toLowerCase())}, ${esc(pl.name)}</span></li>`).join('')}</ul>`
+      : '<p style="font-size:15px">No dated records in this decade.</p>'}
+    <p class="muted" style="font-size:14px;margin-top:10px">Records without a date only show under All years.</p>`;
+}
+
+function showPlace(gr, scroll) {
   const panel = document.getElementById('mappanel');
-  panel.innerHTML = gr.places.map(pl => {
-    const ev = [...pl.people].sort((a, b) => (year(a.when) || 9999) - (year(b.when) || 9999));
+  panel.innerHTML = gr.places.map(({pl, ev}) => {
+    ev = [...ev].sort((a, b) => (year(a.when) || 9999) - (year(b.when) || 9999));
     return `<div class="placeblock"><h3 style="margin:0 0 2px">${esc(pl.name)}</h3>
       <div class="muted" style="font-size:14px">${esc(PKIND[kindOf(pl)][0].replace(/s$/, ''))}${pl.area ? ' \u00b7 ' + esc(pl.area) : ''}${['town', 'county', 'state', 'region'].includes(pl.precision) ? ' \u00b7 pinned at the town for now' : pl.precision === 'neighborhood' ? ' \u00b7 pinned at the neighborhood' : ''}</div>
       <ul class="plainlist">${ev.map(e => P[e.id] ? `<li><a href="#person-${esc(e.id)}">${esc(P[e.id].name.display)}</a> <span class="muted">${esc(ROLE[e.role] || e.role)}${e.when ? ' ' + esc(fmtDate(e.when)) : ''}</span></li>` : '').join('')}</ul></div>`;
-  }).join('') + `<p style="margin:10px 0 0"><button id="mapback">All places</button></p>`;
-  document.getElementById('mapback').onclick = () => { mapState.sel = null; document.querySelectorAll('.pin.sel').forEach(x => x.classList.remove('sel')); mapIntro(); };
-  if (innerWidth < 900) panel.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }).join('') + `<p style="margin:10px 0 0"><button id="mapback">${mapState.decade ? `Back to the ${mapState.decade}s` : 'All places'}</button></p>`;
+  document.getElementById('mapback').onclick = () => { mapState.sel = null; mapCtx.render(); };
+  if (scroll && innerWidth < 900) panel.scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
 
 function later() {

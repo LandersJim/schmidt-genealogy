@@ -9,5 +9,5 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 
 Rebuild from `working/`: `python3 -I site/tools/build.py converted data/family.json site/dist`
 Preview locally: `cd site/dist && python3 -m http.server`, then open http://localhost:8000
-Map base layers (only when they change): `node site/tools/basemap.cjs <us-atlas> <world-atlas> <topojson-client.js> site/dist` using the npm packages us-atlas@3.0.1, world-atlas@2.0.2, topojson-client@3.1.0 (unpack with `npm pack`). Writes data/basemap.json (kept in docs/data/ in the repository). `src/vendor/d3.min.js` is d3 7.9.0, used by the map only.
+Map base layers (only when they change): `node site/tools/basemap.cjs <us-atlas> <world-atlas> <topojson-client.js> site/dist` using the npm packages us-atlas@3.0.1, world-atlas@2.0.2, topojson-client@3.1.0 (unpack with `npm pack`). Writes data/basemap.json. `src/vendor/d3.min.js` is d3 7.9.0, used by the map only.
 Needs Python 3 with Pillow. Nothing under `converted/` or `raw inputs/` is changed.
