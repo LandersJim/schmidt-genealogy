@@ -229,6 +229,70 @@ for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chic
             'price-hill'):
     p('town-' + key, TOWNS[key][0], 'area', key)
 
+# Hand-checked positions: win over geocode_cache.json. id -> (lat, lng, precision, source).
+# Checked 2026-12-22 with the US Census geocoder, OpenStreetMap, the 1913 Hamilton County street index
+# (recordersoffice.hamilton-co.org) and the parish lists at hamilton.ohgenweb.org and rootsweb ~kycampbe.
+PINS = {
+    'marshall-ave': (39.132105, -84.530296, 'address', 'US Census geocoder'),  # 2803 Marshall
+    'laurel-street': (39.109319, -84.527327, 'street', 'US Census geocoder'),  # 722 Ezzard Charles Dr
+    'evans-place-13a': (39.146669, -84.524414, 'street', 'US Census geocoder'),  # 3466 Cornell Pl
+    'garfield-place-5': (39.104398, -84.514079, 'address', 'US Census geocoder'),
+    'earlsview-court-3845': (39.122407, -84.423554, 'address', 'US Census geocoder'),
+    'fifth-street-lexington': (38.052070, -84.487959, 'street', 'US Census geocoder'),  # midway between 207 E and 207 W
+    'oak-crest-evanston': (42.046400, -87.686921, 'landmark', 'US Census geocoder'),  # 1570 Oak Ave
+    'morris-ave-athens': (39.333469, -82.094026, 'address', 'US Census geocoder'),
+    'st-annes-convent': (39.030154, -84.380717, 'landmark', 'US Census geocoder'),  # 1000 Saint Anne Dr
+    'st-joseph-old-cemetery': (39.103333, -84.577778, 'landmark', 'Wikipedia'),
+    'st-joseph-cemetery': (39.104042, -84.598872, 'landmark', 'US Census geocoder'),  # 4500 Foley Rd
+    'st-james-cemetery-white-oak': (39.204275, -84.602603, 'landmark', 'US Census geocoder'),  # Hubble Rd, across from the church
+    'gate-of-heaven-cemetery': (39.260496, -84.331199, 'landmark', 'OpenStreetMap Nominatim'),
+    'bellarmine-chapel': (39.149008, -84.474540, 'landmark', 'OpenStreetMap Nominatim'),
+    'st-xavier-church': (39.103254, -84.508559, 'landmark', 'US Census geocoder'),  # 607 Sycamore St
+    'st-edward-church': (39.107588, -84.523418, 'landmark', 'US Census geocoder'),  # Clark and Mound
+    'st-monica-cathedral': (39.128158, -84.523662, 'landmark', 'US Census geocoder'),  # 328 W McMillan St
+    'st-francis-de-sales-church': (39.129923, -84.476450, 'landmark', 'OpenStreetMap Nominatim'),
+    'immaculate-conception-newport': (39.090721, -84.497187, 'landmark', 'US Census geocoder'),  # 124 W 5th St
+    'corpus-christi-newport': (39.088803, -84.499199, 'street', 'US Census geocoder'),  # Chestnut and Isabella
+    'st-james-of-the-valley': (39.225542, -84.472923, 'landmark', 'US Census geocoder'),  # 411 Springfield Pike
+    'mater-dei-chapel': (39.094831, -84.638037, 'landmark', 'OpenStreetMap Nominatim'),
+    'st-marys-hospital': (39.108900, -84.527900, 'street', 'US Census geocoder'),  # Linn St near Betts
+    'baptist-memorial-memphis': (35.140344, -90.031688, 'landmark', 'US Census geocoder'),  # 899 Madison Ave
+}
+# Lookup results that were checked and found wrong: these stay at town level.
+NO_PIN = {'harrison-lane-8953'}
+
+# Shown to visitors under the place name on the map.
+GEONOTES = {
+    'marshall-ave': 'Pinned at 2803 Marshall Avenue, the 1900 census address, at the corner of McMicken Avenue where city directories put the dairy.',
+    'laurel-street': 'Laurel Street is now Ezzard Charles Drive. Pinned near 722, the family\'s number from 1900; the earlier numbers (146 and 126) are from before Cincinnati renumbered its streets in the 1890s.',
+    'evans-place-13a': 'Evans Place was renamed Cornell Place by 1913. The old house number can\'t be matched to today\'s.',
+    'john-street-382': 'An 1880 house number, from before Cincinnati renumbered its streets in the 1890s, so only the street is known.',
+    'vine-street-425': 'An 1891 house number, from before Cincinnati renumbered its streets, so only the street is known.',
+    'trim-street-221': 'Trim Street no longer exists, so this is pinned at the city.',
+    'cincinnati-ward-8': 'The 1850 to 1870 censuses numbered the households, not the street addresses.',
+    'riddle-road': 'Records that name the road without a house number, or name several houses.',
+    'earlsview-court-3845': 'Today\'s street name is Earls Court View.',
+    'ferncraft-drive-3401': 'Today\'s street name is Ferncroft Drive.',
+    'stathem-ave-345': 'No number 345 exists on the street today.',
+    'harrison-lane-8953': 'This street could not be found on today\'s maps.',
+    'dedge-ave-663': 'This street could not be found on today\'s maps; the census spelling may be misread.',
+    'fifth-street-lexington': 'The records don\'t say whether this was East or West Fifth Street; pinned between the two.',
+    'oak-crest-evanston': 'The Oak Crest building at 1570 Oak Avenue.',
+    'st-edward-church': 'Stood at Clark and Mound Streets; closed in 1965.',
+    'st-monica-cathedral': 'Now St. Monica-St. George Church, on West McMillan Street.',
+    'immaculate-conception-newport': 'Stood at 124 West Fifth Street.',
+    'corpus-christi-newport': 'In 1850 the church was on Chestnut Street near Isabella Street.',
+    'st-marys-hospital': 'Stood at Betts and Linn Streets.',
+    'baptist-memorial-memphis': 'Stood at 899 Madison Avenue; since demolished.',
+    'st-luke-hospital': 'Assumed to be the hospital that is now St. Elizabeth Fort Thomas.',
+    'st-francis-de-sales-church': 'Assumed to be the Cincinnati church; Covington has a parish of the same name.',
+    'blessed-sacrament-church': 'Assumed to be the Fort Mitchell church.',
+    'our-lady-of-lourdes-church': 'Assumed to be the Westwood parish.',
+    'mater-dei-chapel': 'Pinned at the college campus, now Mount St. Joseph University.',
+    'mount-calvary-cemetery': 'The records don\'t say which city this cemetery is in.',
+    'st-johns-church': 'The records don\'t say which St. John\'s this was.',
+}
+
 ALIASES = [
     (r'st\.? joseph old|old st\.? joseph', 'st-joseph-old-cemetery'),
     (r'calvary cemetery, memphis', 'calvary-cemetery-memphis'), (r'mount calvary', 'mount-calvary-cemetery'),

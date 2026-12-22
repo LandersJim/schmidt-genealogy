@@ -1,0 +1,769 @@
+{
+ "1577 Elizabeth Pl, Cincinnati, OH": {
+  "lat": 39.177674,
+  "lng": -84.469811,
+  "match": "1577 ELIZABETH PL, CINCINNATI, OH, 45237",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Riddle Rd, Cincinnati, OH": {
+  "lat": 39.135712,
+  "lng": -84.524524,
+  "match": "Riddle Road, University Heights, Clifton Heights–University Heights–Fairview, Cincinnati, Hamilton County, Ohio, 45220, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "449 Riddle Rd, Cincinnati, OH": {
+  "lat": 39.135487,
+  "lng": -84.522538,
+  "match": "449 RIDDLE RD, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "646 Riddle Rd, Cincinnati, OH": {
+  "lat": 39.136076,
+  "lng": -84.528252,
+  "match": "646 RIDDLE RD, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "650 Riddle Rd, Cincinnati, OH": {
+  "lat": 39.13609,
+  "lng": -84.528416,
+  "match": "650 RIDDLE RD, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "656 Riddle Rd, Cincinnati, OH": {
+  "lat": 39.136111,
+  "lng": -84.528661,
+  "match": "656 RIDDLE RD, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Marshall Ave, Cincinnati, OH": {
+  "lat": 39.134,
+  "lng": -84.526539,
+  "match": "Marshall Avenue, University Heights, The Heights, Cincinnati, Hamilton County, Ohio, 45220, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "Laurel St, Cincinnati, OH": {
+  "lat": 39.109362,
+  "lng": -84.528781,
+  "match": "Ezzard Charles Drive, The Arts Apartments at Music Hall, West End, Cincinnati, Hamilton County, Ohio, 45203, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/secondary"
+ },
+ "Evans Pl, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "3466 Cornell Pl, Cincinnati, OH": {
+  "lat": 39.146669,
+  "lng": -84.524414,
+  "match": "3466 CORNELL PL, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Garfield Pl, Cincinnati, OH": {
+  "lat": 39.104281,
+  "lng": -84.514753,
+  "match": "Garfield Place, Court Street Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45210, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "1329 Linn St, Cincinnati, OH": {
+  "lat": 39.108756,
+  "lng": -84.52787,
+  "match": "1329 LINN ST, CINCINNATI, OH, 45203",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "John St, Cincinnati, OH": {
+  "lat": 39.112991,
+  "lng": -84.524209,
+  "match": "John Street, Betts-Longworth Historic District, West End, Cincinnati, Hamilton County, Ohio, 45214, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "1301 John St, Cincinnati, OH": {
+  "lat": 39.108524,
+  "lng": -84.523178,
+  "match": "1301 JOHN ST, CINCINNATI, OH, 45214",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "1573 North Bend Rd, Cincinnati, OH": {
+  "lat": 39.202933,
+  "lng": -84.547098,
+  "match": "1573 W NORTH BEND RD, CINCINNATI, OH, 45224",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "1960 Madison Rd, Cincinnati, OH": {
+  "lat": 39.131173,
+  "lng": -84.465318,
+  "match": "1960 MADISON RD, CINCINNATI, OH, 45206",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "2057 Queen City Ave, Cincinnati, OH": {
+  "lat": 39.128766,
+  "lng": -84.569661,
+  "match": "2057 QUEEN CITY AVE, CINCINNATI, OH, 45214",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3420 Lylebourn Ave, Cincinnati, OH": {
+  "lat": 39.145324,
+  "lng": -84.525876,
+  "match": "3420 LYLEBURN PL, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3435 Telford St, Cincinnati, OH": {
+  "lat": 39.144742,
+  "lng": -84.520571,
+  "match": "3435 TELFORD ST, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "221 Hearne Ave, Cincinnati, OH": {
+  "lat": 39.143103,
+  "lng": -84.505074,
+  "match": "221 HEARNE AVE, CINCINNATI, OH, 45229",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3044 Observatory Ave, Cincinnati, OH": {
+  "lat": 39.136722,
+  "lng": -84.429009,
+  "match": "3044 OBSERVATORY AVE, CINCINNATI, OH, 45208",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3401 Ferncroft Dr, Cincinnati, OH": {
+  "lat": 39.150526,
+  "lng": -84.584692,
+  "match": "3401 FERNCROFT DR, CINCINNATI, OH, 45211",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "621 Evanswood Pl, Cincinnati, OH": {
+  "lat": 39.147936,
+  "lng": -84.527724,
+  "match": "621 EVANSWOOD PL, CINCINNATI, OH, 45220",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "6201 Ridge Ave, Cincinnati, OH": {
+  "lat": 39.184839,
+  "lng": -84.427475,
+  "match": "6201 RIDGE AVE, CINCINNATI, OH, 45213",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "6441 Montgomery Rd, Cincinnati, OH": {
+  "lat": 39.18661,
+  "lng": -84.418834,
+  "match": "6441 MONTGOMERY RD, CINCINNATI, OH, 45213",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "6659 Montgomery Rd, Cincinnati, OH": {
+  "lat": 39.189491,
+  "lng": -84.411793,
+  "match": "6659 MONTGOMERY RD, CINCINNATI, OH, 45213",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "6524 Michael Dr, Cincinnati, OH": {
+  "lat": 39.192606,
+  "lng": -84.379461,
+  "match": "6524 MICHAEL DR, CINCINNATI, OH, 45243",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3640 Grandin Rd, Cincinnati, OH": {
+  "lat": 39.120943,
+  "lng": -84.43127,
+  "match": "3640 GRANDIN RD, CINCINNATI, OH, 45226",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3845 Earlsview Ct, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "704 Wakefield Dr, Cincinnati, OH": {
+  "lat": 39.12289,
+  "lng": -84.423037,
+  "match": "704 WAKEFIELD DR, CINCINNATI, OH, 45226",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "6265 Rogers Park Pl, Cincinnati, OH": {
+  "lat": 39.186384,
+  "lng": -84.416999,
+  "match": "6265 ROGERS PARK PL, CINCINNATI, OH, 45213",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "1212 Meriweather Ave, Cincinnati, OH": {
+  "lat": 39.133712,
+  "lng": -84.437561,
+  "match": "1212 MERIWEATHER AVE, CINCINNATI, OH, 45208",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "345 Stathem Ave, Cincinnati, OH": {
+  "lat": 39.150517,
+  "lng": -84.602005,
+  "match": "Stathem Avenue, Westwood Business District, Westwood, Cincinnati, Hamilton County, Ohio, 45211, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "1130 Winfield Ave, Cincinnati, OH": {
+  "lat": 39.113109,
+  "lng": -84.584094,
+  "match": "1130 WINFIELD AVE, CINCINNATI, OH, 45205",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "3514 W 8th St, Cincinnati, OH": {
+  "lat": 39.105969,
+  "lng": -84.570089,
+  "match": "3514 W 8TH ST, CINCINNATI, OH, 45205",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "8953 Harrison Ln, Cincinnati, OH": {
+  "lat": 39.141345,
+  "lng": -84.582688,
+  "match": "Harrison Ave & Bracken Woods Ln, Harrison Avenue, Cyclorama Heights, Cincinnati, Hamilton County, Ohio, 45211, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/bus_stop"
+ },
+ "2324 Park Ave, Cincinnati, OH": {
+  "lat": 39.123647,
+  "lng": -84.486366,
+  "match": "2324 PARK AVE, CINCINNATI, OH, 45206",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "The Phelps, East 4th Street, Cincinnati, OH": {
+  "lat": 39.101675,
+  "lng": -84.504518,
+  "match": "Residence Inn by Marriott Cincinnati Downtown/The Phelps, 506, East 4th Street, Lytle Park Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45202, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "tourism/hotel"
+ },
+ "Netherland Plaza, Cincinnati, OH": {
+  "lat": 39.100739,
+  "lng": -84.513969,
+  "match": "Hilton Cincinnati Netherland Plaza, West 5th Street, West Fourth Street Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45210, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "tourism/hotel"
+ },
+ "York St, Newport, KY": {
+  "lat": 39.088695,
+  "lng": -84.492957,
+  "match": "York Street, Clifton, Newport, Campbell County, Kentucky, 41071, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/primary"
+ },
+ "835 York St, Newport, KY": {
+  "lat": 39.087862,
+  "lng": -84.492115,
+  "match": "835 YORK ST, NEWPORT, KY, 41071",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Oakey Ave, Lawrenceburg, IN": {
+  "lat": 39.112283,
+  "lng": -84.863072,
+  "match": "Oakey Avenue, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "Ridge Ave, Greendale, IN": {
+  "lat": 39.118979,
+  "lng": -84.855948,
+  "match": "Ridge Avenue, Homestead, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/secondary"
+ },
+ "545 Ridge Ave, Greendale, IN": {
+  "lat": 39.110684,
+  "lng": -84.860249,
+  "match": "545 RIDGE AVE, GREENDALE, IN, 47025",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "141 Ridge Ave, Greendale, IN": {
+  "lat": 39.103072,
+  "lng": -84.862972,
+  "match": "141 RIDGE AVE, GREENDALE, IN, 47025",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "703 Ridge Ave, Greendale, IN": {
+  "lat": 39.114241,
+  "lng": -84.85726,
+  "match": "703 RIDGE AVE, GREENDALE, IN, 47025",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Mary St, Lawrenceburg, IN": {
+  "lat": 39.091448,
+  "lng": -84.849574,
+  "match": "Mary Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "Elm St, Lawrenceburg, IN": {
+  "lat": 39.096174,
+  "lng": -84.848646,
+  "match": "Elm Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 41080, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "244 Tebbs Ave, Lawrenceburg, IN": {
+  "lat": 39.114204,
+  "lng": -84.865407,
+  "match": "244 TEBBS AVE, LAWRENCEBURG, IN, 47025",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "168 Nowlin Ave, Greendale, IN": {
+  "lat": 39.121322,
+  "lng": -84.867211,
+  "match": "Nowlin Avenue, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/tertiary"
+ },
+ "E 5th St, Lexington, KY": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Oak Crest, Evanston, IL": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "179 Cox St, Memphis, TN": {
+  "lat": 35.132465,
+  "lng": -89.988037,
+  "match": "179 S COX ST, MEMPHIS, TN, 38104",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Hotel Chisca, Memphis, TN": {
+  "lat": 35.138391,
+  "lng": -90.055598,
+  "match": "Chisca Hotel, Mulberry Street, Beale Street Historic District, Downtown, Memphis, Shelby County, West Tennessee, Tennessee, 38101, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "building/yes"
+ },
+ "1569 Carr Ave, Memphis, TN": {
+  "lat": 35.131297,
+  "lng": -90.009564,
+  "match": "1569 CARR AVE, MEMPHIS, TN, 38104",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "136 Vinton Ave, Memphis, TN": {
+  "lat": 35.130554,
+  "lng": -90.013668,
+  "match": "Vinton Avenue, Annesdale Park, Midtown, Memphis, Shelby County, West Tennessee, Tennessee, 38104, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "1271 Poplar Ave, Memphis, TN": {
+  "lat": 35.144123,
+  "lng": -90.018164,
+  "match": "1271 POPLAR AVE, MEMPHIS, TN, 38104",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "5421 Gwynne Rd, Memphis, TN": {
+  "lat": 35.129828,
+  "lng": -89.880429,
+  "match": "5421 GWYNNE RD, MEMPHIS, TN, 38120",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "5100 Mason Rd, Memphis, TN": {
+  "lat": 35.140516,
+  "lng": -89.890235,
+  "match": "5100 MASON RD, MEMPHIS, TN, 38117",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "4642 N Malden St, Chicago, IL": {
+  "lat": 41.966114,
+  "lng": -87.6626,
+  "match": "4642 N MALDEN ST, CHICAGO, IL, 60640",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "321 Washington St, Zanesville, OH": {
+  "lat": 39.934758,
+  "lng": -82.009018,
+  "match": "321 WASHINGTON ST, ZANESVILLE, OH, 43701",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "41 Muskingum Ave, Zanesville, OH": {
+  "lat": 39.926101,
+  "lng": -82.003972,
+  "match": "Muskingum Avenue, Putnam Historic District, Putnam, Zanesville, Muskingum County, Ohio, 43701, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "110 Oxford Ave, Terrace Park, OH": {
+  "lat": 39.164445,
+  "lng": -84.301754,
+  "match": "110 OXFORD AVE, TERRACE PARK, OH, 45174",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "15900 S Park Blvd, Shaker Heights, OH": {
+  "lat": 41.483638,
+  "lng": -81.56962,
+  "match": "15900 S PARK BLVD, SHAKER HEIGHTS, OH, 44120",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Morris Ave, Athens, OH": {
+  "lat": 39.333374,
+  "lng": -82.093527,
+  "match": "Morris Avenue, Sunnyside, Athens, Athens Township, Athens County, Ohio, 45701, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/residential"
+ },
+ "Jesuit Spiritual Center, Milford, OH": {
+  "lat": 39.162569,
+  "lng": -84.297791,
+  "match": "Jesuit Spiritual Center at Milford, Milford, Clermont County, Ohio, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/religious"
+ },
+ "West Baden Springs Hotel, IN": {
+  "lat": 38.567309,
+  "lng": -86.618483,
+  "match": "West Baden Springs, West Baden Avenue, West Baden Springs, Orange County, Indiana, 47469, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "tourism/hotel"
+ },
+ "St. Anne Convent, Melbourne, KY": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Xavier University, Cincinnati, OH": {
+  "lat": 39.151308,
+  "lng": -84.470835,
+  "match": "Xavier University, Saint Francis Xavier Way, O’Bryonville, Evanston, Cincinnati, Hamilton County, Ohio, 45207, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/university"
+ },
+ "St. Xavier High School, Cincinnati, OH": {
+  "lat": 39.20956,
+  "lng": -84.505302,
+  "match": "Saint Xavier High School, 600, West North Bend Road, Finneytown, Cincinnati, Springfield Township, Hamilton County, Ohio, 45224, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/school"
+ },
+ "Vine St, Cincinnati, OH": {
+  "lat": 39.109875,
+  "lng": -84.515173,
+  "match": "Vine Street, Vine Street Business District, Over-the-Rhine, Cincinnati, Hamilton County, Ohio, 45210, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "street",
+  "osm_type": "highway/secondary"
+ },
+ "835 Dayton St, Cincinnati, OH": {
+  "lat": 39.118146,
+  "lng": -84.527741,
+  "match": "835 DAYTON ST, CINCINNATI, OH, 45214",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Old St. Joseph Cemetery, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Calvary Cemetery, Memphis, TN": {
+  "lat": 35.103237,
+  "lng": -90.024465,
+  "match": "Calvary Cemetery, Bunker Hill, Memphis, Shelby County, West Tennessee, Tennessee, 38106, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "Sacred Heart Church, 2733 Massachusetts Ave, Cincinnati, OH": {
+  "lat": 39.131894,
+  "lng": -84.533469,
+  "match": "Sacred Heart Church, Massachusetts Avenue, Camp Washington, Cincinnati, Hamilton County, Ohio, 45225, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "Church of the Annunciation, Clifton Ave, Cincinnati, OH": {
+  "lat": 39.147149,
+  "lng": -84.519485,
+  "match": "Church of the Annunciation of the Blessed Virgin Mary, 3547, Clifton Avenue, Clifton, Cincinnati, Hamilton County, Ohio, 45220, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "Church of the Nativity, Pleasant Ridge, Cincinnati, OH": {
+  "lat": 39.180119,
+  "lng": -84.426659,
+  "match": "Church of the Nativity of Our Lord; Nativity School, Woodford Road, Pleasant Ridge Business District, Norwood Heights, Pleasant Ridge, Cincinnati, Hamilton County, Ohio, 45213, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/school"
+ },
+ "Bellarmine Chapel, Xavier University, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Francis Xavier Church, Sycamore St, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Christ the King Church, Mt Lookout, Cincinnati, OH": {
+  "lat": 39.127423,
+  "lng": -84.43001,
+  "match": "Our Lord Christ the King Church, 3223, Linwood Avenue, Mount Lookout Business District, Mount Lookout, Cincinnati, Hamilton County, Ohio, 45226, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. Edward Church, Clark St, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Mary Church, Hyde Park, Cincinnati, OH": {
+  "lat": 39.138771,
+  "lng": -84.43811,
+  "match": "Saint Mary Church, 2853, Erie Avenue, Hyde Park, Cincinnati, Hamilton County, Ohio, 45208, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. Vincent Ferrer Church, Kenwood, OH": {
+  "lat": 39.196067,
+  "lng": -84.382373,
+  "match": "Saint Vincent Ferrer Catholic Church, American Way, Harewood Acres, Kenwood, Sycamore Township, Hamilton County, Ohio, 45236, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. Monica St. George Church, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Francis de Sales Church, Madison Rd, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Immaculate Conception Church, Newport, KY": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Cathedral Basilica of the Assumption, Covington, KY": {
+  "lat": 39.078196,
+  "lng": -84.508308,
+  "match": "Cathedral Basilica of the Assumption, 1130, Madison Avenue, Eastside, Covington, Kenton County, Kentucky, 41011, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. Lawrence Church, Lawrenceburg, IN": {
+  "lat": 39.097042,
+  "lng": -84.852649,
+  "match": "St. Lawrence Catholic Church, 542, Walnut Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. Andrew Church, Milford, OH": {
+  "lat": 39.176738,
+  "lng": -84.290393,
+  "match": "Saint Andrew the Apostle Catholic Church, 551, Main Street, Milford, Clermont County, Ohio, 45150, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "St. James of the Valley, Wyoming, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Louis Catholic Church, Memphis, TN": {
+  "lat": 35.125368,
+  "lng": -89.888143,
+  "match": "Saint Louis Catholic Church, South White Station Road, East Memphis, Memphis, Shelby County, West Tennessee, Tennessee, 38117, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "Blessed Sacrament Church, Fort Mitchell, KY": {
+  "lat": 39.038275,
+  "lng": -84.556985,
+  "match": "Blessed Sacrament Catholic Church, Dixie Highway, South Fort Mitchell, Fort Mitchell, Kenton County, Kentucky, 41017, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "Our Lady of Lourdes Church, Cincinnati, OH": {
+  "lat": 39.137639,
+  "lng": -84.617326,
+  "match": "Our Lady of Lourdes Church, Lumardo Avenue, Westwood, Cincinnati, Hamilton County, Ohio, 45238, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/place_of_worship"
+ },
+ "Mount St. Joseph University, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Mary Cemetery, St. Bernard, OH": {
+  "lat": 39.166418,
+  "lng": -84.488725,
+  "match": "Saint Mary’s Cemetery, North Avondale, Saint Bernard, Hamilton County, Ohio, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "St. Joseph New Cemetery, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Greendale Cemetery, Greendale, IN": {
+  "lat": 39.116402,
+  "lng": -84.864405,
+  "match": "Greendale Cemetery, Greendale, Lawrenceburg Township, Dearborn County, Indiana, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "St. James Cemetery, White Oak, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Gate of Heaven Cemetery, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "Memorial Park Cemetery, Memphis, TN": {
+  "lat": 35.108809,
+  "lng": -89.874172,
+  "match": "Memphis Memorial Park Cemetery, Brookfield, Memphis, Shelby County, West Tennessee, Tennessee, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "All Saints Cemetery, Des Plaines, IL": {
+  "lat": 42.063367,
+  "lng": -87.895823,
+  "match": "All Saints Cemetery, 700, Des Plaines, Maine Township, Cook County, Illinois, 60016, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "St. Stephen Cemetery, Fort Thomas, KY": {
+  "lat": 39.051363,
+  "lng": -84.451105,
+  "match": "Saint Stephen’s Cemetery, Fort Thomas, Campbell County, Kentucky, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
+ },
+ "Good Samaritan Hospital, Cincinnati, OH": {
+  "lat": 39.138975,
+  "lng": -84.522168,
+  "match": "Good Samaritan Hospital, 375, Dixmyth Avenue, Clifton Heights–University Heights–Fairview, Cincinnati, Hamilton County, Ohio, 45220, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/hospital"
+ },
+ "The Christ Hospital, Cincinnati, OH": {
+  "lat": 39.120839,
+  "lng": -84.511113,
+  "match": "The Christ Hospital, 2139, Auburn Avenue, Mount Auburn Historic District, Mount Auburn, Cincinnati, Hamilton County, Ohio, 45219, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/hospital"
+ },
+ "Bethesda Oak Hospital, Cincinnati, OH": {
+  "lat": 39.12941,
+  "lng": -84.497394,
+  "match": "Former Bethesda Oak Hospital;Bethesda Hospital, Avondale, Cincinnati, Hamilton County, Ohio, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/brownfield"
+ },
+ "Jewish Hospital, Cincinnati, OH": {
+  "lat": 39.137413,
+  "lng": -84.4997,
+  "match": "Ridgeway Pavilion, Burnet Avenue, Avondale, Cincinnati, Hamilton County, Ohio, 45267, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/hospital"
+ },
+ "Betts St & Linn St, Cincinnati, OH": {
+  "lat": null,
+  "lng": null,
+  "error": "no match"
+ },
+ "St. Elizabeth Fort Thomas, Fort Thomas, KY": {
+  "lat": 39.078552,
+  "lng": -84.46687,
+  "match": "Saint Elizabeth Fort Thomas, 85, North Grand Avenue, Fort Thomas, Campbell County, Kentucky, 41075, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "amenity/hospital"
+ }
+}

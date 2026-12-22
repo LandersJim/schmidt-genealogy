@@ -282,7 +282,7 @@ for pl in fam['places']:
             e['probably'] = True
 site = {'generated': fam['meta']['generated'], 'people': people,
         'families': fam['families'], 'images': images, 'history': hist, 'portraits': portraits,
-        'places': [{k: pl.get(k) for k in ('id', 'name', 'kind', 'area', 'lat', 'lng', 'precision', 'people')}
+        'places': [{k: pl[k] for k in ('id', 'name', 'kind', 'area', 'lat', 'lng', 'precision', 'geo', 'geonote', 'people') if pl.get(k) is not None}
                    for pl in fam['places'] if pl.get('lat') is not None]}
 (out / 'data').mkdir(parents=True, exist_ok=True)
 (out / 'data/text.json').write_text(json.dumps(texts, ensure_ascii=False, separators=(',', ':')))
