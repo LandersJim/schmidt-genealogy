@@ -212,7 +212,7 @@ function home() {
 `;
   const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan');
   const go = id => location.hash = 'person-' + id;
-  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, true); if (f2) drawFan(f2, ROOT_ID, 2, () => location.hash = 'fan', null, true); };
+  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, false); if (f2) drawFan(f2, ROOT_ID, 2, () => location.hash = 'fan', null, false); };
   observe([f1, f2].filter(Boolean), draw);
 }
 
