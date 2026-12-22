@@ -183,7 +183,7 @@ function home() {
     ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
-    ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste and three Jesuits.', pick('images/jj-schmidt/jj-schmidt-05.png')],
+    ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, and two Jesuit brothers.', pick('images/jj-schmidt/jj-schmidt-05.png')],
     ['#census', 'Census snapshots', 'Who lived in each house, what they did and what the home was worth, every ten years from 1850 to 1950.', pick('images/book-pages/book-pages-04.png')],
     ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
@@ -1140,7 +1140,7 @@ function censusCards(p) {
 function later() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>Other ways into the family history.</p></div></section>
   <section class="band"><div class="wrap">
-    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#tree', 'Family tree', 'Brothers and sisters, spouses and descendants, in boxes and lines.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#census', 'Census snapshots', 'Each household, every ten years from 1850 to 1950.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#tree', 'Family tree', 'Brothers and sisters, spouses and descendants, in boxes and lines.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, and two Jesuit brothers.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#census', 'Census snapshots', 'Each household, every ten years from 1850 to 1950.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>`;
 }
