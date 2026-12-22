@@ -876,11 +876,15 @@ const MAPVIEWS = {
 };
 // [name, lng, lat, dx, dy]: offsets keep the three river towns apart
 const TOWNS = [['Cincinnati', -84.512, 39.1031, -46, -14], ['Covington', -84.5086, 39.0837, -34, 22], ['Newport', -84.4958, 39.0914, 38, 18], ['Lawrenceburg', -84.8499, 39.0909],
-  ['Fort Thomas', -84.4472, 39.0751], ['Milford', -84.2944, 39.1753], ['Greendale', -84.8641, 39.1126], ['Memphis', -90.049, 35.1495], ['Chicago', -87.6298, 41.8781],
+  ['Fort Thomas', -84.4472, 39.0751, 50, 22], ['Milford', -84.2944, 39.1753], ['Greendale', -84.8641, 39.1126], ['Memphis', -90.049, 35.1495], ['Chicago', -87.6298, 41.8781],
   ['Tullamore', -7.4889, 53.2739], ['Hannover', 9.732, 52.3759, 14, -14], ['Altenberge', 7.465, 52.0453], ['Herdorf', 7.9542, 50.7767], ['Lexington', -84.5037, 38.0406], ['Zanesville', -82.0132, 39.9403]];
+// Cincinnati neighborhoods, labeled once the map is zoomed in: [name, lng, lat]
+const HOODS = [['Downtown', -84.5115, 39.1005], ['Over-the-Rhine', -84.516, 39.1125], ['West End', -84.531, 39.1135], ['Clifton', -84.519, 39.150], ['Camp Washington', -84.540, 39.137],
+  ['Walnut Hills', -84.485, 39.126], ['Avondale', -84.494, 39.148], ['Hyde Park', -84.443, 39.139], ['Mt. Lookout', -84.428, 39.1295], ['Price Hill', -84.588, 39.1115], ['Westwood', -84.600, 39.146],
+  ['Pleasant Ridge', -84.427, 39.182], ['College Hill', -84.547, 39.202], ['Bond Hill', -84.468, 39.175], ['St. Bernard', -84.4985, 39.167], ['White Oak', -84.599, 39.211], ['Kenwood', -84.376, 39.204]];
 let BASE = null, mapState = {view: 'local', decade: null, kinds: new Set(), sel: null}; // empty kinds = everything
 const loadScript = src => new Promise((ok, no) => { if (window.d3) return ok(); const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = no; document.head.append(e); });
-const MINDEC = 1820, MAXDEC = 2020;
+const MINDEC = 1820, MAXDEC = 2020, MAXZOOM = 400;
 
 async function map(selId) {
   view.innerHTML = `<section class="band ph mapband"><div class="wrap">
@@ -899,16 +903,18 @@ async function map(selId) {
       <div class="kindchips" role="group" aria-label="Show"><button data-k="" id="kall">All kinds</button>${Object.entries(PKIND).map(([k, [n, c]]) => `<button data-k="${k}"><i style="background:${c}"></i>${n}</button>`).join('')}</div>
       </div>
       <aside class="fancard mappanel" id="mappanel" aria-live="polite"></aside></div>
-    <p class="mapnote">Most pins sit at the town or neighborhood for now. Exact street addresses are being looked up next. Base map: US Census Bureau and Natural Earth.</p>
+    <p class="mapnote">Homes, churches, cemeteries and hospitals are pinned at their street address where the records give one that can still be found. Pins with a dashed edge are approximate: the street, neighborhood or town only. Tap a numbered pin to zoom in on the places inside it. Base map: US Census Bureau and Natural Earth.${S.places.some(p => p.geo === 'osm') ? ' Some positions \u00a9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.' : ''}</p>
   </div></section>`;
   try {
     await loadScript('vendor/d3.min.js');
     BASE ||= await (await fetch('data/basemap.json')).json();
   } catch (e) { view.querySelector('#mapsvg').innerHTML = `<text x="20" y="40" fill="#fff">Could not load the map.</text>`; return; }
   if (!view.querySelector('#mapsvg')) return;
+  mapState.want = selId;
   if (selId) {
     const pl = S.places.find(p => p.id === selId);
     if (pl) { mapState.sel = `${pl.lat.toFixed(3)},${pl.lng.toFixed(3)}`; mapState.decade = null; mapState.kinds.clear(); mapState.view = pl.lng > -20 ? 'europe' : (pl.lng > -85.2 && pl.lng < -84 && pl.lat > 38.8 && pl.lat < 39.5) ? 'local' : 'us'; }
+    view.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === mapState.view));
   }
   drawMap();
 }
@@ -931,6 +937,30 @@ function mapGroups() {
   }).sort((a, b) => b.people.size - a.people.size);
 }
 
+// Pins closer together than a fingertip share one numbered pin; zooming in splits them up.
+function clusterPins(groups, proj, k, gap) {
+  const out = [];
+  groups.forEach(gr => {
+    const [x, y] = proj([gr.lng, gr.lat]);
+    const near = out.find(c => Math.hypot(c.x - x, c.y - y) * k < gap);
+    if (near) near.groups.push(gr); else out.push({x, y, groups: [gr]});
+  });
+  return out.map(c => {
+    if (c.groups.length === 1) return {...c.groups[0], keys: [c.groups[0].key], groups: c.groups};
+    const n = {};
+    c.groups.forEach(g => n[g.kind] = (n[g.kind] || 0) + g.people.size);
+    return {key: c.groups[0].key, lat: c.groups[0].lat, lng: c.groups[0].lng, keys: c.groups.map(g => g.key), groups: c.groups,
+      places: c.groups.flatMap(g => g.places), people: new Set(c.groups.flatMap(g => [...g.people])), kind: Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]};
+  });
+}
+// "646 Riddle Road", just "Riddle Road" when one pin holds several houses there, or nothing for a mix of places
+function pinName(gr) {
+  const ns = gr.places.map(p => p.pl.name.split(',')[0]), st = new Set(ns.map(n => n.replace(/^\d+\w? /, '')));
+  return ns.length === 1 ? ns[0] : st.size === 1 ? [...st][0] : '';
+}
+const KINDONE = {home: 'Home', church: 'Church', cemetery: 'Cemetery', hospital: 'Hospital', school: 'School', other: 'Town or area'};
+const APPROX = {street: 'pinned on the street, not the exact house', neighborhood: 'pinned at the neighborhood', town: 'pinned at the town', county: 'pinned at the county', state: 'pinned at the state', region: 'pinned at the region'};
+
 let mapCtx = null;
 function drawMap() {
   const svgEl = document.getElementById('mapsvg');
@@ -947,41 +977,73 @@ function drawMap() {
   root.append('g').selectAll('path').data(BASE.states.features).join('path').attr('d', path).attr('class', 'land');
   if (mapState.view === 'local') root.append('g').selectAll('path').data(BASE.counties.features).join('path').attr('d', path).attr('class', 'county');
   root.append('path').datum(BASE.river).attr('d', path).attr('class', 'river');
-  const pinLayer = root.append('g');
   const labels = root.append('g').attr('class', 'labels');
+  const pinLayer = root.append('g'); // above the labels, so a name never covers a pin's number
   if (mapState.view === 'local') labels.selectAll('text.cty').data(BASE.counties.features).join('text').attr('class', 'cty')
     .attr('transform', f => `translate(${path.centroid(f)})`).text(f => f.properties.name + ' Co.');
   labels.selectAll('text.town').data(TOWNS).join('text').attr('class', 'town').attr('transform', t => `translate(${proj([t[1], t[2]])})`).text(t => t[0]);
+  if (mapState.view === 'local') labels.selectAll('text.hood').data(HOODS).join('text').attr('class', 'hood').attr('transform', t => `translate(${proj([t[1], t[2]])})`).text(t => t[0]);
   const riverAt = mapState.view === 'local' ? proj([-84.66, 39.075]) : mapState.view === 'us' ? proj([-87.2, 37.75]) : null;
   if (riverAt) labels.append('text').attr('class', 'rivlab').attr('transform', `translate(${riverAt})`).text('Ohio River');
 
-  let k = 1;
+  let k = 1, drawnK = 1, groups = [];
+  mapCtx = null;
   const sizeLabels = () => labels.selectAll('text')
     .attr('font-size', function () { return (this.classList.contains('cty') ? 13 : 14) / k; })
     .attr('dx', function (t) { return this.classList.contains('town') ? (t[3] || 0) / k : 0; })
     .attr('dy', function (t) { return this.classList.contains('town') ? (t[4] ?? -14) / k : 0; })
-    .attr('opacity', function () { return this.classList.contains('cty') && k > 2.5 ? 0 : 1; });
+    .attr('opacity', function () { return this.classList.contains('cty') ? (k > 2.5 ? 0 : 1) : this.classList.contains('hood') ? (k < 3 ? 0 : 1) : 1; });
   const placePins = () => pinLayer.selectAll('g.pin').attr('transform', gr => `translate(${proj([gr.lng, gr.lat])}) scale(${1 / k})`);
-  const zoom = d3.zoom().scaleExtent([1, 60]).on('zoom', e => { k = e.transform.k; root.attr('transform', e.transform); placePins(); sizeLabels(); });
+  const zoom = d3.zoom().scaleExtent([1, MAXZOOM]).on('zoom', e => { k = e.transform.k; root.attr('transform', e.transform); placePins(); sizeLabels(); if (mapCtx && Math.abs(Math.log(k / drawnK)) > 0.05) drawPins(); });
   svg.call(zoom).on('dblclick.zoom', null);
   sizeLabels();
   document.getElementById('zin').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.8);
   document.getElementById('zout').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.8);
 
-  function render() {
-    const groups = mapGroups();
-    const rad = gr => 4 + 2.4 * Math.sqrt(gr.people.size);
-    const pts = pinLayer.selectAll('g.pin').data(groups, gr => gr.key).join(enter => {
+  function pick(gr) {
+    if (gr.keys.length > 1) {
+      // several spots under one pin: zoom until they separate, and list them beside the map
+      const pts = gr.groups.map(g => proj([g.lng, g.lat])), xs = pts.map(q => q[0]), ys = pts.map(q => q[1]);
+      const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+      const to = Math.min(MAXZOOM, Math.max(k * 1.8, 0.7 * Math.min(W / Math.max(x1 - x0, 1e-6), H / Math.max(y1 - y0, 1e-6))));
+      mapState.sel = null;
+      showCluster(gr);
+      svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(to).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+      return;
+    }
+    mapState.sel = gr.key; drawPins(); showPlace(gr, true);
+  }
+  function drawPins() {
+    drawnK = k;
+    const rad = gr => Math.min(24, 4 + 2.4 * Math.sqrt(gr.people.size));
+    const pts = pinLayer.selectAll('g.pin').data(clusterPins(groups, proj, k, 24), gr => gr.key).join(enter => {
       const g = enter.append('g').attr('class', 'pin').attr('tabindex', 0).attr('role', 'button');
-      g.append('circle'); g.append('text').attr('class', 'n').attr('dy', '0.35em');
+      g.append('circle'); g.append('text').attr('class', 'n').attr('dy', '0.35em'); g.append('text').attr('class', 'pl').attr('dy', '0.35em');
       return g;
     });
-    pts.attr('aria-label', gr => gr.places.map(p => p.pl.name).join('; ')).classed('sel', gr => gr.key === mapState.sel);
+    pts.attr('aria-label', gr => gr.places.length > 6 ? `${gr.places.length} places, zoom in` : gr.places.map(p => p.pl.name).join('; '))
+      .classed('sel', gr => gr.keys.includes(mapState.sel)).classed('approx', gr => gr.places.every(p => APPROX[p.pl.precision]));
     pts.select('circle').attr('r', rad).attr('fill', gr => PKIND[gr.kind][1]);
-    pts.select('text').text(gr => gr.places.length > 1 ? gr.places.length : '');
-    pts.on('click', (e, gr) => { mapState.sel = gr.key; pts.classed('sel', d => d.key === gr.key); showPlace(gr, true); })
-      .on('keydown', (e, gr) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mapState.sel = gr.key; pts.classed('sel', d => d.key === gr.key); showPlace(gr, true); } });
+    pts.select('text.n').text(gr => gr.places.length > 1 ? gr.places.length : '');
+    // zoomed in: name the pins, leaving out any name that would run into another pin or name
+    const spots = pts.data().map(gr => { const [x, y] = proj([gr.lng, gr.lat]), q = rad(gr); return {gr, q, x: x * k, y: y * k}; });
+    const taken = spots.map(o => [o.x - o.q, o.y - o.q, o.x + o.q, o.y + o.q, o.gr.key]), names = {};
+    if (k >= 5) spots.forEach(o => {
+      if (o.gr.keys.length > 1) return;
+      const t = pinName(o.gr);
+      if (!t) return;
+      const box = [o.x + o.q + 2, o.y - 9, o.x + o.q + 8 + t.length * 7.4, o.y + 9];
+      if (taken.some(b => b[4] !== o.gr.key && b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) return;
+      taken.push(box); names[o.gr.key] = t;
+    });
+    pts.select('text.pl').attr('x', gr => rad(gr) + 5).text(gr => names[gr.key] || '');
+    pts.on('click', (e, gr) => pick(gr))
+      .on('keydown', (e, gr) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(gr); } });
     placePins();
+  }
+  function render() {
+    groups = mapGroups();
+    drawPins();
 
     const d = mapState.decade;
     const nPlaces = groups.reduce((a, g) => a + g.places.length, 0), nPeople = new Set(groups.flatMap(g => [...g.people])).size;
@@ -997,7 +1059,7 @@ function drawMap() {
   mapCtx = {render};
   render();
   const sel0 = mapGroups().find(g => g.key === mapState.sel);
-  if (sel0 && mapState.view === 'local') svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(2).translate(...proj([sel0.lng, sel0.lat]).map(x => -x)));
+  if (sel0 && mapState.view !== 'europe') svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(mapState.view === 'local' ? 8 : 60).translate(...proj([sel0.lng, sel0.lat]).map(x => -x)));
 
   view.querySelectorAll('.seg button').forEach(b => b.onclick = () => { mapState.view = b.dataset.v; mapState.sel = null; view.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawMap(); });
   // Kinds: first tap shows only that kind, later taps add or remove; "All kinds" (or removing the last) shows everything.
@@ -1055,12 +1117,20 @@ function decadeSummary(groups) {
     <p class="muted" style="font-size:14px;margin-top:10px">Records without a date only show under All years.</p>`;
 }
 
+function showCluster(gr) {
+  document.getElementById('mappanel').innerHTML = `<h3 style="margin-top:0">${gr.places.length} places here</h3>
+    <ul class="plainlist">${gr.places.map(({pl, ev}) => { const n = new Set(ev.map(e => e.id)).size; return `<li><a href="#map-${esc(pl.id)}">${esc(pl.name)}</a> <span class="muted">${n} ${n === 1 ? 'person' : 'people'}</span></li>`; }).join('')}</ul>
+    <p style="margin:10px 0 0"><button id="mapback">${mapState.decade ? `Back to the ${mapState.decade}s` : 'All places'}</button></p>`;
+  document.getElementById('mapback').onclick = () => { mapState.sel = null; mapCtx.render(); };
+}
+
 function showPlace(gr, scroll) {
   const panel = document.getElementById('mappanel');
-  panel.innerHTML = gr.places.map(({pl, ev}) => {
+  panel.innerHTML = [...gr.places].sort((a, b) => (b.pl.id === mapState.want) - (a.pl.id === mapState.want)).map(({pl, ev}) => {
     ev = [...ev].sort((a, b) => (year(a.when) || 9999) - (year(b.when) || 9999));
     return `<div class="placeblock"><h3 style="margin:0 0 2px">${esc(pl.name)}</h3>
-      <div class="muted" style="font-size:14px">${esc(PKIND[kindOf(pl)][0].replace(/s$/, ''))}${pl.area ? ' \u00b7 ' + esc(pl.area) : ''}${['town', 'county', 'state', 'region'].includes(pl.precision) ? ' \u00b7 pinned at the town for now' : pl.precision === 'neighborhood' ? ' \u00b7 pinned at the neighborhood' : ''}</div>
+      <div class="muted" style="font-size:14px">${esc(pl.kind === 'office' ? 'Office' : KINDONE[kindOf(pl)])}${pl.area ? ' \u00b7 ' + esc(pl.area) : ''}${APPROX[pl.precision] && pl.kind !== 'area' ? ' \u00b7 ' + APPROX[pl.precision] : ''}${['address', 'landmark', 'street'].includes(pl.precision) ? ` \u00b7 <a href="https://www.openstreetmap.org/?mlat=${pl.lat}&amp;mlon=${pl.lng}#map=17/${pl.lat}/${pl.lng}" target="_blank" rel="noopener">street map</a>` : ''}</div>
+      ${pl.geonote ? `<p class="muted" style="font-size:14px;margin:4px 0 0">${esc(pl.geonote)}</p>` : ''}
       ${INSTS.filter(i => (i.places || []).includes(pl.id)).map(i => `<p style="margin:6px 0 0"><a href="#inst-${esc(i.id)}">${esc(i.name)} page \u2192</a></p>`).join('')}
       <ul class="plainlist">${ev.map(e => P[e.id] ? `<li><a href="#person-${esc(e.id)}">${esc(P[e.id].name.display)}</a> <span class="muted">${esc(ROLE[e.role] || e.role)}${e.when ? ' ' + esc(fmtDate(e.when)) : ''}</span>${evMark(e)}</li>` : '').join('')}</ul></div>`;
   }).join('') + `<p style="margin:10px 0 0"><button id="mapback">${mapState.decade ? `Back to the ${mapState.decade}s` : 'All places'}</button></p>`;

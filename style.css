@@ -238,7 +238,11 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 #mapsvg .rivlab{fill:light-dark(#2f6d8c,#8cc4de);font-style:italic;font-weight:600}
 #mapsvg .pin{cursor:pointer;transition:opacity .2s}
 #mapsvg .pin circle{stroke:#1b1f1c;stroke-width:1.5;fill-opacity:.92}
-#mapsvg .pin.sel circle{stroke:#fff;stroke-width:3.5}
+#mapsvg .pin.approx circle{stroke-dasharray:3 2.5;fill-opacity:.72}
+#mapsvg .pin text.n{text-anchor:middle}
+#mapsvg .pin text.pl{font-size:13px;font-weight:600;fill:light-dark(#1b1f1c,#ecebe4);stroke-width:3.5px;text-anchor:start}
+#mapsvg .labels .hood{fill:light-dark(#8a8473,#8d9a91);font-style:italic;font-weight:600}
+#mapsvg .pin.sel circle{stroke:#fff;stroke-width:3.5;stroke-dasharray:none}
 #mapsvg .pin.off{opacity:.12;pointer-events:none}
 #mapsvg .pin text.n{font-size:11px;font-weight:700;fill:#1b1f1c;stroke:none}
 #mapsvg .pin:focus-visible circle{stroke:var(--gold);stroke-width:4}
