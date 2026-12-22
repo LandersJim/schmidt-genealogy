@@ -1,5 +1,5 @@
 /* Schmidt family site: one page, views chosen by the URL hash.
-   #home, #fan (Dad), #fan-<id>, #tree (Dad), #tree-<id>, #person-<id>, #people, #wall, #map, #map-<place>, #schools, #inst-<id> (#xavier),
+   #home, #person-<id>, #fan-<id>, #tree-<id>, #clips-<id> (tabs of one person page; #fan and #tree are Dad's), #people, #wall, #clip-<file> (one clipping), #map, #map-<place>, #schools, #inst-<id> (#xavier),
    #stories, #story-<id>, #census, #census-<year>, #census-<year>-<household>, #later.
    Hand-written school and story text is in content.js, census households in census.js
    All data comes from data/site.json, built by tools/build.py. */
@@ -174,18 +174,16 @@ function lineLegend(rootId) {
 /* ---------- views ---------- */
 function home() {
   const root = P[ROOT_ID];
-  const withPage = S.people.filter(p => !p.stub).length;
   const years = S.people.map(p => year(p.birth?.date)).filter(Boolean);
   const pick = f => IMG[f]?.src || '';
+  // one thing from each part of the site, pictured by the thing itself; the menu holds the sections
   const cards = [
-    ['#fan', 'Bill\u2019s family', 'His ancestors above, Mary Beth, their daughters and grandchildren below. Tap anyone to open their story.', null],
-    ['#tree', 'Family tree', 'Brothers and sisters, husbands and wives, and all their children, in boxes and lines.', S.portraits['peter-oshaughnessy']?.src],
-    ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
-    ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
-    ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
-    ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, and two Jesuit brothers.', pick('images/jj-schmidt/jj-schmidt-05.png')],
-    ['#census', 'Census snapshots', 'Who lived in each house, what they did and what the home was worth, every ten years from 1850 to 1950.', pick('images/book-pages/book-pages-04.png')],
-    ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
+    ['#story-mother-celeste', 'Story', 'The distiller\u2019s daughter who gave away her jewels', 'At 23, Celeste O\u2019Shaughnessy left a fortune in Newport for the convent. She went on to lead it.', pick('images/oshaughnessy-girls/oshaughnessy-girls-01.png'), '50% 10px/68% auto'],
+    ['#clip-book-pages-05', 'Clipping', 'The front page on the day Bill was born', 'The Cincinnati Enquirer, 21 April 1946.', pick('images/book-pages/book-pages-05.png'), '50% 0'],
+    ['#person-elsa-wenning-schmidt', 'Person', 'Elsa and J.J. in the church choir', 'She sang contralto and he sang bass in January 1905. They married the next year.', pick('images/wenning/wenning-32.png'), '50% 40%'],
+    ['#census-1910-gerhardt', 'Census', 'Who lived in the old Schmidt homestead', 'The house on Riddle Road, and everyone in it when the census taker called in 1910.', pick('images/book-pages/book-pages-04.png'), '50% 28%'],
+    ['#map-york-street-newport', 'Map', 'The O\u2019Shaughnessys\u2019 street in Newport', `York Street, one of ${S.places.length} homes, churches and cemeteries on the map.`, 'cards/map.jpg', '50% 50%'],
+    ['#inst-st-x', 'School', 'Papa on the St. X basketball team', '\u201cA fast, heady forward,\u201d says the 1931 yearbook. See who else in the family went there.', pick('images/papa/papa-14.png'), '0 30%'],
   ];
   view.innerHTML = `
   <section class="hero band"><div>
@@ -196,24 +194,23 @@ function home() {
         <div><b>${Object.keys(IMG).length}</b><span>clippings and photos</span></div>
         <div><b>${Math.min(...years)}</b><span>earliest birth</span></div>
       </div>
-      <div class="btns"><a class="btn solid" href="#fan">Open the fan chart</a><a class="btn" href="#tree">Family tree</a><a class="btn" href="#person-thomas-j-schmidt">Meet Papa</a></div>
+      <div class="btns"><a class="btn solid" href="#fan">Open Bill\u2019s family</a></div>
     </div>
     <div class="fanbox"><svg class="fan" id="homefan" role="img" aria-label="Fan chart of ${esc(fullName(root))}'s ancestors"></svg>
       <div class="legend">${lineLegend(ROOT_ID)}</div></div>
   </section>
   <section class="band"><div class="wrap">
     <div class="sechead"><h2>Ways in</h2></div>
-    <div class="views">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}"><span class="pic" style="${img ? `background-image:url('${esc(img)}')` : 'background:var(--green)'}">${img ? '' : `<svg class="fan" id="cardfan" aria-hidden="true" style="padding:6px 0"></svg>`}</span><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
+    <div class="views ways">${cards.map(([h, k, t, d, img, at]) => `<a class="view" href="${h}"><span class="pic" style="background:url('${esc(img)}') ${at.includes('/') ? at : at + '/cover'} no-repeat #f1ede2"></span><div class="t"><span class="kind">${k}</span><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>
   <section class="band alt"><div class="wrap">
-    <div class="sechead"><h2>Faces of the family</h2><a href="#people">Everyone \u2192</a></div>
+    <div class="sechead"><h2>Faces of the family</h2></div>
     <div class="faces">${FEATURED.map(id => P[id]).filter(Boolean).map(p => `<a class="face" href="#person-${esc(p.id)}">${av(p)}<b>${esc(p.name.display)}</b><span>${esc(nick(p) ? `\u201c${nick(p)}\u201d ` : '')}${esc(lifeYears(p))}</span></a>`).join('')}</div>
   </div></section>
 `;
-  const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan');
+  const f1 = document.getElementById('homefan');
   const go = id => location.hash = 'person-' + id;
-  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, false); if (f2) drawFan(f2, ROOT_ID, 2, () => location.hash = 'fan', null, false); };
-  observe([f1, f2].filter(Boolean), draw);
+  observe([f1], () => drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, false));
 }
 
 let ro;
@@ -224,29 +221,29 @@ function observe(els, draw) {
   draw();
 }
 
-function fan(rootId) {
-  const root = P[rootId] || P[ROOT_ID];
-  rootId = root.id;
+// shown beside the fan chart and tree until someone is tapped: the page header already says who this page is about
+const pickHint = '<h3>Who\u2019s who</h3><p class="muted" style="margin:0">Tap anyone in the chart to see who they are and open their page.</p>';
+
+function fanTab(host, rootId) {
   let gens = innerWidth < 600 ? 3 : innerWidth < 1000 ? 4 : 5, sel = rootId;
-  view.innerHTML = `<section class="fanpage band"><div class="wrap">
-    <h1>${rootId === ROOT_ID ? 'Bill\u2019s family' : esc(root.name.display) + '\u2019s ancestors'}</h1>${rootId === ROOT_ID ? '<p style="margin:-6px 0 12px;color:#dfe5dd">His ancestors fan out above like branches. Below, his family with Mary Beth spreads out like roots: their daughters, and their grandchildren.</p>' : ''}
+  const dad = rootId === ROOT_ID;
+  host.innerHTML = `<section class="fanpage band"><div class="wrap">
+    ${dad ? '<p class="treeintro">His ancestors fan out above like branches. Below, his family with Mary Beth spreads out like roots: their daughters, and their grandchildren.</p>' : ''}
     <div class="gens" role="group" aria-label="Generations shown">Generations
-      ${[3, 4, 5].map(n => `<button data-g="${n}" aria-pressed="${n === gens}">${n}</button>`).join('')}
-      ${rootId !== ROOT_ID ? `<a class="btn" style="margin-left:auto" href="#fan">Back to Dad</a>` : ''}</div>
-    <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg>${rootId === ROOT_ID ? rootsHtml() : ""}<div class="legend">${lineLegend(rootId)}</div></div>
-    <aside class="fancard" id="fancard" aria-live="polite"></aside></div>
-  </div></section>${rootId === ROOT_ID ? famSection() : ''}`;
+      ${[3, 4, 5].map(n => `<button data-g="${n}" aria-pressed="${n === gens}">${n}</button>`).join('')}</div>
+    <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg>${dad ? rootsHtml() : ''}<div class="legend">${lineLegend(rootId)}</div></div>
+    <aside class="fancard" id="fancard" aria-live="polite">${pickHint}</aside></div>
+  </div></section>${dad ? famSection() : ''}`;
   const svg = document.getElementById('bigfan'), card = document.getElementById('fancard');
   const pick = id => { sel = id; draw(); showCard(id); };
-  const draw = () => { drawFan(svg, rootId, gens, pick, sel, false); if (rootId === ROOT_ID) drawRoots(pick, sel); };
-  const showCard = id => personCard(card, id, `${id !== rootId ? `<a class="btn" href="#fan-${esc(id)}">Center fan here</a>` : ''}<a class="btn" href="#tree-${esc(id)}">Family tree</a>`);
-  view.querySelectorAll('.gens button').forEach(b => b.onclick = () => {
+  const draw = () => { drawFan(svg, rootId, gens, pick, sel, false); if (dad) drawRoots(pick, sel); };
+  const showCard = id => personCard(card, id, id !== rootId && tabsOf(P[id]).fan ? `<a class="btn" href="#fan-${esc(id)}">Their fan chart</a>` : '');
+  host.querySelectorAll('.gens button').forEach(b => b.onclick = () => {
     gens = +b.dataset.g;
-    view.querySelectorAll('.gens button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    host.querySelectorAll('.gens button').forEach(x => x.setAttribute('aria-pressed', x === b));
     draw();
   });
   observe([svg], draw);
-  showCard(rootId);
 }
 
 // the card beside the fan chart and the family tree
@@ -309,24 +306,22 @@ function lineOf(id) {
   return LINEOF[id]?.length === 1 ? LINEOF[id][0] : 0;
 }
 
-async function tree(focusId) {
-  if (!P[focusId] || P[focusId].pet) focusId = ROOT_ID;
-  const focus = P[focusId], phone = innerWidth < 700, here = location.hash;
+async function treeTab(host, focusId) {
+  const phone = innerWidth < 700, here = location.hash;
   const label = p => `${fullName(p)}${lifeYears(p) ? ` (${lifeYears(p)})` : ''}`;
-  view.innerHTML = `<section class="fanpage treepage band"><div class="wrap">
-    <h1>${focusId === ROOT_ID ? 'Family tree' : esc(focus.name.display) + '\u2019s family tree'}</h1>
+  host.innerHTML = `<section class="fanpage treepage band"><div class="wrap">
     <p class="treeintro">Tap a box to see who it is, or a round button to open more of the family. Drag to move around.</p>
-    <div class="gens treestarts" role="group" aria-label="Start from">${TREE_STARTS.filter(([id]) => P[id] && (id === ROOT_ID || coupleOf(id))).map(([id, n]) => `<button data-to="${esc(id)}" aria-pressed="${id === focusId}">${esc(n)}</button>`).join('')}</div>
+    <div class="gens treestarts" role="group" aria-label="Jump to"><span style="flex:none">Jump to</span> ${TREE_STARTS.filter(([id]) => P[id] && (id === ROOT_ID || coupleOf(id))).map(([id, n]) => `<button data-to="${esc(id)}" aria-pressed="${id === focusId}">${esc(n)}</button>`).join('')}</div>
     <div class="fanlayout"><div>
       <div class="treebox" id="treebox"><div class="treeworld" id="treeworld"></div></div>
       <div class="gens treetools"><button id="tin" aria-label="Zoom in">+</button><button id="tout" aria-label="Zoom out">\u2212</button><button id="tfit">Fit all</button><button id="tall" aria-pressed="false">Open every branch</button></div>
-    </div><aside class="fancard" id="treecard" aria-live="polite"></aside>
+    </div><aside class="fancard" id="treecard" aria-live="polite">${pickHint}</aside>
     <div class="treefoot"><input id="tfind" list="tnames" type="search" placeholder="Find a person" aria-label="Find a person"><datalist id="tnames">${S.people.filter(p => !p.name.display.startsWith('(')).map(p => `<option value="${esc(label(p))}">`).join('')}</datalist></div>
       <div class="legend"><span><i class="lg-direct"></i>Bill\u2019s direct line</span>${lineLegend(ROOT_ID)}<span><i class="lg-guess"></i>Not certain</span></div></div></div>
   </div></section>`;
   const box = document.getElementById('treebox'), world = document.getElementById('treeworld'), card = document.getElementById('treecard');
   const goTo = id => location.hash = id === ROOT_ID ? 'tree' : 'tree-' + id;
-  view.querySelectorAll('[data-to]').forEach(b => b.onclick = () => goTo(b.dataset.to));
+  host.querySelectorAll('.treestarts [data-to]').forEach(b => b.onclick = () => goTo(b.dataset.to));
   const find = document.getElementById('tfind');
   find.onchange = () => { const p = S.people.find(x => label(x) === find.value); if (p) goTo(p.id); };
   try { await loadScript('vendor/d3.min.js'); } catch { world.innerHTML = '<p style="padding:20px">Could not load the tree.</p>'; return; }
@@ -446,7 +441,7 @@ async function tree(focusId) {
     const a = pos[id]; draw(); const b = pos[id];
     if (a && b) bx.call(zoom.transform, d3.zoomIdentity.translate(T.x + (a[0] - b[0]) * T.k, T.y + (a[1] - b[1]) * T.k).scale(T.k));
   };
-  const showCard = id => personCard(card, id, `${id !== focusId && !P[id].pet ? `<a class="btn" href="#tree-${esc(id)}">Center tree here</a>` : ''}`);
+  const showCard = id => personCard(card, id, `${id !== focusId && !P[id].pet ? `<a class="btn" href="#tree-${esc(id)}">Their tree</a>` : ''}`);
   const act = e => {
     const k = e.target.closest('.tk'), b = e.target.closest('.tp');
     if (k) {
@@ -481,30 +476,69 @@ async function tree(focusId) {
   document.getElementById('tall').onclick = e => { all = !all; if (!all) reset(); e.currentTarget.setAttribute('aria-pressed', all); draw(); fit(readable); };
   draw();
   fit(readable);
-  showCard(focusId);
 }
 
-function person(id) {
+/* ---------- person page ----------
+   One page per person. The header stays put while the tabs swap what is below it:
+   #person-<id> life, #fan-<id> fan chart, #tree-<id> family tree, #clips-<id> clippings and photos. */
+const TABS = [['life', 'person', 'Life'], ['fan', 'fan', 'Fan chart'], ['tree', 'tree', 'Tree'], ['clips', 'clips', 'Clippings']];
+const tabsOf = p => ({life: true, fan: p.id === ROOT_ID || !!(p.parents || []).some(i => P[i]), tree: !!famIndex().partner[p.id] || !!coupleOf(p.id), clips: imgsOf(p).length});
+function imgsOf(p) {
+  const imgs = (p.images || []).map(i => ({...IMG[i.file], file: i.file, link: i.link, why: i.why})).filter(i => i.src);
+  const have = new Set(imgs.map(i => i.file));
+  Object.entries(IMG).forEach(([file, i]) => { if (!have.has(file) && (i.named || []).includes(p.id)) imgs.push({...i, file, link: 'named'}); });
+  return imgs;
+}
+// returns true when only the tab changed, so the page can keep its place
+function person(id, tab = 'life') {
+  if (P[id]?.pet) { id = ROOT_ID; tab = 'fan'; }
   const p = P[id];
-  if (p?.pet) return fan(ROOT_ID);
   if (!p) { view.innerHTML = `<section class="band wrap"><h1>Not found</h1><p><a href="#people">See everyone</a></p></section>`; return; }
+  const has = tabsOf(p), same = view.querySelector('.phead')?.dataset.id === id;
+  if (!has[tab]) tab = 'life';
+  if (!same) view.innerHTML = personHead(p) + `<nav class="ptabs" aria-label="${esc(p.name.display)}"><div>${TABS.filter(([k]) => has[k]).map(([k, h, n]) => `<a href="#${h}-${esc(id)}" data-tab="${k}">${n}${k === 'clips' ? `<small>${has.clips}</small>` : ''}</a>`).join('')}</div></nav><div id="ptab"></div>`;
+  view.querySelectorAll('.ptabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const host = document.getElementById('ptab');
+  ({life: () => lifeTab(host, p), fan: () => fanTab(host, id), tree: () => treeTab(host, id), clips: () => clipsTab(host, p)})[tab]();
+  return same;
+}
+
+function personHead(p) {
   const pt = portrait(p);
   const b = year(p.birth?.date), d = year(p.death?.date);
   const age = b && d ? d - b - (p.birth.date.length > 4 && p.death.date.length > 4 && p.death.date.slice(5) < p.birth.date.slice(5) ? 1 : 0) : null;
+  const parents = (p.parents || []).map(i => P[i]).filter(Boolean);
+  const spouses = (p.spouses || []).map(s => [P[s.id], s]).filter(x => x[0]);
+  const intro = [
+    parents.length ? `${p.sex === 'F' ? 'Daughter' : p.sex === 'M' ? 'Son' : 'Child'} of ${parents.map(fullName).join(' and ')}` : '',
+    ...spouses.map(([s, x]) => `married ${fanName(s)}${x.married ? ' in ' + year(x.married) : ''}`),
+  ].filter(Boolean).join(', ');
+  return `<section class="phead band" data-id="${esc(p.id)}">
+    ${pt ? `<figure class="portrait" style="margin:0"><img src="${esc(pt.src)}" alt="Portrait of ${esc(fullName(p))}" title="${esc(pt.caption || '')}"></figure>` : `<div class="portrait mono" aria-hidden="true">${esc(initials(p))}</div>`}
+    <div>
+      <h1>${esc(fullName(p))}</h1>
+      ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
+      <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
+    </div>
+    ${intro ? `<p class="intro">${esc(intro)}.</p>` : ''}
+  </section>`;
+}
+
+function clipsTab(host, p) {
+  host.innerHTML = `<section class="band alt"><div class="wrap">
+    <p class="muted" style="font-size:15px">How sure the link is: <span class="badge confirmed">confirmed</span> <span class="badge likely">likely</span> <span class="badge uncertain">uncertain</span> <span class="badge named">named</span> in the text. Tap a clipping to see why.</p>
+    <div class="wall">${imgsOf(p).map(clipCard).join('')}</div></div></section>`;
+  bindClips();
+}
+
+function lifeTab(host, p) {
+  const id = p.id, b = year(p.birth?.date), d = year(p.death?.date);
   const MINY = 1800, MAXY = 2025, pct = y => ((Math.max(MINY, Math.min(MAXY, y)) - MINY) / (MAXY - MINY) * 100).toFixed(1);
   const living = b && !d && b >= 1925, endY = d || (living ? MAXY : b + 60);
   const parents = (p.parents || []).map(i => P[i]).filter(Boolean);
   const kids = (p.children || []).map(i => P[i]).filter(Boolean).sort((a, c) => (year(a.birth?.date) || 9999) - (year(c.birth?.date) || 9999));
   const sibs = (p.siblings || []).map(i => P[i]).filter(Boolean);
   const spouses = (p.spouses || []).map(s => [P[s.id], s]).filter(x => x[0]);
-  const imgs = (p.images || []).map(i => ({...IMG[i.file], file: i.file, link: i.link, why: i.why})).filter(i => i.src);
-  const have = new Set(imgs.map(i => i.file));
-  Object.entries(IMG).forEach(([file, i]) => { if (!have.has(file) && (i.named || []).includes(id)) imgs.push({...i, file, link: 'named'}); });
-  const pn = p.sex === 'F' ? 'her' : 'his';
-  const intro = [
-    parents.length ? `${p.sex === 'F' ? 'Daughter' : p.sex === 'M' ? 'Son' : 'Child'} of ${parents.map(fullName).join(' and ')}` : '',
-    ...spouses.map(([s, x]) => `married ${fanName(s)}${x.married ? ' in ' + year(x.married) : ''}`),
-  ].filter(Boolean).join(', ');
 
   // timeline with world events slotted in by year
   // some rows keep the event in the Source column ("Death of Father"): show it as the event
@@ -521,22 +555,10 @@ function person(id) {
     ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>In the world</b>${esc(r.event)}</div></li>`
     : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${r.fromSrc ? srcHtml(r.event) : esc(r.event || '(no description in the notes)')}${evMark(r)}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`).join('');
 
-  view.innerHTML = `
-  <section class="phead band">
-    ${pt ? `<figure class="portrait" style="margin:0"><img src="${esc(pt.src)}" alt="Portrait of ${esc(fullName(p))}" title="${esc(pt.caption || '')}"></figure>` : `<div class="portrait mono" aria-hidden="true">${esc(initials(p))}</div>`}
+  host.innerHTML = `<section class="band"><div class="wrap pgrid">
     <div>
-      <h1>${esc(fullName(p))}</h1>
-      ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
-      <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
-      ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && srcFor(e)).map(([k, e]) => `${k}: ${srcFor(e)}`))}
-      ${intro ? `<p style="margin-top:8px;color:#dfe5dd">${esc(intro)}.</p>` : ''}
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
-      <div class="btns"><a class="btn solid" href="#fan-${esc(id)}">${pn[0].toUpperCase() + pn.slice(1)} fan chart</a><a class="btn" href="#tree-${esc(id)}">Family tree</a>${imgs.length ? `<button id="toclips">${imgs.length} clipping${imgs.length > 1 ? 's' : ''}</button>` : ''}</div>
-    </div>
-  </section>
-  <section class="band"><div class="wrap pgrid">
-    <div>
-      <h2>Life</h2>
+      ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && srcFor(e)).map(([k, e]) => `${k}: ${srcFor(e)}`))}
       ${p.stub ? `<p class="muted">${esc(fullName(p))} is named in the family notes but has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
       ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : (!p.stub ? '<p class="muted">No timeline rows yet.</p>' : '')}
       ${(p.about || []).length ? `<h3 style="margin-top:24px">More about ${esc(p.name.display.split(' ')[0])}</h3><ul class="about">${p.about.map(x => `<li>${esc(x.event)}${evMark(x)}${srcFor(x) ? `<div class="src">${srcFor(x)}</div>` : ''}</li>`).join('')}</ul>` : ''}
@@ -553,15 +575,9 @@ function person(id) {
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${roles}</small></span></a>`).join('')}</div></div>` : ''}
       ${censusCards(p)}
     </div>
-  </div></section>
-  ${imgs.length ? `<section class="band alt" id="clips"><div class="wrap">
-    <div class="sechead"><h2>Clippings and photos</h2><span class="muted" style="font-size:15px">How sure the link is: <span class="badge confirmed">confirmed</span> <span class="badge likely">likely</span> <span class="badge uncertain">uncertain</span> <span class="badge named">named</span> in the text. Tap a clipping to see why.</span></div>
-    <div class="wall">${imgs.map(clipCard).join('')}</div></div></section>` : ''}`;
+  </div></section>`;
   const t = document.getElementById('worldtoggle');
   if (t) t.onchange = () => document.querySelectorAll('#tl .world').forEach(li => li.hidden = !t.checked);
-  const tc = document.getElementById('toclips');
-  if (tc) tc.onclick = () => document.getElementById('clips').scrollIntoView({behavior: 'smooth'});
-  bindClips();
 }
 
 function placesOf(id) {
@@ -635,6 +651,14 @@ function wall() {
   });
   document.getElementById('more').onclick = () => { wallState.shown += 48; render(); };
   render();
+}
+
+// #clip-<file name without ending> opens the wall at that decade with the clipping on top, so one clipping can be shared
+function oneClip(name) {
+  const file = Object.keys(IMG).find(f => f.split('/').pop().replace(/\.\w+$/, '') === name);
+  if (file && year(IMG[file].date)) wallState = {decade: Math.floor(year(IMG[file].date) / 10) * 10, paper: '', kind: '', q: '', shown: 48};
+  wall();
+  if (file) openLB(file);
 }
 
 function people() {
@@ -827,20 +851,14 @@ function familyOf() {
   return {root, wife, kids};
 }
 function famSection() {
-  const {root, wife, kids} = familyOf();
-  const ws = root.spouses?.[0];
+  const {kids} = familyOf();
   return `<section class="band"><div class="wrap">
     <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren so far.</p>
-    <div class="pgrid"><div>
-    <h2>Bill and Mary Beth</h2>
-    <div class="chips">${chip(root)}${chip(wife)}</div>
-    ${ws?.married ? `<p class="muted" style="margin-top:8px">Married ${esc(fmtDate(ws.married))}.</p>` : ''}
-  </div><div>
     <h2>Their daughters</h2>
-    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
+    <div class="branches">    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
       <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
       <div class="chips">${sp.map(([s]) => chip(s, 'son-in-law')).join('')}${gk.map(c => chip(c)).join('')}${(window.PETS || []).filter(x => x.owner === k.id).map(x => `<span class="chip"><span class="av">\u{1F43E}</span><span>${esc(x.name)}<small>${esc(x.note)}</small></span></span>`).join('')}</div></div>`).join('')}
-  </div></div></div></section>`;
+  </div></div></section>`;
 }
 
 /* ---------- map ---------- */
@@ -1138,35 +1156,40 @@ function censusCards(p) {
 }
 
 function later() {
-  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>Other ways into the family history.</p></div></section>
-  <section class="band"><div class="wrap">
-    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#tree', 'Family tree', 'Brothers and sisters, spouses and descendants, in boxes and lines.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, and two Jesuit brothers.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#census', 'Census snapshots', 'Each household, every ten years from 1850 to 1950.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
-      .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
-  </div></section>`;
+  const faces = [...new Set([...FEATURED, ...Object.keys(S.portraits)])].map(id => P[id]).filter(p => p && portrait(p)).slice(0, 6);
+  const pic = f => `<span class="pic" style="background-image:url('${esc(IMG[f]?.src || '')}')"></span>`;
+  const cards = [
+    ['#census', 'Census snapshots', 'Who lived in each house, what they did and what the home was worth, every ten years from 1850 to 1950.', pic('images/book-pages/book-pages-04.png')],
+    ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pic('images/st-x-church-and-college/st-x-church-and-college-01.png')],
+    ['#people', 'Everyone A to Z', `Find any of the ${S.people.length} people by name.`, `<span class="pic facepic">${faces.map(p => av(p)).join('')}</span>`],
+  ];
+  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1></div></section>
+  <section class="band"><div class="wrap"><div class="views ways">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}">${img}<div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div></div></section>`;
 }
 
 const MOVED = {'story-jesuits': 'story-philosopher-and-builder'}; // old addresses that were shared
 function route() {
   if (MOVED[location.hash.slice(1)]) return location.replace('#' + MOVED[location.hash.slice(1)]);
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
-  let nav = h.split('-')[0];
-  if (h.startsWith('person-')) { person(h.slice(7)); nav = 'people'; }
-  else if (h.startsWith('fan-')) { fan(h.slice(4)); nav = 'fan'; }
-  else if (h.startsWith('tree-')) { tree(h.slice(5)); nav = 'tree'; }
+  let nav = h.split('-')[0], keep = false;
+  const tab = /^(person|fan|tree|clips)-(.+)$/.exec(h);
+  if (tab) { keep = person(tab[2], tab[1] === 'person' ? 'life' : tab[1]); nav = 'family'; }
+  else if (h.startsWith('clip-')) { oneClip(h.slice(5)); nav = 'wall'; }
   else if (h.startsWith('map-')) { map(h.slice(4)); nav = 'map'; }
   else if (h.startsWith('inst-')) { inst(h.slice(5)); nav = 'schools'; }
   else if (h.startsWith('story-')) { story(h.slice(6)); nav = 'stories'; }
   else if (h === 'census' || h.startsWith('census-')) { census(...h.split('-').slice(1)); nav = 'later'; }
-  else if (h.startsWith('note-')) { fan(ROOT_ID); nav = 'fan'; }
-  else ({home, fan: () => fan(ROOT_ID), tree: () => tree(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, family: () => fan(ROOT_ID), notes: () => fan(ROOT_ID), later}[h] || home)();
-  if (nav === 'notes' || nav === 'family') nav = 'fan';
-  if (nav === 'xavier') nav = 'schools';
-  const inMore = ['tree', 'map', 'schools', 'stories'].includes(nav);
-  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (inMore && a.closest('.tabs') && a.dataset.nav === 'later')));
+  else if (/^(fan|family|notes|note-.*)$/.test(h)) { keep = person(ROOT_ID, 'fan'); nav = 'family'; }
+  else if (h === 'tree') { keep = person(ROOT_ID, 'tree'); nav = 'family'; }
+  else ({home, people, wall, map: () => map(), xavier, schools, stories, later}[h] || home)();
+  if (['schools', 'xavier', 'people'].includes(nav)) nav = 'later';
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav));
   const it = h.startsWith('inst-') && INSTS.find(i => i.id === h.slice(5)), sy = h.startsWith('story-') && STORIES.find(i => i.id === h.slice(6));
-  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h.startsWith('census') ? 'Census snapshots' : h === 'xavier' ? 'Xavier University' : ({fan: h.startsWith('fan-') ? 'Fan chart' : 'Bill\u2019s family', tree: 'Family tree', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
+  const name = nav === 'family' ? (P[tab?.[2]] || P[ROOT_ID]).name.display : it ? it.name : sy ? sy.title : h.startsWith('census') ? 'Census snapshots' : h === 'xavier' ? 'Xavier University' : ({people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[h] || {map: 'Map', wall: 'Newspaper wall'}[nav]);
   document.title = name && nav !== 'home' ? `${name} \u00b7 Schmidt family history` : 'Schmidt family history';
-  scrollTo(0, 0);
+  // switching tabs keeps the header where it was, or tucks it away if it had been scrolled past
+  const host = keep && document.getElementById('ptab');
+  scrollTo(0, host ? Math.min(scrollY, host.offsetTop - view.querySelector('.ptabs').offsetHeight - document.querySelector('.top').offsetHeight) : 0);
 }
 
 async function load() {

@@ -394,7 +394,6 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .ckey p{max-width:44em}
 .ckey .guess{border:2px dashed var(--muted);border-radius:999px;padding:0 8px;white-space:nowrap}
 .clines button[aria-pressed=true]{background:var(--gold);color:#1b1f1c;border-color:var(--gold)}
-#cardfan{height:170px!important}
 .face span.av{color:var(--on-green);font-size:34px}
 .prob{display:inline-block;font-size:12px;font-style:italic;background:rgba(227,173,59,.18);color:inherit;border-radius:8px;padding:0 6px;margin-left:6px;cursor:help;vertical-align:1px}
 
@@ -416,3 +415,38 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .rn.on{outline:2px solid var(--gold);outline-offset:2px}
 @media(max-width:600px){.roots .rrow{gap:4px}.rn{padding:4px 6px;border-radius:6px}.rn b{font-size:11px}.rn small{font-size:10px}.rn.r0 b{font-size:12px}.rn.r2{padding:3px 6px}.rn.r2 b{font-size:10.5px}
  .roots .rrow.gk{flex-direction:column;align-items:center;gap:6px;margin-top:18px}.roots .trunk{grid-template-columns:1fr 26px 1fr}}
+
+/* person page: one compact header, tabs below it */
+.phead{align-items:start;gap:14px clamp(16px,3vw,36px);padding-block:clamp(18px,2.6vw,34px) clamp(14px,2vw,22px)}
+.phead h1{font-size:clamp(27px,4vw,46px)}
+.phead .portrait{width:clamp(92px,12vw,150px);border-width:4px;grid-row:span 2}
+.phead .portrait.mono{font-size:clamp(34px,4.5vw,52px)}
+.phead .nick{font-size:clamp(18px,2vw,22px);margin-bottom:6px}
+.phead .life{font-size:clamp(16px,1.6vw,19px)}
+.phead{grid-template-rows:auto 1fr}
+.phead .intro{margin:0;color:#dfe5dd}
+@media(max-width:600px){.phead{grid-template-columns:auto minmax(0,1fr)}.phead .portrait{width:92px;grid-row:auto}.phead .intro{grid-column:1/-1;font-size:16px}}
+.ptabs{position:sticky;top:60px;z-index:10;background:var(--green);color:var(--on-green);border-bottom:1px solid rgba(255,255,255,.18);padding-inline:max(5vw,16px)}
+.ptabs>div{display:flex;gap:clamp(4px,2vw,20px)}
+.ptabs a{display:flex;align-items:center;min-height:48px;padding:0 12px;color:inherit;opacity:.8;text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap}
+.ptabs a:first-child{margin-left:-12px}
+.ptabs a:hover{opacity:1}
+.ptabs a[aria-current]{opacity:1;box-shadow:inset 0 -4px 0 var(--gold)}
+.ptabs small{margin-left:6px;opacity:.75;font-size:14px}
+@media(max-width:600px){.ptabs>div{justify-content:space-between;gap:0}.ptabs a{padding:0 8px;font-size:16px}.ptabs a:first-child{margin-left:-8px}.ptabs a:last-child{margin-right:-8px}}
+#ptab .fanpage{padding-top:22px}
+#ptab .treeintro{margin-top:0}
+.pgrid .span{background:var(--line);margin-top:4px}.pgrid .span+.ticks{color:var(--muted);margin-bottom:14px}
+.pgrid .lifesrc{color:var(--muted);margin:0 0 14px}.pgrid .lifesrc a{color:var(--link)}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.branches .branch{margin:0}
+
+/* home and More cards: big enough to see what the picture is */
+.ways{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+.ways .view{grid-template-rows:230px auto}
+.ways .kind{display:block;font-size:14px;font-weight:600;color:var(--link);margin-bottom:2px}
+.ways h3{font-size:21px;line-height:1.2}
+.facepic{display:grid;grid-template-columns:repeat(3,1fr);background:var(--green)!important}
+.facepic .av{width:100%;height:115px;border-radius:0}
+@media(max-width:600px){.ways .view{grid-template-rows:200px auto}.facepic .av{height:100px}}
+@media(min-width:901px){nav.main{gap:6px}nav.main a{padding:8px 14px;font-size:17px}}
