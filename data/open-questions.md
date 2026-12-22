@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-22, after Jim's new rule: the family trees are the source of truth for **relationships**, but their birth and death years may be slightly off, so the best-supported date wins. Every date I changed now carries its source and the reason in `family.json`.
 
-Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q84).
+Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q92).
 
 **Critical** = it changes how people connect on Dad's direct line or blocks part of the site. Everything else can wait: the site can be built with the current best guess and fixed later.
 
@@ -93,6 +93,9 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q63.** Ice Cream Co images 1-2 sit under "Cincinnati Post 17 Mar 1952", but image 2 is a "Thursday, April 28" story about four youths breaking into an ice cream company at 2140 York St. What paper and year is it, and is image 1 (a picture with little text) part of it? *Caption left as written.*
 - **Q64.** O'Shaughnessy Girls image 2 (The Post 8/29/1906): "Miss Margaret O'Shaughnessy will hereafter be known as Sister M. Cecilia." There's no Margaret of that generation in the trees (only Margaret Ann O'Shaughnessy Reid). Is she a daughter of Peter and Emma? *Not linked to anyone.*
 - **Q65.** The people index found 173 places where the text fits two or more relatives with the same name (for example William P. O'Shaughnessy Sr. and Jr.; Thomas J. Schmidt and Tom II; "Mrs. Thomas Schmidt" as Rosemary or Linda; the three Julius Uihleins). These are marked "uncertain" in `converted/index/people-files.csv`, with the words found. *Not blocking; review only if you want to.*
+- **Q84.** **Mislabeled picture:** `images/papa/papa-15.png` is a tennis team photo (seated: Dorsey, Schmidt, McMullen), but its caption says The Lawrenceburg Press 3/19/1943, which belongs to the wedding clipping next to it. *Probably a Xavier or St. X yearbook tennis team photo. Which year, and is this Papa or Ted?*
+- **Q85.** **William O'Shaughnessy Jr.'s wartime bride, Marion:** the papers call her Marion Green of Aldershot (1945-05-17) and Marion Haggart, born in County Cork (Nov 1945). He married Ruth Klein in 1949. *What happened to the first marriage? The wars story leaves it out.*
+- **Q86.** **Julius Uihlein III's 1943 court-martial** (dismissed from the Army Air Forces; a 1944 bill in Congress tried to restore him) is in the clippings on the site but left out of the wars story. *Jim to say if it should go in.*
 
 ---
 
@@ -108,6 +111,15 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q74.** Fr. William Schmidt entered the Milford novitiate in 1930 (his obituary and the notes) and the 1954 clipping's "1940" is a misprint. OK?
 - **Q75.** When was Fr. Don O'Shaughnessy ordained, and when did he die? A 1955 Lawrenceburg clipping seems to report the ordination; his notes run to 2010.
 - **Q76.** Summit Country Day has only one row (Mom, class of 1973). Any yearbook pages or other Summit family to add? The page is thin for now.
+
+### Census households (2026-12-22)
+
+*The census page shows my best guess for each. None of these block anything.*
+- **Q87.** **Thomas and Rosemary, 1950:** the notes give "1047 Kries". Which street and town is that? *Shown as written, with no map pin. Tom, Bill and Sam are placed there by age.*
+- **Q88.** **The Meyers, 1940:** Mayme's row counts three children at home, but only Paul and Mary were living as far as we know. Who was the third?
+- **Q89.** **Gerhardt's daughters, 1900:** Lillian's and Mayme's rows say Riddle Road; their parents' and sisters' rows say Marshall Avenue. *Shown on Marshall Avenue.*
+- **Q90.** **Census ages that look like typos in the notes:** Eugene 3 in 1900 (6 by birth date), Donald 16 in 1930 (6), Peter 62 in 1910 (67), Thomas 24 in 1940 (26). *The page shows both ages.*
+- **Q91.** **John O'Shaughnessy, 1900:** the census counts 7 living children, and we know of 8 alive then, John included. He has no 1900 row. Was he there?
 
 ### From the research, for your OK (2026-12-22)
 - **Q81.** **New people** the research found (the rest, after Mom's family). They're laid out for review in [q81-people-to-review.md](research/q81-people-to-review.md), with relationship, evidence, confidence and a source link for each. Say which to add.

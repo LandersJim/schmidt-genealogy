@@ -304,3 +304,55 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .lifesrc{font-size:14px;color:#bfc9c0;margin-top:4px}.lifesrc a{color:var(--gold)}
 .sources{margin-top:28px;font-size:15px}.sources ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}.sources li{margin:3px 0}
 .about{padding-left:20px;margin:6px 0}.about li{margin:6px 0}.about .src{font-size:14px;color:var(--muted)}
+
+/* census snapshots */
+.censushead{padding-bottom:22px}
+.cyears{position:sticky;top:60px;z-index:10;background:var(--green);color:var(--on-green);border-top:1px solid rgba(255,255,255,.12);padding:8px max(5vw,16px)}
+.cyears>div{position:relative;max-width:1240px;margin-inline:auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.cyears>div::-webkit-scrollbar{display:none}
+.cyears a{flex:none;color:var(--on-green);text-decoration:none;font:700 19px var(--serif);min-height:44px;padding:8px 14px;border-radius:999px;display:flex;align-items:center}
+.cyears a:hover{background:rgba(255,255,255,.1)}
+.cyears a[aria-current]{background:var(--gold);color:#1b1f1c}
+.censusband{padding-top:clamp(22px,3vw,40px)}
+.cintro{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(12px,4vw,48px);margin-bottom:22px}
+.cintro h2{font-size:clamp(44px,7vw,76px);margin:0}
+.cintro p{max-width:34em}
+.ccount{font-weight:600;margin:4px 0 8px}
+.cintro ul{margin:0;padding:0;list-style:none;align-self:center}
+.cintro li{font-family:var(--serif);font-size:17px;line-height:1.6;max-width:42em;padding:10px 0;border-top:1px solid var(--line)}
+.cintro li:first-child{border-top:0}
+@media(max-width:800px){.cintro{grid-template-columns:minmax(0,1fr)}.cintro li{font-size:16px}}
+.houses{columns:3 340px;column-gap:18px;margin-top:16px}
+.house{break-inside:avoid;margin:0 0 18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;scroll-margin-top:66px}
+.house:focus{outline:none}
+.house.sel{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.house h3{font-size:21px;line-height:1.2;margin:0 0 4px}
+.hline,.hyears{font-size:14px;color:var(--muted)}
+.hline{margin-bottom:4px}
+.haddr{font-size:16px;margin:0 0 10px}
+.hfacts{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.hfacts li{background:light-dark(#f6e7c3,#3a3220);border-radius:6px;padding:2px 9px;font-size:14px;font-weight:600}
+.hpeople{list-style:none;margin:0;padding:0}
+.hpeople li{border-top:1px solid var(--line)}
+.hpeople a,.hpeople li:not(:has(a)){display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;min-height:44px;color:inherit;text-decoration:none;font-size:16px;line-height:1.3}
+.hpeople a:hover b{color:var(--link);text-decoration:underline}
+.hpeople .av{width:38px;height:38px;font-size:14px}
+.hpeople .age{margin-left:8px;font:700 16px var(--serif)}
+.hpeople .off{margin-left:8px;font-size:14px;color:var(--muted)}
+.hpeople p{margin:1px 0 0;font-size:15px;color:var(--muted)}
+.hpeople .guess .av{outline:2px dashed var(--muted);outline-offset:1px}
+.hnote{font-size:15px;margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+.house details{margin-top:8px;font-size:15px}
+.house summary{cursor:pointer;color:var(--link);font-weight:600;padding:10px 0}
+.house details p{margin:0 0 8px}
+.hyears{display:flex;flex-wrap:wrap;align-items:center;gap:0 3px;margin-top:4px}
+.hyears span{margin-right:4px}
+.hyears a,.hyears b{min-height:44px;padding:0 4px;display:flex;align-items:center;font-size:15px}
+.hyears b{color:var(--ink)}
+.cnext{display:flex;justify-content:space-between;margin:10px 0 34px}
+.ckey{border-top:1px solid var(--line);padding-top:20px;font-size:16px}
+.ckey p{max-width:44em}
+.ckey .guess{border:2px dashed var(--muted);border-radius:999px;padding:0 8px;white-space:nowrap}
+.clines button[aria-pressed=true]{background:var(--gold);color:#1b1f1c;border-color:var(--gold)}
+#cardfan{height:170px!important}
+.face span.av{color:var(--on-green);font-size:34px}

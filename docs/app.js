@@ -1,6 +1,7 @@
 /* Schmidt family site: one page, views chosen by the URL hash.
    #home, #fan (Dad), #fan-<id>, #person-<id>, #people, #wall, #map, #map-<place>, #schools, #inst-<id> (#xavier),
-   #stories, #story-<id>, #later. Hand-written school and story text is in content.js
+   #stories, #story-<id>, #census, #census-<year>, #census-<year>-<household>, #later.
+   Hand-written school and story text is in content.js, census households in census.js
    All data comes from data/site.json, built by tools/build.py. */
 {
 const ROOT_ID = 'william-j-schmidt-ii';
@@ -178,6 +179,7 @@ function home() {
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
     ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, and three Jesuit priests.', pick('images/jj-schmidt/jj-schmidt-05.png')],
+    ['#census', 'Census snapshots', 'Who lived in each house, what they did and what the home was worth, every ten years from 1850 to 1950.', pick('images/book-pages/book-pages-04.png')],
     ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
   view.innerHTML = `
@@ -321,7 +323,7 @@ function person(id) {
       ${storyLinks(storiesOf(id))}
       ${instsOf(id).length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${instsOf(id).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(roles)}</small></span></a>`).join('')}</div></div>` : ''}
-      ${(p.census || []).length ? `<div><h3>In the census</h3><div class="cards">${p.census.map(c => `<div class="card"><div class="k">${esc(c.year)}</div><p>${c.age ? `Age ${esc(c.age)}. ` : ''}${esc(c.text)}</p></div>`).join('')}</div></div>` : ''}
+      ${censusCards(p)}
     </div>
   </div></section>
   ${imgs.length ? `<section class="band alt" id="clips"><div class="wrap">
@@ -786,10 +788,101 @@ function showPlace(gr, scroll) {
   if (scroll && innerWidth < 900) panel.scrollIntoView({behavior: 'smooth', block: 'nearest'});
 }
 
+/* ---------- census snapshots ---------- */
+const HOUSES = window.CENSUS || [], CYEARS = window.CENSUS_YEARS || {};
+const CLINES = ['Schmidt', 'Wenning', 'Bruhl', 'O\u2019Shaughnessy'];
+let censusLine = '';
+const censusRows = p => (p.timeline || []).filter(r => /^1[89]\d0$/.test(r.date || '') && /census/i.test(r.source || ''));
+// 1920 was counted on January 1, 1910 on April 15, 1930-1950 on April 1, the earlier ones on June 1
+const CENSUSDAY = {1910: '04-15', 1920: '01-01', 1930: '04-01', 1940: '04-01', 1950: '04-01'};
+function ageAt(p, y) {
+  const b = p.birth?.date, by = year(b);
+  if (!by) return null;
+  return y - by - (b.length === 10 && b.slice(5) > (CENSUSDAY[y] || '06-01') ? 1 : 0);
+}
+// the name they went by at the time: no "Fr." or "Dr." on a child, and the surname from before the marriage
+function censusName(p, h) {
+  const y = h.y, sp = p.spouses || [];
+  const wed = sp.some(s => h.m.some(m => m[0] === s.id)) || sp.some(s => year(s.married) && year(s.married) <= y)
+    || (p.children || []).some(c => year(P[c]?.birth?.date) <= y && P[c]?.birth?.date);
+  let n = (window.CENSUS_NAMES || {})[p.id];
+  n = n ? n + ' ' + ((!wed && p.name.birth_surname) || p.name.married_surname || p.name.birth_surname) : wed ? p.name.display : fanName(p);
+  return ageAt(p, y) !== null && ageAt(p, y) < 24 ? n.replace(/^(Dr|Fr|Rev|Capt|Mother|Sister)\.? /, '') : n;
+}
+function censusMember([id, text, flag], h) {
+  const y = h.y;
+  const p = P[id];
+  if (!p) return `<li><span class="av" aria-hidden="true">${esc(id[0])}</span><div><b>${esc(id)}</b>${text ? `<p>${esc(text)}</p>` : ''}</div></li>`;
+  const raw = flag ? null : censusRows(p).find(r => r.date === String(y))?.age?.replace('?', '');
+  const calc = ageAt(p, y), exact = (p.birth?.date || '').length === 10 && !p.birth.approx;
+  const off = raw && /^\d+$/.test(raw) && calc !== null && Math.abs(raw - calc) >= (exact ? 2 : 4);
+  // an age quoted in a relative's row ("Age given as 19") beats one worked out from the birth date
+  const quoted = /^Age given as (\d+)(?:, )?/.exec(text);
+  if (quoted) { text = text.slice(quoted[0].length); text = text && text[0].toUpperCase() + text.slice(1); }
+  const age = raw ? raw.replace('<', 'under ') : quoted ? quoted[1] : flag && calc !== null ? (calc < 1 ? 'under 1' : (exact ? '' : 'about ') + calc) : '';
+  return `<li class="${flag === 'x' ? 'guess' : ''}"><a href="#person-${esc(id)}">${av(p)}<div><b>${esc(censusName(p, h))}</b>${age ? `<span class="age">${esc(age)}</span>` : ''}${off ? `<span class="off">by birth date, ${calc}</span>` : ''}${text ? `<p>${esc(text)}</p>` : ''}</div></a></li>`;
+}
+function censusHouse(h) {
+  const others = HOUSES.filter(o => o.f === h.f).map(o => o.y);
+  const facts = [h.own, h.val, h.radio && 'Has a radio', h.help].filter(Boolean);
+  const raw = h.m.flatMap(([id, , flag]) => flag || !P[id] ? [] : censusRows(P[id]).filter(r => r.date === String(h.y)).map(r => [P[id], r]));
+  return `<article class="house" id="house-${esc(h.f)}" tabindex="-1">
+    <div class="hline">${esc(h.line)} line</div>
+    <h3>${esc(h.t)}</h3>
+    ${h.a ? `<p class="haddr">${h.pl && S.places.some(x => x.id === h.pl) ? `<a href="#map-${esc(h.pl)}">${esc(h.a)}</a>` : esc(h.a)}</p>` : ''}
+    ${facts.length ? `<ul class="hfacts">${facts.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+    <ul class="hpeople">${h.m.map(m => censusMember(m, h)).join('')}</ul>
+    ${h.n ? `<p class="hnote">${esc(h.n)}</p>` : ''}
+    ${raw.length ? `<details><summary>The family notes, word for word</summary>${raw.map(([p, r]) => `<p><b>${esc(p.name.display)}</b> ${esc(r.event || '(no details)')} <span class="muted">${srcFor(r)}</span></p>`).join('')}</details>` : ''}
+    ${others.length > 1 ? `<div class="hyears"><span>This household in</span>${others.map(y => y === h.y ? `<b>${y}</b>` : `<a href="#census-${y}-${esc(h.f)}">${y}</a>`).join('')}</div>` : ''}
+  </article>`;
+}
+function census(y, house) {
+  const years = Object.keys(CYEARS).map(Number);
+  y = years.includes(+y) ? +y : 1940;
+  const all = HOUSES.filter(h => h.y === y), info = CYEARS[y];
+  if (house) censusLine = '';
+  const lines = CLINES.filter(l => all.some(h => h.line === l));
+  if (!lines.includes(censusLine)) censusLine = '';
+  const n = new Set(all.flatMap(h => h.m.map(m => m[0]))).size, i = years.indexOf(y);
+  view.innerHTML = `<section class="band ph censushead"><div class="wrap"><h1>Census snapshots</h1>
+    <p>Every ten years a census taker knocked on the door. Pick a year to see who was in each house, what they did, and what the home was like.</p></div></section>
+  <nav class="cyears" aria-label="Census year"><div>${years.map(v => `<a href="#census-${v}" ${v === y ? 'aria-current="page"' : ''}>${v}</a>`).join('')}</div></nav>
+  <section class="band censusband"><div class="wrap">
+    <div class="cintro"><div><h2>${y}</h2><p class="ccount">${all.length} household${all.length === 1 ? '' : 's'}, ${n} people</p><p class="muted">${esc(info.asked)}</p></div>
+      <ul>${info.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    ${lines.length > 1 ? `<div class="decades clines" role="group" aria-label="Family line">${['', ...lines].map(l => `<button data-l="${esc(l)}" aria-pressed="${l === censusLine}">${l ? esc(l) : 'All families'}<small>${l ? all.filter(h => h.line === l).length : all.length}</small></button>`).join('')}</div>` : ''}
+    <div class="houses" id="houses"></div>
+    <div class="cnext">${i > 0 ? `<a class="btn" href="#census-${years[i - 1]}">\u2190 ${years[i - 1]}</a>` : '<span></span>'}${i < years.length - 1 ? `<a class="btn" href="#census-${years[i + 1]}">${years[i + 1]} \u2192</a>` : ''}</div>
+    <div class="ckey"><h3>How to read this</h3>
+      <p>Households are pieced together from the census rows in the family notes, not from the census pages themselves. A name with a <span class="guess">dashed ring</span> isn\u2019t in the notes for that year. It is placed there because of birth, marriage and death dates.</p>
+      <p>Ages are the ones in the notes, and can be a year off. Where one is far from the birth date, both are shown.</p></div>
+  </div></section>`;
+  const render = () => { document.getElementById('houses').innerHTML = all.filter(h => !censusLine || h.line === censusLine).map(censusHouse).join(''); };
+  view.querySelectorAll('.clines button').forEach(b => b.onclick = () => {
+    censusLine = b.dataset.l;
+    view.querySelectorAll('.clines button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    render();
+  });
+  render();
+  const bar = view.querySelector('.cyears div'), on = bar.querySelector('[aria-current]');
+  const center = () => { bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2; };
+  center(); document.fonts?.ready.then(center);
+  if (house) requestAnimationFrame(() => { const el = document.getElementById('house-' + house); if (el) { el.classList.add('sel'); el.scrollIntoView({block: 'start'}); el.focus({preventScroll: true}); } });
+}
+function censusCards(p) {
+  const rows = censusRows(p);
+  const link = y => HOUSES.find(h => h.y === y && h.m.some(m => m[0] === p.id));
+  const extra = HOUSES.filter(h => h.m.some(m => m[0] === p.id && m[2]));
+  if (!rows.length && !extra.length) return '';
+  const cards = [...rows.map(r => ({y: +r.date, t: `${r.age ? `Age ${r.age}. ` : ''}${r.event || ''}`})), ...extra.map(h => ({y: h.y, t: `${h.m.find(m => m[0] === p.id)[2] === 'x' ? 'Probably' : 'Listed'} with ${h.t}.`}))].sort((a, b) => a.y - b.y);
+  return `<div><h3>In the census</h3><div class="cards">${cards.map(c => `<div class="card"><div class="k">${c.y}</div><p>${esc(c.t)}</p>${link(c.y) ? `<p><a href="#census-${c.y}-${esc(link(c.y).f)}">See the household \u2192</a></p>` : ''}</div>`).join('')}</div></div>`;
+}
+
 function later() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>Other ways into the family history.</p></div></section>
   <section class="band"><div class="wrap">
-    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#census', 'Census snapshots', 'Each household, every ten years from 1850 to 1950.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>`;
 }
@@ -802,6 +895,7 @@ function route() {
   else if (h.startsWith('map-')) { map(h.slice(4)); nav = 'map'; }
   else if (h.startsWith('inst-')) { inst(h.slice(5)); nav = 'schools'; }
   else if (h.startsWith('story-')) { story(h.slice(6)); nav = 'stories'; }
+  else if (h === 'census' || h.startsWith('census-')) { census(...h.split('-').slice(1)); nav = 'later'; }
   else if (h.startsWith('note-')) { fan(ROOT_ID); nav = 'fan'; }
   else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, family: () => fan(ROOT_ID), notes: () => fan(ROOT_ID), later}[h] || home)();
   if (nav === 'notes' || nav === 'family') nav = 'fan';
@@ -809,7 +903,7 @@ function route() {
   const inMore = ['map', 'schools', 'stories'].includes(nav);
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (inMore && a.closest('.tabs') && a.dataset.nav === 'later')));
   const it = h.startsWith('inst-') && INSTS.find(i => i.id === h.slice(5)), sy = h.startsWith('story-') && STORIES.find(i => i.id === h.slice(6));
-  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'Xavier University' : ({fan: h.startsWith('fan-') ? 'Fan chart' : 'Bill\u2019s family', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
+  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h.startsWith('census') ? 'Census snapshots' : h === 'xavier' ? 'Xavier University' : ({fan: h.startsWith('fan-') ? 'Fan chart' : 'Bill\u2019s family', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
   document.title = name && nav !== 'home' ? `${name} \u00b7 Schmidt family history` : 'Schmidt family history';
   scrollTo(0, 0);
 }
