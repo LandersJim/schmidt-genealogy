@@ -21,14 +21,13 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 
 ### Where the trees and other sources disagree
 *Q36-Q38 are settled under the new rule; see "Resolved".*
-- **Q39.** **Arthur G. Bruhl (born 1880-09-05):** the tree shows him as a son of Charles and Kittie Deepe. His city birth record names his mother as **Philomena Feldman** (Phillie), Charles's first wife; Charles married Kittie in 1885. *Because the tree is the source of truth for relationships, the data still follows the tree, with a note.* The record is strong (research A5, 95%). **May I make an exception and show Arthur as Phillie's son (raised by Kittie)?** I recommend yes.
+- **Q39.** **Arthur G. Bruhl (born 1880-09-05):** the tree shows him as a son of Charles and Kittie Deepe. His city birth record names his mother as **Philomena Feldman** (Phillie), Charles's first wife; Charles married Kittie in 1885. *Because the tree is the source of truth for relationships, the data still follows the tree, with a note.* The record is strong (research A5, 95%). **Waiting on Kristen** (Jim will ask her, 2026-12-22). Until then Arthur stays under Kittie, as in the tree.
 - **Q40.** **Leo Bruhl's wife:** the tree says Anna C L Bour; his tab says Alma C.L. Bour. *Using Anna.*
 - **Q41.** **Gustavus Bruhl's grandparents** (Peter R Bruehl Sr and Maria M Roeder; Johannes H Bender and Anna Maria Strueder) are marked "Potential" in the tree, meaning unconfirmed. *They're in the data, marked as guesses.* Should the site show them?
 - **Q42.** The tree calls Dr. Theodore Wenning "Theodore H Wenning **Jr**", but his father was William H. Is "Jr" right, or is it a quirk of the tree?
 - **Q43.** **Spellings for the site:** "Mary Anne" (tree) or "Mary Ann" (notes) for Sam? "Marybeth" (tree, 1973 class list) or "Mary Beth" for Mom? *Using Mary Anne and Mary Beth.*
 
 ### Relationships
-- **Q2.** Who are Mom's (Mary Beth Braeuning's) parents, and where was she born? *The research found Jack Braeuning (1922-2008) and Mary Ann Matuska Braeuning (1927-2020), whose obituary lists "Beth (Bill)" (research N1, N2). They're listed in Q81 for your OK before they go in.*
 - **Q4.** Who are Gerhardt Schmidt's parents? His tab says "unknown parents", and the trees don't show his side.
 - **Q5.** Who are the people on the empty "Maria" and "Julius H" tabs? *(The "Kate" tab is Catharine Toully Uihlein; see Resolved.)*
 - **Q8.** Were W.P. O'Shaughnessy II's sons W. Peter III, John C and Michael D born to Ruth Klein? What happened to his 1945 marriage to Marion Green? *Ruth's 2011 obituary lists all six children as hers (research G4).*
@@ -111,20 +110,7 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q76.** Summit Country Day has only one row (Mom, class of 1973). Any yearbook pages or other Summit family to add? The page is thin for now.
 
 ### From the research, for your OK (2026-12-22)
-- **Q81.** **New people** the research found. None are in the data yet. Say which to add (or "all"):
-  - Mom's family: her parents Jack Braeuning (1922-2008) and Mary Ann Matuska Braeuning (1927-2020); her grandparents Dr. Anthony Matuska and Gertrude Albers Matuska, and probably John A. Braeuning Sr. and Helen Runser Braeuning; four Braeuning children who died young (research N1-N4). Worth checking with Mary Beth.
-  - Emma Daly's brothers and sisters: Carrie Daly Hearne, Joseph, Mary Elizabeth Daly Mossett, probably Isabella Daly Cloud, and John B. Daly; and Michael V. Daly's second wife, Aline (research E3, E4, H5).
-  - Henriette Wenning's husband Herman Allard (married 1869) and their children Herman, Emma, Kattie and Henry (research K2, L1).
-  - Louis Wenning's wife Rosa Burrichter and their sons Louis, Edwin and William Joseph (research B4, 75%).
-  - Uihlein and Toully great-great-grandparents: Paul and Mary Uihlein; Frank and Margaret Toully (Find a Grave, research H1).
-  - Bruhl cousins: John Bruhl Fanger (1911), son of Ida; Edward Dowling (Clara Bruhl's husband) and daughter Clara Mary (1912); Theodore A. Bruhl's possible wife Maria and son Leo (1886, 65%) (research A8-A10).
-  - Possible sister of Peter: Mary O'Shaughnessy, died 1870 aged 17, buried at Augusta, KY (research E6, 45%).
-- **Q82.** **New story details** the research found. Say which may go on the site:
-  - Michael V. Daly, Emma's father, was mayor of Newport, probably in 1888-89 (research K1).
-  - Mother Celeste was professed in March 1909 and was Provincial Superior 1937-1965. Her timeline says "Ordained 1907-02"; it should read "received the habit" (research I4).
-  - Fr. William J. Schmidt, SJ, led the new Chicago Province 1954-60, then built Brebeuf Prep in Indianapolis (research I5, K3).
-  - The James Walsh distillery at Covington burned on the night of 18 March 1893, a $250,000 loss (research M10). The rest of the Pre-Pro Whiskey Men blog stays unconfirmed, as you asked.
-  - In 1907 J.J. Schmidt was managing a bakery and confectionery (research C1). Wilhelm Wenning was a jeweler (research H2). Peter's full 1926 obituary (research I1).
+- **Q81.** **New people** the research found (the rest, after Mom's family). They're laid out for review in [q81-people-to-review.md](research/q81-people-to-review.md), with relationship, evidence, confidence and a source link for each. Say which to add.
 - **Q83.** **Close calls where I kept the current date.** Tell me only if you know better:
   - Mother Celeste's birth: 22 Nov 1882 (her tab, Find a Grave), not the 29th in a faded baptism transcription.
   - Cecilia Schmidt Tobin's birth: 1889 (four censuses), not 1891 (the Haslam family stone).
@@ -157,6 +143,10 @@ These are in the data now. Tell me only if any is wrong.
 ---
 
 ## Resolved
+
+- **Q2 / Q81 (part).** Mom's family is added, with source links: her parents Jack Braeuning (1922-2008) and Mary Ann Matuska Braeuning (1927-2020), married 1948-09-08; her grandparents Dr. Anthony and Gertrude Albers Matuska; *probably* John A. Braeuning Sr. and Helen Runser Braeuning (marked as a guess); and four Braeuning children who died young. Her living sisters are not added. Worth checking with Mary Beth. *(Jim, 2026-12-22)*
+- **Q82.** The research's story details are in the data, with source links: M. V. Daly as mayor of Newport (1888-89); Mother Celeste receiving the habit (1907; her notes said "Ordained"), her vows (1909) and her years as Provincial (1937-65); Fr. William Schmidt's term as Provincial and Brebeuf; the 1893 Covington fire; J.J. managing a bakery in 1907; Wilhelm Wenning, jeweler; and the details of Peter's 1926 obituary. *(Jim, 2026-12-22)*
+- **Links:** every fact, photo or story on the site links to its source wherever we have a web address, and gives the citation as text where we don't. *(Jim, 2026-12-22)*
 
 **Settled under the new date rule (2026-12-22).** Each date below is in `family.json` with its source and reason.
 - **Q36.** The tree's birth years were a year off for all six; the exact dates win:

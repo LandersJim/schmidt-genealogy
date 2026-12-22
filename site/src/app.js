@@ -29,7 +29,8 @@ function srcHtml(t, url) {
 const srcUrl = o => o && (o.url || o.source_url || o.link) || null;
 // A row, birth or death may also carry links: [{label, url}] or [[label, url]]; they are added after the citation.
 const srcFor = o => { const ls = (o?.links || []).map(x => Array.isArray(x) ? x : [x.label || x.title, x.url]).filter(x => x[1]);
-  return [o?.source || srcUrl(o) ? srcHtml(o.source, srcUrl(o)) : '', ...ls.map(([t, u]) => lnk(u, t || host(u)))].filter(Boolean).join(' \u00b7 '); };
+  const main = o?.source || srcUrl(o) ? srcHtml(o.source, srcUrl(o)) : '';
+  return [main, ...ls.filter(([, u]) => !main.includes(esc(u))).map(([t, u]) => lnk(u, t || host(u)))].filter(Boolean).join(' \u00b7 '); };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const year = d => { const m = /^(\d{4})/.exec(d || ''); return m ? +m[1] : null; };
 function fmtDate(d) {
@@ -501,7 +502,7 @@ function person(id) {
 
   // timeline with world events slotted in by year
   // some rows keep the event in the Source column ("Death of Father"): show it as the event
-  const rows = (p.timeline || []).map(r => r.event ? {...r, kind: 'life'} : {...r, event: r.source, source: null, kind: 'life'});
+  const rows = (p.timeline || []).map(r => r.event ? {...r, kind: 'life'} : {...r, event: r.source, source: null, kind: 'life', fromSrc: true});
   const lo = b || year(rows.find(r => r.date)?.date), hi = d || 2026;
   const world = lo ? S.history.filter(h => year(h.date) >= lo && year(h.date) <= hi) : [];
   const merged = [...rows];
@@ -512,7 +513,7 @@ function person(id) {
   });
   const tl = merged.map(r => r.kind === 'world'
     ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>In the world</b>${esc(r.event)}</div></li>`
-    : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${esc(r.event || '(no description in the notes)')}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`).join('');
+    : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${r.fromSrc ? srcHtml(r.event) : esc(r.event || '(no description in the notes)')}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`).join('');
 
   view.innerHTML = `
   <section class="phead band">
@@ -532,6 +533,7 @@ function person(id) {
       <h2>Life</h2>
       ${p.stub ? `<p class="muted">${esc(fullName(p))} is named in the family notes but has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
       ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : (!p.stub ? '<p class="muted">No timeline rows yet.</p>' : '')}
+      ${(p.about || []).length ? `<h3 style="margin-top:24px">More about ${esc(p.name.display.split(' ')[0])}</h3><ul class="about">${p.about.map(x => `<li>${esc(x.event)}${srcFor(x) ? `<div class="src">${srcFor(x)}</div>` : ''}</li>`).join('')}</ul>` : ''}
       ${sourceList((p.sources || []).map(x => Array.isArray(x) ? x : [x.label || x.title, x.url]))}
     </div>
     <div class="fam">
@@ -752,7 +754,7 @@ function stories() {
   <p class="muted" style="margin-top:24px">More to come: Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, and Celeste the art teacher.</p></div></section>`;
 }
 function sourceList(list) {
-  const seen = new Set(), items = list.filter(([t, u]) => (t || u) && !seen.has(t + u) && seen.add(t + u));
+  const seen = new Set(), items = list.filter(([t, u]) => (t || u) && !seen.has(u || t) && seen.add(u || t));
   return items.length ? `<div class="sources"><h3>Sources</h3><ul>${items.map(([t, u]) => `<li>${srcHtml(t, u)}</li>`).join('')}</ul></div>` : '';
 }
 function story(id) {

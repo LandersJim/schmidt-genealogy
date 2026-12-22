@@ -545,3 +545,146 @@ BURIALS = {
     'theodore-a-bruhl': dict(place='St. Mary Cemetery, St. Bernard, OH', source=FAG + ' (Section 1, Lot 102, the Bruhl/Wenning lot); research H3'),
     'gustavus-bruhl': dict(place='St. Mary Cemetery, St. Bernard, OH', source=UC + '; ' + FAG + ' (Section 1, Lot 102); research A1, H4'),
 }
+
+
+# Source links for the DATES decisions above (uc: city record id prefix, fag: Find a Grave memorial,
+# cna: Catholic News Archive article id, or a full URL). build_family.py turns them into links[].
+DATE_REFS = {
+    ('elsa-wenning-schmidt', 'born'): ['uc:65abd6da', 'uc:0d19676d'],
+    ('alma-wenning', 'born'): ['uc:16890b83'],
+    ('eleanor-wenning-davies', 'born'): ['uc:5bf92f7b'],
+    ('sylvia-wenning', 'born'): ['uc:68ae094d', 'uc:433fbd15'],
+    ('rita-oshaughnessy', 'born'): ['https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm'],
+    ('mary-a-sullivan-daly', 'born'): ['fag:51511692', 'https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm'],
+    ('gustavus-bruhl', 'died'): ['uc:aa98eac1', 'fag:104597860', 'https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)'],
+    ('julius-uihlein-ii', 'born'): ['fag:129228139'], ('julius-uihlein-ii', 'died'): ['fag:129228139'],
+    ('peter-oshaughnessy', 'died'): ['cna:TCT19260805-01.2.49', 'fag:92446116'],
+    ('magdalena-reis-bruhl', 'died'): ['uc:08a32aa6'],
+    ('phillie-feldman-bruhl', 'died'): ['uc:18c3f1a7'],
+    ('arthur-gustav-bruhl', 'born'): ['uc:aee2dd1e'],
+    ('ida-bruhl-fanger', 'born'): ['uc:5b0348ab'],
+    ('theodore-a-bruhl', 'born'): ['fag:104597870'],
+    ('gustave-h-wenning', 'died'): ['uc:a8e77459'],
+    ('henriette-wenning-allard', 'died'): ['fag:99894626'],
+    ('joseph-j-kiefer', 'born'): ['uc:d5b2142d'],
+    ('marie-agatha-uihlein-oshaughnessy', 'born'): ['uc:a0b94255'],
+    ('julius-uihlein-i', 'born'): ['fag:129228128'], ('julius-uihlein-i', 'died'): ['fag:129228128'],
+    ('euphronia-rose-uihlein', 'born'): ['fag:129228116'], ('euphronia-rose-uihlein', 'died'): ['fag:129228116'],
+    ('philippus-uihlein', 'born'): ['fag:129228191'], ('philippus-uihlein', 'died'): ['fag:129228191'],
+    ('mariae-c-thoully-uihlein', 'born'): ['fag:129228190'], ('mariae-c-thoully-uihlein', 'died'): ['uc:35e5e4a8', 'fag:129228190'],
+    ('capt-leo-uihlein', 'born'): ['fag:129228123'], ('capt-leo-uihlein', 'died'): ['fag:129228123'],
+    ('agnes-uihlein', 'born'): ['fag:129228123'],
+    ('agnes-uihlein-timmerding', 'born'): ['uc:621f6c2d'],
+    ('fred-uihlein', 'born'): ['uc:fe1ad0b1'],
+    ('h-calmer-uihlein', 'born'): ['fag:129228209'],
+    ('robert-f-uihlein', 'born'): ['fag:129228141'], ('robert-f-uihlein', 'died'): ['fag:129228141'],
+    ('rose-uihlein-eckert', 'born'): ['fag:116276108'], ('rose-uihlein-eckert', 'died'): ['fag:116276108'],
+}
+BURIAL_REFS = {'theodore-a-bruhl': ['fag:104597870'], 'gustavus-bruhl': ['uc:aa98eac1', 'fag:104597860']}
+FAMILY_REFS = {
+    'f-peter-oshaughnessy+emma-daly-oshaughnessy': ['https://www.usgenwebsites.org/KYCampbell/newport1874marriages.htm'],
+    'f-philippus-uihlein+mariae-c-thoully-uihlein': ['fag:129228123'],
+    'f-capt-leo-uihlein+agnes-uihlein': ['fag:129228123'],
+}
+
+# ---------------------------------------------------------------------------
+# Mary Beth's family (Jim approved, 2026-12-22: research N1-N4; Braeuning grandparents "probably").
+# ---------------------------------------------------------------------------
+FGM = 'Find a Grave'
+p('john-a-braeuning', 'John', 'Braeuning', middle='A.', sex='M', nick=['Jack'], call='Jack',
+  born=dict(date='1922-05-26', source=FGM, refs=['fag:171453159']),
+  died=dict(date='2008-11-13', source=FGM + '; Cincinnati Enquirer obituary, 15 Nov 2008', refs=['fag:171453159']),
+  note='Past president and owner of Arsco Manufacturing Company. Served in Patton\'s Third Army in the invasion of Europe '
+       '(his 2008 obituary). Buried at St. James Cemetery, White Oak.')
+p('mary-ann-matuska-braeuning', 'Mary Ann', 'Matuska', married='Braeuning', sex='F',
+  born=dict(date='1927-06-18', place='Cincinnati, OH', source=FGM, refs=['fag:276556871']),
+  died=dict(date='2020-07-16', place='Cincinnati, OH', source=FGM + '; Cincinnati Enquirer obituary, July 2020',
+            refs=['fag:276556871', 'https://www.legacy.com/obituaries/name/braeuning']),
+  note='Her 2020 obituary lists her daughters Kay, Lynn, Beth (Bill), Patty and Marylee.')
+p('anthony-matuska', 'Anthony', 'Matuska', middle='Joseph', prefix='Dr.', sex='M',
+  born=dict(date='1892-12-18', place='Cincinnati, OH', source=FGM, refs=['fag:276426725']),
+  died=dict(date='1974-06-13', place='Cincinnati, OH', source=FGM, refs=['fag:276426725']))
+p('gertrude-albers-matuska', 'Gertrude', 'Albers', middle='Marian', married='Matuska', sex='F', nick=['Gert'],
+  born=dict(date='1900-06-04', place='Cincinnati, OH', source=FGM, refs=['fag:276554688']),
+  died=dict(date='1974-05-10', place='Cincinnati, OH', source=FGM, refs=['fag:276554688']))
+p('john-ambrose-braeuning-sr', 'John', 'Braeuning', middle='Ambrose', suffix='Sr.', sex='M',
+  born=dict(date='1880-06-26', place='Sandusky, OH', source=FGM, refs=['fag:171304254']),
+  died=dict(date='1953-10-19', source=FGM, refs=['fag:171304254']),
+  note='Find a Grave says "son of Philip Braeuning and Barbara Vettel".')
+p('helen-runser-braeuning', 'Helen', 'Runser', middle='Elizabeth', married='Braeuning', sex='F',
+  born=dict(date='1888-11-12', place='Erie, PA', source=FGM, refs=['fag:171304134']),
+  died=dict(date='1970-02-08', source=FGM, refs=['fag:171304134']))
+p('angela-braeuning', 'Angela', 'Braeuning', sex='F',
+  born=dict(date='1950-11-23', place='Cincinnati, OH', source=FGM, refs=['fag:193768200']),
+  died=dict(date='1950-11-23', place='Cincinnati, OH', source=FGM, refs=['fag:193768200']))
+p('infant-girl-braeuning-1952', 'Infant girl', 'Braeuning', sex='F',
+  born=dict(date='1952-02-11', place='Cincinnati, OH', source=FGM, refs=['fag:193768289']),
+  died=dict(date='1952-02-12', place='Cincinnati, OH', source=FGM, refs=['fag:193768289']))
+p('mary-jo-braeuning', 'Mary Jo', 'Braeuning', sex='F', nick=['Jody'], call='Jody',
+  born=dict(date='1958-11-11', source=FGM, refs=['fag:171453212']),
+  died=dict(date='1960-02-17', place='Cincinnati, OH', source=FGM, refs=['fag:171453212']))
+p('infant-boy-braeuning-1968', 'Infant boy', 'Braeuning', sex='M',
+  born=dict(date='1968-11-15', source=FGM, refs=['fag:193768338']),
+  died=dict(date='1968-11-15', place='Cincinnati, OH', source=FGM, refs=['fag:193768338']))
+PROB = ('Probably Jack\'s parents: they are buried at St. James, White Oak, with Jack, and Jack\'s late brother Philip '
+        '(1925-1976) is there too, but Find a Grave does not link them (research N4)')
+u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB)], guess=PROB)
+u('anthony-matuska', 'gertrude-albers-matuska', ['mary-ann-matuska-braeuning'], source=FGM)
+u('john-a-braeuning', 'mary-ann-matuska-braeuning',
+  ['mary-beth-braeuning-schmidt', 'angela-braeuning', 'infant-girl-braeuning-1952', 'mary-jo-braeuning', 'infant-boy-braeuning-1968'],
+  married='1948-09-08', source='Their shared gravestone ("Wed Sept 8, 1948"), Find a Grave',
+  note='Mary Beth\'s living sisters (Kay, Lynn, Patty, Marylee) are named in her mother\'s obituary but not added.')
+FAMILY_REFS['f-john-a-braeuning+mary-ann-matuska-braeuning'] = ['fag:171453159', 'fag:276556871']
+FAMILY_REFS['f-anthony-matuska+gertrude-albers-matuska'] = ['fag:276556871']
+
+# ---------------------------------------------------------------------------
+# Story details (Jim approved the Q82 findings, 2026-12-22). Shown as facts on person pages.
+# ---------------------------------------------------------------------------
+FACTS = {
+    'michael-v-daly': [
+        dict(date='1888/1889', text='Mayor of Newport, Kentucky. (A 1925 article says 1874, probably confusing it with his daughter\'s wedding year.)',
+             source='The Political Graveyard, Newport mayors; Catholic Telegraph, 26 Jul 1923 and 12 Nov 1925',
+             refs=['https://politicalgraveyard.com/geo/KY/ofc/newport.html', 'cna:TCT19230726-01.2.64', 'cna:TCT19251112-01.2.82']),
+    ],
+    'mother-celeste-oshaughnessy': [
+        dict(date='1907-02', text='Received the habit of the Sisters of Divine Providence. (Her timeline in the notes says "Ordained".)',
+             source='The Catholic Columbian, 9 Feb 1907, "A Beautiful Ceremony"', refs=['cna:CC19070209-01.2.50']),
+        dict(date='1909-03', text='Made her vows with six other novices at the convent chapel, Bishop Maes presiding.',
+             source='The Catholic Telegraph, 18 Mar 1909', refs=['cna:TCT19090318-01.2.48']),
+        dict(date='1937/1965', text='Provincial Superior of the Sisters of Divine Providence (St. Anne Convent, Melbourne, KY).',
+             source=FAG, refs=['fag:92448613']),
+    ],
+    'fr-william-schmidt-sj': [
+        dict(date='1954-06', text='Named the first Provincial of the new Chicago Province of the Jesuits; he had been treasurer of John Carroll University.',
+             source='NC News Service, 28 Jun 1954'),
+        dict(date='1956/1957', text='Secretary, then vice-president, of the new Conference of Major Superiors of Men.',
+             source='St. Louis Review, 12 Oct 1956; Catholic Advocate, 21 Sep 1957'),
+        dict(date='1960-07-31', text='Ended his term as Provincial and was assigned to build a new Jesuit high school in Indianapolis, Brebeuf Preparatory, due to open in 1962.',
+             source='Catholic Standard and Times, 5 Aug 1960; Jesuit Educational Quarterly, Oct 1960',
+             refs=['cna:cst19600805-01.2.70', 'https://web.bc.edu/jsdc/jsl/jeq_19601001.pdf']),
+    ],
+    'peter-oshaughnessy': [
+        dict(date='1893-03-18', text='The James Walsh & Co. distillery at Covington was destroyed by fire that night, a loss of about $250,000.',
+             source='Daily Morning Astorian, 19 Mar 1893 (wire report from Cincinnati)',
+             refs=['https://www.loc.gov/resource/sn96061150/1893-03-19/ed-1/?sp=4']),
+        dict(date='1864', approx=True, text='Came to America at about 21. He stayed first with relatives at Stony Point, near Maysville, Kentucky, then settled in Newport, where his first job was teaching boys at the Immaculate Conception parish school.',
+             source='Catholic Telegraph obituary, 5 Aug 1926', refs=['cna:TCT19260805-01.2.49']),
+        dict(text='James Walsh, a fellow parishioner, hired him as a clerk and later put him in charge of the plant. He became a partner (1883) and finally sole owner, and retired after the move to Lawrenceburg, leaving the business to his three sons.',
+             source='Catholic Telegraph obituary, 5 Aug 1926', refs=['cna:TCT19260805-01.2.49']),
+        dict(text='Church warden at Immaculate Conception for years. He paid for its school and rectory, gave the lot at Fifth and Central and a marble altar, and was called "the father of the church". Bishop Maes called him his "right hand" in building St. Mary Cathedral, Covington, and left him paintings and books in his will.',
+             source='Catholic Telegraph obituary, 5 Aug 1926', refs=['cna:TCT19260805-01.2.49']),
+        dict(date='1926-08-01', text='Died at home, 835 York Street, Newport, months after a fall down the stairs. Bishop Francis W. Howard led the Requiem Mass at Immaculate Conception. His older sister, Mrs. Esther Spain, still lived in the old home in Ireland.',
+             source='Catholic Telegraph obituary, 5 Aug 1926; Catholic Telegraph, 12 Nov 1925', refs=['cna:TCT19260805-01.2.49', 'cna:TCT19251112-01.2.82']),
+    ],
+    'emma-daly-oshaughnessy': [
+        dict(text='Gave the family\'s second house on Fifth Street to the Sisters of Charity for a convent and academy.',
+             source='Catholic Telegraph obituary of Peter O\'Shaughnessy, 5 Aug 1926', refs=['cna:TCT19260805-01.2.49']),
+    ],
+    'jj-schmidt': [
+        dict(date='1907-06-20', text='Manager of a bakery and confectionery, living at 449 Riddle Road (on his son Ted\'s birth record).',
+             source=UC, refs=['uc:02469c04']),
+    ],
+    'wilhelm-wenning': [
+        dict(text='A jeweler by trade.', source=FAG, refs=['fag:131468961']),
+    ],
+}

@@ -345,3 +345,4 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .lg-direct{background:transparent;border:2px solid var(--gold)}
 .lg-guess{background:none;border-top:2px dashed #dfe5dd;height:0!important;border-radius:0!important;vertical-align:4px!important;width:20px!important}
 @media(max-width:700px){.treebox{height:clamp(340px,56vh,560px)}.treetools{gap:6px}.treetools button{padding:6px 12px}.treestarts{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;margin-inline:-16px;padding-inline:16px}.treestarts button{flex:none}}
+.about{padding-left:20px;margin:6px 0}.about li{margin:6px 0}.about .src{font-size:14px;color:var(--muted)}
