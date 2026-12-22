@@ -241,6 +241,37 @@ for g in GRANDKIDS:
         q.pop(f, None)
 for pl in fam['places']:
     pl['people'] = [e for e in pl.get('people', []) if not (e['id'] in GRANDKIDS and e['role'] in ('birth', 'baptism'))]
+# Jim (2026-12-22): for now these people show only their name, birth and death dates and family links.
+# Their own clippings leave the site; family clippings that name them stay, without a link to them.
+NAME_ONLY = {'donald-oshaughnessy'}
+NAME_ONLY_CLIPS = {'images/oshaughnessy-brothers/oshaughnessy-brothers-23.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-24.png',
+                   'images/oshaughnessy-brothers/oshaughnessy-brothers-25.png'}
+for pid in NAME_ONLY:
+    q = byid.get(pid)
+    if not q: continue
+    for k in list(q):
+        if k not in ('id', 'name', 'sex', 'family', 'birth', 'death', 'parents', 'spouses', 'children', 'siblings'):
+            q.pop(k)
+    q['name'] = {k: v for k, v in q['name'].items() if k != 'call'}
+    for f in ('birth', 'death'):
+        if q.get(f):
+            q[f] = {'date': q[f]['date']}
+    q['images'] = []
+    portraits.pop(pid, None)
+for f in NAME_ONLY_CLIPS:
+    im = images.pop(f, None); texts.pop(f, None)
+    if im: (out / im['src']).unlink(missing_ok=True)
+for q in people:
+    q['images'] = [i for i in q.get('images', []) if i['file'] not in NAME_ONLY_CLIPS]
+for im in images.values():
+    if im.get('people'):
+        im['people'] = [x for x in im['people'] if x['id'] not in NAME_ONLY]
+        if not im['people']: im.pop('people')
+    if im.get('named'):
+        im['named'] = [x for x in im['named'] if x not in NAME_ONLY]
+        if not im['named']: im.pop('named')
+for pl in fam['places']:
+    pl['people'] = [e for e in pl.get('people', []) if e['id'] not in NAME_ONLY]
 # carry "probably" (research 60-84% sure) from a person's fact onto the place record that shows it
 FACT = {'birth': 'birth', 'death': 'death', 'burial': 'burial', 'funeral': 'funeral'}
 famP = {p['id']: p for p in fam['people']}

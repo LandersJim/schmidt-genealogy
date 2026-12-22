@@ -707,7 +707,7 @@ FACTS = {
 # ===========================================================================
 # Jim's three rules (2026-12-22): 1) conflicting dates/spellings: best-supported, show the source;
 # 2) research findings: 85%+ go on the site, 60-84% go on marked "probably" (probably=True), lower stay off;
-#    new relatives and finding G6 still need Jim; 3) captions and undated homes: fix the clear ones, mark the rest
+#    new relatives still need Jim; 3) captions and undated homes: fix the clear ones, mark the rest
 #    as estimates. Applied here for everything in research/findings.md that qualifies.
 # ===========================================================================
 FAMILY_REFS['f-michael-v-daly+mary-a-sullivan-daly'] = ['https://www.usgenwebsites.org/KYCampbell/corpus1845marriages.htm']
@@ -893,10 +893,11 @@ FACTS['peter-oshaughnessy'].insert(2, dict(date='1883', text='Became a named par
                                           source='pre-pro.com distillery database', refs=['https://pre-pro.com/midacore/view_glass.php?sid=KWS809']))
 FACTS['peter-oshaughnessy'][3]['text'] = FACTS['peter-oshaughnessy'][3]['text'].replace(' He became a partner (1883) and finally sole owner', ' He became a partner and finally sole owner')
 
-# Fr. Don's ordination and death dates (Jim, 2026-12-22, Q12/Q75). Dates only; nothing else from finding G6.
+# Fr. Don's death date (Jim, 2026-12-22, Q12/Q75).
 DATES['donald-oshaughnessy'] = dict(died=dict(date='2013-07-08', source='Online research, 2026',
                                               others=[('2013', 'Family tree')]))
-FACTS.setdefault('donald-oshaughnessy', []).extend([
+# Not used on the site for now (Jim, 2026-12-22).
+_HELD_DON_FACTS = ([
     dict(date='1955-06-15', text='Ordained a Jesuit priest by Archbishop Paul C. Schulte at West Baden College, Indiana, with 22 other Jesuits. '
          'He said his first Solemn High Mass at St. Lawrence Church, Lawrenceburg, on Sunday 19 June, the first member of that parish to become a priest.',
          source='The Dearborn County Register, 9 Jun 1955 ("ordained ... next Wednesday")'),
