@@ -33,7 +33,8 @@ const XAV = {
 };
 window.INST = [
   /* ---- schools ---- */
-  {id: 'xavier', group: 'school', name: 'Xavier University', where: 'St. Xavier College on Sycamore Street, then Avondale from 1919',
+  {id: 'xavier', group: 'school', name: 'Xavier University',
+    sources: [['Xavier University archives', 'https://libguides.xavier.edu/archives/xavier_history'], ['Wikipedia: St. Xavier High School', 'https://en.wikipedia.org/wiki/St._Xavier_High_School_(Ohio)'], ['Wikipedia: Xavier University', 'https://en.wikipedia.org/wiki/Xavier_University']], where: 'St. Xavier College on Sycamore Street, then Avondale from 1919',
     test: (t, age) => XAV.of(t, age).xu,
     places: ['xavier-university', 'bellarmine-chapel'],
     img: (f, i, text) => XAV.img(f, i, text).xu,
@@ -42,7 +43,8 @@ window.INST = [
       'So the older clippings say \u201cSt. Xavier College\u201d for both. On this site, family members of about college age and older are listed here, and younger students are on the <a href="#inst-st-x">St. Xavier High School</a> page.',
       'Papa was sophomore and senior class president here and played on the football team. His brother Fr. Robert came back to chair the philosophy department, the O\u2019Shaughnessy brothers graduated a generation earlier, and William H. Wenning was its oldest alumnus when he died in 1935. Bill graduated in 1968.'],
     hist: /xavier|athen/i},
-  {id: 'st-x', group: 'school', name: 'St. Xavier High School', where: 'Sycamore Street downtown, then Finneytown from 1960',
+  {id: 'st-x', group: 'school', name: 'St. Xavier High School',
+    sources: [['Xavier University archives', 'https://libguides.xavier.edu/archives/xavier_history'], ['Wikipedia: St. Xavier High School', 'https://en.wikipedia.org/wiki/St._Xavier_High_School_(Ohio)'], ['Wikipedia: Xavier University', 'https://en.wikipedia.org/wiki/Xavier_University']], where: 'Sycamore Street downtown, then Finneytown from 1960',
     test: (t, age) => XAV.of(t, age).hs,
     places: ['st-xavier-high-school'],
     img: (f, i, text) => XAV.img(f, i, text).hs,
@@ -134,6 +136,7 @@ window.STORIES = [
     ]},
 
   {id: 'distillers', title: 'The distillers of Newport and Lawrenceburg', years: '1865\u20131958',
+    sources: [['Rossville Distillery, sold to Seagram in September 1933 (Pre-Pro distillery database)', 'https://www.pre-pro.com/midacore/view_distillery.php?did=DST499'], ['\u201cThe Spirits of Lawrenceburg\u201d historical marker: the 1932 fire', 'https://indianaplaces.blogspot.com/2016/10/dearborn-county-historical-markers_14.html']],
     dek: 'Peter O\u2019Shaughnessy came from Tullamore, Ireland, and rose from parish schoolteacher to partner in James Walsh & Co. His three sons carried the business through Prohibition, the industrial alcohol years and the sale to Seagram.',
     people: ['peter-oshaughnessy', 'emma-daly-oshaughnessy', 'victor-oshaughnessy', 'william-peter-oshaughnessy', 'eugene-oshaughnessy'],
     insts: ['immaculate-conception', 'st-lawrence', 'xavier', 'st-anne'],
