@@ -19,7 +19,7 @@ Dates are ISO (`1850`, `1917-09`, `1903-02-06`, ranges `1937/1965`). `approx: tr
 
 ## Places and the map
 
-`_tools/places_curated.py` maps every raw place spelling onto one real place, with town or neighbourhood coordinates. `_tools/geocode.py` looks up street addresses (US Census geocoder) and churches, cemeteries and streets (OpenStreetMap Nominatim), and saves the results in `_tools/geocode_cache.json`. Rerun `build_family.py` afterwards to apply them. Only place queries are sent. Each place has `precision` (how exact it is now) and `target_precision` (what a lookup should reach).
+`_tools/places_curated.py` maps every raw place spelling onto one real place, with town or neighbourhood coordinates. `_tools/geocode.py` looks up street addresses (US Census geocoder) and churches, cemeteries and streets (OpenStreetMap Nominatim), and saves the results in `_tools/geocode_cache.json`. Hand-checked positions are in `PINS` in `places_curated.py` (they win over the cache), known-wrong lookups in `NO_PIN`, and the short explanations shown on the map in `GEONOTES`. Rerun `build_family.py` afterwards to apply them. Only place queries are sent. Each place has `precision` (how exact it is now) and `target_precision` (what a lookup should reach).
 
 ## Source links (Jim, 2026-12-22: "link it out")
 

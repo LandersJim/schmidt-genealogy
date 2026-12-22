@@ -26071,9 +26071,9 @@
    "name": "All Saints Catholic Cemetery, Des Plaines, IL",
    "kind": "cemetery",
    "area": "Des Plaines, IL",
-   "lat": 42.0334,
-   "lng": -87.8834,
-   "precision": "town",
+   "lat": 42.063367,
+   "lng": -87.895823,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "All Saints Cemetery, Des Plaines, IL",
    "raw_names": [
@@ -26085,16 +26085,19 @@
      "role": "burial",
      "when": "1979"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "All Saints Cemetery, 700, Des Plaines, Maine Township, Cook County, Illinois, 60016, United States",
+   "geo": "osm"
   },
   {
    "id": "annunciation-church",
    "name": "Church of the Annunciation, Clifton, Cincinnati",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.147149,
+   "lng": -84.519485,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Church of the Annunciation, Clifton Ave, Cincinnati, OH",
    "raw_names": [
@@ -26129,16 +26132,19 @@
      "role": "marriage",
      "when": "1940-04-24"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Church of the Annunciation of the Blessed Virgin Mary, 3547, Clifton Avenue, Clifton, Cincinnati, Hamilton County, Ohio, 45220, United States",
+   "geo": "osm"
   },
   {
    "id": "baptist-memorial-memphis",
    "name": "Baptist Memorial Hospital, Memphis",
    "kind": "hospital",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.140344,
+   "lng": -90.031688,
+   "precision": "landmark",
    "target_precision": "town",
    "note": "The 1969 hospital was the Madison Ave building, since demolished.",
    "raw_names": [
@@ -26150,16 +26156,19 @@
      "role": "death",
      "when": "1969-11-30"
     }
-   ]
+   ],
+   "geonote": "Stood at 899 Madison Avenue; since demolished.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "bellarmine-chapel",
    "name": "Bellarmine Chapel, Xavier University",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.149008,
+   "lng": -84.47454,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Bellarmine Chapel, Xavier University, Cincinnati, OH",
    "raw_names": [
@@ -26203,16 +26212,19 @@
      "role": "marriage",
      "when": "1948-06-03"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "checked by hand",
+   "geo": "osm"
   },
   {
    "id": "bethesda-oak-hospital",
    "name": "Bethesda Oak Hospital, Cincinnati",
    "kind": "hospital",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.12941,
+   "lng": -84.497394,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Bethesda Oak Hospital, Cincinnati, OH",
    "raw_names": [
@@ -26224,16 +26236,19 @@
      "role": "death",
      "when": "1960-10-02"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Former Bethesda Oak Hospital;Bethesda Hospital, Avondale, Cincinnati, Hamilton County, Ohio, United States",
+   "geo": "osm"
   },
   {
    "id": "blessed-sacrament-church",
    "name": "Blessed Sacrament Church, Fort Mitchell, KY",
    "kind": "church",
    "area": "Fort Mitchell, KY",
-   "lat": 39.0595,
-   "lng": -84.5474,
-   "precision": "town",
+   "lat": 39.038275,
+   "lng": -84.556985,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Blessed Sacrament Church, Fort Mitchell, KY",
    "note": "Charlotte Bracke was from Fort Mitchell; the church's town is assumed.",
@@ -26251,16 +26266,20 @@
      "role": "marriage",
      "when": "1947-10"
     }
-   ]
+   ],
+   "geonote": "Assumed to be the Fort Mitchell church.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Blessed Sacrament Catholic Church, Dixie Highway, South Fort Mitchell, Fort Mitchell, Kenton County, Kentucky, 41017, United States",
+   "geo": "osm"
   },
   {
    "id": "calvary-cemetery-memphis",
    "name": "Calvary Cemetery, Memphis, TN",
    "kind": "cemetery",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.103237,
+   "lng": -90.024465,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Calvary Cemetery, Memphis, TN",
    "raw_names": [
@@ -26272,16 +26291,19 @@
      "role": "burial",
      "when": "1971"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Calvary Cemetery, Bunker Hill, Memphis, Shelby County, West Tennessee, Tennessee, 38106, United States",
+   "geo": "osm"
   },
   {
    "id": "carr-ave-1569",
    "name": "1569 Carr Ave, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.131297,
+   "lng": -90.009564,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1569 Carr Ave, Memphis, TN",
    "raw_names": [
@@ -26299,16 +26321,18 @@
      "role": "residence",
      "when": "1940"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1569 CARR AVE, MEMPHIS, TN, 38104"
   },
   {
    "id": "christ-hospital",
    "name": "Christ Hospital, Cincinnati",
    "kind": "hospital",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.120839,
+   "lng": -84.511113,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "The Christ Hospital, Cincinnati, OH",
    "raw_names": [
@@ -26320,16 +26344,19 @@
      "role": "death",
      "when": "1916-05"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "The Christ Hospital, 2139, Auburn Avenue, Mount Auburn Historic District, Mount Auburn, Cincinnati, Hamilton County, Ohio, 45219, United States",
+   "geo": "osm"
   },
   {
    "id": "christ-the-king-church",
    "name": "Christ the King Church, Mt. Lookout",
    "kind": "church",
    "area": "Mt. Lookout, Cincinnati, OH",
-   "lat": 39.129,
-   "lng": -84.428,
-   "precision": "neighborhood",
+   "lat": 39.127423,
+   "lng": -84.43001,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Christ the King Church, Mt Lookout, Cincinnati, OH",
    "raw_names": [
@@ -26364,7 +26391,10 @@
      "role": "marriage",
      "when": "1941-05"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Our Lord Christ the King Church, 3223, Linwood Avenue, Mount Lookout Business District, Mount Lookout, Cincinnati, Hamilton County, Ohio, 45226, United States",
+   "geo": "osm"
   },
   {
    "id": "cincinnati-ward-8",
@@ -26504,16 +26534,17 @@
      "role": "census",
      "when": "1870"
     }
-   ]
+   ],
+   "geonote": "The 1850 to 1870 censuses numbered the households, not the street addresses."
   },
   {
    "id": "cornell-place-3466",
    "name": "3466 Cornell Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.146669,
+   "lng": -84.524414,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3466 Cornell Pl, Cincinnati, OH",
    "raw_names": [
@@ -26568,16 +26599,18 @@
      "role": "census",
      "when": "1940"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3466 CORNELL PL, CINCINNATI, OH, 45220"
   },
   {
    "id": "corpus-christi-newport",
    "name": "Corpus Christi Church, Newport, KY",
    "kind": "church",
    "area": "Newport, KY",
-   "lat": 39.0914,
-   "lng": -84.4958,
-   "precision": "town",
+   "lat": 39.088803,
+   "lng": -84.499199,
+   "precision": "street",
    "target_precision": "town",
    "note": "Newport's German parish; exact site not looked up.",
    "raw_names": [
@@ -26594,16 +26627,19 @@
      "role": "marriage",
      "when": "1850-09-12"
     }
-   ]
+   ],
+   "geonote": "In 1850 the church was on Chestnut Street near Isabella Street.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "covington-cathedral",
    "name": "Cathedral Basilica of the Assumption, Covington, KY",
    "kind": "church",
    "area": "Covington, KY",
-   "lat": 39.0837,
-   "lng": -84.5086,
-   "precision": "town",
+   "lat": 39.078196,
+   "lng": -84.508308,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Cathedral Basilica of the Assumption, Covington, KY",
    "raw_names": [
@@ -26615,16 +26651,19 @@
      "role": "funeral",
      "when": "1971"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Cathedral Basilica of the Assumption, 1130, Madison Avenue, Eastside, Covington, Kenton County, Kentucky, 41011, United States",
+   "geo": "osm"
   },
   {
    "id": "cox-ave-179",
    "name": "179 Cox Ave, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.132465,
+   "lng": -89.988037,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "179 Cox St, Memphis, TN",
    "raw_names": [
@@ -26636,16 +26675,18 @@
      "role": "residence",
      "when": "1910"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "179 S COX ST, MEMPHIS, TN, 38104"
   },
   {
    "id": "dayton-street-835",
    "name": "835 Dayton Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.118146,
+   "lng": -84.527741,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "835 Dayton St, Cincinnati, OH",
    "raw_names": [
@@ -26657,7 +26698,9 @@
      "role": "death",
      "when": "1911-11-07"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "835 DAYTON ST, CINCINNATI, OH, 45214"
   },
   {
    "id": "dedge-ave-663",
@@ -26684,16 +26727,17 @@
      "role": "census",
      "when": "1920"
     }
-   ]
+   ],
+   "geonote": "This street could not be found on today's maps; the census spelling may be misread."
   },
   {
    "id": "earlsview-court-3845",
    "name": "3845 Earlsview Court, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.122407,
+   "lng": -84.423554,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3845 Earlsview Ct, Cincinnati, OH",
    "raw_names": [
@@ -26706,16 +26750,19 @@
      "when": "1974",
      "when_estimated": true
     }
-   ]
+   ],
+   "geonote": "Today's street name is Earls Court View.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "elizabeth-place-1577",
    "name": "1577 Elizabeth Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.177674,
+   "lng": -84.469811,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1577 Elizabeth Pl, Cincinnati, OH",
    "note": "J.J. and Elsa Schmidt's home, 1930-1956.",
@@ -26810,16 +26857,18 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1577 ELIZABETH PL, CINCINNATI, OH, 45237"
   },
   {
    "id": "elm-street-lawrenceburg",
    "name": "Elm Street, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
+   "lat": 39.096174,
+   "lng": -84.848646,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Elm St, Lawrenceburg, IN",
    "raw_names": [
@@ -26831,16 +26880,19 @@
      "role": "census",
      "when": "1910"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Elm Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 41080, United States",
+   "geo": "osm"
   },
   {
    "id": "evans-place-13a",
    "name": "13A Evans Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.146669,
+   "lng": -84.524414,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Evans Pl, Cincinnati, OH",
    "raw_names": [
@@ -26874,16 +26926,19 @@
      "role": "census",
      "when": "1910"
     }
-   ]
+   ],
+   "geonote": "Evans Place was renamed Cornell Place by 1913. The old house number can't be matched to today's.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "evanswood-place-621",
    "name": "621 Evanswood Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.147936,
+   "lng": -84.527724,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "621 Evanswood Pl, Cincinnati, OH",
    "raw_names": [
@@ -26895,16 +26950,18 @@
      "role": "residence",
      "when": "1952"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "621 EVANSWOOD PL, CINCINNATI, OH, 45220"
   },
   {
    "id": "ferncraft-drive-3401",
    "name": "3401 Ferncraft Drive, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.150526,
+   "lng": -84.584692,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3401 Ferncroft Dr, Cincinnati, OH",
    "raw_names": [
@@ -26916,16 +26973,19 @@
      "role": "residence",
      "when": "1951"
     }
-   ]
+   ],
+   "geonote": "Today's street name is Ferncroft Drive.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3401 FERNCROFT DR, CINCINNATI, OH, 45211"
   },
   {
    "id": "fifth-street-lexington",
    "name": "207 5th Street, Lexington, KY",
    "kind": "residence",
    "area": "Lexington, KY",
-   "lat": 38.0406,
-   "lng": -84.5037,
-   "precision": "town",
+   "lat": 38.05207,
+   "lng": -84.487959,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "E 5th St, Lexington, KY",
    "raw_names": [
@@ -26955,16 +27015,19 @@
      "role": "census",
      "when": "1920"
     }
-   ]
+   ],
+   "geonote": "The records don't say whether this was East or West Fifth Street; pinned between the two.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "garfield-place-5",
    "name": "5 Garfield Place, Cincinnati (office)",
    "kind": "office",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.104398,
+   "lng": -84.514079,
+   "precision": "address",
    "target_precision": "street",
    "geocode_query": "Garfield Pl, Cincinnati, OH",
    "raw_names": [
@@ -26976,16 +27039,18 @@
      "role": "office",
      "when": "1909"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "gate-of-heaven-cemetery",
    "name": "Gate of Heaven Cemetery, Montgomery, OH",
    "kind": "cemetery",
    "area": "Montgomery, OH",
-   "lat": 39.2281,
-   "lng": -84.3541,
-   "precision": "town",
+   "lat": 39.260496,
+   "lng": -84.331199,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Gate of Heaven Cemetery, Cincinnati, OH",
    "raw_names": [
@@ -26997,16 +27062,19 @@
      "role": "burial",
      "when": "2004"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "checked by hand",
+   "geo": "osm"
   },
   {
    "id": "good-samaritan-hospital",
    "name": "Good Samaritan Hospital, Cincinnati",
    "kind": "hospital",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.138975,
+   "lng": -84.522168,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Good Samaritan Hospital, Cincinnati, OH",
    "raw_names": [
@@ -27083,16 +27151,19 @@
      "role": "death",
      "when": "1936-12-14"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Good Samaritan Hospital, 375, Dixmyth Avenue, Clifton Heights–University Heights–Fairview, Cincinnati, Hamilton County, Ohio, 45220, United States",
+   "geo": "osm"
   },
   {
    "id": "grandin-road-3640",
    "name": "3640 Grandin Road, Cincinnati",
    "kind": "residence",
    "area": "Hyde Park, Cincinnati, OH",
-   "lat": 39.1376,
-   "lng": -84.4425,
-   "precision": "neighborhood",
+   "lat": 39.120943,
+   "lng": -84.43127,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3640 Grandin Rd, Cincinnati, OH",
    "raw_names": [
@@ -27105,16 +27176,18 @@
      "when": "1950/1958",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3640 GRANDIN RD, CINCINNATI, OH, 45226"
   },
   {
    "id": "greendale-cemetery",
    "name": "Greendale Cemetery, Greendale, IN",
    "kind": "cemetery",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.116402,
+   "lng": -84.864405,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Greendale Cemetery, Greendale, IN",
    "raw_names": [
@@ -27149,16 +27222,19 @@
      "role": "burial",
      "when": "1968"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Greendale Cemetery, Greendale, Lawrenceburg Township, Dearborn County, Indiana, United States",
+   "geo": "osm"
   },
   {
    "id": "gwynne-5421",
    "name": "5421 Gwynne, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.129828,
+   "lng": -89.880429,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "5421 Gwynne Rd, Memphis, TN",
    "raw_names": [
@@ -27170,7 +27246,9 @@
      "role": "residence",
      "when": "1975"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "5421 GWYNNE RD, MEMPHIS, TN, 38120"
   },
   {
    "id": "harrison-lane-8953",
@@ -27192,16 +27270,17 @@
      "when": "1950/1957",
      "when_estimated": true
     }
-   ]
+   ],
+   "geonote": "This street could not be found on today's maps."
   },
   {
    "id": "hearne-ave-221",
    "name": "221 Hearne Ave, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.143103,
+   "lng": -84.505074,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "221 Hearne Ave, Cincinnati, OH",
    "raw_names": [
@@ -27213,16 +27292,18 @@
      "role": "residence",
      "when": "1948"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "221 HEARNE AVE, CINCINNATI, OH, 45229"
   },
   {
    "id": "hotel-chisca",
    "name": "Hotel Chisca, 272 S. Main St, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.138391,
+   "lng": -90.055598,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Hotel Chisca, Memphis, TN",
    "raw_names": [
@@ -27234,16 +27315,19 @@
      "role": "residence",
      "when": "1920"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Chisca Hotel, Mulberry Street, Beale Street Historic District, Downtown, Memphis, Shelby County, West Tennessee, Tennessee, 38101, United States",
+   "geo": "osm"
   },
   {
    "id": "immaculate-conception-newport",
    "name": "Immaculate Conception Church, Newport, KY",
    "kind": "church",
    "area": "Newport, KY",
-   "lat": 39.0914,
-   "lng": -84.4958,
-   "precision": "town",
+   "lat": 39.090721,
+   "lng": -84.497187,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Immaculate Conception Church, Newport, KY",
    "raw_names": [
@@ -27281,16 +27365,19 @@
      "role": "marriage",
      "when": "1909-09-22"
     }
-   ]
+   ],
+   "geonote": "Stood at 124 West Fifth Street.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "jewish-hospital",
    "name": "Jewish Hospital, Cincinnati",
    "kind": "hospital",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.137413,
+   "lng": -84.4997,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Jewish Hospital, Cincinnati, OH",
    "note": "City assumed.",
@@ -27303,16 +27390,19 @@
      "role": "death",
      "when": "1970-11-29"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Ridgeway Pavilion, Burnet Avenue, Avondale, Cincinnati, Hamilton County, Ohio, 45267, United States",
+   "geo": "osm"
   },
   {
    "id": "john-street-1301",
    "name": "1301 John Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.108524,
+   "lng": -84.523178,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1301 John St, Cincinnati, OH",
    "note": "Theodore Bruhl's house at John and Clark Streets, where Gustavus died in 1903.",
@@ -27350,16 +27440,18 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1301 JOHN ST, CINCINNATI, OH, 45214"
   },
   {
    "id": "john-street-382",
    "name": "382 John Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.112991,
+   "lng": -84.524209,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "John St, Cincinnati, OH",
    "note": "Cincinnati renumbered its streets in the 1890s, so this pre-1896 house number may not match today's numbering; mapped to the street only.",
@@ -27390,16 +27482,20 @@
      "role": "census",
      "when": "1880"
     }
-   ]
+   ],
+   "geonote": "An 1880 house number, from before Cincinnati renumbered its streets in the 1890s, so only the street is known.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "John Street, Betts-Longworth Historic District, West End, Cincinnati, Hamilton County, Ohio, 45214, United States",
+   "geo": "osm"
   },
   {
    "id": "laurel-street",
    "name": "Laurel Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.109319,
+   "lng": -84.527327,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Laurel St, Cincinnati, OH",
    "note": "Dr. William H. Wenning's home and office: 146 Laurel (1880), 126 Laurel office (1894), 722 Laurel (1900-1908). Cincinnati renumbered its streets in the 1890s, so this pre-1896 house number may not match today's numbering; mapped to the street only.",
@@ -27502,16 +27598,19 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geonote": "Laurel Street is now Ezzard Charles Drive. Pinned near 722, the family's number from 1900; the earlier numbers (146 and 126) are from before Cincinnati renumbered its streets in the 1890s.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "linn-street-1329",
    "name": "1329 Linn Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.108756,
+   "lng": -84.52787,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1329 Linn St, Cincinnati, OH",
    "note": "The 1900 census row spells it \"Sinn Street\".",
@@ -27536,16 +27635,18 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1329 LINN ST, CINCINNATI, OH, 45203"
   },
   {
    "id": "lylebourn-place-3420",
    "name": "3420 Lylebourn Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.145324,
+   "lng": -84.525876,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3420 Lylebourn Ave, Cincinnati, OH",
    "raw_names": [
@@ -27557,16 +27658,18 @@
      "role": "residence",
      "when": "1940"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3420 LYLEBURN PL, CINCINNATI, OH, 45220"
   },
   {
    "id": "madison-road-1960",
    "name": "1960 Madison Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.131173,
+   "lng": -84.465318,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1960 Madison Rd, Cincinnati, OH",
    "raw_names": [
@@ -27579,16 +27682,18 @@
      "when": "1960/1977",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1960 MADISON RD, CINCINNATI, OH, 45206"
   },
   {
    "id": "malden-st-4642",
    "name": "4642 Malden St, Chicago, IL",
    "kind": "residence",
    "area": "Chicago, IL",
-   "lat": 41.8781,
-   "lng": -87.6298,
-   "precision": "town",
+   "lat": 41.966114,
+   "lng": -87.6626,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "4642 N Malden St, Chicago, IL",
    "raw_names": [
@@ -27600,16 +27705,18 @@
      "role": "residence",
      "when": "1918"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "4642 N MALDEN ST, CHICAGO, IL, 60640"
   },
   {
    "id": "marshall-ave",
    "name": "Marshall Avenue, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.132105,
+   "lng": -84.530296,
+   "precision": "address",
    "target_precision": "street",
    "geocode_query": "Marshall Ave, Cincinnati, OH",
    "note": "Gerhardt Schmidt's dairy farm. 29 Marshall Ave (1880) and 2803 Marshall Ave (1900) are probably the same place before and after renumbering.",
@@ -27645,16 +27752,19 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geonote": "Pinned at 2803 Marshall Avenue, the 1900 census address, at the corner of McMicken Avenue where city directories put the dairy.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "mary-street-lawrenceburg",
    "name": "Mary Street, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
+   "lat": 39.091448,
+   "lng": -84.849574,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Mary St, Lawrenceburg, IN",
    "raw_names": [
@@ -27666,16 +27776,19 @@
      "role": "residence",
      "when": "1921"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Mary Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+   "geo": "osm"
   },
   {
    "id": "mason-road-5100",
    "name": "5100 Mason Road, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.140516,
+   "lng": -89.890235,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "5100 Mason Rd, Memphis, TN",
    "raw_names": [
@@ -27688,16 +27801,18 @@
      "when": "1975/2011",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "5100 MASON RD, MEMPHIS, TN, 38117"
   },
   {
    "id": "mater-dei-chapel",
    "name": "Mater Dei Chapel, College of Mount St. Joseph",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.094831,
+   "lng": -84.638037,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Mount St. Joseph University, Cincinnati, OH",
    "raw_names": [
@@ -27714,16 +27829,20 @@
      "role": "marriage",
      "when": "1971-05-28"
     }
-   ]
+   ],
+   "geonote": "Pinned at the college campus, now Mount St. Joseph University.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "checked by hand",
+   "geo": "osm"
   },
   {
    "id": "memorial-park-memphis",
    "name": "Memorial Park Cemetery, Memphis, TN",
    "kind": "cemetery",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.108809,
+   "lng": -89.874172,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Memorial Park Cemetery, Memphis, TN",
    "raw_names": [
@@ -27735,16 +27854,19 @@
      "role": "burial",
      "when": "2011"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Memphis Memorial Park Cemetery, Brookfield, Memphis, Shelby County, West Tennessee, Tennessee, United States",
+   "geo": "osm"
   },
   {
    "id": "meriweather-ave-1212",
    "name": "1212 Meriweather Ave, Mt. Lookout",
    "kind": "residence",
    "area": "Mt. Lookout, Cincinnati, OH",
-   "lat": 39.129,
-   "lng": -84.428,
-   "precision": "neighborhood",
+   "lat": 39.133712,
+   "lng": -84.437561,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1212 Meriweather Ave, Cincinnati, OH",
    "raw_names": [
@@ -27757,7 +27879,9 @@
      "when": "2002",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1212 MERIWEATHER AVE, CINCINNATI, OH, 45208"
   },
   {
    "id": "miami-twp-farm",
@@ -27784,9 +27908,9 @@
    "name": "6524 Michael Drive, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.192606,
+   "lng": -84.379461,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "6524 Michael Dr, Cincinnati, OH",
    "raw_names": [
@@ -27798,16 +27922,18 @@
      "role": "residence",
      "when": "1986"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "6524 MICHAEL DR, CINCINNATI, OH, 45243"
   },
   {
    "id": "milford-novitiate",
    "name": "Jesuit Novitiate and Cemetery, Milford, OH",
    "kind": "religious",
    "area": "Milford, OH",
-   "lat": 39.1753,
-   "lng": -84.2944,
-   "precision": "town",
+   "lat": 39.162569,
+   "lng": -84.297791,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Jesuit Spiritual Center, Milford, OH",
    "raw_names": [
@@ -27825,16 +27951,19 @@
      "role": "census",
      "when": "1930"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Jesuit Spiritual Center at Milford, Milford, Clermont County, Ohio, United States",
+   "geo": "osm"
   },
   {
    "id": "montgomery-rd-6441",
    "name": "6441 Montgomery Rd, Pleasant Ridge",
    "kind": "residence",
    "area": "Pleasant Ridge, Cincinnati, OH",
-   "lat": 39.1867,
-   "lng": -84.4366,
-   "precision": "neighborhood",
+   "lat": 39.18661,
+   "lng": -84.418834,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "6441 Montgomery Rd, Cincinnati, OH",
    "raw_names": [
@@ -27846,16 +27975,18 @@
      "role": "residence",
      "when": "1943"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "6441 MONTGOMERY RD, CINCINNATI, OH, 45213"
   },
   {
    "id": "montgomery-rd-6659",
    "name": "6659 Montgomery Rd, Apt 1, Cincinnati",
    "kind": "residence",
    "area": "Pleasant Ridge, Cincinnati, OH",
-   "lat": 39.1867,
-   "lng": -84.4366,
-   "precision": "neighborhood",
+   "lat": 39.189491,
+   "lng": -84.411793,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "6659 Montgomery Rd, Cincinnati, OH",
    "raw_names": [
@@ -27867,7 +27998,9 @@
      "role": "residence",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "6659 MONTGOMERY RD, CINCINNATI, OH, 45213"
   },
   {
    "id": "montgomery-rd-apartment",
@@ -27900,9 +28033,9 @@
    "name": "66 Morris Ave, Athens, OH",
    "kind": "residence",
    "area": "Athens, OH",
-   "lat": 39.3292,
-   "lng": -82.1013,
-   "precision": "town",
+   "lat": 39.333469,
+   "lng": -82.094026,
+   "precision": "address",
    "target_precision": "street",
    "geocode_query": "Morris Ave, Athens, OH",
    "raw_names": [
@@ -27954,7 +28087,9 @@
      "role": "census",
      "when": "1920"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "mount-calvary-cemetery",
@@ -27975,16 +28110,17 @@
      "role": "burial",
      "when": "1927"
     }
-   ]
+   ],
+   "geonote": "The records don't say which city this cemetery is in."
   },
   {
    "id": "muskingum-ave-41-zanesville",
    "name": "41 Muskingum Ave, Zanesville, OH",
    "kind": "residence",
    "area": "Zanesville, OH",
-   "lat": 39.9403,
-   "lng": -82.0132,
-   "precision": "town",
+   "lat": 39.926101,
+   "lng": -82.003972,
+   "precision": "street",
    "target_precision": "address",
    "geocode_query": "41 Muskingum Ave, Zanesville, OH",
    "raw_names": [
@@ -27996,16 +28132,19 @@
      "role": "residence",
      "when": "1894"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Muskingum Avenue, Putnam Historic District, Putnam, Zanesville, Muskingum County, Ohio, 43701, United States",
+   "geo": "osm"
   },
   {
    "id": "nativity-church",
    "name": "Church of the Nativity, Pleasant Ridge",
    "kind": "church",
    "area": "Pleasant Ridge, Cincinnati, OH",
-   "lat": 39.1867,
-   "lng": -84.4366,
-   "precision": "neighborhood",
+   "lat": 39.180119,
+   "lng": -84.426659,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Church of the Nativity, Pleasant Ridge, Cincinnati, OH",
    "raw_names": [
@@ -28023,16 +28162,19 @@
      "role": "funeral",
      "when": "1962"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Church of the Nativity of Our Lord; Nativity School, Woodford Road, Pleasant Ridge Business District, Norwood Heights, Pleasant Ridge, Cincinnati, Hamilton County, Ohio, 45213, United States",
+   "geo": "osm"
   },
   {
    "id": "netherland-plaza",
    "name": "The Netherland Plaza, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.100739,
+   "lng": -84.513969,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Netherland Plaza, Cincinnati, OH",
    "raw_names": [
@@ -28045,16 +28187,19 @@
      "when": "1949/1956",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Hilton Cincinnati Netherland Plaza, West 5th Street, West Fourth Street Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45210, United States",
+   "geo": "osm"
   },
   {
    "id": "north-bend-road-1573",
    "name": "1573 North Bend Road, College Hill",
    "kind": "residence",
    "area": "College Hill, Cincinnati, OH",
-   "lat": 39.2006,
-   "lng": -84.5463,
-   "precision": "neighborhood",
+   "lat": 39.202933,
+   "lng": -84.547098,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1573 North Bend Rd, Cincinnati, OH",
    "raw_names": [
@@ -28066,16 +28211,18 @@
      "role": "residence",
      "when": "1936"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1573 W NORTH BEND RD, CINCINNATI, OH, 45224"
   },
   {
    "id": "nowlin-ave-168",
    "name": "168 Nowlin Ave, Greendale, IN",
    "kind": "residence",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.121322,
+   "lng": -84.867211,
+   "precision": "street",
    "target_precision": "address",
    "geocode_query": "168 Nowlin Ave, Greendale, IN",
    "raw_names": [
@@ -28093,16 +28240,19 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Nowlin Avenue, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+   "geo": "osm"
   },
   {
    "id": "oak-crest-evanston",
    "name": "Oak Crest Apartment Hotel, Evanston, IL",
    "kind": "residence",
    "area": "Evanston, IL",
-   "lat": 42.0451,
-   "lng": -87.6877,
-   "precision": "town",
+   "lat": 42.0464,
+   "lng": -87.686921,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Oak Crest, Evanston, IL",
    "raw_names": [
@@ -28136,16 +28286,19 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geonote": "The Oak Crest building at 1570 Oak Avenue.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "oakey-ave",
    "name": "Oakey Avenue, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
+   "lat": 39.112283,
+   "lng": -84.863072,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Oakey Ave, Lawrenceburg, IN",
    "note": "William Peter and Marie O'Shaughnessy's home (1920-1940s); Rosemary grew up here. W.P. II lived at 55 Oakey Ave in 1949.",
@@ -28236,16 +28389,19 @@
      "role": "census",
      "when": "1940"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Oakey Avenue, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+   "geo": "osm"
   },
   {
    "id": "observatory-ave-3044",
    "name": "3044 Observatory Ave, Cincinnati",
    "kind": "residence",
    "area": "Hyde Park, Cincinnati, OH",
-   "lat": 39.1376,
-   "lng": -84.4425,
-   "precision": "neighborhood",
+   "lat": 39.136722,
+   "lng": -84.429009,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3044 Observatory Ave, Cincinnati, OH",
    "raw_names": [
@@ -28257,16 +28413,18 @@
      "role": "residence",
      "when": "1996"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3044 OBSERVATORY AVE, CINCINNATI, OH, 45208"
   },
   {
    "id": "our-lady-of-lourdes-church",
    "name": "Our Lady of Lourdes Church, Cincinnati",
    "kind": "church",
    "area": "Westwood, Cincinnati, OH",
-   "lat": 39.15,
-   "lng": -84.6066,
-   "precision": "neighborhood",
+   "lat": 39.137639,
+   "lng": -84.617326,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Our Lady of Lourdes Church, Cincinnati, OH",
    "note": "Assumed to be the Westwood parish.",
@@ -28284,16 +28442,20 @@
      "role": "marriage",
      "when": "1970"
     }
-   ]
+   ],
+   "geonote": "Assumed to be the Westwood parish.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Our Lady of Lourdes Church, Lumardo Avenue, Westwood, Cincinnati, Hamilton County, Ohio, 45238, United States",
+   "geo": "osm"
   },
   {
    "id": "oxford-ave-110-terrace-park",
    "name": "110 Oxford Ave, Terrace Park, OH",
    "kind": "residence",
    "area": "Terrace Park, OH",
-   "lat": 39.1592,
-   "lng": -84.3091,
-   "precision": "town",
+   "lat": 39.164445,
+   "lng": -84.301754,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "110 Oxford Ave, Terrace Park, OH",
    "raw_names": [
@@ -28310,16 +28472,18 @@
      "role": "census",
      "when": "1920"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "110 OXFORD AVE, TERRACE PARK, OH, 45174"
   },
   {
    "id": "park-ave-2324",
    "name": "2324 Park Ave, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.123647,
+   "lng": -84.486366,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "2324 Park Ave, Cincinnati, OH",
    "raw_names": [
@@ -28331,16 +28495,18 @@
      "role": "census",
      "when": "1930"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "2324 PARK AVE, CINCINNATI, OH, 45206"
   },
   {
    "id": "phelps-apartments",
    "name": "The Phelps Apartments, East 4th Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.101675,
+   "lng": -84.504518,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "The Phelps, East 4th Street, Cincinnati, OH",
    "raw_names": [
@@ -28358,16 +28524,19 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Residence Inn by Marriott Cincinnati Downtown/The Phelps, 506, East 4th Street, Lytle Park Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45202, United States",
+   "geo": "osm"
   },
   {
    "id": "poplar-1271",
    "name": "1271 Poplar Ave, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.144123,
+   "lng": -90.018164,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1271 Poplar Ave, Memphis, TN",
    "raw_names": [
@@ -28379,16 +28548,18 @@
      "role": "residence",
      "when": "1971"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1271 POPLAR AVE, MEMPHIS, TN, 38104"
   },
   {
    "id": "queen-city-ave-2057",
    "name": "2057 Queen City Ave, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.128766,
+   "lng": -84.569661,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "2057 Queen City Ave, Cincinnati, OH",
    "raw_names": [
@@ -28400,16 +28571,18 @@
      "role": "residence",
      "when": "1946"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "2057 QUEEN CITY AVE, CINCINNATI, OH, 45214"
   },
   {
    "id": "riddle-road",
    "name": "Riddle Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.135712,
+   "lng": -84.524524,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Riddle Rd, Cincinnati, OH",
    "note": "Several Schmidt households lived side by side here (Gerhardt, Kiefer, Meyer, Tobin).",
@@ -28516,16 +28689,20 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geonote": "Records that name the road without a house number, or name several houses.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Riddle Road, University Heights, Clifton Heights–University Heights–Fairview, Cincinnati, Hamilton County, Ohio, 45220, United States",
+   "geo": "osm"
   },
   {
    "id": "riddle-road-449",
    "name": "449 Riddle Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.135487,
+   "lng": -84.522538,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "449 Riddle Rd, Cincinnati, OH",
    "raw_names": [
@@ -28559,16 +28736,18 @@
      "role": "birth",
      "when": "1911-12-02"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "449 RIDDLE RD, CINCINNATI, OH, 45220"
   },
   {
    "id": "riddle-road-646",
    "name": "646 Riddle Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.136076,
+   "lng": -84.528252,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "646 Riddle Rd, Cincinnati, OH",
    "raw_names": [
@@ -28631,16 +28810,18 @@
      "role": "birth",
      "when": "1912-09-29"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "646 RIDDLE RD, CINCINNATI, OH, 45220"
   },
   {
    "id": "riddle-road-650",
    "name": "650 Riddle Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.13609,
+   "lng": -84.528416,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "650 Riddle Rd, Cincinnati, OH",
    "raw_names": [
@@ -28657,16 +28838,18 @@
      "role": "census",
      "when": "1910"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "650 RIDDLE RD, CINCINNATI, OH, 45220"
   },
   {
    "id": "riddle-road-656",
    "name": "656 Riddle Road, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.136111,
+   "lng": -84.528661,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "656 Riddle Rd, Cincinnati, OH",
    "raw_names": [
@@ -28678,16 +28861,18 @@
      "role": "residence",
      "when": "1920"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "656 RIDDLE RD, CINCINNATI, OH, 45220"
   },
   {
    "id": "ridge-ave-141",
    "name": "141 Ridge Ave, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.103072,
+   "lng": -84.862972,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "141 Ridge Ave, Greendale, IN",
    "raw_names": [
@@ -28699,16 +28884,18 @@
      "role": "residence",
      "when": "1930"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "141 RIDGE AVE, GREENDALE, IN, 47025"
   },
   {
    "id": "ridge-ave-545",
    "name": "545 Ridge Ave, Greendale, IN",
    "kind": "residence",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.110684,
+   "lng": -84.860249,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "545 Ridge Ave, Greendale, IN",
    "raw_names": [
@@ -28720,16 +28907,18 @@
      "role": "residence",
      "when": "1926"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "545 RIDGE AVE, GREENDALE, IN, 47025"
   },
   {
    "id": "ridge-ave-6201",
    "name": "6201 Ridge Ave, Cincinnati",
    "kind": "residence",
    "area": "Pleasant Ridge, Cincinnati, OH",
-   "lat": 39.1867,
-   "lng": -84.4366,
-   "precision": "neighborhood",
+   "lat": 39.184839,
+   "lng": -84.427475,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "6201 Ridge Ave, Cincinnati, OH",
    "raw_names": [
@@ -28741,16 +28930,18 @@
      "role": "residence",
      "when": "1961"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "6201 RIDGE AVE, CINCINNATI, OH, 45213"
   },
   {
    "id": "ridge-ave-703",
    "name": "703 Ridge Ave, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.114241,
+   "lng": -84.85726,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "703 Ridge Ave, Greendale, IN",
    "raw_names": [
@@ -28762,16 +28953,18 @@
      "role": "residence",
      "when": "1926"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "703 RIDGE AVE, GREENDALE, IN, 47025"
   },
   {
    "id": "ridge-ave-lawrenceburg",
    "name": "Ridge Avenue, Greendale/Lawrenceburg, IN",
    "kind": "residence",
    "area": "Greendale, IN",
-   "lat": 39.1125,
-   "lng": -84.8644,
-   "precision": "town",
+   "lat": 39.118979,
+   "lng": -84.855948,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Ridge Ave, Greendale, IN",
    "note": "Victor (545) and Eugene (141, 703) O'Shaughnessy's homes.",
@@ -28809,16 +29002,19 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Ridge Avenue, Homestead, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+   "geo": "osm"
   },
   {
    "id": "rogers-park-place-6265",
    "name": "6265 Rogers Park Place, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.186384,
+   "lng": -84.416999,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "6265 Rogers Park Pl, Cincinnati, OH",
    "raw_names": [
@@ -28831,16 +29027,18 @@
      "when": "1960/1970",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "6265 ROGERS PARK PL, CINCINNATI, OH, 45213"
   },
   {
    "id": "sacred-heart-church",
    "name": "Sacred Heart Church, Camp Washington, Cincinnati",
    "kind": "church",
    "area": "Camp Washington, Cincinnati, OH",
-   "lat": 39.134,
-   "lng": -84.539,
-   "precision": "neighborhood",
+   "lat": 39.131894,
+   "lng": -84.533469,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Sacred Heart Church, 2733 Massachusetts Ave, Cincinnati, OH",
    "note": "At Marshall and Massachusetts Avenues; founded 1870 for German immigrants, near the family's Marshall Ave dairy.",
@@ -28885,16 +29083,19 @@
      "role": "funeral",
      "when": "1922"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Sacred Heart Church, Massachusetts Avenue, Camp Washington, Cincinnati, Hamilton County, Ohio, 45225, United States",
+   "geo": "osm"
   },
   {
    "id": "south-park-15900",
    "name": "15900 South Park Blvd, Shaker Heights, OH",
    "kind": "residence",
    "area": "Shaker Heights, OH",
-   "lat": 41.4739,
-   "lng": -81.537,
-   "precision": "town",
+   "lat": 41.483638,
+   "lng": -81.56962,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "15900 S Park Blvd, Shaker Heights, OH",
    "raw_names": [
@@ -28906,16 +29107,18 @@
      "role": "residence",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "15900 S PARK BLVD, SHAKER HEIGHTS, OH, 44120"
   },
   {
    "id": "st-andrew-church-milford",
    "name": "St. Andrew's Church, Milford, OH",
    "kind": "church",
    "area": "Milford, OH",
-   "lat": 39.1753,
-   "lng": -84.2944,
-   "precision": "town",
+   "lat": 39.176738,
+   "lng": -84.290393,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Andrew Church, Milford, OH",
    "raw_names": [
@@ -28927,16 +29130,19 @@
      "role": "funeral",
      "when": "1925"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Andrew the Apostle Catholic Church, 551, Main Street, Milford, Clermont County, Ohio, 45150, United States",
+   "geo": "osm"
   },
   {
    "id": "st-annes-convent",
    "name": "St. Anne's Convent, Melbourne, KY",
    "kind": "religious",
    "area": "Melbourne, KY",
-   "lat": 39.0306,
-   "lng": -84.3644,
-   "precision": "town",
+   "lat": 39.030154,
+   "lng": -84.380717,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Anne Convent, Melbourne, KY",
    "note": "Motherhouse of the Sisters of Divine Providence, on land Peter O'Shaughnessy donated in 1908. Peter, Emma, Rita and Mother Celeste are buried here.",
@@ -28984,16 +29190,18 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-edward-church",
    "name": "St. Edward's Church, Cincinnati",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.107588,
+   "lng": -84.523418,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Edward Church, Clark St, Cincinnati, OH",
    "raw_names": [
@@ -29011,16 +29219,19 @@
      "role": "funeral",
      "when": "1936"
     }
-   ]
+   ],
+   "geonote": "Stood at Clark and Mound Streets; closed in 1965.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-francis-de-sales-church",
    "name": "St. Francis de Sales Church, Cincinnati",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.129923,
+   "lng": -84.47645,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Francis de Sales Church, Madison Rd, Cincinnati, OH",
    "note": "Assumed to be the Walnut Hills church in Cincinnati, where the Uihleins lived (a Covington parish has the same name).",
@@ -29038,16 +29249,20 @@
      "role": "marriage",
      "when": "1914-06-02"
     }
-   ]
+   ],
+   "geonote": "Assumed to be the Cincinnati church; Covington has a parish of the same name.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "checked by hand",
+   "geo": "osm"
   },
   {
    "id": "st-james-cemetery-white-oak",
    "name": "St. James Cemetery, White Oak, OH",
    "kind": "cemetery",
    "area": "White Oak, OH",
-   "lat": 39.2131,
-   "lng": -84.5994,
-   "precision": "town",
+   "lat": 39.204275,
+   "lng": -84.602603,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. James Cemetery, White Oak, Cincinnati, OH",
    "raw_names": [
@@ -29064,16 +29279,18 @@
      "role": "burial",
      "when": "2011"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-james-of-the-valley",
    "name": "St. James of the Valley Church, Wyoming, OH",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.225542,
+   "lng": -84.472923,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. James of the Valley, Wyoming, OH",
    "raw_names": [
@@ -29085,7 +29302,9 @@
      "role": "funeral",
      "when": "2011"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-johns-church",
@@ -29111,16 +29330,17 @@
      "role": "marriage",
      "when": "1879-11-19"
     }
-   ]
+   ],
+   "geonote": "The records don't say which St. John's this was."
   },
   {
    "id": "st-joseph-cemetery",
    "name": "St. Joseph Cemetery, Price Hill, Cincinnati",
    "kind": "cemetery",
    "area": "Price Hill, Cincinnati, OH",
-   "lat": 39.1095,
-   "lng": -84.588,
-   "precision": "neighborhood",
+   "lat": 39.104042,
+   "lng": -84.598872,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Joseph New Cemetery, Cincinnati, OH",
    "note": "Assumed to be St. Joseph New Cemetery (with its mausoleum); there is also an older St. Joseph Cemetery on W. 8th St.",
@@ -29212,16 +29432,18 @@
      "role": "burial",
      "when": "1897"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-joseph-old-cemetery",
    "name": "St. Joseph (Old) Cemetery, Price Hill, Cincinnati",
    "kind": "cemetery",
    "area": "Price Hill, Cincinnati, OH",
-   "lat": 39.1095,
-   "lng": -84.588,
-   "precision": "neighborhood",
+   "lat": 39.103333,
+   "lng": -84.577778,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Old St. Joseph Cemetery, Cincinnati, OH",
    "raw_names": [
@@ -29243,16 +29465,18 @@
      "role": "burial",
      "when": "1893"
     }
-   ]
+   ],
+   "geocoder": "Wikipedia",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-lawrence-church",
    "name": "St. Lawrence Church, Lawrenceburg, IN",
    "kind": "church",
    "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
+   "lat": 39.097042,
+   "lng": -84.852649,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Lawrence Church, Lawrenceburg, IN",
    "raw_names": [
@@ -29276,16 +29500,19 @@
      "role": "funeral",
      "when": "1968"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "St. Lawrence Catholic Church, 542, Walnut Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+   "geo": "osm"
   },
   {
    "id": "st-louis-church-memphis",
    "name": "St. Louis Catholic Church, Memphis, TN",
    "kind": "church",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.125368,
+   "lng": -89.888143,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Louis Catholic Church, Memphis, TN",
    "raw_names": [
@@ -29297,16 +29524,19 @@
      "role": "funeral",
      "when": "2011"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Louis Catholic Church, South White Station Road, East Memphis, Memphis, Shelby County, West Tennessee, Tennessee, 38117, United States",
+   "geo": "osm"
   },
   {
    "id": "st-luke-hospital",
    "name": "St. Luke Hospital, Fort Thomas, KY",
    "kind": "hospital",
    "area": "Fort Thomas, KY",
-   "lat": 39.0751,
-   "lng": -84.4472,
-   "precision": "town",
+   "lat": 39.078552,
+   "lng": -84.46687,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Elizabeth Fort Thomas, Fort Thomas, KY",
    "note": "Assumed to be St. Luke Hospital in Fort Thomas (now St. Elizabeth Fort Thomas).",
@@ -29319,16 +29549,20 @@
      "role": "death",
      "when": "1971-08-16"
     }
-   ]
+   ],
+   "geonote": "Assumed to be the hospital that is now St. Elizabeth Fort Thomas.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Elizabeth Fort Thomas, 85, North Grand Avenue, Fort Thomas, Campbell County, Kentucky, 41075, United States",
+   "geo": "osm"
   },
   {
    "id": "st-marys-cemetery",
    "name": "St. Mary's Cemetery, St. Bernard, OH",
    "kind": "cemetery",
    "area": "St. Bernard, OH",
-   "lat": 39.1673,
-   "lng": -84.4985,
-   "precision": "town",
+   "lat": 39.166418,
+   "lng": -84.488725,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Mary Cemetery, St. Bernard, OH",
    "raw_names": [
@@ -29455,16 +29689,19 @@
      "role": "burial",
      "when": "1884"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Mary’s Cemetery, North Avondale, Saint Bernard, Hamilton County, Ohio, United States",
+   "geo": "osm"
   },
   {
    "id": "st-marys-church-hyde-park",
    "name": "St. Mary's Church, Hyde Park",
    "kind": "church",
    "area": "Hyde Park, Cincinnati, OH",
-   "lat": 39.1376,
-   "lng": -84.4425,
-   "precision": "neighborhood",
+   "lat": 39.138771,
+   "lng": -84.43811,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Mary Church, Hyde Park, Cincinnati, OH",
    "raw_names": [
@@ -29481,16 +29718,19 @@
      "role": "funeral",
      "when": "2002"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Mary Church, 2853, Erie Avenue, Hyde Park, Cincinnati, Hamilton County, Ohio, 45208, United States",
+   "geo": "osm"
   },
   {
    "id": "st-marys-hospital",
    "name": "St. Mary's Hospital, Cincinnati",
    "kind": "hospital",
    "area": "West End, Cincinnati, OH",
-   "lat": 39.111,
-   "lng": -84.528,
-   "precision": "neighborhood",
+   "lat": 39.1089,
+   "lng": -84.5279,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Betts St & Linn St, Cincinnati, OH",
    "note": "At Betts and Linn Streets in the West End; run by the Sisters of the Poor of St. Francis, 1859-1971.",
@@ -29509,16 +29749,19 @@
      "role": "funeral",
      "when": "1917"
     }
-   ]
+   ],
+   "geonote": "Stood at Betts and Linn Streets.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-monica-cathedral",
    "name": "St. Monica Cathedral, Cincinnati",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.128158,
+   "lng": -84.523662,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Monica St. George Church, Cincinnati, OH",
    "raw_names": [
@@ -29535,16 +29778,19 @@
      "role": "marriage",
      "when": "1949-06-18"
     }
-   ]
+   ],
+   "geonote": "Now St. Monica-St. George Church, on West McMillan Street.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-vincent-ferrer-church",
    "name": "St. Vincent Ferrer Church, Kenwood",
    "kind": "church",
    "area": "Kenwood, OH",
-   "lat": 39.2048,
-   "lng": -84.376,
-   "precision": "neighborhood",
+   "lat": 39.196067,
+   "lng": -84.382373,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Vincent Ferrer Church, Kenwood, OH",
    "raw_names": [
@@ -29561,16 +29807,19 @@
      "role": "funeral",
      "when": "1986"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Vincent Ferrer Catholic Church, American Way, Harewood Acres, Kenwood, Sycamore Township, Hamilton County, Ohio, 45236, United States",
+   "geo": "osm"
   },
   {
    "id": "st-xavier-church",
    "name": "St. Francis Xavier Church, Cincinnati",
    "kind": "church",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.103254,
+   "lng": -84.508559,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Francis Xavier Church, Sycamore St, Cincinnati, OH",
    "raw_names": [
@@ -29582,16 +29831,18 @@
      "role": "funeral",
      "when": "1956"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "st-xavier-high-school",
    "name": "St. Xavier High School, Cincinnati",
    "kind": "school",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.20956,
+   "lng": -84.505302,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "St. Xavier High School, Cincinnati, OH",
    "raw_names": [
@@ -29603,16 +29854,19 @@
      "role": "funeral",
      "when": "1978"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Saint Xavier High School, 600, West North Bend Road, Finneytown, Cincinnati, Springfield Township, Hamilton County, Ohio, 45224, United States",
+   "geo": "osm"
   },
   {
    "id": "stathem-ave-345",
    "name": "345 Stathem Ave, Westwood",
    "kind": "residence",
    "area": "Westwood, Cincinnati, OH",
-   "lat": 39.15,
-   "lng": -84.6066,
-   "precision": "neighborhood",
+   "lat": 39.150517,
+   "lng": -84.602005,
+   "precision": "street",
    "target_precision": "address",
    "geocode_query": "345 Stathem Ave, Cincinnati, OH",
    "raw_names": [
@@ -29623,16 +29877,20 @@
      "id": "julius-p-uihlein-iii",
      "role": "residence"
     }
-   ]
+   ],
+   "geonote": "No number 345 exists on the street today.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Stathem Avenue, Westwood Business District, Westwood, Cincinnati, Hamilton County, Ohio, 45211, United States",
+   "geo": "osm"
   },
   {
    "id": "tebbs-ave-244",
    "name": "244 Tebbs Ave, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
+   "lat": 39.114204,
+   "lng": -84.865407,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "244 Tebbs Ave, Lawrenceburg, IN",
    "raw_names": [
@@ -29644,16 +29902,18 @@
      "role": "residence",
      "when": "1949"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "244 TEBBS AVE, LAWRENCEBURG, IN, 47025"
   },
   {
    "id": "telford-ave-3435",
    "name": "3435 Telford Ave, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.144742,
+   "lng": -84.520571,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3435 Telford St, Cincinnati, OH",
    "raw_names": [
@@ -29665,7 +29925,9 @@
      "role": "residence",
      "when": "1962"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3435 TELFORD ST, CINCINNATI, OH, 45220"
   },
   {
    "id": "town-altenberge",
@@ -30367,16 +30629,17 @@
      "role": "census",
      "when": "1880"
     }
-   ]
+   ],
+   "geonote": "Trim Street no longer exists, so this is pinned at the city."
   },
   {
    "id": "vine-street-425",
    "name": "425 Vine Street, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.109875,
+   "lng": -84.515173,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "Vine St, Cincinnati, OH",
    "note": "Pre-1896 house number (Marie Agatha Uihlein's birthplace, 1891).",
@@ -30389,16 +30652,20 @@
      "role": "birth",
      "when": "1891-01-14"
     }
-   ]
+   ],
+   "geonote": "An 1891 house number, from before Cincinnati renumbered its streets, so only the street is known.",
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Vine Street, Vine Street Business District, Over-the-Rhine, Cincinnati, Hamilton County, Ohio, 45210, United States",
+   "geo": "osm"
   },
   {
    "id": "vinton-ave-136",
    "name": "136 Vinton Ave, Memphis, TN",
    "kind": "residence",
    "area": "Memphis, TN",
-   "lat": 35.1495,
-   "lng": -90.049,
-   "precision": "town",
+   "lat": 35.130554,
+   "lng": -90.013668,
+   "precision": "street",
    "target_precision": "address",
    "geocode_query": "136 Vinton Ave, Memphis, TN",
    "raw_names": [
@@ -30410,16 +30677,19 @@
      "role": "residence",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Vinton Avenue, Annesdale Park, Midtown, Memphis, Shelby County, West Tennessee, Tennessee, 38104, United States",
+   "geo": "osm"
   },
   {
    "id": "wakefield-dr-704",
    "name": "704 Wakefield Drive, Cincinnati",
    "kind": "residence",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.12289,
+   "lng": -84.423037,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "704 Wakefield Dr, Cincinnati, OH",
    "raw_names": [
@@ -30432,16 +30702,18 @@
      "when": "1930/1934",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "704 WAKEFIELD DR, CINCINNATI, OH, 45226"
   },
   {
    "id": "washington-st-321-zanesville",
    "name": "321 Washington St, Zanesville, OH",
    "kind": "residence",
    "area": "Zanesville, OH",
-   "lat": 39.9403,
-   "lng": -82.0132,
-   "precision": "town",
+   "lat": 39.934758,
+   "lng": -82.009018,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "321 Washington St, Zanesville, OH",
    "raw_names": [
@@ -30459,16 +30731,18 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "321 WASHINGTON ST, ZANESVILLE, OH, 43701"
   },
   {
    "id": "west-baden-college",
    "name": "West Baden College (Jesuit), West Baden Springs, IN",
    "kind": "religious",
    "area": "West Baden Springs, IN",
-   "lat": 38.5667,
-   "lng": -86.6189,
-   "precision": "town",
+   "lat": 38.567309,
+   "lng": -86.618483,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "West Baden Springs Hotel, IN",
    "note": "The Jesuits ran a seminary in the West Baden Springs Hotel building from 1934 to 1964.",
@@ -30487,16 +30761,19 @@
      "role": "census",
      "when": "1950"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "West Baden Springs, West Baden Avenue, West Baden Springs, Orange County, Indiana, 47469, United States",
+   "geo": "osm"
   },
   {
    "id": "west-eighth-street-3514",
    "name": "3514 West Eighth Street, Cincinnati",
    "kind": "residence",
    "area": "Price Hill, Cincinnati, OH",
-   "lat": 39.1095,
-   "lng": -84.588,
-   "precision": "neighborhood",
+   "lat": 39.105969,
+   "lng": -84.570089,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "3514 W 8th St, Cincinnati, OH",
    "raw_names": [
@@ -30509,16 +30786,18 @@
      "when": "1890/1915",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "3514 W 8TH ST, CINCINNATI, OH, 45205"
   },
   {
    "id": "winfield-place-1130",
    "name": "1130 Winfield Place, Price Hill",
    "kind": "residence",
    "area": "Price Hill, Cincinnati, OH",
-   "lat": 39.1095,
-   "lng": -84.588,
-   "precision": "neighborhood",
+   "lat": 39.113109,
+   "lng": -84.584094,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "1130 Winfield Ave, Cincinnati, OH",
    "raw_names": [
@@ -30531,16 +30810,18 @@
      "when": "1890/1915",
      "when_estimated": true
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "1130 WINFIELD AVE, CINCINNATI, OH, 45205"
   },
   {
    "id": "xavier-university",
    "name": "Xavier University, Cincinnati",
    "kind": "school",
    "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
+   "lat": 39.151308,
+   "lng": -84.470835,
+   "precision": "landmark",
    "target_precision": "landmark",
    "geocode_query": "Xavier University, Cincinnati, OH",
    "raw_names": [
@@ -30552,16 +30833,19 @@
      "role": "funeral",
      "when": "1981"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "Xavier University, Saint Francis Xavier Way, O’Bryonville, Evanston, Cincinnati, Hamilton County, Ohio, 45207, United States",
+   "geo": "osm"
   },
   {
    "id": "york-street-835",
    "name": "835 York Street, Newport, KY",
    "kind": "residence",
    "area": "Newport, KY",
-   "lat": 39.0914,
-   "lng": -84.4958,
-   "precision": "town",
+   "lat": 39.087862,
+   "lng": -84.492115,
+   "precision": "address",
    "target_precision": "address",
    "geocode_query": "835 York St, Newport, KY",
    "raw_names": [
@@ -30585,16 +30869,18 @@
      "role": "census",
      "when": "1900"
     }
-   ]
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "835 YORK ST, NEWPORT, KY, 41071"
   },
   {
    "id": "york-street-newport",
    "name": "York Street, Newport, KY",
    "kind": "residence",
    "area": "Newport, KY",
-   "lat": 39.0914,
-   "lng": -84.4958,
-   "precision": "town",
+   "lat": 39.088695,
+   "lng": -84.492957,
+   "precision": "street",
    "target_precision": "street",
    "geocode_query": "York St, Newport, KY",
    "note": "Peter and Emma O'Shaughnessy's home: 225 York St (1880) and 835 York St (1900-1920, built 1874).",
@@ -30711,7 +30997,10 @@
      "role": "census",
      "when": "1910"
     }
-   ]
+   ],
+   "geocoder": "OpenStreetMap Nominatim",
+   "geocoder_match": "York Street, Clifton, Newport, Campbell County, Kentucky, 41071, United States",
+   "geo": "osm"
   }
  ]
 }

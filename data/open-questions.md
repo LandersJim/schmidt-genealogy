@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-22, after Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
 
-Numbers: new questions take the next free number (next: Q92).
+Numbers: new questions take the next free number (next: Q93).
 
 ---
 
@@ -28,6 +28,7 @@ The same layout: background, what we have, what the site shows, and my guess.
 - **Q5. Two empty tabs.** The Uihlein spreadsheet has empty tabs named "Maria" and "Julius H" (the "Kate" tab turned out to be Catharine Toully Uihlein). **Question:** who were Maria and Julius H meant to be?
 - **Q27. Calmer Uihlein's 1931 engagement.** A 1931 clipping announces the engagement of Calmer Uihlein, "fellow UC student", to Mary Helen Layne. The tree shows Henry Calmer Uihlein (1892-1974) married to Margaret Ott (1906-1997), and in 1931 he would have been 38. *The clipping is linked to him as "uncertain".* **Question:** is it the same Calmer?
 - **Census questions.** **Q87:** Thomas and Rosemary's 1950 address is written "1047 Kries"; which street and town is that? *Shown as written, with no map pin.* **Q88:** Mayme Meyer's 1940 row counts three children at home, but only Paul and Mary were living as far as we know. Who was the third? **Q91:** the 1900 census says Emma O'Shaughnessy had 7 living children, but we know of 8 alive then. John (born 1882) has no 1900 row. Was he away?
+- **Q92. Addresses the map can't place.** (a) 8953 Harrison Lane, Mt. Carmel (Julius Uihlein II) and 663 Dedge Ave, Lawrenceburg (Eugene O'Shaughnessy, 1920): no such streets on today's maps. Are they spelled right? (b) 345 Stathem Ave, Westwood (Julius Uihlein III): the street exists, but not that number. (c) 207 5th Street, Lexington (Mary Tocher, 1910): East or West Fifth? *The first two are pinned at the town, the others on the street, all marked approximate.*
 - **Gaps, only if she knows.** These are missing facts; the site just leaves them blank:
   - **Q10:** parents of the spouses Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, Kittie Deepe and Edward I. Davies.
   - **Q11:** Wilhelm and Elizabeth Wenning had 7 children (1900 census), but only 6 are named. Who was the seventh?
@@ -59,6 +60,7 @@ These are in the data now. Tell me only if any is wrong.
 
 - **A17.** Place guesses for the map: St. Francis de Sales Church (the 1914 wedding) is the Walnut Hills church in Cincinnati, not Covington's. Blessed Sacrament (Larry and Charlotte's wedding) is in Fort Mitchell, KY. Our Lady of Lourdes (Greg Schmidt's wedding) is in Westwood. "St. Joseph Cemetery" is St. Joseph New Cemetery in Price Hill. St. Luke Hospital (Mother Celeste) is in Fort Thomas, KY. Jewish Hospital (Rose Eckert) is in Cincinnati. "Hannover" is pinned at the city, though it may mean the Kingdom of Hanover. "Westfalen" is pinned at Altenberge, where Wilhelm Wenning was baptised.
 - **A18.** The 1850-1870 census numbers such as "1633 8th Ward" are dwelling numbers, not street addresses, so they map to Cincinnati's 8th Ward as a whole. Pre-1896 Cincinnati house numbers (for example 146 Laurel and 382 John St) map to the street only, because the city renumbered its streets in the 1890s.
+- **A19.** Street-level map pins (2026-12-22): 13A Evans Place (Dr. Wenning, 1910) is on today's Cornell Place, because the 1913 county street index lists Evans Place as its former name. Laurel Street is today's Ezzard Charles Drive. The dairy is pinned at 2803 Marshall Avenue (1900 census), at the McMicken corner named in the directories. The Tochers' Oak Crest in Evanston is the Oak Crest building at 1570 Oak Avenue. House numbers from the late 1890s on are assumed to match today's numbering.
 
 ---
 

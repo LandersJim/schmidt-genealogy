@@ -371,9 +371,17 @@ for pid, g in G.P.items():
     e = dict(id=pid, name=g['name'], kind=g['kind'], area=town[0], lat=town[1], lng=town[2], precision=town[3],
              target_precision=g['target'], geocode_query=g.get('q'), note=g.get('note'), raw_names=[], people=[])
     hit = cache.get(g.get('q') or '')
+    if pid in G.PINS:
+        hit = dict(zip(('lat', 'lng', 'precision', 'source'), G.PINS[pid]), match='checked by hand')
+    elif pid in G.NO_PIN:
+        hit = None
+    if pid in G.GEONOTES:
+        e['geonote'] = G.GEONOTES[pid]
     if hit and hit.get('lat') is not None:
         e.update(lat=hit['lat'], lng=hit['lng'], precision=hit.get('precision', g['target']), geocoder=hit.get('source'),
                  geocoder_match=hit.get('match'))
+        if 'OpenStreetMap' in (hit.get('source') or ''):
+            e['geo'] = 'osm'  # needs the OpenStreetMap credit on the map
     gaz[pid] = e
 
 
