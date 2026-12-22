@@ -12,7 +12,6 @@ Numbers: new questions take the next free number (next: Q92).
 Each question gives the background, what the sources say, what the site shows now, and my suggestion. Answer by number (for example "Q58: yes").
 
 - **Q81. New relatives found in the research.** The research turned up about 20 people who aren't in the family data yet: Emma Daly's brothers and sisters and her father's second wife, Henriette Wenning's husband and children, Louis Wenning's wife and sons, the parents of Philippus and Catharine Uihlein, some Bruhl cousins, and a possible sister of Peter O'Shaughnessy. Each one is set out in [q81-people-to-review.md](research/q81-people-to-review.md) with the relationship, the evidence, how sure I am (45% to 90%) and a link to the source. *The site shows none of them.* **Suggestion:** add the ones at 85% or more (Carrie and Joseph Daly, John B. Daly, John Bruhl Fanger) and the "probably" ones you're comfortable with. Reply "Q81: add ..." or "all".
-- **Q12 / Q75. Fr. Don O'Shaughnessy's ordination and death dates.** His notes run only to 2010, and a 1955 Lawrenceburg clipping seems to report his ordination. The online research found his ordination year (1955) and full death date (8 Jul 2013), but they come from a finding you asked me to keep off the site until you decide on it (G6 in the research file). *The site shows his death year, 2013, from the family tree, and no ordination date.* **Question:** may I use just those two dates? **Suggestion:** yes; the dates alone say nothing sensitive.
 ## For Kristen
 
 The same layout: background, what we have, what the site shows, and my guess.
@@ -65,6 +64,8 @@ These are in the data now. Tell me only if any is wrong.
 
 ## Resolved
 
+- **Q12 / Q75.** Fr. Don's dates go on the site: ordained 15 Jun 1955 at West Baden College (Dearborn County Register, 9 Jun 1955) and died 8 Jul 2013 (online research; no source linked, by choice). Nothing else from finding G6. *(Jim, 2026-12-22)*
+- **Mary Beth's sisters.** Kay, Lynn, Patty and Marylee added, from their mother's 2020 obituary; married names not known. *(Jim, 2026-12-22)*
 - **Q86.** Julius Uihlein III's 1943 court-martial (Cincinnati Post, 3 and 4 May 1944) may go in the Wars story. *(Jim, 2026-12-22)*
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
