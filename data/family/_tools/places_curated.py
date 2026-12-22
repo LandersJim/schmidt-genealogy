@@ -62,6 +62,7 @@ TOWNS = {
     'england': ('England', 52.3555, -1.1743, 'region'),
     'sandusky-oh': ('Sandusky, OH', 41.4489, -82.7080, 'town'),
     'erie-pa': ('Erie, PA', 42.1292, -80.0851, 'town'),
+    'belgium': ('Belgium', 50.6403, 4.6667, 'region'),
 }
 
 P = {}
@@ -167,6 +168,12 @@ p('st-annes-convent', "St. Anne's Convent, Melbourne, KY", 'religious', 'melbour
 p('xavier-university', 'Xavier University, Cincinnati', 'school', 'cincinnati', 'Xavier University, Cincinnati, OH', 'landmark')
 p('st-xavier-high-school', 'St. Xavier High School, Cincinnati', 'school', 'cincinnati', 'St. Xavier High School, Cincinnati, OH', 'landmark')
 # ---------------- Churches ----------------
+p('corpus-christi-newport', 'Corpus Christi Church, Newport, KY', 'church', 'newport-ky', None, 'town', note='Newport\'s German parish; exact site not looked up.')
+p('vine-street-425', '425 Vine Street, Cincinnati', 'residence', 'cincinnati', 'Vine St, Cincinnati, OH', 'street', note='Pre-1896 house number (Marie Agatha Uihlein\'s birthplace, 1891).')
+p('dayton-street-835', '835 Dayton Street, Cincinnati', 'residence', 'cincinnati', '835 Dayton St, Cincinnati, OH', 'address')
+p('st-joseph-old-cemetery', 'St. Joseph (Old) Cemetery, Price Hill, Cincinnati', 'cemetery', 'price-hill', 'Old St. Joseph Cemetery, Cincinnati, OH', 'landmark')
+p('calvary-cemetery-memphis', 'Calvary Cemetery, Memphis, TN', 'cemetery', 'memphis', 'Calvary Cemetery, Memphis, TN', 'landmark')
+p('mount-calvary-cemetery', 'Mount Calvary Cemetery', 'cemetery', 'cincinnati', None, 'town', note='City not confirmed.')
 p('sacred-heart-church', 'Sacred Heart Church, Camp Washington, Cincinnati', 'church', 'camp-washington',
   'Sacred Heart Church, 2733 Massachusetts Ave, Cincinnati, OH', 'landmark',
   note='At Marshall and Massachusetts Avenues; founded 1870 for German immigrants, near the family\'s Marshall Ave dairy (research M7).')
@@ -218,11 +225,15 @@ p('baptist-memorial-memphis', 'Baptist Memorial Hospital, Memphis', 'hospital', 
 # ---------------- Towns, counties, regions (no street lookup) ----------------
 for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chicago', 'oak-park-il', 'richmond-in', 'memphis', 'ogden-ar',
             'les-cheneaux', 'st-petersburg-fl', 'campbell-county-ky', 'cook-county-il', 'cuyahoga-county-oh', 'hamilton-county-oh',
-            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england', 'sandusky-oh', 'erie-pa',
+            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england', 'sandusky-oh', 'erie-pa', 'belgium',
             'price-hill'):
     p('town-' + key, TOWNS[key][0], 'area', key)
 
 ALIASES = [
+    (r'st\.? joseph old|old st\.? joseph', 'st-joseph-old-cemetery'),
+    (r'calvary cemetery, memphis', 'calvary-cemetery-memphis'), (r'mount calvary', 'mount-calvary-cemetery'),
+    (r'corpus christi', 'corpus-christi-newport'), (r'^425 vine', 'vine-street-425'), (r'^835 dayton', 'dayton-street-835'),
+    (r'^belgium$', 'town-belgium'),
     (r'^1577 elizabeth place|^elizabeth place', 'elizabeth-place-1577'),
     (r'^449 riddle', 'riddle-road-449'), (r'^646 riddle', 'riddle-road-646'), (r'^650 riddle', 'riddle-road-650'),
     (r'^656 riddle', 'riddle-road-656'), (r'^riddle r', 'riddle-road'),

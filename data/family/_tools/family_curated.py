@@ -170,8 +170,8 @@ p('baby-oshaughnessy-1925', 'Baby', O, born=dict(date='1925-01-30', place=H), di
 p('hugh-oshaughnessy', 'Hugh', O, sex='M', aka=['Hugh Shaughnessy'], died=dict(date='1875-12-03'))
 p('bridgett-mcdermott', 'Bridgett', 'McDermott', married=O, sex='F')
 p('esther-spain', 'Esther', O, married='Spain', sex='F', note='Remained in Ireland.')
-p('michael-v-daly', 'Michael', 'Daly', middle='V.', sex='M', born=dict(date='1821'), died=dict(date='1898'))
-p('mary-a-sullivan-daly', 'Mary', 'Sullivan', middle='A.', married='Daly', sex='F', born=dict(date='1835'), died=dict(date='1887'))
+p('michael-v-daly', 'Michael', 'Daly', middle='Victor', sex='M', aka=['M. V. Daly'], born=dict(date='1821'), died=dict(date='1898'))
+p('mary-a-sullivan-daly', 'Mary', 'Sullivan', middle='A.', married='Daly', sex='F', aka=['Maria Agnes Sullivan'], born=dict(date='1835'), died=dict(date='1887'))
 p('dorothy-tocher', 'Dorothy', 'Tocher', middle='Rose Mary', married='McFaul', sex='F', aka=['Dorothy Schulz'],
   born=dict(date='1907'), died=dict(date='2001'))
 p('marilee-mcfaul', 'Marilee', 'McFaul', sex='F')
@@ -239,7 +239,7 @@ p('agatha-reiser-wetterer', 'Agatha', 'Reiser', married='Wetterer', sex='F', bor
 # ------------------------------- Wenning -----------------------------------
 p('wilhelm-wenning', 'Wilhelm', 'Wenning', sex='M', aka=['William Wenning'], born=dict(place='Westfalen, Prussia'),
   note='Baptised 1822-06-06 at Sankt Johannes, Altenberge, Westfalen.')
-p('elizabeth-goas-wenning', 'Elizabeth', 'Goas', married='Wenning', sex='F', nick=['Lizzy'], aka=['Elizett'],
+p('elizabeth-goas-wenning', 'Elizabeth', 'Goas', married='Wenning', sex='F', nick=['Lizzy'], aka=['Elizett', 'Lizette', 'Lizetta Goos'],
   born=dict(place='Hannover, Germany'), died=dict(place="St. Mary's Hospital, Cincinnati, OH"))
 p('william-h-wenning', 'William', 'Wenning', middle='Henry', sex='M', prefix='Dr.', suffix='Sr.', aka=['Wilhelm Heinrich Wenning'],
   born=dict(date='1851', source=TREE))
@@ -247,7 +247,8 @@ p('fannie-bruhl-wenning', 'Francisca', 'Bruhl', middle='Xavier', married='Wennin
 p('sylvia-wenning', 'Sylvia', 'Wenning', middle='Maria Magdalina', sex='F', born=dict(date='1876', source=TREE))
 p('gustav-bruno-wenning', 'Gustav', 'Wenning', middle='Bruno', sex='M', aka=['Gustave'])
 p('myra-wenning', 'Myra', 'Wenning', middle='Henrietta Charlotte', sex='F')
-p('dr-theodore-wenning', 'Theodore', 'Wenning', middle='Heinrich', prefix='Dr.', sex='M', aka=['Theodore Henry', 'Theo', 'Theodore H Wenning Jr'],
+p('dr-theodore-wenning', 'Theodore', 'Wenning', middle='Heinrich', prefix='Dr.', sex='M', aka=['Theodore Henry', 'Theo'],
+  note='The family tree calls him "Theodore H Wenning Jr", but his father was William H.; the "Jr" looks like a quirk of the tree.',
   born=dict(place='Cincinnati, OH'), died=dict(date='1977-02', approx=True, guess='Year from the death row; month from its source, Cincinnati Post 2/14/1977'))
 p('alma-wenning', 'Alma', 'Wenning', middle='Maria', sex='F', born=dict(date='1888', source=TREE), died=dict(place='St. Petersburg, FL'))
 p('laura-wenning', 'Laura', 'Wenning', middle='Lizette', sex='F', aka=['Laura Elizabeth'])
@@ -292,7 +293,8 @@ p('arthur-gustav-bruhl', 'Arthur', 'Bruhl', middle='Gustav', sex='M', born=dict(
 p('clara-bruhl-dowling', 'Clara', 'Bruhl', middle='Marie', married='Dowling', sex='F', aka=['Mrs. E.A. Dowling'],
   born=dict(date='1887'), died=dict(date='1938'))
 p('ida-bruhl-fanger', 'Ida', 'Bruhl', middle='T.', married='Fanger', sex='F', aka=['Ida Farger'], born=dict(date='1889', source=TREE))
-p('john-fanger-jr', 'John', 'Fanger', suffix='Jr.', sex='M', aka=['John Farger, Jr'])
+p('john-fanger-jr', 'John', 'Fanger', middle='C.', sex='M', aka=['John Farger, Jr', 'John Fanger Jr.'],
+  note='"John C. Fanger" on his son\'s 1911 birth record.')
 p('regina-bruhl-stertsman', 'Regina', 'Bruhl', middle='H.', married='Stertsman', sex='F', born=dict(date='1895', source=TREE), died=dict(date='1935'))
 p('ruth-bruhl', 'Ruth', 'Bruhl', middle='C.', sex='F', born=dict(date='1891', source=TREE), died=dict(date='1926'))
 
@@ -359,7 +361,8 @@ u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-bro
 
 # O'Shaughnessy
 u('hugh-oshaughnessy', 'bridgett-mcdermott', ['peter-oshaughnessy', 'esther-spain'])
-u('michael-v-daly', 'mary-a-sullivan-daly', ['emma-daly-oshaughnessy'])
+u('michael-v-daly', 'mary-a-sullivan-daly', ['emma-daly-oshaughnessy'], married='1850-09-12', place='Corpus Christi Church, Newport, KY',
+  source='Corpus Christi, Newport, marriage register (KYGenWeb transcription)', note='Probably this couple: the names are common, but the town and years fit.')
 u('peter-oshaughnessy', 'emma-daly-oshaughnessy',
   ['victor-oshaughnessy', 'mary-oshaughnessy-tocher', 'rita-oshaughnessy', 'mother-celeste-oshaughnessy',
    'john-oshaughnessy',
@@ -417,7 +420,8 @@ u('nicolaus-wenning', 'gertrudis-hillebrand-wenning', ['wilhelm-wenning'])
 u('johann-heinrich-goas', 'margaret-kohrs-goas', ['elizabeth-goas-wenning'])
 u('wilhelm-wenning', 'elizabeth-goas-wenning',
   ['william-h-wenning', 'henriette-wenning-allard', 'charles-c-wenning', 'gustave-h-wenning', 'emma-wenning', 'louis-wenning'],
-  married='1850', source='1850, 1900 Census', ended='1907-02-24 (his death)')
+  married='1849', source='Find a Grave (memorial 131468961)', ended='1907-02-24 (his death)',
+  note='The 1850 and 1900 censuses suggest 1850; Find a Grave gives 1849, which fits their son\'s birth in June 1850.')
 u('william-h-wenning', 'fannie-bruhl-wenning',
   ['sylvia-wenning', 'gustav-bruno-wenning', 'elsa-wenning-schmidt', 'myra-wenning', 'dr-theodore-wenning',
    'alma-wenning', 'laura-wenning', 'margarette-wenning', 'eleanor-wenning-davies'],
@@ -688,3 +692,192 @@ FACTS = {
         dict(text='A jeweler by trade.', source=FAG, refs=['fag:131468961']),
     ],
 }
+
+
+# ===========================================================================
+# Jim's three rules (2026-12-22): 1) conflicting dates/spellings: best-supported, show the source;
+# 2) research findings: 85%+ go on the site, 60-84% go on marked "probably" (probably=True), lower stay off;
+#    new relatives and finding G6 still need Jim; 3) captions and undated homes: fix the clear ones, mark the rest
+#    as estimates. Applied here for everything in research/findings.md that qualifies.
+# ===========================================================================
+FAMILY_REFS['f-michael-v-daly+mary-a-sullivan-daly'] = ['https://www.usgenwebsites.org/KYCampbell/corpus1845marriages.htm']
+FAMILY_REFS['f-wilhelm-wenning+elizabeth-goas-wenning'] = ['fag:131468961']
+PROBABLY_FAMILIES = {'f-michael-v-daly+mary-a-sullivan-daly'}
+
+LAUREL = dict(place='Laurel Street, Cincinnati, OH', place_source='City birth record (the family lived at 146, later 126, Laurel St.)')
+DATES.update({
+    'john-wetterer': dict(died=dict(date='1911-11-07', place='835 Dayton St., Cincinnati, OH', probably=True,
+                                    source='Cincinnati death record', refs=['uc:f6ac1361'], others=[('1911', 'Family tree')])),
+    'clara-bruhl-dowling': dict(born=dict(date='1887-08-24', probably=True, source='Cincinnati birth record, mis-indexed under "Claas"',
+                                          basis='Same street and trade as her sister Ida\'s record, mother Katie, and her uncle Dr. W. H. Wenning attending.',
+                                          refs=['uc:8148cc56'], others=[('1887', 'Family tree')])),
+})
+# birth/death places from records (merged into the existing dates)
+PLACE_FIX = {
+    ('ted-schmidt', 'born'): dict(place='449 Riddle Road, Cincinnati, OH', refs=['uc:02469c04']),
+    ('fr-william-schmidt-sj', 'born'): dict(place='449 Riddle Road, Cincinnati, OH', refs=['uc:0d19676d']),
+    ('joseph-j-kiefer', 'born'): dict(place='646 Riddle Road, Cincinnati, OH'),
+    ('marie-agatha-uihlein-oshaughnessy', 'born'): dict(place='425 Vine St., Cincinnati, OH'),
+    ('sylvia-wenning', 'born'): LAUREL, ('gustav-bruno-wenning', 'born'): dict(LAUREL, refs=['uc:50e270cc']),
+    ('elsa-wenning-schmidt', 'born'): LAUREL, ('dr-theodore-wenning', 'born'): dict(LAUREL, refs=['uc:7c3ea3b4']),
+    ('alma-wenning', 'born'): LAUREL, ('laura-wenning', 'born'): dict(LAUREL, refs=['uc:f08bf94f']),
+    ('margarette-wenning', 'born'): dict(LAUREL, refs=['uc:5c89c4c5']), ('eleanor-wenning-davies', 'born'): LAUREL,
+    ('mariae-c-thoully-uihlein', 'born'): dict(place='Belgium', probably=True, place_source='Her 1897 death record says born in Belgium'),
+    ('capt-leo-uihlein', 'born'): dict(place='Dromersheim, Germany'),
+    ('emma-daly-oshaughnessy', 'died'): dict(place='835 York Street, Newport, KY', refs=['cna:TCT19230726-01.2.64']),
+    ('wilhelm-wenning', 'died'): dict(place='1329 Linn St., Cincinnati, OH', refs=['uc:38bef030']),
+}
+STJ_NEW = 'St. Joseph Cemetery, Price Hill'
+STJ_OLD = 'St. Joseph Old Cemetery'
+STM = 'St. Mary Cemetery, St. Bernard, OH'
+_NEW_BURIALS = {
+    'magdalena-reis-bruhl': dict(place=STM, source='Cincinnati death record', refs=['uc:08a32aa6']),
+    'phillie-feldman-bruhl': dict(place=STM, source='Cincinnati death record', refs=['uc:18c3f1a7']),
+    'oscar-bruhl': dict(refs=['uc:a0fd7d43']),
+    'michael-v-daly': dict(place=STJ_NEW, source='Find a Grave; Immaculate Conception, Newport, burial list', refs=['fag:51511762', 'https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm']),
+    'mary-a-sullivan-daly': dict(place=STJ_NEW, source='Find a Grave; Immaculate Conception, Newport, burial list', refs=['fag:51511692', 'https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm']),
+    'rosalia-oshaughnessy-bates': dict(place='Calvary Cemetery, Memphis, TN', source='Find a Grave', refs=['fag:155571955']),
+    'marie-celeste-oshaughnessy': dict(place='Greendale Cemetery, IN', source='Find a Grave (lot L-56, with her father)', refs=['fag:68786459']),
+    'william-peter-oshaughnessy': dict(refs=['fag:68786543']),
+    'peter-oshaughnessy': dict(refs=['fag:92446116']), 'emma-daly-oshaughnessy': dict(refs=['fag:92446136']),
+    'mother-celeste-oshaughnessy': dict(refs=['fag:92448613']), 'rita-oshaughnessy': dict(refs=['fag:92446145']),
+    'mary-oshaughnessy-tocher': dict(refs=['fag:202748829']),
+    'thomas-j-schmidt': dict(place=STM, probably=True, source='Find a Grave', refs=['fag:257288080']),
+    'elsa-wenning-schmidt': dict(place=STM, probably=True, source='Find a Grave', refs=['fag:257288059']),
+    'dr-theodore-wenning': dict(place=STM, probably=True, source='Find a Grave', refs=['fag:181855665']),
+    'rosemary-oshaughnessy-schmidt': dict(refs=['fag:257288042']), 'ted-schmidt': dict(refs=['fag:257288096']),
+    'dr-richard-schmidt': dict(refs=['fag:257288033']),
+    'gerhardt-schmidt': dict(refs=['fag:290756912']), 'lillian-schmidt': dict(refs=['fag:290756523']),
+    'clara-schmidt-kiefer': dict(refs=['fag:168671111']),
+    'george-joseph-tobin': dict(refs=['fag:61305091']), 'cecilia-schmidt-tobin': dict(refs=['fag:61305091']),
+    'julius-uihlein-i': dict(place=STJ_NEW, source='Find a Grave (Section 1, Lot 10, the Uihlein family lot)', refs=['fag:129228128']),
+    'euphronia-rose-uihlein': dict(place=STJ_NEW, source='Find a Grave (Uihlein family lot)', refs=['fag:129228116']),
+    'philippus-uihlein': dict(place=STJ_NEW, source='Find a Grave (Uihlein family lot)', refs=['fag:129228191']),
+    'mariae-c-thoully-uihlein': dict(place=STJ_NEW, source='Cincinnati death record; Find a Grave', refs=['uc:35e5e4a8', 'fag:129228190']),
+    'julius-uihlein-ii': dict(place=STJ_NEW, source='Find a Grave (Uihlein family lot)', refs=['fag:129228139']),
+    'h-calmer-uihlein': dict(place=STJ_NEW, source='Find a Grave (Uihlein family lot)', refs=['fag:129228209']),
+    'robert-f-uihlein': dict(place=STJ_NEW, source='Find a Grave (Uihlein family lot)', refs=['fag:129228141']),
+    'capt-leo-uihlein': dict(place=STJ_NEW, source='Find a Grave (Section 8, Lot 32)', refs=['fag:129228123']),
+    'rose-uihlein-eckert': dict(place=STM, probably=True, source='Find a Grave (Section 14, Lot 7)', refs=['fag:116276108']),
+    'hugh-oshaughnessy': dict(place=STJ_NEW, probably=True, source='Find a Grave (the death date matches; no family links)', refs=['fag:129306020']),
+    'wilhelm-wenning': dict(place=STJ_OLD, source='Cincinnati death record; Find a Grave (Sect. 5, Lot 54)', refs=['uc:38bef030', 'fag:131468961']),
+    'elizabeth-goas-wenning': dict(place=STJ_OLD, probably=True, source='Find a Grave (Sect. 5, Lot 54, beside Wilhelm)', refs=['fag:131469250']),
+    'gustave-h-wenning': dict(place=STJ_OLD, source='Cincinnati death record', refs=['uc:a8e77459']),
+    'henriette-wenning-allard': dict(refs=['fag:99894626'], place='Mount Calvary Cemetery (Holy Cross section)', source='Find a Grave', probably=True),
+    'theodore-a-bruhl': dict(refs=['fag:104597870']), 'charles-w-bruhl': dict(refs=['fag:104597857']),
+}
+for _k, _v in _NEW_BURIALS.items():
+    BURIALS[_k] = dict(BURIALS.get(_k, {}), **_v)
+FUNERALS = {
+    'betty-schmidt-schoettinger': dict(place="St. Mary's Church, Hyde Park", source='Her 2004 obituary (Legacy.com)',
+                                       refs=['https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027']),
+    'lawrence-oshaughnessy': dict(place='St. Louis Catholic Church, Memphis', source='His 2011 obituary (Legacy.com)',
+                                  refs=['https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375']),
+    'ruth-klein-oshaughnessy': dict(place='St. James of the Valley, Wyoming, OH', source='Her 2011 obituary (Legacy.com)',
+                                    refs=['https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427']),
+    'peter-oshaughnessy': dict(place='Immaculate Conception Church, Newport, KY', source='Catholic Telegraph obituary, 5 Aug 1926', refs=['cna:TCT19260805-01.2.49']),
+    'fr-robert-schmidt-sj': dict(place='Bellarmine Chapel, Xavier University', source='His 1999 death notice (GenLookups transcription)', refs=['https://genlookups.com/oh/webbbs_config.pl/read/681']),
+}
+# Undated homes (Q66): estimated periods; when_estimated=True.
+RESIDENCE_WHEN = {
+    ('h-calmer-uihlein', 'earlsview-court-3845'): ('1974', 'address in his 1974 obituary'),
+    ('capt-leo-uihlein', 'winfield-place-1130'): ('1890/1915', 'before his wife\'s death in 1915'),
+    ('capt-leo-uihlein', 'west-eighth-street-3514'): ('1890/1915', 'before his wife\'s death in 1915'),
+    ('dr-theodore-wenning', 'madison-road-1960'): ('1960/1977', 'his last years'),
+    ('euphronia-rose-uihlein', 'wakefield-dr-704'): ('1930/1934', 'her last years'),
+    ('julius-uihlein-ii', 'harrison-lane-8953'): ('1950/1957', 'his last years'),
+    ('julius-p-uihlein-iii', 'meriweather-ave-1212'): ('2002', 'address in his 2002 obituary'),
+    ('lawrence-oshaughnessy', 'mason-road-5100'): ('1975/2011', 'after his 1975 address on Gwynne'),
+    ('rita-oshaughnessy', 'netherland-plaza'): ('1949/1956', 'between the Phelps (1949) and her death'),
+    ('rita-oshaughnessy', 'york-street-newport'): ('1880/1920', 'the family home; she is listed there 1900-1920'),
+    ('robert-f-uihlein', 'grandin-road-3640'): ('1950/1958', 'his last years'),
+    ('rose-uihlein-eckert', 'rogers-park-place-6265'): ('1960/1970', 'her last years'),
+    ('theodore-a-bruhl', 'john-street-1301'): ('1900', 'same house as his 1900 census row'),
+}
+
+LG = 'https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669'
+RS_OBIT = 'https://genlookups.com/oh/webbbs_config.pl/read/681'
+CT = 'Catholic Telegraph obituary, 5 Aug 1926'
+KY = 'https://www.usgenwebsites.org/KYCampbell/'
+def bap(date, who, godparents, page):
+    return dict(date=date, text='Baptized at Immaculate Conception, Newport. Godparents: %s.' % godparents,
+                source='Immaculate Conception, Newport, baptism register (KYGenWeb transcription)', refs=[KY + page])
+MORE_FACTS = {
+    'gustavus-bruhl': [
+        dict(text='Physician, author and poet. He has entries in Wikipedia, the Max Kade Institute\'s biographies and the Neue Deutsche Biographie.',
+             source='Wikipedia; Max Kade Institute; Neue Deutsche Biographie',
+             refs=['https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)', 'https://mki.wisc.edu/gustav-bruhl-1826-1903/',
+                   'https://www.deutsche-biographie.de/search?name=Br%C3%BChl']),
+    ],
+    'magdalena-reis-bruhl': [dict(date='1891-04-06', text='Died of chronic Bright\'s disease at the family home, Hopkins and John Streets, aged 57.',
+                                  source='Cincinnati death record', refs=['uc:08a32aa6'])],
+    'oscar-bruhl': [dict(date='1880-08-18', text='Died of typhoid fever at 32 Hopkins St., aged 6; his father attended him.',
+                         source='Cincinnati death record', refs=['uc:a0fd7d43'])],
+    'phillie-feldman-bruhl': [dict(date='1884-06-14', text='Died at the Bruhl family home, Hopkins and John Streets, aged 26, of an infection after childbirth.',
+                                   source='Cincinnati death record', refs=['uc:18c3f1a7'])],
+    'arthur-gustav-bruhl': [dict(date='1880-09-05', text='Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman (the family tree shows Kittie Deepe; Jim is checking with Kristen).',
+                                 source='Cincinnati birth record', refs=['uc:aee2dd1e'])],
+    'ida-bruhl-fanger': [dict(date='1889-09-04', text='Born on Fifth Street; her uncle Dr. W. H. Wenning attended.', source='Cincinnati birth record', refs=['uc:5b0348ab'])],
+    'wilhelm-wenning': [dict(date='1907-02-24', text='Died at home, 1329 Linn St., aged 84; his son Dr. W. H. Wenning attended.', source='Cincinnati death record', refs=['uc:38bef030'])],
+    'gustave-h-wenning': [dict(date='1893-10-02', text='Died at 221 Linn St., aged 35, unmarried; his brother Dr. W. H. Wenning attended.', source='Cincinnati death record', refs=['uc:a8e77459'])],
+    'george-joseph-tobin': [dict(date='1888-05-24', text='Born at Plum and McFarland Streets, son of John Joseph Tobin, a clerk, and Ella (Haslam). He is named on the Haslam family monument at St. Joseph Cemetery with his mother and his wife Cecilia.',
+                                 source='Cincinnati birth record; Find a Grave', refs=['uc:02267a38', 'fag:61305091'])],
+    'mariae-c-thoully-uihlein': [dict(date='1897-07-04', text='Died at 2709 Kleine Ave., aged 79, a widow, born in Belgium.', probably=True,
+                                      source='Cincinnati death record', refs=['uc:35e5e4a8'])],
+    'capt-leo-uihlein': [
+        dict(date='1883', text='A driver, living on Harrison Avenue, when his daughter Agnes was born.', source='Cincinnati birth record', refs=['uc:621f6c2d']),
+        dict(date='1892', text='Captain of a Cincinnati fire company, living at 565 Gest St.', source='Cincinnati birth record of his son Frederick', refs=['uc:fe1ad0b1']),
+    ],
+    'michael-v-daly': [dict(date='1898', text='Remembered in the Newport church burial list as "M. V. Daly", aged 76, buried at St. Joseph, Cincinnati. He married again after Mary\'s death.',
+                            source='Immaculate Conception, Newport, burial list (KYGenWeb transcription)', refs=[KY + 'immaculate1886deaths.htm'])],
+    'emma-daly-oshaughnessy': [dict(date='1923-07-25', text='Died at home, 835 York St., Newport, aged 67, of cancer after a long illness. She had been baptized, married and a lifelong member at Immaculate Conception.',
+                                    source='Catholic Telegraph, 26 Jul 1923; Immaculate Conception burial list', refs=['cna:TCT19230726-01.2.64', KY + 'immaculate1922deaths.htm'])],
+    'victor-oshaughnessy': [
+        bap('1875-07-25', 'victor', 'James Walsh and another', 'immaculatebaptisms.htm'),
+        dict(date='1912', text='Listed with his father as a partner of James Walsh & Co., at Lawrenceburg, Indiana.', source='Cincinnati Chamber of Commerce listing, 1912 (via pre-pro.com)', refs=['https://pre-pro.com/midacore/view_glass.php?sid=KWS809']),
+    ],
+    'mary-oshaughnessy-tocher': [dict(date='1877-12-16', text='Baptized at Immaculate Conception, Newport. Her godparents were James Walsh, the distillery\'s founder, and his wife Margaret.',
+                                      source='Immaculate Conception, Newport, baptism register (KYGenWeb transcription)', refs=[KY + 'immaculatebaptisms.htm'])],
+    'rita-oshaughnessy': [bap('1880-08-01', 'rita', 'M. V. Daly (her grandfather) and Elizabeth Masset', 'immaculate1880baptisms.htm')],
+    'mother-celeste-oshaughnessy': [bap('1882-12-03', 'celeste', 'her aunt and uncle Esther and James Spain of Ireland, by proxy', 'immaculate1880baptisms.htm')],
+    'william-peter-oshaughnessy': [bap('1887-11-20', 'william', 'John Daly and Bell Daly', 'immaculate1886baptisms.htm')],
+    'eugene-oshaughnessy': [bap('1894-05-13', 'eugene', 'Jacob McNerney and his sister Rita O\'Shaughnessy', 'immaculate1890baptisms.htm')],
+    'esther-spain': [dict(text='Married James Spain. She was Peter\'s older sister and still lived in the old home in Ireland in 1926.', source=CT, refs=['cna:TCT19260805-01.2.49'])],
+    'robert-schoettinger': [
+        dict(text='Went to St. Xavier High School and joined the Jesuits (vows 1943). He earned an MA in philosophy at Saint Louis University in 1949, then left the order.', source='His 2021 obituary (Legacy.com)', refs=[LG]),
+        dict(date='2006', text='Married Joan (Cline) Vester, after Betty\'s death.', source='His 2021 obituary (Legacy.com)', refs=[LG]),
+    ],
+    'lawrence-oshaughnessy': [
+        dict(date='1941/1945', text='Served in the Navy in World War II, on a destroyer in the Pacific.', source='His 2011 obituary (Legacy.com)',
+             refs=['https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375']),
+        dict(date='1979', text='Retired from National Distillers. He was active in Kiwanis.', source='His 2011 obituary (Legacy.com)',
+             refs=['https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375']),
+    ],
+    'julius-p-uihlein-iii': [dict(date='2002-02-13', text='Died aged 81. His obituary names his wife Elizabeth S. (Schuch), sons James P. and Dr. Thomas W., and brothers Paul and the late H. Stephen.',
+                                  probably=True, source='His 2002 obituary (Legacy.com)', refs=['https://www.legacy.com/us/obituaries/cincinnati/name/julius-uihlein-obituary?id=48013003'])],
+    'ruth-klein-oshaughnessy': [dict(date='2011-10-23', text='Died aged 86. Her obituary names all six children as hers.', source='Her 2011 obituary (Legacy.com)',
+                                     refs=['https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427'])],
+    'betty-schmidt-schoettinger': [dict(date='2004-01-21', text='Died. Her obituary names her brother Dr. Richard T. F. Schmidt and her late brothers Ted, Fr. Robert, Fr. William and Thomas.',
+                                        source='Her 2004 obituary (Legacy.com)', refs=['https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027'])],
+    'fr-robert-schmidt-sj': [
+        dict(date='1928-10', text='As a sophomore at St. Xavier College, led a corps of sophomores in a student "vigilance committee".', probably=True,
+             source='Catholic Telegraph, 4 Oct 1928', refs=['cna:TCT19281004-01.2.53']),
+        dict(date='1929', text='Entered the Jesuits after two years at Xavier. He earned a BA in Latin (1932) and an MA in Latin (1934) from Xavier, was ordained in 1942, and took a PhD in philosophy at the University of Toronto in 1947. He taught at West Baden College, Indiana.',
+             source='His 1999 death notice (GenLookups transcription)', refs=[RS_OBIT]),
+        dict(date='1960-08', text='Published "L\'emploi de la séparation en métaphysique" in the Revue Philosophique de Louvain.', source='Jesuit Educational Quarterly, Jan 1962',
+             refs=['https://web.bc.edu/jsdc/jsl/jeq_19620101.pdf']),
+        dict(date='1964/1980', text='Taught philosophy at Xavier University from 1964, chaired the department 1967-74 and became professor emeritus in 1980; then worked in Xavier\'s community relations. Active in Victory Neighborhood Services, the Walnut Hills Area Council and Jobs for People.',
+             source='His 1999 death notice (GenLookups transcription)', refs=[RS_OBIT]),
+        dict(date='1997-12', text='Moved to the Colombiere Center for senior Jesuits in Clarkston, Michigan.', source='His 1999 death notice (GenLookups transcription)', refs=[RS_OBIT]),
+    ],
+    'thomas-j-schmidt': [
+        dict(date='1932', text='Freshman class secretary at Xavier.', probably=True, source='Xavier Musketeer yearbook, 1932', refs=['https://core.ac.uk/download/217222735.pdf']),
+        dict(text='His family created the Thomas J. Schmidt \'35 Memorial Scholarship at Xavier University, for students with financial need, in memory of "a fine athlete and student leader".',
+             source='Xavier University scholarships (AcademicWorks)', refs=['https://xavier.academicworks.com/opportunities/12699']),
+    ],
+}
+for k, v in MORE_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+FACTS['peter-oshaughnessy'].insert(2, dict(date='1883', text='Became a named partner in James Walsh & Co., with James, Nicholas J. and Denis F. Walsh. The firm\'s offices were in the Pike\'s Opera House building (1879-1902), then the Union Trust Building (1903-1917).',
+                                          source='pre-pro.com distillery database', refs=['https://pre-pro.com/midacore/view_glass.php?sid=KWS809']))
+FACTS['peter-oshaughnessy'][3]['text'] = FACTS['peter-oshaughnessy'][3]['text'].replace(' He became a partner (1883) and finally sole owner', ' He became a partner and finally sole owner')
