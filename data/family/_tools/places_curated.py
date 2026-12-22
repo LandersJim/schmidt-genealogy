@@ -60,6 +60,8 @@ TOWNS = {
     'altenberge': ('Altenberge, Westphalia, Germany (then Prussia)', 52.0453, 7.4650, 'town'),
     'dromersheim': ('Dromersheim (Bingen am Rhein), Rheinhessen, Germany', 49.9280, 7.9900, 'town'),
     'england': ('England', 52.3555, -1.1743, 'region'),
+    'sandusky-oh': ('Sandusky, OH', 41.4489, -82.7080, 'town'),
+    'erie-pa': ('Erie, PA', 42.1292, -80.0851, 'town'),
 }
 
 P = {}
@@ -216,7 +218,7 @@ p('baptist-memorial-memphis', 'Baptist Memorial Hospital, Memphis', 'hospital', 
 # ---------------- Towns, counties, regions (no street lookup) ----------------
 for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chicago', 'oak-park-il', 'richmond-in', 'memphis', 'ogden-ar',
             'les-cheneaux', 'st-petersburg-fl', 'campbell-county-ky', 'cook-county-il', 'cuyahoga-county-oh', 'hamilton-county-oh',
-            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england',
+            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england', 'sandusky-oh', 'erie-pa',
             'price-hill'):
     p('town-' + key, TOWNS[key][0], 'area', key)
 
@@ -337,6 +339,7 @@ ALIASES = [
     (r'^connecticut$', 'town-connecticut'), (r'tullamore', 'town-tullamore'), (r'hannover', 'town-hannover'),
     (r'herdorf', 'town-herdorf'), (r'westfalen', 'town-altenberge'),
     (r'dromersheim', 'town-dromersheim'), (r'^england$', 'town-england'), (r'^price hill', 'town-price-hill'),
+    (r'^sandusky', 'town-sandusky-oh'), (r'^erie, pa', 'town-erie-pa'),
     # census text that is not a place, or no place at all
     (r'^at home$|^completed|^highest grade|^dedge ave$', None),
 ]

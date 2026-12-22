@@ -227,6 +227,9 @@ for pid, fx in getattr(C, 'DATES', {}).items():
         if 'source' in new:
             cur.pop('source', None)
         cur.update({k: v for k, v in new.items() if k != 'others'})
+        r = getattr(C, 'DATE_REFS', {}).get((pid, key))
+        if r:
+            cur['refs'] = list(r)
         others = [dict(date=d, source=src) for d, src in new.get('others', [])]
         if before and before != cur['date'] and not cur['date'].startswith(before) \
                 and not any(o['date'] == before for o in others):
@@ -241,6 +244,8 @@ for pid, b in getattr(C, 'BURIALS', {}).items():
     if cur.get('place') and cur['place'] != b['place']:
         cur['place_was'] = cur['place']
     cur.update(b)
+    if getattr(C, 'BURIAL_REFS', {}).get(pid):
+        cur['refs'] = list(C.BURIAL_REFS[pid])
     people[pid]['burial'] = cur
 
 # images: prefer the pass-two index (covers people without pages too)
@@ -406,6 +411,132 @@ for fam in families:
 place_list = sorted([g for g in gaz.values() if g['people']], key=lambda g: g['id'])
 
 # ---------------------------------------------------------------- write
+
+# ---------------------------------------------------------------- source links ("link it out", Jim 2026-12-22)
+_RL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research_links.json')
+UC_IDS = {}
+if os.path.exists(_RL):
+    for sec in json.load(open(_RL, encoding='utf-8')).values():
+        for l in sec['links']:
+            m = re.search(r'drc\.libraries\.uc\.edu/items/([0-9a-f-]{36})', l['url'])
+            if m:
+                UC_IDS[m.group(1)[:8]] = l['url']
+SITE_LABELS = [('findagrave.com', 'Find a Grave'), ('drc.libraries.uc.edu', 'Cincinnati birth and death records (UC Libraries)'),
+               ('catholicnewsarchive.org', 'Catholic News Archive'), ('familysearch.org', 'FamilySearch'),
+               ('usgenwebsites.org/KYCampbell', 'Campbell County, KY records (KYGenWeb)'), ('wikipedia.org', 'Wikipedia'),
+               ('loc.gov', 'Library of Congress, Chronicling America'), ('legacy.com', 'Legacy.com'),
+               ('politicalgraveyard.com', 'The Political Graveyard'), ('web.bc.edu', 'Jesuit Educational Quarterly (Boston College)'),
+               ('mki.wisc.edu', 'Max Kade Institute'), ('genlookups.com', 'GenLookups'), ('ancestry.com', 'Ancestry')]
+
+
+def site_label(url):
+    for k, v in SITE_LABELS:
+        if k in url:
+            return v
+    m = re.match(r'https?://(?:www\.)?([^/]+)', url)
+    return m.group(1) if m else url
+
+
+def ref_link(r):
+    if r.startswith('uc:'):
+        u = UC_IDS.get(r[3:])
+        if not u:
+            problems.append(('-', 'gap', 'Unknown UC record id ' + r))
+            return None
+        return dict(label='City record (UC Libraries)', url=u)
+    if r.startswith('fag:'):
+        return dict(label='Find a Grave', url='https://www.findagrave.com/memorial/' + r[4:])
+    if r.startswith('cna:'):
+        return dict(label='Catholic News Archive', url='https://thecatholicnewsarchive.org/?a=d&d=' + r[4:])
+    return dict(label=site_label(r), url=r)
+
+
+URL_RE = re.compile(r'https?://[^\s;,)]+[^\s;,.)]')
+RESEARCH_RE = re.compile(r'[;,]?\s*\(?research(?: finding)?s? ([A-N]\d+(?:\s*(?:,|and)\s*[A-N]\d+)*)\)?\.?', re.I)
+
+
+def linkify(d):
+    """Turn refs and web addresses in d['source'] into links[] and url; move 'research X' tags out of the text."""
+    if not isinstance(d, dict):
+        return []
+    links = [l for l in (ref_link(r) for r in d.pop('refs', []) or []) if l]
+    src = d.get('source')
+    if isinstance(src, str):
+        for u in URL_RE.findall(src):
+            links.append(dict(label=site_label(u), url=u))
+        for m in re.findall(r'memorial (\d{6,})', src):
+            links.append(dict(label='Find a Grave', url='https://www.findagrave.com/memorial/' + m))
+        rs = RESEARCH_RE.findall(src)
+        if rs:
+            d['research'] = ', '.join(rs)
+        txt = RESEARCH_RE.sub('', URL_RE.sub('', src))
+        txt = re.sub(r'\s*\(memorial \d+\)', '', txt)
+        txt = re.sub(r'(\s*;\s*)+', '; ', txt).strip(' ;,')
+        if txt:
+            d['source'] = txt
+        else:
+            d.pop('source')
+    seen, out = set(), []
+    for l in links:
+        if l['url'] not in seen:
+            seen.add(l['url'])
+            out.append(l)
+    if out:
+        d['url'] = out[0]['url']
+        d['links'] = out
+    return out
+
+
+for pid, p in people.items():
+    all_links = []
+    for key in ('birth', 'death', 'funeral', 'burial'):
+        all_links += linkify(p.get(key))
+    for key in ('census', 'schools', 'residences'):
+        for rec in p.get(key) or []:
+            all_links += linkify(rec)
+    timeline, about = [], []
+    for f in getattr(C, 'FACTS', {}).get(pid, []):
+        f = dict(f)
+        all_links += linkify(f)
+        row = dict(event=f.pop('text'), **{k: v for k, v in f.items()})
+        (timeline if row.get('date') else about).append(row)
+    if timeline:
+        p['extra_timeline'] = timeline
+    if about:
+        p['about'] = about
+    seen, srcs = set(), []
+    for l in all_links:
+        if l['url'] not in seen:
+            seen.add(l['url'])
+            srcs.append(l)
+    if srcs:
+        p['sources'] = srcs
+for fam in families:
+    if fam.get('marriage'):
+        for r in getattr(C, 'FAMILY_REFS', {}).get(fam['id'], []):
+            fam['marriage'].setdefault('refs', []).append(r)
+        linkify(fam['marriage'])
+    elif getattr(C, 'FAMILY_REFS', {}).get(fam['id']):
+        fam['marriage'] = dict(refs=list(C.FAMILY_REFS[fam['id']]))
+        linkify(fam['marriage'])
+
+def strip_research(o):
+    if isinstance(o, dict):
+        for k, v in list(o.items()):
+            if k in ('guess', 'note', 'basis', 'ended') and isinstance(v, str):
+                t = re.sub(r'\s+', ' ', RESEARCH_RE.sub('', v)).strip(' ;,')
+                o[k] = t if t.endswith(('.', ')', '"')) or k != 'note' else t + '.'
+            else:
+                strip_research(v)
+    elif isinstance(o, list):
+        for x in o:
+            strip_research(x)
+
+
+strip_research(people)
+strip_research(families)
+strip_research(place_list)
+
 order = list(C.P)
 out = dict(
     meta=dict(generated=datetime.date.today().isoformat(),
@@ -416,6 +547,7 @@ out = dict(
                   'guess': 'A "guess" field means the fact is inferred, not stated in the sources; the text says why.',
                   'page_says': 'The notes (person page) give a different date that was not used; source/basis say why.',
                   'date_rule': 'Jim, 2026-12-22: the family trees are the source of truth for relationships, but their birth and death years may be slightly off. Where the tree, the notes and outside records disagree, the best-supported date is used. source = where the date comes from; basis = why it was chosen; others = the other values seen (tree, notes, earlier value).',
+                  'links': 'Source links (Jim, 2026-12-22: link out every source we have an address for). Any record with a source may carry url (main link) and links[{label, url}]; source stays the citation text; research = internal finding ids (not for display). people[].sources = every link used on that person. extra_timeline[{date, event, source, url, links}] = dated facts not in the notes; about[{event, source, url, links}] = undated facts.',
                   'stub': 'stub=true: named in someone else\'s notes but has no page of their own.',
                   'images': 'From converted/index/people-files.json (pass two). Paths are relative to working/converted/. link = confirmed | likely | uncertain; why says how the link was made; kind = clipping, yearbook page, certificate...',
                   'places': 'One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id.',
