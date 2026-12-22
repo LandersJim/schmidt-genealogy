@@ -181,7 +181,7 @@ window.STORIES = [
     dek: 'Two of Papa\u2019s brothers and one of Rosemary\u2019s became Jesuit priests: a philosopher, a school founder, and a teacher of boys for nearly forty years.',
     people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
     insts: ['jesuits', 'st-x', 'xavier', 'msj'],
-    hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-19.png',
+    hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-19.png', heroPos: '50% 30%',
     chapters: [
       {h: 'Fr. Robert Schmidt, the philosopher', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-12.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-11.png'], text: [
         '[[fr-robert-schmidt-sj|Bob]] was J.J. and Elsa\u2019s second son, born in 1909. At {{st-x|St. X}} he played in the orchestra and was on the debate team. At the college he was sophomore class president and competed in the intercollegiate Latin contest. In September 1929 he joined the Jesuits at the Milford novitiate.',
@@ -197,6 +197,99 @@ window.STORIES = [
       {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png', 'images/sam/sam-02.png'], text: [
         'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.',
         'In May 1971 all three priests stood together at the altar. Papa\u2019s daughter [[mary-ann-schmidt-benedict|Mary Anne]] married Paul Benedict in the Mater Dei Chapel at {{msj|Mount St. Joseph}}. The Cincinnati Enquirer noted that Fr. William performed the ceremony, \u201cassisted by the Rev. Robert W. Schmidt and the Rev. Donald J. O\u2019Shaughnessy, all uncles of the bride.\u201d']},
+    ]},
+
+  {id: 'wars', title: 'The family at war', years: '1863\u20131956',
+    dek: 'A signalman in France, a surgeon in Serbia, three brothers in uniform, an Army nurse behind the front lines, and a paratrooper who came down in Normandy on D-Day.',
+    people: ['wilhelm-wenning', 'dr-theodore-wenning', 'laura-wenning', 'eugene-oshaughnessy', 'thomas-j-schmidt', 'ted-schmidt', 'dr-richard-schmidt', 'peg-manchester-schmidt', 'william-peter-oshaughnessy-ii', 'lawrence-oshaughnessy', 'julius-p-uihlein-iii', 'agnes-haverscek-oshaughnessy', 'john-a-braeuning'],
+    insts: ['xavier', 'st-x', 'uc', 'jesuits'],
+    hero: 'images/oshaughnessy-brothers/oshaughnessy-brothers-20.png',
+    captions: {
+      'images/wwi/wwi-01.png': 'Eugene\u2019s trip home: Army passenger list of the Venezia, Marseille to Brooklyn, March 1919 (line 4)',
+      'images/wwi/wwi-02.png': 'Eugene\u2019s draft registration card, Lawrenceburg, 5 June 1917',
+    },
+    more: ['images/oshaughnessy-brothers/oshaughnessy-brothers-15.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-16.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-18.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-06.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-08.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-08.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-24.png', 'images/papa/papa-17.png', 'images/wwi/wwi-03.png', 'images/eugene-oshaughnessy/eugene-oshaughnessy-01.png'],
+    sources: [
+      ['Muster rolls and rosters, Company A, 310th Field Signal Battalion, 1917\u20131919 (Eugene O\u2019Shaughnessy)', ''],
+      ['U.S. Army WWI Transport Service passenger lists, 1918\u20131919 (Eugene O\u2019Shaughnessy)', ''],
+      ['The Lawrenceburg Register 4/24/1919 (Eugene\u2019s return)', ''],
+      ['National Archives, WWII Army enlistment records: Thomas J. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=893&mtch=14&cat=GP23&tf=F&q=thomas+j+schmidt&bc=sl&rpp=10&pg=1&rid=1068988'],
+      ['National Archives, WWII Army enlistment records: Richard T. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=929&mtch=1&cat=WR26&tf=F&q=richard+t+schmidt&bc=sl&rpp=10&pg=1&rid=171893'],
+      ['U.S. Navy ship history: USS Hopewell (DD-681)', 'https://history.navy.mil/research/histories/ship-histories/danfs/h/hopewell-ii.html'],
+      ['Lawrence O\u2019Shaughnessy obituary, The Commercial Appeal, 2011', 'https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375'],
+      ['Jack Braeuning, Find a Grave (with details from his 2008 Enquirer obituary)', 'https://www.findagrave.com/memorial/171453159'],
+      ['Civil War draft registration, 1863 (Wilhelm Wenning)', ''],
+    ],
+    chapters: [
+      {h: 'Before the world wars', text: [
+        'The earliest military record in the family files is a registration, not a service record. In 1863 [[wilhelm-wenning|Wilhelm Wenning]], a soapmaker in Cincinnati\u2019s Eighth Ward who had come from Westphalia, was entered on the Civil War draft rolls. He was about 41. Nothing in the files suggests he was called up.',
+        'His grandson, [[dr-theodore-wenning|Dr. Theodore Wenning]], went to a war before his own country did. Three years after finishing at Johns Hopkins, he arrived in Belgrade in April 1913 to help with Red Cross work, and he served as a volunteer physician with the Serbian army during the Balkan War.']},
+      {h: 'World War I: a surgeon and a signalman', imgs: ['images/wwi/wwi-02.png', 'images/wenning/wenning-12.png', 'images/wwi/wwi-01.png'], text: [
+        'In July 1918 Theodore was commissioned in the Army Medical Corps and sent to the Rockefeller Institute in New York for a course in treating infected wounds. His 1977 obituary calls him an Army surgeon of the war. The family notes say he was deployed, but not where. After the war his sister [[laura-wenning|Laura]] joined the Mothers of Democracy, who planted a memorial tree, put flags on soldiers\u2019 graves and entertained the wounded at General Hospital.',
+        '[[eugene-oshaughnessy|Eugene O\u2019Shaughnessy]], the youngest of the <<distillers|distiller brothers>>, registered for the draft in Lawrenceburg on 5 June 1917. He was 23 and managing an industrial alcohol distillery for James Walsh & Co. Asked whether he claimed an exemption, he answered \u201cYes, Industrial Reserve.\u201d By December he was in the Army all the same. He enrolled on the 11th, and on the 22nd he married Florence Semrad of Chicago.',
+        'He trained at Camp Custer, near Battle Creek, Michigan, in Company A of the 310th Field Signal Battalion, part of the 85th Division. His parents and his brother Victor came up to see him that spring. In July 1918 he sailed from New York on the <i>Minnekahda</i>, and by early August he was crossing from Southampton to France.',
+        'The Armistice came on 11 November. Nine days later, in Chicago, Florence gave birth to their son, Robert. Eugene was made a corporal and stayed on through the winter. He sailed from Marseille on 8 March 1919 and reached Brooklyn on the 25th. In April the Lawrenceburg Register reported him home and honorably discharged. He later commanded the Lawrenceburg post of the American Legion, and the Legion held a service at his house when he died in 1961.']},
+      {h: 'World War II: the Schmidt brothers', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-07.png', 'images/papa/papa-16.png', 'images/papa/papa-12.png'], text: [
+        'Three of J.J. and Elsa\u2019s sons went into uniform. The other two, Robert and William, were <<jesuits|Jesuits>>.',
+        '[[thomas-j-schmidt|Papa]] enlisted in January 1942 at Lockbourne Army Air Base in Columbus. By the spring of 1943 he was a lieutenant, teaching in the Adjutant General\u2019s office at Fort Washington, Maryland. He married [[rosemary-oshaughnessy-schmidt|Rosemary O\u2019Shaughnessy]] that March in Bellarmine Chapel. Robert performed the ceremony, and Richard, also a lieutenant, was best man. The Army Air Forces then sent Papa to Carlsbad, New Mexico, and in 1944 to the Materiel Command at Wright Field in Dayton. He came home to the <<ice-cream|ice cream business>> in 1946.',
+        '[[ted-schmidt|Ted]] joined the Navy in June 1942, at 35, and worked at the Cincinnati recruiting station. On the last day of March 1943 he was sworn in as an officer, and the Enquirer ran a picture. He served in the Pacific as a lieutenant and was discharged in August 1945.',
+        '[[dr-richard-schmidt|Richard]] had led Xavier\u2019s R.O.T.C. battalion as a senior. He was in medical school when he enlisted in April 1943, and he finished his degree there. He served at Halloran General Hospital, and from 1946 to 1948 he was chief of obstetrics and gynecology at the 183rd General Hospital at Fort Richardson, Alaska.']},
+      {h: 'Peg, the Army nurse', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-39.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-36.png'], text: [
+        '[[peg-manchester-schmidt|Peg Manchester]] of Minneapolis saw more of the war than her future husband did. A University of Minnesota nursing graduate, she followed the front lines through North Africa and Italy with the university\u2019s mobile hospital unit, which could be told to move on 48 hours\u2019 notice. In Tunisia she had dinner with General Charles de Gaulle. She left the Army as a captain.',
+        'She met Richard in Alaska in 1947, when she was head nurse and he was the young doctor in charge. \u201cThe first thing we delivered,\u201d she told the Enquirer, \u201cwas a baby moose in the snow.\u201d They married in June 1948.']},
+      {h: 'William O\u2019Shaughnessy Jr., paratrooper', imgs: ['images/oshaughnessy-brothers/oshaughnessy-brothers-20.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-17.png'], text: [
+        'Rosemary\u2019s brother [[william-peter-oshaughnessy-ii|William Jr.]] was a machinist when he enlisted in March 1942. That Christmas he wrote to the Lawrenceburg Press from Fort Bragg, where he was a corporal in the 82nd Airborne\u2019s artillery: \u201cThe clothes are warm, the quarters comfortable, the food\u2019s O.K., and the fellowship is grand.\u201d',
+        'He went to Europe with the 101st Airborne as a radio technician. In November 1945 the Enquirer told his story under the headline \u201cKnocked Out of Skies Four Times.\u201d On D-Day his transport was shot up and he had to bail out near Montebourg. By the paper\u2019s account he was one of three survivors in a group of 16. With shrapnel in his ankle, he hid for three days before he reached the American lines.',
+        'His glider cracked up on landing in Holland and wrenched his shoulder. He was at Bastogne for Christmas 1944, and near there he was captured, then freed 12 hours later when an American advance overran his captors. He ended the war at Berchtesgaden, where he spent a night in Hitler\u2019s chateau and drove one of his cars to France.',
+        'He mailed his Purple Heart home to his mother in the same parcel as three bottles of Paris perfume. He came out with four combat stars and the arrowhead for a beachhead landing.']},
+      {h: 'At sea, in the air and at home', imgs: ['images/oshaughnessy-brothers/oshaughnessy-brothers-10.png', 'images/uihlein/uihlein-19.png', 'images/wwii/wwii-01.png'], text: [
+        '[[lawrence-oshaughnessy|Lawrence O\u2019Shaughnessy]], William Jr.\u2019s younger brother, took a Navy commission after finishing his engineering degree in 1944. He spent 14 months at sea as a gunnery officer on the destroyer USS <i>Hopewell</i> with the Third Fleet. His ship operated in Japanese waters after the surrender and was back in Washington State that November.',
+        'Their cousin [[julius-p-uihlein-iii|Julius Uihlein III]] learned to fly in the civilian program at Xavier and earned his wings and a second lieutenant\u2019s commission at Columbus, Mississippi, in September 1942. He went back to the Air Force as a flight instructor from 1952 to 1956.',
+        'In Lawrenceburg, Victor\u2019s wife [[agnes-haverscek-oshaughnessy|Agnes]] directed the women\u2019s division of the county\u2019s Civilian Defense Council. She recruited drivers, nurses\u2019 aides and emergency food workers.',
+        'On Mary Beth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
+    ]},
+
+  {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl, physician and poet', years: '1826\u20131903',
+    dek: 'Bill\u2019s great-great-grandfather meant to settle in St. Louis. Low water on the Ohio River kept him in Cincinnati, where he fought cholera, helped found a hospital, wrote poetry under a secret name and set off to study the ancient Americas.',
+    people: ['gustavus-bruhl', 'magdalena-reis-bruhl', 'fannie-bruhl-wenning', 'william-h-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'dr-theodore-wenning'],
+    insts: ['st-marys-hospital', 'uc', 'xavier'],
+    hero: 'research/gustav-bruhl-portrait-wikimedia.jpg', heroPos: '50% 38%',
+    captions: {
+      'research/gustav-bruhl-findagrave-104597860-6.jpeg': 'Obituary in The Cincinnati Lancet-Clinic, 14 March 1903, pages 284\u2013286',
+      'images/bruhl/bruhl-08.png': 'His impressions of Brigham Young, The Tennessean 6/9/1871',
+    },
+    more: ['images/bruhl/bruhl-03.png', 'images/bruhl/bruhl-09.png', 'research/gustav-bruhl-findagrave-104597860-4.jpeg', 'research/gustav-bruhl-findagrave-104597860-7.png', 'research/gustav-bruhl-findagrave-104597860-9.jpeg', 'research/gustav-bruhl-findagrave-104597860-3.jpg'],
+    sources: [
+      ['Max Kade Institute, University of Wisconsin: Gustav Br\u00fchl', 'https://mki.wisc.edu/gustav-bruhl-1826-1903/'],
+      ['Wikipedia: Gustav Br\u00fchl', 'https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)'],
+      ['Deutsche Biographie: Gustav Br\u00fchl', 'https://www.deutsche-biographie.de/sfz6048.html'],
+      ['Score of \u201cWeihe der K\u00fcnste\u201d (IMSLP)', 'https://imslp.org/wiki/Weihe_der_K%C3%BCnste_(Elsenheimer,_Nicholas_J.)'],
+      ['City death record, University of Cincinnati', 'https://drc.libraries.uc.edu/items/aa98eac1-0c12-456d-af4c-94382df34bd9'],
+      ['Appletons\u2019 Cyclop\u00e6dia of American Biography, 1600\u20131889', ''],
+      ['Daniel Drake and His Followers, 1785\u20131909', ''],
+      ['Marriage record, passport applications and census records in the family notes', ''],
+    ],
+    chapters: [
+      {h: 'Stopped by low water', imgs: ['research/gustav-bruhl-portrait-wikimedia.jpg'], text: [
+        '[[gustavus-bruhl|Gustav Bruhl]] was born on 31 May 1826 in Herdorf, in Rhenish Prussia. He studied medicine in Munich, Halle and Berlin, and in 1848 he sailed from Antwerp to practice in St. Louis. He never got there. The Ohio River was too low to travel on, and a relative in Cincinnati talked him into staying.',
+        'He opened his practice in the West End, a part of town so far from the business center that people called it \u201cTexas.\u201d In January 1850 he married [[magdalena-reis-bruhl|Magdalena Reis]]. They had five children: Leo, Fannie, Charles, Theodore and Oscar, who died of typhoid at six. The Bruhls stayed in the West End for the rest of their lives.']},
+      {h: 'A hundred visits a day', imgs: ['research/gustav-bruhl-findagrave-104597860-6.jpeg'], text: [
+        'For years he was the only German doctor on the western side of the city. When cholera broke out he worked day and night among the sick, and he came out of it with one of the largest practices in Cincinnati. His obituary in the Lancet-Clinic, a medical journal, says he often made a hundred visits a day, on top of the patients who came to his office.',
+        'In 1858 a group of German nuns from Aachen arrived to found a hospital that would take patients of any creed or nationality. He gave them money and his time, and for a while he was the only doctor they had. It became {{st-marys-hospital|St. Mary\u2019s Hospital}}, on Betts Street. His son-in-law [[william-h-wenning|Dr. William H. Wenning]] and grandson [[dr-theodore-wenning|Dr. Theodore Wenning]] both practiced there after him.',
+        'He traveled to Prague and Vienna to learn to use the laryngoscope, soon after it was invented, and was the first to bring it to Cincinnati. He taught it at the Miami Medical College. The Ohio Medical College offered him a chair in obstetrics and he turned it down, partly because he was shy of lecturing in English with a heavy accent.']},
+      {h: 'The poet called Kara Giorg', text: [
+        'In German he had no such shyness. He published his poems as \u201cKara Giorg,\u201d Serbian for Black George, and many of his close friends did not know for years that he was the author. <i>Poesien des Urwalds</i> (Poems of the Primeval Forest) came out in 1871. The Cincinnati Post later counted him among the six foremost German-American poets.',
+        'His poem \u201cWeihe der K\u00fcnste\u201d (The Glorification of the Arts) became the text of a cantata by N. J. Elsenheimer. It won the Alms prize and was first performed at the great Cincinnati Saengerfest, the German singing festival, in June 1899. The score survives.',
+        'He edited <i>Der Deutsche Pionier</i>, a magazine of German settlers\u2019 history, from 1869 to 1871, and he founded the German Literary Club. He sat on the first board of trustees of what became the {{uc|University of Cincinnati}} and examined teachers for the public schools. He was a founder and the first president of the Peter Claver Society, which worked for the education of Black children. In 1871 the Democrats nominated him for state treasurer.']},
+      {h: 'From Alaska to Patagonia', imgs: ['images/bruhl/bruhl-08.png'], text: [
+        'Editing the <i>Pionier</i> turned him toward history, first of the German settlers and then of the people who were here long before them. He traveled the length of the Americas to study their ancient civilizations, and he wrote two large books, <i>Die Culturv\u00f6lker Alt-Amerikas</i> (The Civilized Peoples of Ancient America) and <i>Zwischen Alaska und Feuerland</i> (Between Alaska and Tierra del Fuego), published in 1896.',
+        'He did not hide his opinions. In 1871 he stopped in Salt Lake City and called on Brigham Young. He told readers of a Cincinnati German paper, the Volksfreund, that the Mormon leader had \u201ca real boorish appearance,\u201d and that \u201cthe actual moving genius of Mormondom had to be sought elsewhere.\u201d',
+        'In March 1896, at 69, he sailed for Egypt and the Holy Land. He was caught in a furious rainstorm near Jerusalem, and he blamed it for his poor health from then on. The next year he lectured at {{xavier|St. Xavier College}}, in German, on \u201cAthens: The Eye of Hellas.\u201d']},
+      {h: 'Among his books', imgs: ['images/bruhl/bruhl-04.png', 'images/bruhl/bruhl-10.png', 'research/gustav-bruhl-findagrave-104597860-10.jpg'], text: [
+        'Magdalena died in April 1891, and he retired soon after. He spent his last years with his library, one of the most valuable private collections on the early Americas. The Post, in an article headed \u201cWidely Known in the German Universities,\u201d said he was better known in Heidelberg than at home. It also called him a woman-hater. When someone toasted women at a banquet, he is supposed to have said: \u201cThe toast was all right, but not the subject.\u201d',
+        'On 16 February 1903 he spent the morning with his little granddaughter Regina, who was visiting from Zanesville with her father, [[charles-w-bruhl|Charles]]. After dinner he went to the library to read. A few minutes later she went in to ask him for a story and found him on the floor by the bookcase, its glass door broken. He had had a stroke as he reached for a book. He was 76.',
+        'The funeral was at St. Edward\u2019s Church, and he is buried at St. Mary Cemetery in St. Bernard. The city\u2019s German daily, the Volksblatt, wrote that he \u201calways had an open hand for the needy\u201d and \u201cnever made any display of his charities.\u201d',
+        'His daughter [[fannie-bruhl-wenning|Fannie]] had married Dr. Wenning. Their daughter [[elsa-wenning-schmidt|Elsa]] married [[jj-schmidt|J.J. Schmidt]], the <<ice-cream|ice cream maker>>, and was Papa\u2019s mother.']},
     ]},
 ];
 
