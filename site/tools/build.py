@@ -206,7 +206,7 @@ for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
 # ---------- people ----------
 KEEP = ['id', 'name', 'nicknames', 'also_known_as', 'sex', 'family', 'birth', 'death', 'funeral',
         'burial', 'parents', 'spouses', 'children', 'siblings', 'residences', 'census', 'schools',
-        'religious_life', 'note', 'guess', 'stub']
+        'religious_life', 'note', 'guess', 'stub', 'sources']
 people = []
 for p in fam['people']:
     q = {k: p[k] for k in KEEP if p.get(k) not in (None, [], {})}
@@ -216,6 +216,12 @@ for p in fam['people']:
     q['images'] += [{'file': k, 'link': 'confirmed', 'why': 'Photo found online, credited to its contributor'} for k in extra_links.get(p['id'], [])]
     if p.get('page'):
         q['timeline'] = timeline(p['page'])
+    # rows added from research (Jim-approved), each {date, event, source, url or links}
+    if p.get('extra_timeline'):
+        tl = q.setdefault('timeline', [])
+        for r in p['extra_timeline']:
+            at = next((i for i, x in enumerate(tl) if x.get('date') and r.get('date') and x['date'] > r['date']), len(tl))
+            tl.insert(at, r)
     people.append(q)
 
 site = {'generated': fam['meta']['generated'], 'people': people,

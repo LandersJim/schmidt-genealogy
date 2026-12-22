@@ -15,6 +15,21 @@ const KINDS = [['', 'Everything'], ['clipping', 'Clippings'], ['photo', 'Photos'
 const KINDLABEL = {grave: 'gravestone'};
 async function loadText() { if (!TEXT) { try { TEXT = await (await fetch('data/text.json')).json(); } catch { TEXT = {}; } } return TEXT; }
 
+/* Sources: link any web address in a citation, showing the site's name; with a separate url, link the citation itself. */
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return 'link'; } };
+const lnk = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+function srcHtml(t, url) {
+  t = String(t || '').trim().replace(/^(his|her|their) own tab\b/i, 'Family notes').replace(/[;,]?\s*\(?research [A-Z]\d+(?:\s*(?:,|and)\s*[A-Z]?\d+)*\)?/g, '');
+  const urls = t.match(/https?:\/\/[^\s;,)]+/g) || [];
+  let h = urls.length ? t.split(/(https?:\/\/[^\s;,)]+)/).map((x, i) => i % 2 ? lnk(x, host(x)) : esc(x)).join('').replace(/^[\s;:,]+|[\s;:,]+$/g, '') : '';
+  if (!urls.length) h = url && /^https?:/.test(url) ? lnk(url, t || host(url)) : esc(t);
+  else if (url && !urls.includes(url)) h += ' \u00b7 ' + lnk(url, host(url));
+  return h;
+}
+const srcUrl = o => o && (o.url || o.source_url || o.link) || null;
+// A row, birth or death may also carry links: [{label, url}] or [[label, url]]; they are added after the citation.
+const srcFor = o => { const ls = (o?.links || []).map(x => Array.isArray(x) ? x : [x.label || x.title, x.url]).filter(x => x[1]);
+  return [o?.source || srcUrl(o) ? srcHtml(o.source, srcUrl(o)) : '', ...ls.map(([t, u]) => lnk(u, t || host(u)))].filter(Boolean).join(' \u00b7 '); };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const year = d => { const m = /^(\d{4})/.exec(d || ''); return m ? +m[1] : null; };
 function fmtDate(d) {
@@ -273,7 +288,7 @@ function person(id) {
   });
   const tl = merged.map(r => r.kind === 'world'
     ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>In the world</b>${esc(r.event)}</div></li>`
-    : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${esc(r.event || '(no description in the notes)')}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`).join('');
+    : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${esc(r.event || '(no description in the notes)')}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`).join('');
 
   view.innerHTML = `
   <section class="phead band">
@@ -282,6 +297,7 @@ function person(id) {
       <h1>${esc(fullName(p))}</h1>
       ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
       <div class="life">${[p.birth?.date && `Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`, p.death?.date && `died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`].filter(Boolean).map(esc).join(' \u00b7 ')}</div>
+      ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && srcFor(e)).map(([k, e]) => `${k}: ${srcFor(e)}`))}
       ${intro ? `<p style="margin-top:8px;color:#dfe5dd">${esc(intro)}.</p>` : ''}
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000, 2025].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       <div class="btns"><a class="btn solid" href="#fan-${esc(id)}">${pn[0].toUpperCase() + pn.slice(1)} fan chart</a>${imgs.length ? `<button id="toclips">${imgs.length} clipping${imgs.length > 1 ? 's' : ''}</button>` : ''}</div>
@@ -292,13 +308,14 @@ function person(id) {
       <h2>Life</h2>
       ${p.stub ? `<p class="muted">${esc(fullName(p))} is named in the family notes but has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
       ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : (!p.stub ? '<p class="muted">No timeline rows yet.</p>' : '')}
+      ${sourceList((p.sources || []).map(x => Array.isArray(x) ? x : [x.label || x.title, x.url]))}
     </div>
     <div class="fam">
       ${parents.length ? `<div><h3>Parents</h3><div class="chips">${parents.map(x => chip(x)).join('')}</div></div>` : ''}
       ${spouses.length ? `<div><h3>Married</h3><div class="chips">${spouses.map(([s, x]) => chip(s, x.married ? 'm. ' + fmtDate(x.married) : '')).join('')}</div></div>` : ''}
       ${kids.length ? `<div><h3>Children</h3><div class="chips">${kids.map(x => chip(x)).join('')}</div></div>` : ''}
       ${sibs.length ? `<div><h3>Brothers and sisters</h3><div class="chips">${sibs.map(x => chip(x)).join('')}</div></div>` : ''}
-      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''), year(s.date) && year(p.birth?.date) ? year(s.date) - year(p.birth.date) : null)))}</p>${s.source ? `<p class="muted">${esc(s.source)}</p>` : ''}</div>`).join('')}</div></div>` : ''}
+      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''), year(s.date) && year(p.birth?.date) ? year(s.date) - year(p.birth.date) : null)))}</p>${s.source || srcUrl(s) ? `<p class="muted">${srcHtml(s.source, srcUrl(s))}</p>` : ''}</div>`).join('')}</div></div>` : ''}
       ${storyLinks(storiesOf(id))}
       ${instsOf(id).length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${instsOf(id).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(roles)}</small></span></a>`).join('')}</div></div>` : ''}
@@ -419,7 +436,7 @@ const _irows = {};
 function instRows(ins) {
   if (_irows[ins.id]) return _irows[ins.id];
   const rows = [];
-  S.people.forEach(p => (p.timeline || []).forEach(r => { const age = year(r.date) && year(p.birth?.date) ? year(r.date) - year(p.birth.date) : null; if (instHit(ins, rowText(r), age)) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null}); }));
+  S.people.forEach(p => (p.timeline || []).forEach(r => { const age = year(r.date) && year(p.birth?.date) ? year(r.date) - year(p.birth.date) : null; if (instHit(ins, rowText(r), age)) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null, url: srcUrl(r), links: r.links}); }));
   (ins.places || []).forEach(pid => {
     const pl = S.places.find(x => x.id === pid);
     (pl?.people || []).forEach(e => {
@@ -438,7 +455,7 @@ function instImgs(ins, text) {
 }
 const instsOf = id => INSTS.filter(ins => instRows(ins).some(r => r.p.id === id));
 const storiesOf = id => STORIES.filter(st => st.people.includes(id));
-const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
+const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`;
 function peopleChips(rows) {
   const by = new Map();
   rows.forEach(r => by.set(r.p, (by.get(r.p) || 0) + 1));
@@ -478,7 +495,7 @@ async function inst(id) {
       <p class="kicker"><a href="#schools">Schools, parishes and more</a></p>
       <h1>${esc(ins.name)}</h1><p style="color:#dfe5dd;margin-top:-6px">${esc(ins.where)}</p>
       ${ins.about.map(a => `<p>${a}</p>`).join('')}
-      <p style="color:var(--gold);font-weight:600">${new Set(rows.map(r => r.p)).size} people, ${rows.length} records in the family notes.</p></div>
+      <p style="color:var(--gold);font-weight:600">${new Set(rows.map(r => r.p)).size} people, ${rows.length} records in the family notes.</p>${ins.sources ? `<p class="lifesrc">History from ${ins.sources.map(([t, u]) => lnk(u, t)).join(', ')}.</p>` : ''}</div>
       ${img ? `<div class="soonpic" style="background-image:url('${esc(img)}')" role="img" aria-label="${esc(ins.name)}"></div>` : ''}</div></section>
   <section class="band"><div class="wrap pgrid">
     <div><h2>Through the years</h2>${rows.length ? body : '<p class="muted">No rows in the notes yet.</p>'}</div>
@@ -510,6 +527,10 @@ function stories() {
   <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(IMG[st.hero]?.src || '')}')"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
   <p class="muted" style="margin-top:24px">More to come: Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, and Celeste the art teacher.</p></div></section>`;
 }
+function sourceList(list) {
+  const seen = new Set(), items = list.filter(([t, u]) => (t || u) && !seen.has(t + u) && seen.add(t + u));
+  return items.length ? `<div class="sources"><h3>Sources</h3><ul>${items.map(([t, u]) => `<li>${srcHtml(t, u)}</li>`).join('')}</ul></div>` : '';
+}
 function story(id) {
   const st = STORIES.find(s => s.id === id);
   if (!st) return stories();
@@ -527,6 +548,7 @@ function story(id) {
     ${st.chapters.map(c => `<div class="chapter"><div class="prose"><h2>${esc(c.h)}</h2>${c.text.map(t => `<p>${storyMd(t)}</p>`).join('')}</div><div class="figs">${(c.imgs || []).map(fig).join('')}</div></div>`).join('')}
     <div class="fam" style="margin-top:28px">${st.insts.length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${st.insts.map(i => INSTS.find(x => x.id === i)).filter(Boolean).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
     ${storyLinks(STORIES.filter(s => s !== st))}</div>
+    ${sourceList([...new Set(st.chapters.flatMap(c => c.imgs || []))].map(f => IMG[f]).filter(Boolean).map(i => [i.caption || [i.paper, i.date].filter(Boolean).join(' '), i.credit_url]).concat(st.sources || []))}
   </div></section>
   ${more.length ? `<section class="band alt"><div class="wrap"><div class="sechead"><h2>More from the files</h2><span class="muted">${more.length} clippings and records about the people in this story, oldest first</span></div><div class="wall">${more.map(clipCard).join('')}</div></div></section>` : ''}`;
   bindClips();
