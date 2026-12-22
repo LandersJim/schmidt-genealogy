@@ -1,9 +1,9 @@
 # Open questions and assumptions
 
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
-Last updated 2026-12-19, after the two family-tree PDFs were added (Jim: the trees are the source of truth).
+Last updated 2026-12-22, after Jim's new rule: the family trees are the source of truth for **relationships**, but their birth and death years may be slightly off, so the best-supported date wins. Every date I changed now carries its source and the reason in `family.json`.
 
-Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q77).
+Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family trees. New questions take the next free number (next: Q84).
 
 **Critical** = it changes how people connect on Dad's direct line or blocks part of the site. Everything else can wait: the site can be built with the current best guess and fixed later.
 
@@ -19,64 +19,47 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 
 ## Questions for Jim
 
-### Where the trees and the notes disagree (new)
-- **Q36.** **Birth years:** for six people, the tree gives a year that differs from an exact date in the notes, usually one year later. Some of the notes' dates come from a family bible or a certificate. *Following your rule, the data uses the tree's year and keeps the notes' date alongside it.* Should the notes win for any of these?
-  - J.J. Schmidt: tree 1877, notes 1876-08-11
-  - Elsa Wenning Schmidt: tree 1881, notes 1880-11-13
-  - William H. Wenning: tree 1851, notes 1850-06-27 (family bible)
-  - Alma Wenning: tree 1888, notes 1887-04-27
-  - Eleanor Wenning Davies: tree 1893, notes 1892-07-15
-  - Sylvia Wenning: tree 1876, notes 1877-01-20 (family bible). Her parents' tabs say 1876, which agrees with the tree.
-- **Q37.** **Mom's birth year:** the O'Shaughnessy tree says 1956, but Dad's tab says 1954-12-22. She graduated from Summit Country Day in 1973, which fits 1954 better. *Using 1956, per your rule.* Which is right?
-- **Q38.** **Peg Manchester Schmidt** is shown as "Living" in the Schmidt tree, but her tab records her death on 1984-10-28 (Cincinnati Enquirer). *Kept the 1984 death date, because the tree just has no death recorded.*
-- **Q39.** **Arthur G. Bruhl (born 1880):** the tree shows him as a son of Charles and Kittie Deepe. But Charles married Kittie in 1885, and his first wife Phillie Feldman died in 1884. *The data now follows the tree, with a note.* Was Arthur Phillie's son?
+### Where the trees and other sources disagree
+*Q36-Q38 are settled under the new rule; see "Resolved".*
+- **Q39.** **Arthur G. Bruhl (born 1880-09-05):** the tree shows him as a son of Charles and Kittie Deepe. His city birth record names his mother as **Philomena Feldman** (Phillie), Charles's first wife; Charles married Kittie in 1885. *Because the tree is the source of truth for relationships, the data still follows the tree, with a note.* The record is strong (research A5, 95%). **May I make an exception and show Arthur as Phillie's son (raised by Kittie)?** I recommend yes.
 - **Q40.** **Leo Bruhl's wife:** the tree says Anna C L Bour; his tab says Alma C.L. Bour. *Using Anna.*
 - **Q41.** **Gustavus Bruhl's grandparents** (Peter R Bruehl Sr and Maria M Roeder; Johannes H Bender and Anna Maria Strueder) are marked "Potential" in the tree, meaning unconfirmed. *They're in the data, marked as guesses.* Should the site show them?
 - **Q42.** The tree calls Dr. Theodore Wenning "Theodore H Wenning **Jr**", but his father was William H. Is "Jr" right, or is it a quirk of the tree?
 - **Q43.** **Spellings for the site:** "Mary Anne" (tree) or "Mary Ann" (notes) for Sam? "Marybeth" (tree, 1973 class list) or "Mary Beth" for Mom? *Using Mary Anne and Mary Beth.*
 
 ### Relationships
-- **Q2.** Who are Mom's (Mary Beth Braeuning's) parents, and where was she born?
+- **Q2.** Who are Mom's (Mary Beth Braeuning's) parents, and where was she born? *The research found Jack Braeuning (1922-2008) and Mary Ann Matuska Braeuning (1927-2020), whose obituary lists "Beth (Bill)" (research N1, N2). They're listed in Q81 for your OK before they go in.*
 - **Q4.** Who are Gerhardt Schmidt's parents? His tab says "unknown parents", and the trees don't show his side.
-- **Q5.** The trees show that Julius Uihlein Sr's parents were Philippus Uihlein (1814-1883) and Mariae C Thoully (1818-1897), so the empty "Philip" tab is Philippus. Is the empty "Kate" tab his wife, Maria Catharina? Who are "Maria" and "Julius H"?
-- **Q6.** How does Capt. Leo Uihlein connect to the other Uihleins? Is he a brother of Julius Sr?
-- **Q8.** Were W.P. O'Shaughnessy II's sons W. Peter III, John C and Michael D born to Ruth Klein? What happened to his 1945 marriage to Marion Green?
+- **Q5.** Who are the people on the empty "Maria" and "Julius H" tabs? *(The "Kate" tab is Catharine Toully Uihlein; see Resolved.)*
+- **Q8.** Were W.P. O'Shaughnessy II's sons W. Peter III, John C and Michael D born to Ruth Klein? What happened to his 1945 marriage to Marion Green? *Ruth's 2011 obituary lists all six children as hers (research G4).*
 - **Q10.** Parents of the spouses, if you have them: Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, Kittie Deepe and Edward I. Davies.
 - **Q11.** Wilhelm and Elizabeth Wenning had 7 children (1900 census), but only 6 are named. Do you know the seventh?
 
 ### Dates
-- **Q12.** When was Rev. Donald Julius O'Shaughnessy ordained? *The tree gives his death year as 2013.*
-- **Q13.** What are the full birth and death dates for Marie Agatha Uihlein O'Shaughnessy? *The tree confirms the years, 1891-1971.*
+- **Q12.** When was Rev. Donald Julius O'Shaughnessy ordained? *The tree gives his death year as 2013. The research has his ordination year and full death date, but only inside the finding you asked to keep off the site (G6). Say if I may use just those two dates.*
+- **Q13.** What is Marie Agatha Uihlein O'Shaughnessy's full death date? *Her birth is now 1891-01-14 from her city birth record; the tree gives 1971 for her death.*
 - **Q14.** When did William H. Wenning marry Fannie Bruhl? The tab has "?". It was before 1877.
-- **Q15.** What are Edward I. Davies's dates? What are the death dates for Leo P. Bruhl and John O'Shaughnessy? *The tree filled in Rose Eckert (1897-1970) and Robert F. Uihlein (1894-1958).*
+- **Q15.** What are Edward I. Davies's dates? What are the death dates for Leo P. Bruhl and John O'Shaughnessy? *Nothing found online.*
 - **Q16.** When did Juliane and Larry Brown marry?
 - **Q44.** What are the birth dates of Connor, Hannah and Elliot William Brown? What are the full birth dates of Jack (2009) and Quincy (2012)?
 - **Q45.** Do Kristen and Patrick Oelrich have children? What are Patrick's and Larry Brown's full names and birth dates?
 
 ### Conflicting dates in the notes (which is right?)
-- **Q17.** Ted's birth: 1907-06-20 (his tab) or 1907-01-20 (his parents' tabs)? *The tree only says 1907. Using 1907-06-20.*
 - **Q18.** Bob's birth: 1909-01-09 (his tab) or 1909-01-25 (his parents' tabs)? *The tree only says 1909. Using 1909-01-09.*
 - **Q20.** Richard John Meyer's birth: 1918 or 1919? He died in 1928, aged 10. *Using 1918.*
 - **Q21.** Mary O'Shaughnessy Tocher's wedding: 1905-10-10 or 1905-10-11? *Using 1905-10-10.*
-- **Q22.** Dorothy Tocher: was she born in 1906 or 1907? Was her married name McFaul, Schulz, or both? *Using 1907 and McFaul.*
-- **Q23.** When did Peter O'Shaughnessy immigrate? The notes give 1858 to 1870, "age 12 or 21", and 1860 on the ship Constitution. *The tree confirms he was born in 1843.*
-- **Q24.** Elizabeth Goas Wenning died 1917-08-14, but the source is Catholic Telegraph 8/16/**1919**. Which year is right? *Using 1917.*
+- **Q22.** Dorothy Tocher: was she born in 1906 or 1907? Was her married name McFaul, Schulz, or both? *Using 1907 and McFaul. Her mother's 1979 death notice names "Dorothy T. McFaul" (research H5).*
+- **Q23.** When did Peter O'Shaughnessy immigrate? The notes give 1858 to 1870, "age 12 or 21", and 1860 on the ship Constitution. *His 1926 obituary says he came at about 21, so about 1864 (research I1). That's my lean, but the notes' ship record may be better; no change made.*
 - **Q25.** Charles W. Bruhl's first marriage is dated 1879-11-19, but its source is dated 11/3/1879. Was that the announcement?
 - **Q27.** Calmer Uihlein (Henry Calmer, 1892-1974) was engaged in 1931 to "fellow UC student" Mary Helen Layne, but the tree shows his wife as Margaret Ott (1906-1997). Is the 1931 clipping about the same Calmer?
 
 ### Names and spellings
-- **Q28.** Ida Bruhl's husband: is it John Farger Jr or John Fanger? *Using Fanger.*
 - **Q29.** Which William is Dad "the II" named after? Is it his uncle, Fr. William John Schmidt, SJ? (Tom is also "Thomas J Schmidt, II", after Papa.)
 
 ### Places (for the map)
-- **Q46.** Where is Theodore A. Bruhl buried? His tab says "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill". *Not mapped.*
 - **Q47.** Which St. John's Church did Charles W. Bruhl marry Phillie Feldman in (1879)? *Mapped to Cincinnati as a town only.*
-- **Q48.** Which Sacred Heart Church held the Schmidt funerals (Gerhardt, Angela, Lillian, Clara, George Tobin)? George's row says "on Marshall Ave". *Mapped to Cincinnati as a town only.*
 - **Q49.** Is 225 York St (1880 census) the same Newport house as 835 York St (1900-1920, "built 1874"), renumbered? *Mapped as one York Street home plus the 835 address.*
-- **Q50.** Riddle Road: J.J.'s 1910 address is 449 Riddle Road, but his parents and sisters were at 646, 650 and 656. Was 449 a separate house, or an older number for one of those? *Mapped as given.*
-- **Q51.** Eugene O'Shaughnessy's 1920 address, "663 Dedge Ave, Lawrenceburg": there's no Dedge Ave there today. Is it a misreading (Doge? Ridge?) of the census? *Mapped to Lawrenceburg as a town only.*
-- **Q52.** Where was St. Mary's Hospital, Cincinnati (where Elizabeth Goas Wenning died in 1917)? *Mapped to Cincinnati as a town only.*
-
+- **Q51.** Eugene O'Shaughnessy's 1920 address, "663 Dedge Ave, Lawrenceburg": there's no Dedge Ave there today. Is it a misreading (Doge? Ridge?) of the census? *Lawrenceburg has a Ridge Ave, so that's the likeliest reading (research M9, low confidence). Mapped to Lawrenceburg as a town only.*
 ### Undated homes (the map shows them only under "All years")
 - **Q66.** These 14 homes have a place but no year. A year, or even a decade, lets the map and timeline show it at the right time. *My best guess is in italics.*
 
@@ -120,22 +103,41 @@ Numbers: Q1-Q35 came from the notes and the conversion, Q36-Q43 from the family 
 - **Q58.** Names in the fan chart and on pages use the name people went by with their birth surname ("Elsa Wenning", "Rosemary O'Shaughnessy"). Elsa's given name in the tree is Mary; the site calls her Elsa. OK?
 
 ### Story and school pages (2026-12-19)
-- **Q67.** Peter O'Shaughnessy and Emma Daly's wedding: the notes say 30 June 1874, the 2006 Cincinnati Post article says 30 July 1874. Which is right? (The story page says only "1874".)
-- **Q68.** Emma Daly's birth year: her 1923 obituary says 1856, the 2006 article says 1866. The site uses 1856.
-- **Q69.** Peter's gift to the Sisters of Divine Providence in 1908: 70 acres (Kentucky Irish American, Catholic Universe) or 73 acres (another note)? The story says "about 70 acres".
-- **Q70.** Rossville sold to Seagram in 1932 (notes) or 1933 (Victor's obituary)? The story says the papers disagree.
 - **Q71.** When did James Walsh & Co. move from Covington to Lawrenceburg? Victor's obituary seems to say about 1905, but the scan is hard to read. The 2006 article says Peter retired from distilling in 1915.
-- **Q72.** The clipping captioned "Aurora Bulletin 8/19/1921" (Eugene's file, about the brothers going back into whiskey after Seagram) must be from about 1934, since it mentions Seagram and repeal. Is the caption wrong?
+- **Q72.** The clipping captioned "Aurora Bulletin 8/19/1921" (Eugene's file, about the brothers going back into whiskey after Seagram) must be from about 1934, since it mentions Seagram and repeal. Is the caption wrong? *Chuck Cowdery's history says the brothers built a new Walsh distillery after selling Rossville in 1933, which fits 1934 (research E8).*
 - **Q73.** J.J. and Elsa's 50th anniversary clipping is captioned "Cincinnati Post 8/4/1954" in one file and "1956" elsewhere. The wedding was 1906, so 1956 looks right.
 - **Q74.** Fr. William Schmidt entered the Milford novitiate in 1930 (his obituary and the notes) and the 1954 clipping's "1940" is a misprint. OK?
 - **Q75.** When was Fr. Don O'Shaughnessy ordained, and when did he die? A 1955 Lawrenceburg clipping seems to report the ordination; his notes run to 2010.
 - **Q76.** Summit Country Day has only one row (Mom, class of 1973). Any yearbook pages or other Summit family to add? The page is thin for now.
 
+### From the research, for your OK (2026-12-22)
+- **Q81.** **New people** the research found. None are in the data yet. Say which to add (or "all"):
+  - Mom's family: her parents Jack Braeuning (1922-2008) and Mary Ann Matuska Braeuning (1927-2020); her grandparents Dr. Anthony Matuska and Gertrude Albers Matuska, and probably John A. Braeuning Sr. and Helen Runser Braeuning; four Braeuning children who died young (research N1-N4). Worth checking with Mary Beth.
+  - Emma Daly's brothers and sisters: Carrie Daly Hearne, Joseph, Mary Elizabeth Daly Mossett, probably Isabella Daly Cloud, and John B. Daly; and Michael V. Daly's second wife, Aline (research E3, E4, H5).
+  - Henriette Wenning's husband Herman Allard (married 1869) and their children Herman, Emma, Kattie and Henry (research K2, L1).
+  - Louis Wenning's wife Rosa Burrichter and their sons Louis, Edwin and William Joseph (research B4, 75%).
+  - Uihlein and Toully great-great-grandparents: Paul and Mary Uihlein; Frank and Margaret Toully (Find a Grave, research H1).
+  - Bruhl cousins: John Bruhl Fanger (1911), son of Ida; Edward Dowling (Clara Bruhl's husband) and daughter Clara Mary (1912); Theodore A. Bruhl's possible wife Maria and son Leo (1886, 65%) (research A8-A10).
+  - Possible sister of Peter: Mary O'Shaughnessy, died 1870 aged 17, buried at Augusta, KY (research E6, 45%).
+- **Q82.** **New story details** the research found. Say which may go on the site:
+  - Michael V. Daly, Emma's father, was mayor of Newport, probably in 1888-89 (research K1).
+  - Mother Celeste was professed in March 1909 and was Provincial Superior 1937-1965. Her timeline says "Ordained 1907-02"; it should read "received the habit" (research I4).
+  - Fr. William J. Schmidt, SJ, led the new Chicago Province 1954-60, then built Brebeuf Prep in Indianapolis (research I5, K3).
+  - The James Walsh distillery at Covington burned on the night of 18 March 1893, a $250,000 loss (research M10). The rest of the Pre-Pro Whiskey Men blog stays unconfirmed, as you asked.
+  - In 1907 J.J. Schmidt was managing a bakery and confectionery (research C1). Wilhelm Wenning was a jeweler (research H2). Peter's full 1926 obituary (research I1).
+- **Q83.** **Close calls where I kept the current date.** Tell me only if you know better:
+  - Mother Celeste's birth: 22 Nov 1882 (her tab, Find a Grave), not the 29th in a faded baptism transcription.
+  - Cecilia Schmidt Tobin's birth: 1889 (four censuses), not 1891 (the Haslam family stone).
+  - Magdalena Reis Bruhl's birth: 1835 (notes); her death record's age suggests 1833-34.
+  - Gustavus and Magdalena's wedding: 31 Jan 1850 (the marriage record in the notes), not 1849 (one biography).
+  - Michael V. and Mary A. Daly's death days: Find a Grave and the Newport church list differ, so the data keeps the years only (1898, 1887).
+  - Victor O'Shaughnessy's birth: 1875 (baptism), not 1887 (Find a Grave). Peter's birth: 18 Jan 1843 (obituary), not "July 1843" (Find a Grave).
+  - Clara Bruhl Dowling's birth: probably 24 Aug 1887 (a mis-indexed card, 75%); the data keeps 1887.
+
 ## Assumptions to check
 
 These are in the data now. Tell me only if any is wrong.
 
-- **A1.** Elsa Wenning Schmidt (the tree's "Mary Elsa Wenning") is the same person as the "Maria Elizabeth Wenning" in the notes. They have the same birth date, and the tree has no separate Maria Elizabeth. The tree also leaves out Myra and Margarette, who appear only in the family bible, so it doesn't fully settle this. It's no longer critical: Elsa's place in the tree is confirmed either way.
 - **A3.** Lillian and "Elizabeth" Schmidt are one person, Lillian Elizabeth. The censuses call her Elizabeth, and Angela's tab lists both. That leaves one of Angela's 6 births unnamed, so I added an "unknown child".
 - **A4.** Mayme's mother is Angela Nadermann. Mayme's tab says "Angela Tobin", which looks like a slip, because Tobin is Cecilia's married name.
 - **A5.** Rosemary O'Shaughnessy Schmidt was named "Rita Rose Marie" at birth. The tree agrees: "Rita Rose M Oshaughnessy".
@@ -156,6 +158,34 @@ These are in the data now. Tell me only if any is wrong.
 
 ## Resolved
 
+**Settled under the new date rule (2026-12-22).** Each date below is in `family.json` with its source and reason.
+- **Q36.** The tree's birth years were a year off for all six; the exact dates win:
+  - J.J. Schmidt **1876-08-11** (his tab; his 80th birthday fell on the day of his 50th wedding anniversary in 1956; census ages fit).
+  - Elsa Wenning Schmidt **1880-11-13**, Alma Wenning **1887-04-27**, Eleanor Wenning Davies **1892-07-15** (city birth records match the notes to the day).
+  - Dr. William H. Wenning **1850-06-27** (family bible; fits every census age).
+  - Sylvia Wenning **1877-01-20** (family bible and city birth record; her 1892 death record says aged 15 years 2 months).
+- **Q37.** Mom was born **1954-12-22** (Dad's tab), which fits her 1973 Summit Country Day class; the tree's 1956 doesn't. *Tell me if Mary Beth says otherwise.*
+- **Q38.** Peg Manchester Schmidt died 1984-10-28 (her tab and the Enquirer); the tree's "Living" is out of date.
+- Rita O'Shaughnessy was born **1880-07-29**, not 1881: her baptism (1 Aug 1880) is in the 1880 register, and all five census ages fit 1880 (research E5). Same day and month as her tab.
+- Mary A. Sullivan Daly was born about **1830** (Find a Grave; aged 59 at her 1887 burial), not 1835 (tree).
+- Dr. Gustavus Bruhl died **1903-02-16** (city death record; his obituary ran 2/17), not 02-06. Buried St. Mary Cemetery, St. Bernard (research A1, H4).
+- Julius Uihlein II died **1957-01-09**; his tab's 01-10 is the date of the newspaper story (research M6).
+- Exact days added from city records and Find a Grave where we had only a year: Peter O'Shaughnessy's death (1926-08-01); Magdalena Bruhl's death (1891-04-06); Phillie Feldman Bruhl's death (1884-06-14); Arthur Bruhl's birth (1880-09-05); Ida Bruhl's birth (1889-09-04); Theodore A. Bruhl's birth (1858-11-12); Gustave H. Wenning's death (1893-10-02); Henriette Wenning Allard's death (1927-06-19); Joseph J. Kiefer's birth (1912-09-29); Marie Agatha Uihlein's birth (1891-01-14); and full dates for Julius Uihlein I, Euphronia, Julius II, Calmer, Robert and Rose Uihlein, Philippus and Catharine Uihlein, and Capt. Leo's family.
+- **Q67.** Peter and Emma married **30 July 1874** (Newport courthouse register; the notes' 6/30 is a month slip) (research E1).
+- **Q68.** Emma Daly was born in **1856** (27 Apr 1856; aged 67 at her 1923 burial) (research E2).
+- **Q69.** The 1908 gift was about **70 acres** (two 1908 newspapers say seventy) (research I3).
+- **Q70.** A fire wrecked much of the Rossville plant in **1932**, and Seagram bought it in **September 1933**, so both sources are partly right (research E7).
+- **Q17.** Ted was born 1907-06-20 at 449 Riddle Road (city birth record) (research C1).
+- **Q24.** Elizabeth Goas Wenning died in **1917**: her estate inventory was sworn in Sept 1917, and her grave says 1827-1917 (research K2). The 1919 in the caption is a typo (see Q59).
+- **Q5.** The "Kate" tab is Catharine (Mariae C.) Toully Uihlein, born in Belgium, died 1897-07-04 (research D2, H1).
+- **Q6.** Capt. Leo Uihlein (1853-1938) was Julius Sr's older brother, born in Dromersheim, Germany; his wife was Agnes Lister, born in England. *Added to the data as a son of Philippus and Catharine (from Find a Grave, not the tree).* (research H1, D3)
+- **Q28.** Ida Bruhl's husband was John C. **Fanger** (their son's birth record) (research A8).
+- **Q46.** Theodore A. Bruhl is buried at St. Mary Cemetery, St. Bernard, in the Bruhl/Wenning lot (research H3).
+- **Q48.** The Sacred Heart Church is the one in Camp Washington, at Marshall and Massachusetts Avenues (research M7). Now mapped there.
+- **Q50.** 449 Riddle Road was J.J. and Elsa's own house by 1907 (Ted's birth record), separate from the family's 646/650/656 (research C1).
+- **Q52.** St. Mary's Hospital stood at Betts and Linn Streets in the West End (research M8). Now mapped there.
+- **A1.** Elsa's legal name was Mary Elizabeth: her birth record says "Mary E. Wenning" and her son William's says "Mary Elizabeth Wenning" (research B1).
+
 - Undated funerals and burials (74) use the year of death, marked as estimated. *(Jim, 2026-12-19)*
 - **Q53.** Site look: deep green and gold, newspaper serif, sepia photos. Keep it. *(Jim, 2026-12-19)*
 - **Q54.** iPhone navigation: bottom tab bar (Home, Fan, People, Clippings, More). Keep it. *(Jim, 2026-12-19)*
@@ -175,4 +205,5 @@ These are in the data now. Tell me only if any is wrong.
 - OK to publish everything in the files, including living people. *(Jim, 2026-12-19)*
 - Donald's middle name is Julius, and "Julius is born" refers to him. *(Jim, 2026-12-19)*
 - The site is public on GitHub Pages for now, and must work on desktop and iPhone. *(Jim, 2026-12-19)*
-- The family-tree PDFs are the source of truth. *(Jim, 2026-12-19)*
+- The family-tree PDFs are the source of truth for relationships; where their birth or death years disagree with better records, the best-supported date wins. *(Jim, 2026-12-22; replaces "the trees are the source of truth", 2026-12-19)*
+- Q77-Q80 (which Xavier school): students under about 17-18 go on the St. X High School page, older on Xavier University, whatever the school was called then. The 1913 Catholic Knights event in the shared downtown hall shows on both. *(Jim, 2026-12-21)*

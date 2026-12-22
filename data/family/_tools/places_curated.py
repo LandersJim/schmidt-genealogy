@@ -11,6 +11,8 @@ TOWNS = {
     'cincinnati': ('Cincinnati, OH', 39.1031, -84.5120, 'town'),
     'cincinnati-ward-8': ("Cincinnati's 8th Ward", 39.1031, -84.5120, 'town'),
     'price-hill': ('Price Hill, Cincinnati, OH', 39.1095, -84.5880, 'neighborhood'),
+    'camp-washington': ('Camp Washington, Cincinnati, OH', 39.1340, -84.5390, 'neighborhood'),
+    'west-end': ('West End, Cincinnati, OH', 39.1110, -84.5280, 'neighborhood'),
     'westwood': ('Westwood, Cincinnati, OH', 39.1500, -84.6066, 'neighborhood'),
     'mt-lookout': ('Mt. Lookout, Cincinnati, OH', 39.1290, -84.4280, 'neighborhood'),
     'hyde-park': ('Hyde Park, Cincinnati, OH', 39.1376, -84.4425, 'neighborhood'),
@@ -56,6 +58,8 @@ TOWNS = {
     'hannover': ('Hannover, Germany', 52.3759, 9.7320, 'region'),
     'herdorf': ('Herdorf, Germany (then Prussia)', 50.7767, 7.9542, 'town'),
     'altenberge': ('Altenberge, Westphalia, Germany (then Prussia)', 52.0453, 7.4650, 'town'),
+    'dromersheim': ('Dromersheim (Bingen am Rhein), Rheinhessen, Germany', 49.9280, 7.9900, 'town'),
+    'england': ('England', 52.3555, -1.1743, 'region'),
 }
 
 P = {}
@@ -161,8 +165,9 @@ p('st-annes-convent', "St. Anne's Convent, Melbourne, KY", 'religious', 'melbour
 p('xavier-university', 'Xavier University, Cincinnati', 'school', 'cincinnati', 'Xavier University, Cincinnati, OH', 'landmark')
 p('st-xavier-high-school', 'St. Xavier High School, Cincinnati', 'school', 'cincinnati', 'St. Xavier High School, Cincinnati, OH', 'landmark')
 # ---------------- Churches ----------------
-p('sacred-heart-church', 'Sacred Heart Church, Cincinnati', 'church', 'cincinnati', None, 'town',
-  note='Described as "on Marshall Ave"; several Cincinnati parishes had this name.')
+p('sacred-heart-church', 'Sacred Heart Church, Camp Washington, Cincinnati', 'church', 'camp-washington',
+  'Sacred Heart Church, 2733 Massachusetts Ave, Cincinnati, OH', 'landmark',
+  note='At Marshall and Massachusetts Avenues; founded 1870 for German immigrants, near the family\'s Marshall Ave dairy (research M7).')
 p('annunciation-church', 'Church of the Annunciation, Clifton, Cincinnati', 'church', 'cincinnati', 'Church of the Annunciation, Clifton Ave, Cincinnati, OH', 'landmark')
 p('nativity-church', 'Church of the Nativity, Pleasant Ridge', 'church', 'pleasant-ridge', 'Church of the Nativity, Pleasant Ridge, Cincinnati, OH', 'landmark')
 p('bellarmine-chapel', 'Bellarmine Chapel, Xavier University', 'church', 'cincinnati', 'Bellarmine Chapel, Xavier University, Cincinnati, OH', 'landmark')
@@ -202,7 +207,8 @@ p('good-samaritan-hospital', 'Good Samaritan Hospital, Cincinnati', 'hospital', 
 p('christ-hospital', 'Christ Hospital, Cincinnati', 'hospital', 'cincinnati', 'The Christ Hospital, Cincinnati, OH', 'landmark')
 p('bethesda-oak-hospital', 'Bethesda Oak Hospital, Cincinnati', 'hospital', 'cincinnati', 'Bethesda Oak Hospital, Cincinnati, OH', 'landmark')
 p('jewish-hospital', 'Jewish Hospital, Cincinnati', 'hospital', 'cincinnati', 'Jewish Hospital, Cincinnati, OH', 'landmark', note='City assumed.')
-p('st-marys-hospital', "St. Mary's Hospital, Cincinnati", 'hospital', 'cincinnati', None, 'town', note='Closed; location to be confirmed from St Mary_s Hospital.docx.')
+p('st-marys-hospital', "St. Mary's Hospital, Cincinnati", 'hospital', 'west-end', 'Betts St & Linn St, Cincinnati, OH', 'street',
+  note='At Betts and Linn Streets in the West End; run by the Sisters of the Poor of St. Francis, 1859-1971 (research M8).')
 p('st-luke-hospital', 'St. Luke Hospital, Fort Thomas, KY', 'hospital', 'fort-thomas-ky', 'St. Elizabeth Fort Thomas, Fort Thomas, KY', 'landmark',
   note='Assumed to be St. Luke Hospital in Fort Thomas (now St. Elizabeth Fort Thomas).')
 p('baptist-memorial-memphis', 'Baptist Memorial Hospital, Memphis', 'hospital', 'memphis', None, 'town',
@@ -210,7 +216,8 @@ p('baptist-memorial-memphis', 'Baptist Memorial Hospital, Memphis', 'hospital', 
 # ---------------- Towns, counties, regions (no street lookup) ----------------
 for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chicago', 'oak-park-il', 'richmond-in', 'memphis', 'ogden-ar',
             'les-cheneaux', 'st-petersburg-fl', 'campbell-county-ky', 'cook-county-il', 'cuyahoga-county-oh', 'hamilton-county-oh',
-            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge'):
+            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england',
+            'price-hill'):
     p('town-' + key, TOWNS[key][0], 'area', key)
 
 ALIASES = [
@@ -329,6 +336,7 @@ ALIASES = [
     (r'^hamilton county', 'town-hamilton-county-oh'), (r'^ohio$', 'town-ohio'), (r'^indiana$', 'town-indiana'),
     (r'^connecticut$', 'town-connecticut'), (r'tullamore', 'town-tullamore'), (r'hannover', 'town-hannover'),
     (r'herdorf', 'town-herdorf'), (r'westfalen', 'town-altenberge'),
+    (r'dromersheim', 'town-dromersheim'), (r'^england$', 'town-england'), (r'^price hill', 'town-price-hill'),
     # census text that is not a place, or no place at all
     (r'^at home$|^completed|^highest grade|^dedge ave$', None),
 ]
