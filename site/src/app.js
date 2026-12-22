@@ -178,7 +178,7 @@ function home() {
   const pick = f => IMG[f]?.src || '';
   // one thing from each part of the site, pictured by the thing itself; the menu holds the sections
   const cards = [
-    ['#story-mother-celeste', 'Story', 'The distiller\u2019s daughter who gave away her jewels', 'At 23, Celeste O\u2019Shaughnessy left a fortune in Newport for the convent. She went on to lead it.', pick('images/oshaughnessy-girls/oshaughnessy-girls-01.png'), '50% 10px/68% auto'],
+    ['#story-mother-celeste', 'Story', 'The distiller\u2019s daughter who gave away her jewels', 'At 23, Celeste O\u2019Shaughnessy left a fortune in Newport for the convent. She went on to lead it.', pick('images/oshaughnessy-girls/oshaughnessy-girls-01.png'), '50% 10px/min(68%, 250px) auto'],
     ['#clip-book-pages-05', 'Clipping', 'The front page on the day Bill was born', 'The Cincinnati Enquirer, 21 April 1946.', pick('images/book-pages/book-pages-05.png'), '50% 0'],
     ['#person-elsa-wenning-schmidt', 'Person', 'Elsa and J.J. in the church choir', 'She sang contralto and he sang bass in January 1905. They married the next year.', pick('images/wenning/wenning-32.png'), '50% 40%'],
     ['#census-1910-gerhardt', 'Census', 'Who lived in the old Schmidt homestead', 'The house on Riddle Road, and everyone in it when the census taker called in 1910.', pick('images/book-pages/book-pages-04.png'), '50% 28%'],
