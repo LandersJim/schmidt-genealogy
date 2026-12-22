@@ -294,3 +294,4 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .draftflag{display:inline-block;background:var(--gold);color:#1b1f1c;font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;letter-spacing:.04em}
 #famcard{height:170px!important}
 .av.big{width:72px;height:72px;font-size:26px}
+.clip .credit{font-size:13px;color:var(--muted);margin-top:2px}
