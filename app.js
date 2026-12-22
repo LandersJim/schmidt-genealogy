@@ -771,7 +771,7 @@ function story(id) {
   // a story can caption its own pictures (captions) and pick its own extra clippings (more)
   const cap = f => (st.captions || {})[f] || IMG[f].caption || '';
   const more = Object.entries(IMG).filter(([f, i]) => !shown.has(f) && (st.more ? st.more.includes(f) : (i.people || []).some(x => ids.has(x.id) && x.link === 'confirmed')))
-    .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'jesuits' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj'].includes(x.id)))
+    .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'philosopher-and-builder' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj'].includes(x.id)))
     .sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
   const fig = f => IMG[f] ? `<figure class="clip storyfig" data-file="${esc(f)}"><img src="${esc(IMG[f].src)}" width="${IMG[f].w}" height="${IMG[f].h}" loading="lazy" alt="${esc(cap(f))}"><figcaption>${esc(cap(f))}</figcaption></figure>` : '';
   view.innerHTML = `<section class="band ph storyhead"><div class="wrap">
@@ -1145,7 +1145,9 @@ function later() {
   </div></section>`;
 }
 
+const MOVED = {'story-jesuits': 'story-philosopher-and-builder'}; // old addresses that were shared
 function route() {
+  if (MOVED[location.hash.slice(1)]) return location.replace('#' + MOVED[location.hash.slice(1)]);
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let nav = h.split('-')[0];
   if (h.startsWith('person-')) { person(h.slice(7)); nav = 'people'; }
