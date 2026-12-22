@@ -135,7 +135,6 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .span+.ticks{position:relative;height:18px;max-width:520px;font-size:13px;color:#bfc9c0}
 .span+.ticks span{position:absolute;transform:translateX(-50%)}
 .span+.ticks span:first-child{transform:none}
-.span+.ticks span:last-child{transform:translateX(-100%)}
 .span i.open{background:linear-gradient(90deg,var(--gold) 60%,transparent)}
 @media(max-width:600px){.phead{grid-template-columns:minmax(0,1fr)}.phead .portrait{width:150px}}
 .pgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px)}
@@ -301,7 +300,6 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .av.big{width:72px;height:72px;font-size:26px}
 .clip .credit{font-size:13px;color:var(--muted);margin-top:2px}
 .which{display:inline-block;font-size:12px;background:#f3e6c4;color:#6b5314;border-radius:8px;padding:0 6px;margin-left:6px;cursor:help}
-@media(max-width:600px){.span+.ticks span:nth-child(5){display:none}}
 .lifesrc{font-size:14px;color:#bfc9c0;margin-top:4px}.lifesrc a{color:var(--gold)}
 .sources{margin-top:28px;font-size:15px}.sources ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}.sources li{margin:3px 0}
 
