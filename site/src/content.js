@@ -78,16 +78,16 @@ window.INST = [
       'Their daughters went to Immaculata Academy across the street.']},
   {id: 'st-lawrence', group: 'parish', name: 'St. Lawrence Church', where: 'Lawrenceburg, Indiana',
     rx: /st\.? lawrence/i, places: ['st-lawrence-church'],
-    about: ['The parish of the three O\u2019Shaughnessy distiller brothers after the family business moved to Lawrenceburg. William Peter was a trustee, Victor a member for more than 50 years, and William\u2019s children Rosemary, Celeste and Don went to St. Lawrence School.']},
+    about: ['The parish of the three O\u2019Shaughnessy distiller brothers after the family business moved to Lawrenceburg. William Peter was a trustee, Victor a member for more than 50 years, and William\u2019s children, Rosemary and Celeste among them, went to St. Lawrence School.']},
 
   /* ---- Jesuit houses and convents ---- */
   {id: 'jesuits', group: 'religious', name: 'Jesuit houses', where: 'Ohio, Indiana, Illinois and Michigan',
     rx: /milford novit|novitiate|entered milford|jesuit|west baden|loyola|brebeuf|colombiere|columbiere|john carroll|ignatius high|bellarmine|provincial of (the )?society|society of jesus/i,
-    not: /milford retreat|stock farm|milford farm|st\.? andrew/i,
+    not: /milford retreat|stock farm|milford farm|st\.? andrew|\bdon\b/i,
     places: ['milford-novitiate', 'west-baden-college', 'bellarmine-chapel'],
-    about: ['Three of Dad\u2019s uncles became Jesuit priests: Papa\u2019s brothers <a href="#person-fr-robert-schmidt-sj">Fr. Robert</a> and <a href="#person-fr-william-schmidt-sj">Fr. William Schmidt</a>, and Rosemary\u2019s brother <a href="#person-donald-oshaughnessy">Fr. Don O\u2019Shaughnessy</a>. Between them they lived and taught in most of the Chicago Province\u2019s houses. Their story is told in <a href="#story-jesuits">Three Jesuits</a>.'],
+    about: ['Two of Dad\u2019s uncles, Papa\u2019s brothers <a href="#person-fr-robert-schmidt-sj">Fr. Robert</a> and <a href="#person-fr-william-schmidt-sj">Fr. William Schmidt</a>, became Jesuit priests. Between them they lived and taught in many of the Chicago Province\u2019s houses. Their story is told in <a href="#story-jesuits">The Philosopher and the Builder</a>.'],
     houses: [
-      ['Milford Novitiate', 'Milford, Ohio. Where all three began, and where Fr. Robert is buried.', /milford|novitiate/i],
+      ['Milford Novitiate', 'Milford, Ohio. Where both brothers began, and where Fr. Robert is buried.', /milford|novitiate/i],
       ['West Baden College', 'The old West Baden Springs Hotel in Indiana, a Jesuit seminary from 1934 to 1964.', /west baden/i],
       ['Loyola, Chicago', 'Loyola University and Loyola Academy.', /loyola/i],
       ['Cleveland', 'John Carroll University and St. Ignatius High School.', /john carroll|ignatius high|cleveland/i],
@@ -177,9 +177,9 @@ window.STORIES = [
         'She retired in 1965 and died in August 1971, at 88. Her funeral was at the Cathedral Basilica of the Assumption in Covington, which her father had helped build. She is buried at St. Anne, near her parents and her sister [[rita-oshaughnessy|Rita]].']},
     ]},
 
-  {id: 'jesuits', title: 'Three Jesuits', years: 'from 1929',
-    dek: 'Two of Papa\u2019s brothers and one of Rosemary\u2019s became Jesuit priests: a philosopher, a school founder, and a teacher of boys for nearly forty years.',
-    people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
+  {id: 'jesuits', title: 'The Philosopher and the Builder', years: 'from 1929',
+    dek: 'Two of Papa\u2019s brothers became Jesuit priests: Robert, the philosopher of West Baden and Xavier, and William, who ran St. X, led the Chicago Province and founded a school.',
+    people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
     insts: ['jesuits', 'st-x', 'xavier', 'msj'],
     hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-19.png', heroPos: '50% 30%',
     chapters: [
@@ -191,12 +191,8 @@ window.STORIES = [
         '[[fr-william-schmidt-sj|Bill]], born in 1911, followed his brother to St. X and then to Milford in 1930. He earned a master\u2019s at Loyola in Chicago with a thesis on Plato\u2019s use of the Socratic method, and he was ordained at West Baden in 1943.',
         'He was a gifted administrator. He served as treasurer and assistant to the president at John Carroll University in Cleveland, then came back in 1950 as president of {{st-x|St. Xavier High School}}. In 1954 the head of the order named him Provincial of the Chicago Province, putting him at the head of the Jesuits of the Chicago Province.',
         'He then founded Brebeuf Preparatory School in Indianapolis and was its first president from 1962 to 1968. He died in Oak Park, Illinois, in 1978, and his funeral was in the St. Xavier High School chapel.']},
-      {h: 'Fr. Don O\u2019Shaughnessy, the teacher', imgs: ['images/oshaughnessy-brothers/oshaughnessy-brothers-24.png'], text: [
-        '[[donald-oshaughnessy|Donald Julius O\u2019Shaughnessy]], born in 1923, was the youngest son of William Peter and Marie. The 1937 flood closed {{st-lawrence|St. Lawrence School}} during his last year there, so he finished eighth grade with a tutor. He went on to {{st-x|St. X High School}} and spent a year at Xavier. On August 8, 1942, he entered the Jesuit novitiate at Milford. The Aurora Bulletin noted that he would be a priest \u201cafter 13 years\u2019 study.\u201d',
-        'He studied at West Baden and taught at St. Ignatius High School in Cleveland. A 1955 Lawrenceburg clipping appears to report his ordination. Then came the work of his life: more than 30 years at Loyola Academy in Wilmette, Illinois, with a stint at Brebeuf in between. His later years were spent at the Colombiere Center in Michigan and other Jesuit communities.']},
-      {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png', 'images/sam/sam-02.png'], text: [
-        'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.',
-        'In May 1971 all three priests stood together at the altar. Papa\u2019s daughter [[mary-ann-schmidt-benedict|Mary Anne]] married Paul Benedict in the Mater Dei Chapel at {{msj|Mount St. Joseph}}. The Cincinnati Enquirer noted that Fr. William performed the ceremony, \u201cassisted by the Rev. Robert W. Schmidt and the Rev. Donald J. O\u2019Shaughnessy, all uncles of the bride.\u201d']},
+      {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png'], text: [
+        'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.']},
     ]},
 
   {id: 'wars', title: 'The family at war', years: '1863\u20131956',

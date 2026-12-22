@@ -698,7 +698,7 @@ const storyLinks = list => list.length ? `<div><h3>Stories</h3><div class="chips
 
 function schools() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>Schools, parishes and more</h1>
-    <p>The schools the family went to, the parishes where they were married and buried, the Jesuit houses and convents where three priests and a Mother Provincial spent their lives, and the hospitals and charities they supported.</p></div></section>
+    <p>The schools the family went to, the parishes where they were married and buried, the Jesuit houses and convents where priests and a Mother Provincial spent their lives, and the hospitals and charities they supported.</p></div></section>
   <section class="band"><div class="wrap">${IGROUPS.map(([g, t]) => `<h2>${t}</h2><div class="views instgrid">${INSTS.filter(i => i.group === g).map(ins => {
       const rows = instRows(ins), n = new Set(rows.map(r => r.p)).size, img = ins.pic && IMG[ins.pic]?.src;
       return `<a class="view" href="#inst-${esc(ins.id)}" style="grid-template-rows:${img ? '150px ' : ''}auto">${img ? `<span class="pic" style="background-image:url('${esc(img)}')"></span>` : ''}<div class="t"><h3>${esc(ins.name)}</h3><p>${esc(ins.where)}</p><p style="color:var(--link);margin-top:6px">${n} ${n === 1 ? 'person' : 'people'}, ${rows.length} record${rows.length === 1 ? '' : 's'}</p></div></a>`;
@@ -771,7 +771,7 @@ function story(id) {
   // a story can caption its own pictures (captions) and pick its own extra clippings (more)
   const cap = f => (st.captions || {})[f] || IMG[f].caption || '';
   const more = Object.entries(IMG).filter(([f, i]) => !shown.has(f) && (st.more ? st.more.includes(f) : (i.people || []).some(x => ids.has(x.id) && x.link === 'confirmed')))
-    .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'jesuits' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy'].includes(x.id)))
+    .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'jesuits' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj'].includes(x.id)))
     .sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
   const fig = f => IMG[f] ? `<figure class="clip storyfig" data-file="${esc(f)}"><img src="${esc(IMG[f].src)}" width="${IMG[f].w}" height="${IMG[f].h}" loading="lazy" alt="${esc(cap(f))}"><figcaption>${esc(cap(f))}</figcaption></figure>` : '';
   view.innerHTML = `<section class="band ph storyhead"><div class="wrap">
