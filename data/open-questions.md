@@ -8,15 +8,15 @@ Numbers: new questions take the next free number (next: Q92).
 ---
 
 ## For Jim
-1. **Bill's Air Force service in Vietnam.** You asked for his records; whatever is found comes to you before anything goes on the site.
-2. **Q81. New relatives** from the research: [q81-people-to-review.md](research/q81-people-to-review.md) has each with evidence, confidence and a source link. Say which to add.
-3. **Q12 / Q75. Fr. Don O'Shaughnessy:** the research has his ordination (1955) and death date (8 Jul 2013), but only inside the sensitive finding (G6). Say whether the two dates alone may be used. *The site shows his death year, 2013, from the tree.*
-4. **Q86.** Julius Uihlein III's 1943 court-martial is in the clippings on the site but left out of the wars story. Should it go in?
-5. **Q57 / Q76. Family photos.** Most people have only initials. Any real photos (and Summit Country Day pages for Mom)?
-6. **Site design:** **Q56** keep "In the world" events on by default? **Q58** OK to call her "Elsa Wenning" (given name Mary)?
-7. **Q45 (rest).** Pat's and Larry's full names, if you'd like them on the site.
+1. **Q81. New relatives** from the research: [q81-people-to-review.md](research/q81-people-to-review.md) has each with evidence, confidence and a source link. Say which to add.
+2. **Q12 / Q75. Fr. Don O'Shaughnessy:** the research has his ordination (1955) and death date (8 Jul 2013), but only inside the sensitive finding (G6). Say whether the two dates alone may be used. *The site shows his death year, 2013, from the tree.*
+3. **Q86.** Julius Uihlein III's 1943 court-martial is in the clippings on the site but left out of the wars story. Should it go in?
+4. **Site design:** **Q56** keep "In the world" events on by default? **Q58** OK to call her "Elsa Wenning" (given name Mary)?
 
 ## For Kristen
+- **Bill's Air Force service in Vietnam:** when and where did he serve, and in what unit? *Anything found goes to Jim before the site.*
+- **Q57 / Q76. Family photos:** most people have only initials. Any real family photos, and Summit Country Day pages for Mom?
+- **Q45 (rest).** Pat's and Larry's full names.
 - **Q39.** Arthur Bruhl's mother: his 1880 birth record names Philomena (Phillie) Feldman; the tree shows Kittie Deepe. *Arthur stays under Kittie until she answers.*
 - **Q4.** Gerhardt Schmidt's parents and German home town: the biggest gap in Bill's direct line.
 - **Q29.** Which William is Bill "the II" named after? Fr. William John Schmidt, SJ?
