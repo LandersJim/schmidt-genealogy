@@ -8,25 +8,40 @@ Numbers: new questions take the next free number (next: Q92).
 ---
 
 ## For Jim
-1. **Q81. New relatives** from the research: [q81-people-to-review.md](research/q81-people-to-review.md) has each with evidence, confidence and a source link. Say which to add.
-2. **Q12 / Q75. Fr. Don O'Shaughnessy:** the research has his ordination (1955) and death date (8 Jul 2013), but only inside the sensitive finding (G6). Say whether the two dates alone may be used. *The site shows his death year, 2013, from the tree.*
-3. **Q86.** Julius Uihlein III's 1943 court-martial is in the clippings on the site but left out of the wars story. Should it go in?
-4. **Site design:** **Q56** keep "In the world" events on by default? **Q58** OK to call her "Elsa Wenning" (given name Mary)?
+
+Each question gives the background, what the sources say, what the site shows now, and my suggestion. Answer by number (for example "Q58: yes").
+
+- **Q81. New relatives found in the research.** The research turned up about 20 people who aren't in the family data yet: Emma Daly's brothers and sisters and her father's second wife, Henriette Wenning's husband and children, Louis Wenning's wife and sons, the parents of Philippus and Catharine Uihlein, some Bruhl cousins, and a possible sister of Peter O'Shaughnessy. Each one is set out in [q81-people-to-review.md](research/q81-people-to-review.md) with the relationship, the evidence, how sure I am (45% to 90%) and a link to the source. *The site shows none of them.* **Suggestion:** add the ones at 85% or more (Carrie and Joseph Daly, John B. Daly, John Bruhl Fanger) and the "probably" ones you're comfortable with. Reply "Q81: add ..." or "all".
+- **Q12 / Q75. Fr. Don O'Shaughnessy's ordination and death dates.** His notes run only to 2010, and a 1955 Lawrenceburg clipping seems to report his ordination. The online research found his ordination year (1955) and full death date (8 Jul 2013), but they come from a finding you asked me to keep off the site until you decide on it (G6 in the research file). *The site shows his death year, 2013, from the family tree, and no ordination date.* **Question:** may I use just those two dates? **Suggestion:** yes; the dates alone say nothing sensitive.
+- **Q86. Julius Uihlein III's court-martial.** Clippings in the files report that he was court-martialed and dismissed from the Army Air Forces in 1943, and that a 1944 bill in Congress tried to restore him. *The clippings are on the site, but the "Wars" story leaves the episode out.* **Question:** should the wars story mention it? **Suggestion:** your call; it's well documented in the papers, but it's a family matter.
+- **Q56. "In the world" events on person pages.** Each person's timeline mixes in world events from Dad's history timeline (wars, presidents, and so on) so you can see a life against its times. There's a switch on each page to hide them. *They're on by default now.* **Question:** keep them on by default, or start with them hidden? **Suggestion:** keep them on.
+- **Q58. Which first name the site uses.** The fan chart and page headings use the name each person went by plus their birth surname, for example "Elsa Wenning" and "Rosemary O'Shaughnessy". Bill's grandmother's legal name was Mary Elizabeth (her birth record and the tree say Mary), but she went by Elsa. *The site calls her "Elsa Wenning" (or "Elsa Schmidt" after marriage), with "Mary Elsa Wenning" as her full name on her page.* **Question:** is that OK? **Suggestion:** yes, since Elsa is what the family called her.
 
 ## For Kristen
-- **Bill's Air Force service in Vietnam:** when and where did he serve, and in what unit? *Anything found goes to Jim before the site.*
-- **Q57 / Q76. Family photos:** most people have only initials. Any real family photos, and Summit Country Day pages for Mom?
-- **Q45 (rest).** Pat's and Larry's full names.
-- **Q39.** Arthur Bruhl's mother: his 1880 birth record names Philomena (Phillie) Feldman; the tree shows Kittie Deepe. *Arthur stays under Kittie until she answers.*
-- **Q4.** Gerhardt Schmidt's parents and German home town: the biggest gap in Bill's direct line.
-- **Q29.** Which William is Bill "the II" named after? Fr. William John Schmidt, SJ?
-- **Q85 / Q8.** William P. O'Shaughnessy Jr.'s 1945 wartime marriage (Marion Green / Haggart): what happened to it? *Ruth Klein's obituary names all six children as hers, so the data shows them as hers.*
-- **Q64.** "Miss Margaret O'Shaughnessy will be known as Sister M. Cecilia" (The Post, 1906): who is this Margaret?
-- **Q34.** Book Pages images 10 and 11 (Lawrenceburg Register 3/7/1946) have no label. Who are they about?
-- **Q5.** Who are the people on the empty "Maria" and "Julius H" tabs?
-- **Q27.** Is the Calmer Uihlein engaged in 1931 to Mary Helen Layne the same Calmer who married Margaret Ott?
-- **Census:** **Q87** where is "1047 Kries" (Thomas and Rosemary, 1950)? **Q88** who was the third Meyer child at home in 1940? **Q91** was John O'Shaughnessy at home in 1900?
-- **Gaps, only if she knows:** parents of the spouses Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, Kittie Deepe and Edward I. Davies (Q10); Wilhelm and Elizabeth Wenning's seventh child (Q11); Marie Agatha Uihlein O'Shaughnessy's death date (Q13); when Dr. William H. Wenning married Fannie Bruhl (Q14); Edward I. Davies's dates and the deaths of Leo P. Bruhl and John O'Shaughnessy (Q15); Dorothy Tocher's birth year, 1906 or 1907 (Q22); the paper and year of the ice cream break-in story (Q63); the names on the unreadable records (Q61).
+
+The same layout: background, what we have, what the site shows, and my guess.
+
+- **Q39. Arthur Bruhl's mother.** Arthur G. Bruhl was born 5 Sep 1880 to Charles W. Bruhl. The family tree shows his mother as Kittie Deepe, but Charles married Kittie only in 1885. His first wife, Phillie (Philomena) Feldman, died in 1884, and Arthur's city birth record names his mother as Philomena Feldman. *The site follows the tree (Arthur under Kittie), with a note about the record.* **Guess:** Phillie was his birth mother and Kittie raised him.
+- **Q4. Gerhardt Schmidt's parents and German home.** Gerhardt (1841-1923) is Bill's great-grandfather. His notes tab says "unknown parents", the family trees don't cover his side, and nothing turned up in free online records. He came from the Hannover area, possibly on the ship "Union" in 1867. *The site shows him with no parents; this is the biggest gap in Bill's direct line.* **Question:** does Kristen know his parents' names, his home town, or where the family papers came from?
+- **Q29. Who Bill is named after.** Bill is William John Schmidt II. His uncle was Fr. William John Schmidt, SJ (1911-1978), and his brother Tom is "Thomas J. Schmidt II", after their father, Papa. *The site doesn't say who Bill is named for.* **Guess:** his uncle Fr. William.
+- **Bill's Air Force service in Vietnam.** Jim says Bill served in the Air Force in Vietnam. The only mention in the files is one undated line on Bill's own page. A 1971 Enquirer wedding story calls him "Lt. William John Schmidt II". *The site shows nothing yet; whatever is found goes to Jim before the site.* **Question:** when and where did he serve, in what unit or job, and are there photos or papers (orders, discharge, letters)?
+- **Q57 / Q76. Family photos.** Most people on the site have no photo, so they appear as initials. Portraits were cropped from clippings for Papa, Rosemary, Peter O'Shaughnessy and Dr. William H. Wenning, and gravestone photos come from Find a Grave. The Summit Country Day page has one entry (Mom, class of 1973) and looks thin. **Question:** are there family photos (portraits, weddings, houses) to scan, and any Summit yearbook pages for Mom?
+- **Q45 (rest). Pat's and Larry's full names.** The site has Patrick Oelrich and Lawrence "Larry" Brown. **Question:** their middle names, and birth years if they'd like them shown.
+- **Q85 / Q8. William P. O'Shaughnessy Jr.'s first marriage.** In 1945, while in England during the war, he married a Marion: the papers call her Marion Green of Aldershot (May 1945) and Marion Haggart, born in County Cork (Nov 1945). He married Ruth Klein in 1949. Ruth's 2011 obituary lists all six of his children as hers. *The site shows both marriages and all six children under Ruth; the wars story leaves Marion out.* **Question:** what happened to the 1945 marriage?
+- **Q64. Who was "Margaret O'Shaughnessy"?** The Post of 8/29/1906 says "Miss Margaret O'Shaughnessy will hereafter be known as Sister M. Cecilia." No Margaret of that generation is in the trees; Peter and Emma's known daughters are Mary, Rita, Celeste and Rosalia, and Celeste entered the Sisters of Divine Providence in 1906-07. *The clipping isn't linked to anyone.* **Guess:** a cousin, or a slip for one of Peter's daughters.
+- **Q34. Two unlabeled clippings.** Book Pages images 10 and 11 come from the Lawrenceburg Register of 3/7/1946 and have no label. *They're on the newspaper wall but not linked to anyone.* **Question:** who are they about?
+- **Q5. Two empty tabs.** The Uihlein spreadsheet has empty tabs named "Maria" and "Julius H" (the "Kate" tab turned out to be Catharine Toully Uihlein). **Question:** who were Maria and Julius H meant to be?
+- **Q27. Calmer Uihlein's 1931 engagement.** A 1931 clipping announces the engagement of Calmer Uihlein, "fellow UC student", to Mary Helen Layne. The tree shows Henry Calmer Uihlein (1892-1974) married to Margaret Ott (1906-1997), and in 1931 he would have been 38. *The clipping is linked to him as "uncertain".* **Question:** is it the same Calmer?
+- **Census questions.** **Q87:** Thomas and Rosemary's 1950 address is written "1047 Kries"; which street and town is that? *Shown as written, with no map pin.* **Q88:** Mayme Meyer's 1940 row counts three children at home, but only Paul and Mary were living as far as we know. Who was the third? **Q91:** the 1900 census says Emma O'Shaughnessy had 7 living children, but we know of 8 alive then. John (born 1882) has no 1900 row. Was he away?
+- **Gaps, only if she knows.** These are missing facts; the site just leaves them blank:
+  - **Q10:** parents of the spouses Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, Kittie Deepe and Edward I. Davies.
+  - **Q11:** Wilhelm and Elizabeth Wenning had 7 children (1900 census), but only 6 are named. Who was the seventh?
+  - **Q13:** Marie Agatha Uihlein O'Shaughnessy's full death date. The site shows only the year, 1971.
+  - **Q14:** when Dr. William H. Wenning married Fannie Bruhl. The tab has "?"; it was before their first child in 1877.
+  - **Q15:** Edward I. Davies's birth and death dates, and the death dates of Leo P. Bruhl and John O'Shaughnessy.
+  - **Q22:** Dorothy Tocher McFaul's birth year, 1906 or 1907. The site uses 1907.
+  - **Q63:** a clipping about four youths breaking into an ice cream company at 2140 York St. ("Thursday, April 28") sits under the caption "Cincinnati Post 17 Mar 1952". Which paper and year is it?
+  - **Q61:** records whose names I couldn't read: a Florida death certificate (Wenning 15), a Kentucky marriage license (Peter O'Shaughnessy 8) and a probate minister's license (Schmidt Uncles + Aunt 15). Others are linked as best guesses: Lillian (Schmidt 1), Laura Wenning (Wenning 16) and Fannie Wenning's estate (Wenning 35-36).
 
 ---
 
