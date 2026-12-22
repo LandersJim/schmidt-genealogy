@@ -178,7 +178,7 @@ function home() {
     ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
-    ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, and three Jesuit priests.', pick('images/jj-schmidt/jj-schmidt-05.png')],
+    ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste and three Jesuits.', pick('images/jj-schmidt/jj-schmidt-05.png')],
     ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
   view.innerHTML = `
@@ -750,8 +750,8 @@ function storyMd(s) {
 }
 function stories() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>Stories</h1><p>Longer pieces drawn from the clippings and notes. Each one links to the people, places and papers it comes from.</p></div></section>
-  <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(IMG[st.hero]?.src || '')}')"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
-  <p class="muted" style="margin-top:24px">More to come: Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, and Celeste the art teacher.</p></div></section>`;
+  <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(IMG[st.hero]?.src || '')}')${st.heroPos ? `;background-position:${esc(st.heroPos)}` : ''}"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
+  <p class="muted" style="margin-top:24px">More to come: the grand tours, and Celeste the art teacher.</p></div></section>`;
 }
 function sourceList(list) {
   const seen = new Set(), items = list.filter(([t, u]) => (t || u) && !seen.has(u || t) && seen.add(u || t));
@@ -762,10 +762,12 @@ function story(id) {
   if (!st) return stories();
   const shown = new Set(st.chapters.flatMap(c => c.imgs || []));
   const ids = new Set(st.people);
-  const more = Object.entries(IMG).filter(([f, i]) => !shown.has(f) && (i.people || []).some(x => ids.has(x.id) && x.link === 'confirmed'))
+  // a story can caption its own pictures (captions) and pick its own extra clippings (more)
+  const cap = f => (st.captions || {})[f] || IMG[f].caption || '';
+  const more = Object.entries(IMG).filter(([f, i]) => !shown.has(f) && (st.more ? st.more.includes(f) : (i.people || []).some(x => ids.has(x.id) && x.link === 'confirmed')))
     .map(([file, i]) => ({...i, file})).filter(i => st.id !== 'jesuits' || (i.people || []).some(x => ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy'].includes(x.id)))
     .sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
-  const fig = f => IMG[f] ? `<figure class="clip storyfig" data-file="${esc(f)}"><img src="${esc(IMG[f].src)}" width="${IMG[f].w}" height="${IMG[f].h}" loading="lazy" alt="${esc(IMG[f].caption || '')}"><figcaption>${esc(IMG[f].caption || '')}</figcaption></figure>` : '';
+  const fig = f => IMG[f] ? `<figure class="clip storyfig" data-file="${esc(f)}"><img src="${esc(IMG[f].src)}" width="${IMG[f].w}" height="${IMG[f].h}" loading="lazy" alt="${esc(cap(f))}"><figcaption>${esc(cap(f))}</figcaption></figure>` : '';
   view.innerHTML = `<section class="band ph storyhead"><div class="wrap">
       <p class="kicker"><a href="#stories">Stories</a> \u00b7 ${esc(st.years)}</p>
       <h1>${esc(st.title)}</h1><p class="dek">${esc(st.dek)}</p>
@@ -774,7 +776,7 @@ function story(id) {
     ${st.chapters.map(c => `<div class="chapter"><div class="prose"><h2>${esc(c.h)}</h2>${c.text.map(t => `<p>${storyMd(t)}</p>`).join('')}</div><div class="figs">${(c.imgs || []).map(fig).join('')}</div></div>`).join('')}
     <div class="fam" style="margin-top:28px">${st.insts.length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${st.insts.map(i => INSTS.find(x => x.id === i)).filter(Boolean).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
     ${storyLinks(STORIES.filter(s => s !== st))}</div>
-    ${sourceList([...new Set(st.chapters.flatMap(c => c.imgs || []))].map(f => IMG[f]).filter(Boolean).map(i => [i.caption || [i.paper, i.date].filter(Boolean).join(' '), i.credit_url]).concat(st.sources || []))}
+    ${sourceList([...new Set(st.chapters.flatMap(c => c.imgs || []))].filter(f => IMG[f]).map(f => [f, IMG[f]]).map(([f, i]) => [cap(f) || [i.paper, i.date].filter(Boolean).join(' '), i.credit_url]).concat(st.sources || []))}
   </div></section>
   ${more.length ? `<section class="band alt"><div class="wrap"><div class="sechead"><h2>More from the files</h2><span class="muted">${more.length} clippings and records about the people in this story, oldest first</span></div><div class="wall">${more.map(clipCard).join('')}</div></div></section>` : ''}`;
   bindClips();
@@ -1013,7 +1015,7 @@ function showPlace(gr, scroll) {
 function later() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>Other ways into the family history.</p></div></section>
   <section class="band"><div class="wrap">
-    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#tree', 'Family tree', 'Brothers and sisters, spouses and descendants, in boxes and lines.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#tree', 'Family tree', 'Brothers and sisters, spouses and descendants, in boxes and lines.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, the wars, Dr. Gustav Bruhl, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>`;
 }
