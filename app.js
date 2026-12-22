@@ -229,16 +229,16 @@ function fan(rootId) {
   rootId = root.id;
   let gens = innerWidth < 600 ? 3 : innerWidth < 1000 ? 4 : 5, sel = rootId;
   view.innerHTML = `<section class="fanpage band"><div class="wrap">
-    <h1>${rootId === ROOT_ID ? 'Bill\u2019s family' : esc(root.name.display) + '\u2019s ancestors'}</h1>${rootId === ROOT_ID ? '<p style="margin:-6px 0 12px;color:#dfe5dd">His ancestors fan out above. Below are Mary Beth, their daughters, and their grandchildren.</p>' : ''}
+    <h1>${rootId === ROOT_ID ? 'Bill\u2019s family' : esc(root.name.display) + '\u2019s ancestors'}</h1>${rootId === ROOT_ID ? '<p style="margin:-6px 0 12px;color:#dfe5dd">His ancestors fan out above like branches. Below, his family with Mary Beth spreads out like roots: their daughters, and their grandchildren.</p>' : ''}
     <div class="gens" role="group" aria-label="Generations shown">Generations
       ${[3, 4, 5].map(n => `<button data-g="${n}" aria-pressed="${n === gens}">${n}</button>`).join('')}
       ${rootId !== ROOT_ID ? `<a class="btn" style="margin-left:auto" href="#fan">Back to Dad</a>` : ''}</div>
-    <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg><div class="legend">${lineLegend(rootId)}</div></div>
+    <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg>${rootId === ROOT_ID ? rootsHtml() : ""}<div class="legend">${lineLegend(rootId)}</div></div>
     <aside class="fancard" id="fancard" aria-live="polite"></aside></div>
   </div></section>${rootId === ROOT_ID ? famSection() : ''}`;
   const svg = document.getElementById('bigfan'), card = document.getElementById('fancard');
   const pick = id => { sel = id; draw(); showCard(id); };
-  const draw = () => drawFan(svg, rootId, gens, pick, sel, rootId === ROOT_ID);
+  const draw = () => { drawFan(svg, rootId, gens, pick, sel, false); if (rootId === ROOT_ID) drawRoots(pick, sel); };
   const showCard = id => personCard(card, id, `${id !== rootId ? `<a class="btn" href="#fan-${esc(id)}">Center fan here</a>` : ''}<a class="btn" href="#tree-${esc(id)}">Family tree</a>`);
   view.querySelectorAll('.gens button').forEach(b => b.onclick = () => {
     gens = +b.dataset.g;
@@ -789,6 +789,34 @@ function story(id) {
 }
 
 /* ---------- Bill's family (shown under his fan chart) ---------- */
+/* Bill's descendants drawn as a tree with roots under the ancestor fan */
+function rootsHtml() {
+  const {root, wife, kids} = familyOf();
+  const ws = root.spouses?.[0];
+  const node = (p, sub = '', cls = '') => p ? `<button class="rn ${cls}" data-id="${esc(p.id)}"><b>${esc(fanName(p))}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</button>` : '';
+  const pets = k => (window.PETS || []).filter(x => x.owner === k.id).map(x => P[x.id]).filter(Boolean);
+  return `<div class="roots" id="roots"><svg class="rootlines" aria-hidden="true"></svg>
+    <div class="trunk">${node(root, '', 'r0')}<span class="amp">&amp;</span>${node(wife, '', 'r0')}</div>
+    ${ws?.married ? `<div class="wed">married ${esc(year(ws.married))}</div>` : ''}
+    <div class="rrow">${kids.map(({k, sp, gk}) => `<div class="rcol">${node(k, sp.map(([s]) => '& ' + s.name.display.split(' ')[0]).join(', '), 'r1')}
+      <div class="rrow gk">${[...gk.map(c => node(c, '', 'r2')), ...pets(k).map(x => node(x, '\u{1F43E} ' + x.pet.kind, 'r2'))].join('')}</div></div>`).join('')}</div></div>`;
+}
+function drawRoots(pick, sel) {
+  const box = document.getElementById('roots'); if (!box) return;
+  const svg = box.querySelector('.rootlines'), B = box.getBoundingClientRect();
+  const pt = (el, top) => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2 - B.left, (top ? r.top : r.bottom) - B.top]; };
+  const curve = ([x0, y0], [x1, y1], w) => `<path d="M${x0},${y0} C${x0},${(y0 + y1) / 2} ${x1},${(y0 + y1) / 2 - 6} ${x1},${y1}" stroke-width="${w}"/>`;
+  const trunk = box.querySelector('.trunk'), tb = pt(box.querySelector('.wed') || trunk, false), tt = pt(trunk, true);
+  const wt = pt(box.querySelector('.wed') || trunk, true);
+  let d = `<path d="M${tt[0]},0 L${tt[0]},${wt[1] + 2}" stroke-width="7"/>`;
+  box.querySelectorAll(':scope > .rrow > .rcol').forEach(col => {
+    const k = col.querySelector('.r1'); d += curve([tb[0], tb[1]], pt(k, true), 6);
+    col.querySelectorAll('.r2').forEach(g => { d += curve(pt(k, false), pt(g, true), 3.5); });
+  });
+  svg.setAttribute('width', B.width); svg.setAttribute('height', B.height);
+  svg.innerHTML = d;
+  box.querySelectorAll('.rn').forEach(b => { b.classList.toggle('on', b.dataset.id === sel); b.onclick = () => pick(b.dataset.id); });
+}
 function familyOf() {
   const root = P[ROOT_ID];
   const wife = (root.spouses || []).map(x => P[x.id]).find(Boolean);
