@@ -9,15 +9,12 @@ Numbers: new questions take the next free number (next: Q92).
 
 ## For Jim
 1. **Bill's Air Force service in Vietnam.** You asked for his records; whatever is found comes to you before anything goes on the site.
-2. **Your own family** (the site will show only years for the grandchildren):
-   - **Q16.** When did Juliane and Larry Brown marry?
-   - **Q44.** Birth years of Connor, Hannah and Elliot Brown.
-   - **Q45.** Do Kristen and Pat have children? Pat's and Larry's full names?
-3. **Q81. New relatives** from the research: [q81-people-to-review.md](research/q81-people-to-review.md) has each with evidence, confidence and a source link. Say which to add.
-4. **Q12 / Q75. Fr. Don O'Shaughnessy:** the research has his ordination (1955) and death date (8 Jul 2013), but only inside the sensitive finding (G6). Say whether the two dates alone may be used. *The site shows his death year, 2013, from the tree.*
-5. **Q86.** Julius Uihlein III's 1943 court-martial is in the clippings on the site but left out of the wars story. Should it go in?
-6. **Q57 / Q76. Family photos.** Most people have only initials. Any real photos (and Summit Country Day pages for Mom)?
-7. **Site design:** **Q56** keep "In the world" events on by default? **Q58** OK to call her "Elsa Wenning" (given name Mary)?
+2. **Q81. New relatives** from the research: [q81-people-to-review.md](research/q81-people-to-review.md) has each with evidence, confidence and a source link. Say which to add.
+3. **Q12 / Q75. Fr. Don O'Shaughnessy:** the research has his ordination (1955) and death date (8 Jul 2013), but only inside the sensitive finding (G6). Say whether the two dates alone may be used. *The site shows his death year, 2013, from the tree.*
+4. **Q86.** Julius Uihlein III's 1943 court-martial is in the clippings on the site but left out of the wars story. Should it go in?
+5. **Q57 / Q76. Family photos.** Most people have only initials. Any real photos (and Summit Country Day pages for Mom)?
+6. **Site design:** **Q56** keep "In the world" events on by default? **Q58** OK to call her "Elsa Wenning" (given name Mary)?
+7. **Q45 (rest).** Pat's and Larry's full names, if you'd like them on the site.
 
 ## For Kristen
 - **Q39.** Arthur Bruhl's mother: his 1880 birth record names Philomena (Phillie) Feldman; the tree shows Kittie Deepe. *Arthur stays under Kittie until she answers.*
@@ -57,6 +54,7 @@ These are in the data now. Tell me only if any is wrong.
 
 ## Resolved
 
+- **Q16.** Juliane and Larry Brown married in **June 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** The grandchildren's birth years stay off the site and out of the published data, Jack's and Quincy's included. *(Jim, 2026-12-22)*
 **Settled by Jim's three rules (2026-12-22).** In `family.json` each item carries its source and link; "probably" and estimates are marked.
 - **Dates and spellings (rule 1):**
   - **Q18.** Fr. Bob was born **1909-01-09** (his own tab; for Ted, his own tab proved right too).
@@ -121,7 +119,7 @@ These are in the data now. Tell me only if any is wrong.
 - **Q53.** Site look: deep green and gold, newspaper serif, sepia photos. Keep it. *(Jim, 2026-12-19)*
 - **Q54.** iPhone navigation: bottom tab bar (Home, Fan, People, Clippings, More). Keep it. *(Jim, 2026-12-19)*
 - **Q55.** Fan chart default: 3 generations on phone, 5 on desktop. *(Jim, 2026-12-19)*
-- **Q1.** Laura (now Landers) married James David "Jim" Landers (born 1981-04-22) in 2008. Their children are Jackson Robert "Jack" Landers (2009) and Quincy James Landers (2012). Kristen (now Oelrich) married Patrick Oelrich in 2007. Kristen is the one who sent the trees. Juliane (now Brown) married Lawrence "Larry" Brown. Their children are Connor, Hannah and Elliot William Brown. *(Jim, 2026-12-19)*
+- **Q1.** Laura (now Landers) married James David "Jim" Landers (born 1981-04-22) in 2008. Their children are Jackson Robert "Jack" Landers and Quincy James Landers. Kristen (now Oelrich) married Patrick Oelrich in 2007. Kristen is the one who sent the trees. Juliane (now Brown) married Lawrence "Larry" Brown. Their children are Connor, Hannah and Elliot William Brown. *(Jim, 2026-12-19)*
 - Laura and Jim married on 2008-07-12. *(Jim, 2026-12-19)*
 - **A2.** Marie Agatha Uihlein is the daughter of Julius Uihlein Sr and Euphronia, and a sister (not daughter) of Julius Jr. *(O'Shaughnessy tree)*
 - **Q3.** Tom is Thomas J. Schmidt II (born 1945), married to Linda Diane Crider (born 1950). *(Both trees)*
