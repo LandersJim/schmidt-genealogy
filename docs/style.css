@@ -397,3 +397,22 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 #cardfan{height:170px!important}
 .face span.av{color:var(--on-green);font-size:34px}
 .prob{display:inline-block;font-size:12px;font-style:italic;background:rgba(227,173,59,.18);color:inherit;border-radius:8px;padding:0 6px;margin-left:6px;cursor:help;vertical-align:1px}
+
+/* Bill's family: descendants as roots under the fan */
+.roots{position:relative;margin:-4px auto 18px;padding-top:24px;text-align:center}
+.rootlines{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.rootlines path{fill:none;stroke:#a9824a;stroke-linecap:round;opacity:.95}
+.roots .trunk{position:relative;z-index:1;display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;max-width:520px;margin:0 auto}
+.roots .trunk .rn:first-child{justify-self:end}.roots .trunk .rn:last-child{justify-self:start}
+.roots .amp{position:relative;z-index:1;justify-self:center;color:var(--gold);font-family:'Libre Caslon Text',Georgia,serif;font-size:17px;line-height:1;background:var(--green);border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center}
+.roots .wed{position:relative;display:table;margin:5px auto 0;font-size:12px;color:#bfc9c0;background:var(--green);padding:0 8px}
+.roots .rrow{position:relative;display:flex;justify-content:space-around;gap:8px;margin-top:28px}
+.roots .rcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.roots .rrow.gk{width:100%;justify-content:space-evenly;gap:6px;margin-top:22px}
+.rn{position:relative;display:block;min-height:0;text-align:center;font:inherit;border:0;border-radius:7px;cursor:pointer;padding:5px 9px;line-height:1.15;color:#1f2a22;background:#f6e2b3;max-width:100%}
+.rn b{display:block;font-size:13.5px;font-weight:600}.rn small{display:block;font-size:11.5px;color:#5b5240;margin-top:1px}
+.rn.r0{background:#f3d58a}.rn.r0 b{font-size:14.5px}
+.rn.r2{background:#fbf0d6;padding:4px 8px}.rn.r2 b{font-size:12.5px}
+.rn.on{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:600px){.roots .rrow{gap:4px}.rn{padding:4px 6px;border-radius:6px}.rn b{font-size:11px}.rn small{font-size:10px}.rn.r0 b{font-size:12px}.rn.r2{padding:3px 6px}.rn.r2 b{font-size:10.5px}
+ .roots .rrow.gk{flex-direction:column;align-items:center;gap:6px;margin-top:18px}.roots .trunk{grid-template-columns:1fr 26px 1fr}}
