@@ -1,12 +1,13 @@
 {
  "meta": {
-  "generated": "2026-12-19",
+  "generated": "2026-12-22",
   "description": "Structured family data for the William J Schmidt II genealogy site.",
-  "built_from": "working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth), and hand-curated relationships (family_curated.py)",
+  "built_from": "working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth for relationships), and hand-curated relationships (family_curated.py)",
   "conventions": {
    "dates": "ISO: YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end. approx=true marks an approximate or inferred date.",
    "guess": "A \"guess\" field means the fact is inferred, not stated in the sources; the text says why.",
-   "page_says": "The notes (person page) give a different date; the family tree or curated value was used instead.",
+   "page_says": "The notes (person page) give a different date that was not used; source/basis say why.",
+   "date_rule": "Jim, 2026-12-22: the family trees are the source of truth for relationships, but their birth and death years may be slightly off. Where the tree, the notes and outside records disagree, the best-supported date is used. source = where the date comes from; basis = why it was chosen; others = the other values seen (tree, notes, earlier value).",
    "stub": "stub=true: named in someone else's notes but has no page of their own.",
    "images": "From converted/index/people-files.json (pass two). Paths are relative to working/converted/. link = confirmed | likely | uncertain; why says how the link was made; kind = clipping, yearbook page, certificate...",
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
@@ -16,7 +17,7 @@
    "with_page": 73,
    "stubs": 129,
    "families": 64,
-   "places": 131
+   "places": 134
   }
  },
  "people": [
@@ -1047,10 +1048,16 @@
     "place_id": "st-marys-cemetery"
    },
    "birth": {
-    "date": "1877",
+    "date": "1876-08-11",
     "text": "Birth to parents Gerhard Schmidt & Angela Naderman",
-    "page_says": "1876-08-11",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "source": "His own tab (8/11/1876)",
+    "basis": "The 1956 clippings say his 80th birthday fell on the day of his 50th wedding anniversary (11 Aug 1956), and his census ages (34 in 1910, 54 in 1930) fit 1876. The tree's 1877 is a year off.",
+    "others": [
+     {
+      "date": "1877",
+      "source": "Family tree"
+     }
+    ]
    },
    "death": {
     "date": "1961-11-20",
@@ -2187,10 +2194,16 @@
     "place_id": "nativity-church"
    },
    "birth": {
-    "date": "1881",
+    "date": "1880-11-13",
     "text": "Birth",
-    "page_says": "1880-11-13",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "source": "City birth record (\"Mary E. Wenning\") and her tab; research B1",
+    "basis": "The civil birth record matches the notes to the day; her census ages (29 in 1910, 40 in 1920) fit too.",
+    "others": [
+     {
+      "date": "1881",
+      "source": "Family tree"
+     }
+    ]
    },
    "death": {
     "date": "1962-10-27",
@@ -5311,10 +5324,16 @@
     }
    ],
    "birth": {
-    "date": "1956",
+    "date": "1954-12-22",
     "text": "Born",
-    "page_says": "1954-12-22",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "source": "Dad's tab (12/22/1954)",
+    "basis": "An exact date in the notes, and it fits her Summit Country Day class of 1973; born in 1956 she would have graduated at 16.",
+    "others": [
+     {
+      "date": "1956",
+      "source": "Family tree"
+     }
+    ]
    },
    "stub": false,
    "spouses": [
@@ -7145,7 +7164,8 @@
     }
    ],
    "birth": {
-    "date": "1912"
+    "date": "1912-09-29",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (Joseph Jacob John Kiefer); research C3"
    },
    "death": {
     "date": "1981"
@@ -7753,10 +7773,9 @@
     "place_id": "town-tullamore"
    },
    "death": {
-    "date": "1926-08",
-    "approx": true,
-    "source": "Death certficate",
-    "text": "Death"
+    "date": "1926-08-01",
+    "text": "Death",
+    "source": "Catholic Telegraph obituary, 5 Aug 1926; death certificate; Find a Grave"
    },
    "stub": false,
    "parents": [
@@ -7771,7 +7790,7 @@
     {
      "id": "emma-daly-oshaughnessy",
      "family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
-     "married": "1874-06-30"
+     "married": "1874-07-30"
     }
    ],
    "children": [
@@ -7922,7 +7941,7 @@
     {
      "id": "peter-oshaughnessy",
      "family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
-     "married": "1874-06-30"
+     "married": "1874-07-30"
     }
    ],
    "children": [
@@ -9133,8 +9152,20 @@
     "place_id": "st-annes-convent"
    },
    "birth": {
-    "date": "1881-07-29",
-    "text": "Birth"
+    "date": "1880-07-29",
+    "text": "Birth",
+    "source": "Immaculate Conception, Newport, baptism register (baptized 1 Aug 1880); research E5",
+    "basis": "The baptism is entered among the 1880 baptisms, and every census age fits 1880 (19 in 1900, 29 in 1910, 39 in 1920, 49 in 1930, 69 in 1950). Same day and month as her tab.",
+    "others": [
+     {
+      "date": "1881-07-29",
+      "source": "Her tab"
+     },
+     {
+      "date": "1881",
+      "source": "Family tree; Find a Grave"
+     }
+    ]
    },
    "death": {
     "date": "1956-03-07",
@@ -10696,8 +10727,8 @@
     }
    ],
    "birth": {
-    "date": "1891",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1891-01-14",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (at 425 Vine St.); research D1"
    },
    "death": {
     "date": "1971",
@@ -13409,7 +13440,20 @@
    },
    "sex": "F",
    "birth": {
-    "date": "1835"
+    "date": "1830",
+    "approx": true,
+    "source": "Find a Grave (memorial 51511692); research E3, H5",
+    "basis": "Her 1887 burial record says aged 59 (born about 1828) and Find a Grave says 1830. The tree's 1835 would make her 15 at her 1850 marriage.",
+    "others": [
+     {
+      "date": "1835",
+      "source": "Family tree"
+     },
+     {
+      "date": "1828",
+      "source": "age 59 at burial, 1887"
+     }
+    ]
    },
    "death": {
     "date": "1887"
@@ -14371,12 +14415,13 @@
     }
    ],
    "birth": {
-    "date": "1858",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1858-03-12",
+    "source": "Find a Grave (memorial 129228128); research H1"
    },
    "death": {
-    "date": "1944",
-    "text": "Died"
+    "date": "1944-06-19",
+    "text": "Died",
+    "source": "Find a Grave (memorial 129228128); research H1"
    },
    "stub": false,
    "parents": [
@@ -14409,6 +14454,9 @@
     {
      "id": "rose-uihlein-eckert"
     }
+   ],
+   "siblings": [
+    "capt-leo-uihlein"
    ],
    "parent_family": "f-philippus-uihlein+mariae-c-thoully-uihlein"
   },
@@ -14503,12 +14551,13 @@
     "place_id": "christ-the-king-church"
    },
    "birth": {
-    "date": "1863",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1863-06-17",
+    "source": "Find a Grave (memorial 129228116); research H1"
    },
    "death": {
-    "date": "1934",
-    "text": "Death"
+    "date": "1934-03-09",
+    "text": "Death",
+    "source": "Find a Grave (memorial 129228116); research H1"
    },
    "stub": false,
    "parents": [
@@ -14656,14 +14705,21 @@
     }
    ],
    "birth": {
-    "date": "1888",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1888-03-18",
+    "source": "Find a Grave (memorial 129228139); research M6"
    },
    "death": {
-    "date": "1957-01-10",
-    "source": "Cincinnati Enquirer 1/10/1957",
+    "date": "1957-01-09",
     "text": "Died from a MI at a hotel in Richmond, IN",
     "place": "Richmond, IN",
+    "source": "Find a Grave (memorial 129228139); research M6",
+    "basis": "His tab gives 1/10/1957, the date of the Enquirer story about his death.",
+    "others": [
+     {
+      "date": "1957-01-10",
+      "source": "His tab (date of the newspaper story)"
+     }
+    ],
     "place_id": "town-richmond-in"
    },
    "stub": false,
@@ -14834,8 +14890,8 @@
     "place_id": "christ-the-king-church"
    },
    "birth": {
-    "date": "1892",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1892-12-08",
+    "source": "Find a Grave (memorial 129228209); research M6"
    },
    "death": {
     "date": "1974-01-14",
@@ -14936,12 +14992,12 @@
     }
    ],
    "birth": {
-    "date": "1894",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1894-10-04",
+    "source": "Find a Grave (memorial 129228141); research M6"
    },
    "death": {
-    "date": "1958",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1958-02-12",
+    "source": "Find a Grave (memorial 129228141); research M6"
    },
    "stub": false,
    "parents": [
@@ -15077,14 +15133,14 @@
     }
    ],
    "birth": {
-    "date": "1897",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1897-04-30",
+    "source": "Find a Grave (memorial 116276108); research M6"
    },
    "death": {
     "text": "Died at Jewish Hospital",
-    "date": "1970",
+    "date": "1970-11-29",
     "place": "Jewish Hospital",
-    "source": "Family tree (raw inputs, 2026-12-19)",
+    "source": "Find a Grave (memorial 116276108); research M6",
     "place_id": "jewish-hospital"
    },
    "stub": false,
@@ -15308,12 +15364,35 @@
      "place_id": "west-eighth-street-3514"
     }
    ],
-   "note": "How he connects to Julius Uihlein I is not in the notes.",
+   "birth": {
+    "date": "1853-02-22",
+    "place": "Dromersheim, Germany",
+    "source": "Find a Grave (memorial 129228123); research H1",
+    "place_id": "town-dromersheim"
+   },
+   "death": {
+    "date": "1938-05-05",
+    "place": "Price Hill, Cincinnati, OH",
+    "source": "Find a Grave; Cincinnati Enquirer obituary 8 May 1938",
+    "place_id": "town-price-hill"
+   },
+   "note": "Older brother of Julius Uihlein I (Find a Grave; the notes and tree do not say). Born in Dromersheim, near Bingen, Germany. A fire company captain by 1892.",
    "stub": false,
+   "parents": [
+    {
+     "id": "philippus-uihlein",
+     "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1"
+    },
+    {
+     "id": "mariae-c-thoully-uihlein",
+     "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1"
+    }
+   ],
    "spouses": [
     {
      "id": "agnes-uihlein",
      "family": "f-capt-leo-uihlein+agnes-uihlein",
+     "married": "1881",
      "ended": "1915 (her death)"
     }
    ],
@@ -15333,7 +15412,11 @@
     {
      "id": "agnes-uihlein-timmerding"
     }
-   ]
+   ],
+   "siblings": [
+    "julius-uihlein-i"
+   ],
+   "parent_family": "f-philippus-uihlein+mariae-c-thoully-uihlein"
   },
   {
    "id": "marie-thoman-uihlein",
@@ -15864,21 +15947,29 @@
   {
    "id": "agnes-uihlein",
    "name": {
-    "full": "Agnes Uihlein",
+    "full": "Agnes Lister Uihlein",
     "display": "Agnes Uihlein",
     "given": "Agnes",
-    "birth_surname": "(unknown)",
+    "birth_surname": "Lister",
     "married_surname": "Uihlein"
    },
    "sex": "F",
+   "birth": {
+    "place": "England",
+    "date": "1856",
+    "source": "Find a Grave; research H1",
+    "place_id": "town-england"
+   },
    "death": {
     "date": "1915"
    },
+   "note": "Maiden name Lister and English birth from her children's Cincinnati birth records (1883, 1892) and Find a Grave.",
    "stub": true,
    "spouses": [
     {
      "id": "capt-leo-uihlein",
      "family": "f-capt-leo-uihlein+agnes-uihlein",
+     "married": "1881",
      "ended": "1915 (her death)"
     }
    ],
@@ -15919,6 +16010,10 @@
      "kind": "clipping or document"
     }
    ],
+   "birth": {
+    "date": "1892-11-30",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (at 565 Gest St.); research D3"
+   },
    "note": "Lieutenant in the Fire Department.",
    "stub": true,
    "parents": [
@@ -16107,6 +16202,10 @@
      "kind": "clipping or document"
     }
    ],
+   "birth": {
+    "date": "1883-04-05",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); research D3"
+   },
    "note": "Of Covington.",
    "stub": true,
    "parents": [
@@ -16138,23 +16237,28 @@
    ],
    "sex": "M",
    "birth": {
-    "date": "1814",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1814-09-12",
+    "source": "Find a Grave (memorial 129228191); research H1"
    },
    "death": {
-    "date": "1883",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1883-12-02",
+    "source": "Find a Grave (memorial 129228191); research H1"
    },
    "stub": true,
    "spouses": [
     {
      "id": "mariae-c-thoully-uihlein",
-     "family": "f-philippus-uihlein+mariae-c-thoully-uihlein"
+     "family": "f-philippus-uihlein+mariae-c-thoully-uihlein",
+     "married": "1850"
     }
    ],
    "children": [
     {
      "id": "julius-uihlein-i"
+    },
+    {
+     "id": "capt-leo-uihlein",
+     "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1"
     }
    ]
   },
@@ -16169,24 +16273,29 @@
    },
    "sex": "F",
    "birth": {
-    "date": "1818",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1818-11-22",
+    "source": "Find a Grave (memorial 129228190); research H1"
    },
    "death": {
-    "date": "1897",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1897-07-04",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (born Belgium); Find a Grave; research D2, H1"
    },
    "guess": "Possibly the \"Kate\" tab in Uihlein.xlsx (Maria Catharina); not confirmed",
    "stub": true,
    "spouses": [
     {
      "id": "philippus-uihlein",
-     "family": "f-philippus-uihlein+mariae-c-thoully-uihlein"
+     "family": "f-philippus-uihlein+mariae-c-thoully-uihlein",
+     "married": "1850"
     }
    ],
    "children": [
     {
      "id": "julius-uihlein-i"
+    },
+    {
+     "id": "capt-leo-uihlein",
+     "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1"
     }
    ]
   },
@@ -16825,10 +16934,16 @@
     "place_id": "st-marys-cemetery"
    },
    "birth": {
-    "date": "1851",
-    "source": "Family tree (raw inputs, 2026-12-19)",
+    "date": "1850-06-27",
     "text": "Birth",
-    "page_says": "1850-06-27"
+    "source": "Family bible (his tab)",
+    "basis": "The family bible date fits every census age (10 in 1860, 30 in 1880, 50 in 1900); 1851 fits none.",
+    "others": [
+     {
+      "date": "1851",
+      "source": "Family tree"
+     }
+    ]
    },
    "death": {
     "date": "1935-12-25",
@@ -17065,10 +17180,16 @@
     "place_id": "st-marys-cemetery"
    },
    "birth": {
-    "date": "1876",
-    "source": "Family tree (raw inputs, 2026-12-19)",
+    "date": "1877-01-20",
     "text": "Born to parents William H. Wenning & Fannie",
-    "page_says": "1877-01-20"
+    "source": "Family bible (her tab); city birth record; research B1",
+    "basis": "The civil birth record gives 20 Jan 1877, and her 1892 death record says aged 15 years 2 months. Her parents' tabs and the tree say 1876 (from the 1880 census).",
+    "others": [
+     {
+      "date": "1876",
+      "source": "Family tree; her parents' tabs"
+     }
+    ]
    },
    "death": {
     "date": "1892-03-27",
@@ -17436,10 +17557,16 @@
     "place_id": "st-marys-cemetery"
    },
    "birth": {
-    "date": "1888",
+    "date": "1887-04-27",
     "text": "Born",
-    "page_says": "1887-04-27",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "source": "City birth record and her tab; research B1",
+    "basis": "The civil birth record matches the notes to the day.",
+    "others": [
+     {
+      "date": "1888",
+      "source": "Family tree"
+     }
+    ]
    },
    "death": {
     "date": "1915-02-23",
@@ -17986,10 +18113,16 @@
     "place_id": "xavier-university"
    },
    "birth": {
-    "date": "1893",
+    "date": "1892-07-15",
     "text": "Born",
-    "page_says": "1892-07-15",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "source": "City birth record (\"Eleanor Maria\") and her tab; research B1",
+    "basis": "The civil birth record matches the notes to the day.",
+    "others": [
+     {
+      "date": "1893",
+      "source": "Family tree"
+     }
+    ]
    },
    "death": {
     "date": "1981-11-17",
@@ -18185,7 +18318,8 @@
     "date": "1852-01-22"
    },
    "death": {
-    "date": "1927"
+    "date": "1927-06-19",
+    "source": "Find a Grave (memorial 99894626); research K2"
    },
    "stub": true,
    "parents": [
@@ -18267,7 +18401,8 @@
     "date": "1858"
    },
    "death": {
-    "date": "1893"
+    "date": "1893-10-02",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); research B3"
    },
    "stub": true,
    "parents": [
@@ -18546,13 +18681,27 @@
     "place_id": "town-herdorf"
    },
    "death": {
-    "date": "1903-02-06",
-    "source": "Directory of Deceased American Physicians",
+    "date": "1903-02-16",
     "text": "Died from cerebral hemorrhage at Theodore's house",
     "place": "Theodore's house, 1301 John Street, Cincinnati, OH",
+    "source": "City death record; Wikipedia; Max Kade Institute; Find a Grave; research A1",
+    "basis": "The death record says 16 Feb 1903, and his obituary (Post 2/17) and funeral notice (2/18) only fit the 16th.",
+    "others": [
+     {
+      "date": "1903-02-06",
+      "source": "Directory of Deceased American Physicians (his tab)"
+     }
+    ],
     "place_id": "john-street-1301"
    },
    "stub": false,
+   "burial": {
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); Find a Grave (Section 1, Lot 102); research A1, H4",
+    "date": "1903",
+    "date_estimated": "death year",
+    "place_id": "st-marys-cemetery"
+   },
    "parents": [
     {
      "id": "johann-peter-bruhl"
@@ -18639,8 +18788,9 @@
     "place_id": "town-ohio"
    },
    "death": {
-    "date": "1891",
-    "text": "Died"
+    "date": "1891-04-06",
+    "text": "Died",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); research A2"
    },
    "stub": false,
    "parents": [
@@ -19134,13 +19284,17 @@
     "place_id": "st-edward-church"
    },
    "burial": {
-    "place": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "place_was": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill",
+    "source": "Find a Grave (Section 1, Lot 102, the Bruhl/Wenning lot); research H3",
     "date": "1936",
-    "date_estimated": "death year"
+    "date_estimated": "death year",
+    "place_id": "st-marys-cemetery"
    },
    "birth": {
-    "date": "1858",
-    "text": "Born"
+    "date": "1858-11-12",
+    "text": "Born",
+    "source": "Find a Grave (memorial 104597870); research H3"
    },
    "death": {
     "date": "1936-12-14",
@@ -19522,8 +19676,9 @@
     }
    ],
    "death": {
-    "date": "1884",
-    "note": "Age 26"
+    "date": "1884-06-14",
+    "note": "Age 26",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (aged 26); research A6"
    },
    "stub": true,
    "spouses": [
@@ -19573,7 +19728,8 @@
     }
    ],
    "birth": {
-    "date": "1880"
+    "date": "1880-09-05",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (birth record names his mother Philomena Feldman); research A5"
    },
    "death": {
     "date": "1958"
@@ -19659,8 +19815,8 @@
     }
    ],
    "birth": {
-    "date": "1889",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1889-09-04",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); research A7"
    },
    "stub": true,
    "parents": [
@@ -21853,11 +22009,12 @@
     }
    ],
    "marriage": {
-    "date": "1874-06-30",
+    "date": "1874-07-30",
     "place": "Campbell County, KY",
-    "source": "Campbell Co Marriage Records",
+    "source": "Newport courthouse marriage register, 30 July 1874 (KYGenWeb Campbell County transcription); the 2006 Cincinnati Post article agrees",
     "place_id": "town-campbell-county-ky"
-   }
+   },
+   "note": "The notes say 6/30/1874 (Campbell Co Marriage Records), which looks like a month slip; the church register transcription says July 20, probably a misread 30. Research finding E1."
   },
   {
    "id": "f-victor-oshaughnessy+agnes-haverscek-oshaughnessy",
@@ -22088,8 +22245,16 @@
    "children": [
     {
      "id": "julius-uihlein-i"
+    },
+    {
+     "id": "capt-leo-uihlein",
+     "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1"
     }
-   ]
+   ],
+   "marriage": {
+    "date": "1850",
+    "source": "Family tree (raw inputs, 2026-12-19)"
+   }
   },
   {
    "id": "f-john-wetterer+agatha-reiser-wetterer",
@@ -22212,6 +22377,10 @@
      "id": "agnes-uihlein-timmerding"
     }
    ],
+   "marriage": {
+    "date": "1881",
+    "source": "Find a Grave (memorial 129228123)"
+   },
    "ended": "1915 (her death)"
   },
   {
@@ -23624,7 +23793,7 @@
     {
      "id": "rose-uihlein-eckert",
      "role": "death",
-     "when": "1970"
+     "when": "1970-11-29"
     }
    ]
   },
@@ -23650,7 +23819,7 @@
     {
      "id": "gustavus-bruhl",
      "role": "death",
-     "when": "1903-02-06"
+     "when": "1903-02-16"
     },
     {
      "id": "gustavus-bruhl",
@@ -25061,14 +25230,15 @@
   },
   {
    "id": "sacred-heart-church",
-   "name": "Sacred Heart Church, Cincinnati",
+   "name": "Sacred Heart Church, Camp Washington, Cincinnati",
    "kind": "church",
-   "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
-   "target_precision": "town",
-   "note": "Described as \"on Marshall Ave\"; several Cincinnati parishes had this name.",
+   "area": "Camp Washington, Cincinnati, OH",
+   "lat": 39.134,
+   "lng": -84.539,
+   "precision": "neighborhood",
+   "target_precision": "landmark",
+   "geocode_query": "Sacred Heart Church, 2733 Massachusetts Ave, Cincinnati, OH",
+   "note": "At Marshall and Massachusetts Avenues; founded 1870 for German immigrants, near the family's Marshall Ave dairy (research M7).",
    "raw_names": [
     "Sacred Heart Church",
     "Sacred Heart",
@@ -25485,6 +25655,7 @@
     "St. Mary's Cemetery",
     "St. Mary Cemetery",
     "St. Mary's",
+    "St. Mary Cemetery, St. Bernard, OH",
     "St Mary's Cemetery"
    ],
    "people": [
@@ -25554,9 +25725,19 @@
      "when": "1892"
     },
     {
+     "id": "gustavus-bruhl",
+     "role": "burial",
+     "when": "1903"
+    },
+    {
      "id": "charles-w-bruhl",
      "role": "burial",
      "when": "1925"
+    },
+    {
+     "id": "theodore-a-bruhl",
+     "role": "burial",
+     "when": "1936"
     },
     {
      "id": "oscar-bruhl",
@@ -25595,12 +25776,13 @@
    "id": "st-marys-hospital",
    "name": "St. Mary's Hospital, Cincinnati",
    "kind": "hospital",
-   "area": "Cincinnati, OH",
-   "lat": 39.1031,
-   "lng": -84.512,
-   "precision": "town",
-   "target_precision": "town",
-   "note": "Closed; location to be confirmed from St Mary_s Hospital.docx.",
+   "area": "West End, Cincinnati, OH",
+   "lat": 39.111,
+   "lng": -84.528,
+   "precision": "neighborhood",
+   "target_precision": "street",
+   "geocode_query": "Betts St & Linn St, Cincinnati, OH",
+   "note": "At Betts and Linn Streets in the West End; run by the Sisters of the Poor of St. Francis, 1859-1971 (research M8).",
    "raw_names": [
     "St. Mary's Hospital, Cincinnati, OH",
     "St. Mary's Hospital chapel"
@@ -25810,12 +25992,12 @@
     {
      "id": "peter-oshaughnessy",
      "role": "marriage",
-     "when": "1874-06-30"
+     "when": "1874-07-30"
     },
     {
      "id": "emma-daly-oshaughnessy",
      "role": "marriage",
-     "when": "1874-06-30"
+     "when": "1874-07-30"
     }
    ]
   },
@@ -25936,6 +26118,46 @@
      "id": "alma-bour-bruhl",
      "role": "marriage",
      "when": "1887-08-02"
+    }
+   ]
+  },
+  {
+   "id": "town-dromersheim",
+   "name": "Dromersheim (Bingen am Rhein), Rheinhessen, Germany",
+   "kind": "area",
+   "area": "Dromersheim (Bingen am Rhein), Rheinhessen, Germany",
+   "lat": 49.928,
+   "lng": 7.99,
+   "precision": "town",
+   "target_precision": "town",
+   "raw_names": [
+    "Dromersheim, Germany"
+   ],
+   "people": [
+    {
+     "id": "capt-leo-uihlein",
+     "role": "birth",
+     "when": "1853-02-22"
+    }
+   ]
+  },
+  {
+   "id": "town-england",
+   "name": "England",
+   "kind": "area",
+   "area": "England",
+   "lat": 52.3555,
+   "lng": -1.1743,
+   "precision": "region",
+   "target_precision": "region",
+   "raw_names": [
+    "England"
+   ],
+   "people": [
+    {
+     "id": "agnes-uihlein",
+     "role": "birth",
+     "when": "1856"
     }
    ]
   },
@@ -26221,6 +26443,26 @@
    ]
   },
   {
+   "id": "town-price-hill",
+   "name": "Price Hill, Cincinnati, OH",
+   "kind": "area",
+   "area": "Price Hill, Cincinnati, OH",
+   "lat": 39.1095,
+   "lng": -84.588,
+   "precision": "neighborhood",
+   "target_precision": "neighborhood",
+   "raw_names": [
+    "Price Hill, Cincinnati, OH"
+   ],
+   "people": [
+    {
+     "id": "capt-leo-uihlein",
+     "role": "death",
+     "when": "1938-05-05"
+    }
+   ]
+  },
+  {
    "id": "town-richmond-in",
    "name": "Richmond, IN",
    "kind": "area",
@@ -26236,7 +26478,7 @@
     {
      "id": "julius-uihlein-ii",
      "role": "death",
-     "when": "1957-01-10"
+     "when": "1957-01-09"
     }
    ]
   },

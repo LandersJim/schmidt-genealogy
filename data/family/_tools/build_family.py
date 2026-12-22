@@ -214,6 +214,35 @@ for pid, cur in C.P.items():
     person['stub'] = not page_ids
     people[pid] = person
 
+# date decisions (Jim, 2026-12-22): best-supported date wins; tree = relationships
+for pid, fx in getattr(C, 'DATES', {}).items():
+    for key, out_key in (('born', 'birth'), ('died', 'death')):
+        new = fx.get(key)
+        if not new:
+            continue
+        cur = dict(people[pid].get(out_key) or {})
+        before = cur.get('date')
+        for k in ('approx', 'guess'):
+            cur.pop(k, None)
+        if 'source' in new:
+            cur.pop('source', None)
+        cur.update({k: v for k, v in new.items() if k != 'others'})
+        others = [dict(date=d, source=src) for d, src in new.get('others', [])]
+        if before and before != cur['date'] and not cur['date'].startswith(before) \
+                and not any(o['date'] == before for o in others):
+            others.append(dict(date=before, source='previous value'))
+        if cur.get('page_says') == cur['date'] or any(o['date'] == cur.get('page_says') for o in others):
+            cur.pop('page_says', None)
+        if others:
+            cur['others'] = others
+        people[pid][out_key] = cur
+for pid, b in getattr(C, 'BURIALS', {}).items():
+    cur = dict(people[pid].get('burial') or {})
+    if cur.get('place') and cur['place'] != b['place']:
+        cur['place_was'] = cur['place']
+    cur.update(b)
+    people[pid]['burial'] = cur
+
 # images: prefer the pass-two index (covers people without pages too)
 IDX = os.path.join(CONV, 'index', 'people-files.json')
 if os.path.exists(IDX):
@@ -381,11 +410,12 @@ order = list(C.P)
 out = dict(
     meta=dict(generated=datetime.date.today().isoformat(),
               description='Structured family data for the William J Schmidt II genealogy site.',
-              built_from='working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth), and hand-curated relationships (family_curated.py)',
+              built_from='working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth for relationships), and hand-curated relationships (family_curated.py)',
               conventions={
                   'dates': 'ISO: YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end. approx=true marks an approximate or inferred date.',
                   'guess': 'A "guess" field means the fact is inferred, not stated in the sources; the text says why.',
-                  'page_says': 'The notes (person page) give a different date; the family tree or curated value was used instead.',
+                  'page_says': 'The notes (person page) give a different date that was not used; source/basis say why.',
+                  'date_rule': 'Jim, 2026-12-22: the family trees are the source of truth for relationships, but their birth and death years may be slightly off. Where the tree, the notes and outside records disagree, the best-supported date is used. source = where the date comes from; basis = why it was chosen; others = the other values seen (tree, notes, earlier value).',
                   'stub': 'stub=true: named in someone else\'s notes but has no page of their own.',
                   'images': 'From converted/index/people-files.json (pass two). Paths are relative to working/converted/. link = confirmed | likely | uncertain; why says how the link was made; kind = clipping, yearbook page, certificate...',
                   'places': 'One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id.',

@@ -210,7 +210,7 @@ p('rose-uihlein-eckert', 'Rose', 'Uihlein', middle='M.', married='Eckert', sex='
 p('julius-p-uihlein-iii', 'Julius', 'Uihlein', middle='P.', suffix='III', sex='M',
   born=dict(date='1920', approx=True, guess='From age 81 at death in 2002'))
 p('capt-leo-uihlein', 'Leo', 'Uihlein', prefix='Capt.', sex='M',
-  note='How he connects to Julius Uihlein I is not in the notes.')
+  note='Older brother of Julius Uihlein I (Find a Grave; the notes and tree do not say). Born in Dromersheim, near Bingen, Germany. A fire company captain by 1892.')
 p('marie-thoman-uihlein', 'Marie', 'Thoman', married='Uihlein', sex='F', born=dict(date='1891', source=TREE), died=dict(date='1975'))
 p('paul-uihlein', 'Paul', 'Uihlein', sex='M')
 p('horace-stephen-uihlein', 'Horace', 'Uihlein', middle='Stephen', sex='M')
@@ -222,7 +222,8 @@ p('howard-v-eckert-jr', 'Howard', 'Eckert', middle='V.', suffix='Jr.', sex='M')
 p('elizabeth-b-schuch-uihlein', 'Elizabeth', 'Schuch', middle='B.', married='Uihlein', sex='F')
 p('james-p-uihlein', 'James', 'Uihlein', middle='P.', sex='M', note='Of Fallbrook, CA.')
 p('thomas-uihlein', 'Thomas', 'Uihlein', prefix='Dr.', sex='M')
-p('agnes-uihlein', 'Agnes', '(unknown)', married='Uihlein', sex='F', died=dict(date='1915'))
+p('agnes-uihlein', 'Agnes', 'Lister', married='Uihlein', sex='F', born=dict(place='England'), died=dict(date='1915'),
+  note='Maiden name Lister and English birth from her children\'s Cincinnati birth records (1883, 1892) and Find a Grave.')
 p('fred-uihlein', 'Fred', 'Uihlein', sex='M', note='Lieutenant in the Fire Department.')
 p('daisy-uihlein', 'Daisy', 'Uihlein', sex='F')
 p('catherine-uihlein-griffith', 'Catherine', 'Uihlein', married='Griffith', sex='F')
@@ -363,7 +364,9 @@ u('peter-oshaughnessy', 'emma-daly-oshaughnessy',
   ['victor-oshaughnessy', 'mary-oshaughnessy-tocher', 'rita-oshaughnessy', 'mother-celeste-oshaughnessy',
    'john-oshaughnessy',
    'rosalia-oshaughnessy-bates', 'william-peter-oshaughnessy', 'eugene-oshaughnessy'],
-  married='1874-06-30', place='Campbell County, KY', source='Campbell Co Marriage Records')
+  married='1874-07-30', place='Campbell County, KY',
+  source='Newport courthouse marriage register, 30 July 1874 (KYGenWeb Campbell County transcription); the 2006 Cincinnati Post article agrees',
+  note='The notes say 6/30/1874 (Campbell Co Marriage Records), which looks like a month slip; the church register transcription says July 20, probably a misread 30. Research finding E1.')
 u('victor-oshaughnessy', 'agnes-haverscek-oshaughnessy', married='1921-08-16', note='No children.')
 u('james-p-tocher', 'mary-oshaughnessy-tocher', ['dorothy-tocher'], married='1905-10-10',
   place='Immaculate Conception Church, Newport, KY', source='Marriage certificate')
@@ -393,7 +396,9 @@ u('lawrence-oshaughnessy', 'charlotte-bracke-oshaughnessy',
   married='1947-10', place='Blessed Sacrament Catholic Church', source='Lawrenceburg Press 10/2/1947')
 
 # Uihlein
-u('philippus-uihlein', 'mariae-c-thoully-uihlein', ['julius-uihlein-i'], source=TREE)
+u('philippus-uihlein', 'mariae-c-thoully-uihlein',
+  ['julius-uihlein-i', ('capt-leo-uihlein', 'Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1')],
+  married='1850', source=TREE)
 u('john-wetterer', 'agatha-reiser-wetterer', ['euphronia-rose-uihlein'], source=TREE)
 u('julius-uihlein-i', 'euphronia-rose-uihlein',
   ['marie-agatha-uihlein-oshaughnessy', 'julius-uihlein-ii', 'h-calmer-uihlein', 'robert-f-uihlein', 'rose-uihlein-eckert'],
@@ -405,7 +410,7 @@ u('howard-v-eckert', 'rose-uihlein-eckert', ['mary-eckert-jutze', 'howard-v-ecke
 u('julius-p-uihlein-iii', 'elizabeth-b-schuch-uihlein', ['james-p-uihlein', 'thomas-uihlein'])
 u('capt-leo-uihlein', 'agnes-uihlein',
   ['fred-uihlein', 'daisy-uihlein', 'catherine-uihlein-griffith', 'rose-uihlein-goodman', 'agnes-uihlein-timmerding'],
-  ended='1915 (her death)')
+  married='1881', source='Find a Grave (memorial 129228123)', ended='1915 (her death)')
 
 # Wenning
 u('nicolaus-wenning', 'gertrudis-hillebrand-wenning', ['wilhelm-wenning'])
@@ -443,4 +448,100 @@ ALIAS_PAGES = {'maria-elizabeth-wenning': 'elsa-wenning-schmidt'}
 # Birth/death values on a page that are wrong or ambiguous and must not be auto-read.
 SKIP_AUTO = {
     ('marie-agatha-uihlein-oshaughnessy', 'death'): False,
+}
+
+
+# ---------------------------------------------------------------------------
+# DATE DECISIONS (Jim, 2026-12-22): the family trees are the source of truth for
+# RELATIONSHIPS; their birth/death years may be slightly off. Where the tree, the
+# notes and outside records disagree, the best-supported date wins. Each entry
+# gives the date used, its source, the reason, and the other values seen
+# (`others`). Applied by build_family.py after everything else.
+# Research letters (A1, B1...) refer to research/findings.md.
+# ---------------------------------------------------------------------------
+UC = 'Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati)'
+FAG = 'Find a Grave'
+DATES = {
+    # --- tree years set aside (were Q36 / Q37) ---
+    'jj-schmidt': dict(born=dict(
+        date='1876-08-11', source='His own tab (8/11/1876)',
+        basis='The 1956 clippings say his 80th birthday fell on the day of his 50th wedding anniversary (11 Aug 1956), '
+              'and his census ages (34 in 1910, 54 in 1930) fit 1876. The tree\'s 1877 is a year off.',
+        others=[('1877', 'Family tree')])),
+    'elsa-wenning-schmidt': dict(born=dict(
+        date='1880-11-13', source='City birth record ("Mary E. Wenning") and her tab; research B1',
+        basis='The civil birth record matches the notes to the day; her census ages (29 in 1910, 40 in 1920) fit too.',
+        others=[('1881', 'Family tree')])),
+    'william-h-wenning': dict(born=dict(
+        date='1850-06-27', source='Family bible (his tab)',
+        basis='The family bible date fits every census age (10 in 1860, 30 in 1880, 50 in 1900); 1851 fits none.',
+        others=[('1851', 'Family tree')])),
+    'alma-wenning': dict(born=dict(
+        date='1887-04-27', source='City birth record and her tab; research B1',
+        basis='The civil birth record matches the notes to the day.', others=[('1888', 'Family tree')])),
+    'eleanor-wenning-davies': dict(born=dict(
+        date='1892-07-15', source='City birth record ("Eleanor Maria") and her tab; research B1',
+        basis='The civil birth record matches the notes to the day.', others=[('1893', 'Family tree')])),
+    'sylvia-wenning': dict(born=dict(
+        date='1877-01-20', source='Family bible (her tab); city birth record; research B1',
+        basis='The civil birth record gives 20 Jan 1877, and her 1892 death record says aged 15 years 2 months. '
+              'Her parents\' tabs and the tree say 1876 (from the 1880 census).',
+        others=[('1876', 'Family tree; her parents\' tabs')])),
+    'mary-beth-braeuning-schmidt': dict(born=dict(
+        date='1954-12-22', source='Dad\'s tab (12/22/1954)',
+        basis='An exact date in the notes, and it fits her Summit Country Day class of 1973; born in 1956 she would have '
+              'graduated at 16.', others=[('1956', 'Family tree')])),
+    'rita-oshaughnessy': dict(born=dict(
+        date='1880-07-29', source='Immaculate Conception, Newport, baptism register (baptized 1 Aug 1880); research E5',
+        basis='The baptism is entered among the 1880 baptisms, and every census age fits 1880 (19 in 1900, 29 in 1910, '
+              '39 in 1920, 49 in 1930, 69 in 1950). Same day and month as her tab.',
+        others=[('1881-07-29', 'Her tab'), ('1881', 'Family tree; Find a Grave')])),
+    'mary-a-sullivan-daly': dict(born=dict(
+        date='1830', approx=True, source='Find a Grave (memorial 51511692); research E3, H5',
+        basis='Her 1887 burial record says aged 59 (born about 1828) and Find a Grave says 1830. The tree\'s 1835 would '
+              'make her 15 at her 1850 marriage.', others=[('1835', 'Family tree'), ('1828', 'age 59 at burial, 1887')])),
+    # --- notes dates corrected by records ---
+    'gustavus-bruhl': dict(died=dict(
+        date='1903-02-16', source='City death record; Wikipedia; Max Kade Institute; Find a Grave; research A1',
+        basis='The death record says 16 Feb 1903, and his obituary (Post 2/17) and funeral notice (2/18) only fit the 16th.',
+        others=[('1903-02-06', 'Directory of Deceased American Physicians (his tab)')])),
+    'julius-uihlein-ii': dict(born=dict(date='1888-03-18', source=FAG + ' (memorial 129228139); research M6'),
+                              died=dict(date='1957-01-09', source=FAG + ' (memorial 129228139); research M6',
+                                        basis='His tab gives 1/10/1957, the date of the Enquirer story about his death.',
+                                        others=[('1957-01-10', 'His tab (date of the newspaper story)')])),
+    # --- exact days added where the notes or tree have only a year ---
+    'peter-oshaughnessy': dict(died=dict(date='1926-08-01', source='Catholic Telegraph obituary, 5 Aug 1926; death certificate; Find a Grave')),
+    'magdalena-reis-bruhl': dict(died=dict(date='1891-04-06', source=UC + '; research A2')),
+    'phillie-feldman-bruhl': dict(died=dict(date='1884-06-14', source=UC + ' (aged 26); research A6')),
+    'arthur-gustav-bruhl': dict(born=dict(date='1880-09-05', source=UC + ' (birth record names his mother Philomena Feldman); research A5')),
+    'ida-bruhl-fanger': dict(born=dict(date='1889-09-04', source=UC + '; research A7')),
+    'theodore-a-bruhl': dict(born=dict(date='1858-11-12', source=FAG + ' (memorial 104597870); research H3')),
+    'gustave-h-wenning': dict(died=dict(date='1893-10-02', source=UC + '; research B3')),
+    'henriette-wenning-allard': dict(died=dict(date='1927-06-19', source=FAG + ' (memorial 99894626); research K2')),
+    'joseph-j-kiefer': dict(born=dict(date='1912-09-29', source=UC + ' (Joseph Jacob John Kiefer); research C3')),
+    'marie-agatha-uihlein-oshaughnessy': dict(born=dict(date='1891-01-14', source=UC + ' (at 425 Vine St.); research D1')),
+    'julius-uihlein-i': dict(born=dict(date='1858-03-12', source=FAG + ' (memorial 129228128); research H1'),
+                             died=dict(date='1944-06-19', source=FAG + ' (memorial 129228128); research H1')),
+    'euphronia-rose-uihlein': dict(born=dict(date='1863-06-17', source=FAG + ' (memorial 129228116); research H1'),
+                                   died=dict(date='1934-03-09', source=FAG + ' (memorial 129228116); research H1')),
+    'philippus-uihlein': dict(born=dict(date='1814-09-12', source=FAG + ' (memorial 129228191); research H1'),
+                              died=dict(date='1883-12-02', source=FAG + ' (memorial 129228191); research H1')),
+    'mariae-c-thoully-uihlein': dict(born=dict(date='1818-11-22', source=FAG + ' (memorial 129228190); research H1'),
+                                     died=dict(date='1897-07-04', source=UC + ' (born Belgium); ' + FAG + '; research D2, H1')),
+    'capt-leo-uihlein': dict(born=dict(date='1853-02-22', place='Dromersheim, Germany', source=FAG + ' (memorial 129228123); research H1'),
+                             died=dict(date='1938-05-05', place='Price Hill, Cincinnati, OH', source=FAG + '; Cincinnati Enquirer obituary 8 May 1938')),
+    'agnes-uihlein': dict(born=dict(date='1856', source=FAG + '; research H1')),
+    'agnes-uihlein-timmerding': dict(born=dict(date='1883-04-05', source=UC + '; research D3')),
+    'fred-uihlein': dict(born=dict(date='1892-11-30', source=UC + ' (at 565 Gest St.); research D3')),
+    'h-calmer-uihlein': dict(born=dict(date='1892-12-08', source=FAG + ' (memorial 129228209); research M6')),
+    'robert-f-uihlein': dict(born=dict(date='1894-10-04', source=FAG + ' (memorial 129228141); research M6'),
+                             died=dict(date='1958-02-12', source=FAG + ' (memorial 129228141); research M6')),
+    'rose-uihlein-eckert': dict(born=dict(date='1897-04-30', source=FAG + ' (memorial 116276108); research M6'),
+                                died=dict(date='1970-11-29', place='Jewish Hospital', source=FAG + ' (memorial 116276108); research M6')),
+}
+
+# Burial places settled by research (raw place text, mapped through the gazetteer).
+BURIALS = {
+    'theodore-a-bruhl': dict(place='St. Mary Cemetery, St. Bernard, OH', source=FAG + ' (Section 1, Lot 102, the Bruhl/Wenning lot); research H3'),
+    'gustavus-bruhl': dict(place='St. Mary Cemetery, St. Bernard, OH', source=UC + '; ' + FAG + ' (Section 1, Lot 102); research A1, H4'),
 }
