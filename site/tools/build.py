@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Build the static genealogy site.
 
-Usage: python3 -I tools/build.py <converted_dir> <family_json> <out_dir>
+Usage: python3 -I tools/build.py <converted_dir> <family_json> <out_dir> [<research_images_dir>]
+
+The optional research folder holds photos found online (tools/research_photos.json
+lists them with credits); without it they are left out.
 
 Reads the pass-one conversion (person pages, image manifest, historical
 timeline) and family.json, then writes:
@@ -16,6 +19,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 conv, fam_path, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+research = Path(sys.argv[4]) if len(sys.argv) > 4 else None
 MAX_W, MAX_H = 1000, 1800
 
 fam = json.loads(fam_path.read_text())
@@ -146,8 +150,47 @@ for r in csv.DictReader(open(conv / 'manifests/all-images.csv')):
         'doc': r['source_doc'], 'people': people_by_img.get(f), 'kind': kind,
         'named': [n.strip() for n in named if n.strip()] or None}.items() if v}
 
-# ---------- portraits (hand-picked crops) ----------
+# ---------- photos found online (credited) ----------
+def web_jpeg(src, dst, size=(MAX_W, MAX_H)):
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    im = Image.open(src)
+    if im.mode in ('RGBA', 'LA', 'P'):
+        im = im.convert('RGBA'); bg = Image.new('RGB', im.size, 'white'); bg.paste(im, mask=im.split()[-1]); im = bg
+    else:
+        im = im.convert('RGB')
+    im.thumbnail(size, Image.LANCZOS)
+    im.save(dst, 'JPEG', quality=72, optimize=True, progressive=True)
+    return im
+
 portraits = {}
+extra_links = {}   # person id -> research image keys
+if research:
+    for r in json.loads((ROOT / 'tools/research_photos.json').read_text())['photos']:
+        src = research / r['file']
+        if not src.exists():
+            print('missing research photo', r['file']); continue
+        key = 'research/' + r['file']
+        dst = out / 'img/research' / (Path(r['file']).stem + '.jpg')
+        im = web_jpeg(src, dst)
+        images[key] = {k: v for k, v in {
+            'src': str(dst.relative_to(out)), 'w': im.width, 'h': im.height, 'caption': r['caption'],
+            'paper': r.get('paper'), 'date': r.get('date'), 'kind': r['kind'],
+            'doc': 'Find a Grave' if 'findagrave' in r['url'] else 'Wikimedia Commons' if 'wikimedia' in r['url'] else 'Legacy.com',
+            'credit': r['credit'], 'credit_url': r['url'],
+            'people': [{'id': pid, 'link': 'confirmed'} for pid in r['people']]}.items() if v}
+        for pid in r['people']:
+            extra_links.setdefault(pid, []).append(key)
+        if r.get('portrait'):
+            im = Image.open(src).convert('RGB')
+            l, t, rr, b = r['portrait']
+            im = im.crop((int(l * im.width), int(t * im.height), int(rr * im.width), int(b * im.height)))
+            im.thumbnail((480, 640), Image.LANCZOS)
+            pd = out / 'img/portraits' / f"{r['people'][0]}.jpg"
+            pd.parent.mkdir(parents=True, exist_ok=True)
+            im.save(pd, 'JPEG', quality=80, optimize=True)
+            portraits[r['people'][0]] = {'src': str(pd.relative_to(out)), 'caption': f"{r['caption']}. Photo: {r['credit']}", 'from': key}
+
+# ---------- portraits (hand-picked crops) ----------
 for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
     if pid.startswith('_') or not (conv / cfg['file']).exists():
         continue
@@ -170,6 +213,7 @@ for p in fam['people']:
     q['parents'] = [x['id'] if isinstance(x, dict) else x for x in p.get('parents', [])]
     q['children'] = [x['id'] if isinstance(x, dict) else x for x in p.get('children', [])]
     q['images'] = [{k: i[k] for k in ('file', 'link', 'why') if i.get(k)} for i in p.get('images', []) if i['file'] in images]
+    q['images'] += [{'file': k, 'link': 'confirmed', 'why': 'Photo found online, credited to its contributor'} for k in extra_links.get(p['id'], [])]
     if p.get('page'):
         q['timeline'] = timeline(p['page'])
     people.append(q)

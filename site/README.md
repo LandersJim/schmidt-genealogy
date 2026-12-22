@@ -7,7 +7,9 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 - `tools/build.py`: reads `converted/` + `data/family.json`, writes `dist/` (data/site.json, web-sized JPEGs in img/, copies src/).
 - `tools/portraits.json`: hand-picked portrait crops per person (fractions of the source image).
 
-Rebuild from `working/`: `python3 -I site/tools/build.py converted data/family.json site/dist`
+Rebuild from `working/`: `python3 -I site/tools/build.py converted data/family.json site/dist research-images`
+
+The last argument is the folder of photos found online (Find a Grave and similar). `tools/research_photos.json` lists each one with its person, caption and credit; leave the argument off to build without them.
 Preview locally: `cd site/dist && python3 -m http.server`, then open http://localhost:8000
 Map base layers (only when they change): `node site/tools/basemap.cjs <us-atlas> <world-atlas> <topojson-client.js> site/dist` using the npm packages us-atlas@3.0.1, world-atlas@2.0.2, topojson-client@3.1.0 (unpack with `npm pack`). Writes data/basemap.json (kept in docs/data/ in the repository). `src/vendor/d3.min.js` is d3 7.9.0, used by the map only.
 Needs Python 3 with Pillow. Nothing under `converted/` or `raw inputs/` is changed.

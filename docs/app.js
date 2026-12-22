@@ -19,7 +19,8 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
 
 const view = document.getElementById('view');
 let S, P = {}, IMG = {}, TEXT = null, wallState = {decade: null, paper: '', kind: '', q: '', shown: 48};
-const KINDS = [['', 'Everything'], ['clipping', 'Clippings'], ['photo', 'Photos'], ['yearbook', 'Yearbooks'], ['record', 'Records']];
+const KINDS = [['', 'Everything'], ['clipping', 'Clippings'], ['photo', 'Photos'], ['yearbook', 'Yearbooks'], ['record', 'Records'], ['grave', 'Gravestones']];
+const KINDLABEL = {grave: 'gravestone'};
 async function loadText() { if (!TEXT) { try { TEXT = await (await fetch('data/text.json')).json(); } catch { TEXT = {}; } } return TEXT; }
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -334,8 +335,9 @@ function placesOf(id) {
 function clipCard(i) {
   const who = (i.people || []).map(x => P[x.id]).filter(Boolean);
   return `<figure class="clip" data-file="${esc(i.file)}"${i.why ? ` data-why="${esc(i.why)}"` : ''}><img src="${esc(i.src)}" width="${i.w}" height="${i.h}" loading="lazy" alt="${esc(i.caption || 'Clipping')}">
-    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.date ? fmtDate(i.date) : '')}${i.link ? `<span class="badge ${esc(i.link)}">${esc(i.link)}</span>` : ''}
+    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(KINDLABEL[i.kind] || i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.date ? fmtDate(i.date) : '')}${i.link ? `<span class="badge ${esc(i.link)}">${esc(i.link)}</span>` : ''}
     ${i.label ? `<div>${esc(i.label)}</div>` : ''}
+    ${i.credit ? `<div class="credit">${i.paper ? esc(i.caption) + '. ' : ''}Photo: ${esc(i.credit)}, ${esc(i.doc)}</div>` : ''}
     ${who.length && !i.link ? `<div class="who">${who.map(x => esc(x.name.display)).join(', ')}</div>` : ''}</figcaption></figure>`;
 }
 function bindClips() {
@@ -348,7 +350,7 @@ function openLB(file, why) {
   const linked = (i.people || []).filter(x => P[x.id]);
   const named = (i.named || []).filter(x => P[x] && !linked.some(y => y.id === x)).map(x => ({id: x, link: 'named'}));
   const who = [...linked, ...named].map(x => `<a href="#person-${esc(x.id)}" style="color:var(--gold)">${esc(P[x.id].name.display)}</a> <span class="badge ${esc(x.link)}" style="color:#111">${esc(x.link)}</span>`).join(', ');
-  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.label ? ' \u00b7 ' + esc(i.label) : ''}<br>${who ? 'About: ' + who : '<span style="opacity:.7">Not yet linked to anyone. The second pass will read the text.</span>'}${why ? `<br><span style="opacity:.8">Why it\u2019s on this page: ${esc(why)}</span>` : ''}<br><span style="opacity:.6">From ${esc(i.doc)}</span><details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
+  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.label ? ' \u00b7 ' + esc(i.label) : ''}<br>${who ? 'About: ' + who : '<span style="opacity:.7">Not yet linked to anyone. The second pass will read the text.</span>'}${why ? `<br><span style="opacity:.8">Why it\u2019s on this page: ${esc(why)}</span>` : ''}<br>${i.credit ? `<span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : `<span style="opacity:.6">From ${esc(i.doc)}</span>`}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
   loadText().then(t => { const d = document.getElementById('lb-text'); if (t[file] && d && !lb.hidden) { d.querySelector('.ocr').textContent = t[file]; d.hidden = false; } });
   lb.hidden = false;
   document.getElementById('lb-close').focus();
