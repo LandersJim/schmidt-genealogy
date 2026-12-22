@@ -148,7 +148,7 @@ function drawFan(svg, rootId, gens, onPick, selected, desc = false) {
       const sp = (k.spouses || []).map(x => P[x.id]).filter(Boolean)[0];
       out += wedge(k.id, r0, w1, a0, a1, 'var(--d1)', sp ? '& ' + sp.name.display.split(' ')[0] : '', true);
       const gk = [...(k.children || []).map(id => P[id]).filter(Boolean).sort((a, b) => (a.birth?.date || '9').localeCompare(b.birth?.date || '9')), ...pets(k)];
-      gk.forEach((c, j) => { const s2 = span / gk.length, b1 = a1 - j * s2; out += wedge(c.id, r0 + w1, w2, b1 - s2, b1, c.pet ? 'var(--d3)' : 'var(--d2)', c.pet ? '\u{1F43E} ' + c.pet.kind : '', true); });
+      gk.forEach((c, j) => { const s2 = span / gk.length, b1 = a1 - j * s2; out += wedge(c.id, r0 + w1, w2, b1 - s2, b1, 'var(--d2)', c.pet ? '\u{1F43E} ' + c.pet.kind : '', true); });
       at = a0;
     });
   }

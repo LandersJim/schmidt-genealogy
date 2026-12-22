@@ -6297,10 +6297,6 @@
     "Jack"
    ],
    "sex": "M",
-   "birth": {
-    "date": "2009",
-    "source": "Jim Landers, 2026-12-19"
-   },
    "stub": true,
    "parents": [
     {
@@ -6325,10 +6321,6 @@
     "birth_surname": "Landers"
    },
    "sex": "M",
-   "birth": {
-    "date": "2012",
-    "source": "Jim Landers, 2026-12-19"
-   },
    "stub": true,
    "parents": [
     {
@@ -6431,7 +6423,8 @@
    "spouses": [
     {
      "id": "larry-brown",
-     "family": "f-juliane-schmidt+larry-brown"
+     "family": "f-juliane-schmidt+larry-brown",
+     "married": "2009-06"
     }
    ],
    "children": [
@@ -6467,7 +6460,8 @@
    "spouses": [
     {
      "id": "juliane-schmidt",
-     "family": "f-juliane-schmidt+larry-brown"
+     "family": "f-juliane-schmidt+larry-brown",
+     "married": "2009-06"
     }
    ],
    "children": [
@@ -24973,7 +24967,8 @@
    "marriage": {
     "date": "2007-08-11",
     "source": "Jim Landers, 2026-12-19"
-   }
+   },
+   "note": "No children (Jim, 2026-12-22)."
   },
   {
    "id": "f-juliane-schmidt+larry-brown",
@@ -24991,7 +24986,11 @@
     {
      "id": "elliot-brown"
     }
-   ]
+   ],
+   "marriage": {
+    "date": "2009-06",
+    "source": "Jim Landers, 2026-12-22"
+   }
   },
   {
    "id": "f-hugh-oshaughnessy+bridgett-mcdermott",

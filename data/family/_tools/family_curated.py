@@ -72,8 +72,8 @@ p('linda-diane-crider', 'Linda', 'Crider', middle='Diane', married='Schmidt', se
 p('paul-benedict', 'Paul', 'Benedict', middle='C.', sex='M', born=dict(date='1949', source=TREE), died=dict(date='2017', source=TREE))
 p('laura-schmidt', 'Laura', 'Schmidt', married='Landers', sex='F', born=dict(date='1981-06-05'))
 p('jim-landers', 'James', 'Landers', middle='David', call='Jim', sex='M', nick=['Jim'], born=dict(date='1981-04-22', source=JIM))
-p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', nick=['Jack'], born=dict(date='2009', source=JIM))
-p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M', born=dict(date='2012', source=JIM))
+p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', nick=['Jack'])  # birth year kept off the site (Jim, 2026-12-22)
+p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M')  # birth year kept off the site (Jim, 2026-12-22)
 p('kristen-schmidt', 'Kristen', 'Schmidt', married='Oelrich', sex='F', born=dict(date='1984-11-30'))
 p('patrick-oelrich', 'Patrick', 'Oelrich', sex='M')
 p('juliane-schmidt', 'Juliane', 'Schmidt', married='Brown', sex='F', born=dict(date='1986-02-12'))
@@ -356,8 +356,8 @@ u('william-j-schmidt-ii', 'mary-beth-braeuning-schmidt', ['laura-schmidt', 'kris
   married='1980-07-12')
 u('laura-schmidt', 'jim-landers', ['jack-landers', 'quincy-landers'], married='2008-07-12', source=JIM,
   note='Date confirmed by Jim.')
-u('kristen-schmidt', 'patrick-oelrich', married='2007-08-11', source=JIM)
-u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-brown'], source=JIM)
+u('kristen-schmidt', 'patrick-oelrich', married='2007-08-11', source=JIM, note='No children (Jim, 2026-12-22).')
+u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-brown'], married='2009-06', source='Jim Landers, 2026-12-22')
 
 # O'Shaughnessy
 u('hugh-oshaughnessy', 'bridgett-mcdermott', ['peter-oshaughnessy', 'esther-spain'])

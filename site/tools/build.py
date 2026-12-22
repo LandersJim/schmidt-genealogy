@@ -228,6 +228,19 @@ for p in fam['people']:
             tl.insert(at, r)
     people.append(q)
 
+# Jim (2026-12-22): keep Bill's grandchildren's birth dates off the site and out of the published data
+BILL = 'william-j-schmidt-ii'
+byid = {q['id']: q for q in people}
+GRANDKIDS = {g for k in byid[BILL].get('children', []) for g in byid.get(k, {}).get('children', [])}
+for g in GRANDKIDS:
+    q = byid.get(g)
+    if not q: continue
+    for f in ('birth', 'baptism'):
+        q.pop(f, None)
+    for f in ('timeline', 'census', 'schools', 'extra_timeline'):
+        q.pop(f, None)
+for pl in fam['places']:
+    pl['people'] = [e for e in pl.get('people', []) if not (e['id'] in GRANDKIDS and e['role'] in ('birth', 'baptism'))]
 # carry "probably" (research 60-84% sure) from a person's fact onto the place record that shows it
 FACT = {'birth': 'birth', 'death': 'death', 'burial': 'burial', 'funeral': 'funeral'}
 famP = {p['id']: p for p in fam['people']}
