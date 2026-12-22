@@ -298,7 +298,7 @@ function person(id) {
       ${spouses.length ? `<div><h3>Married</h3><div class="chips">${spouses.map(([s, x]) => chip(s, x.married ? 'm. ' + fmtDate(x.married) : '')).join('')}</div></div>` : ''}
       ${kids.length ? `<div><h3>Children</h3><div class="chips">${kids.map(x => chip(x)).join('')}</div></div>` : ''}
       ${sibs.length ? `<div><h3>Brothers and sisters</h3><div class="chips">${sibs.map(x => chip(x)).join('')}</div></div>` : ''}
-      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''))))}</p>${s.source ? `<p class="muted">${esc(s.source)}</p>` : ''}</div>`).join('')}</div></div>` : ''}
+      ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''), year(s.date) && year(p.birth?.date) ? year(s.date) - year(p.birth.date) : null)))}</p>${s.source ? `<p class="muted">${esc(s.source)}</p>` : ''}</div>`).join('')}</div></div>` : ''}
       ${storyLinks(storiesOf(id))}
       ${instsOf(id).length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${instsOf(id).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(roles)}</small></span></a>`).join('')}</div></div>` : ''}
@@ -414,12 +414,12 @@ const INSTS = window.INST || [], STORIES = window.STORIES || [];
 const IGROUPS = [['school', 'Schools'], ['parish', 'Parishes'], ['religious', 'Jesuit houses and convents'], ['care', 'Hospitals and charities']];
 const ROLEWORD = {funeral: /funeral|mass/i, burial: /buri/i, marriage: /marri|wed/i, death: /died|death/i, birth: /born|birth/i};
 const rowText = r => (r.event || '') + ' ' + (r.source || '');
-const instHit = (ins, txt) => ins.test ? !!ins.test(txt) : ins.rx.test(txt) && !(ins.not && ins.not.test(txt));
+const instHit = (ins, txt, age) => ins.test ? !!ins.test(txt, age) : ins.rx.test(txt) && !(ins.not && ins.not.test(txt));
 const _irows = {};
 function instRows(ins) {
   if (_irows[ins.id]) return _irows[ins.id];
   const rows = [];
-  S.people.forEach(p => (p.timeline || []).forEach(r => { if (instHit(ins, rowText(r))) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null, amb: !!(ins.amb && ins.amb(rowText(r)))}); }));
+  S.people.forEach(p => (p.timeline || []).forEach(r => { const age = year(r.date) && year(p.birth?.date) ? year(r.date) - year(p.birth.date) : null; if (instHit(ins, rowText(r), age)) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null}); }));
   (ins.places || []).forEach(pid => {
     const pl = S.places.find(x => x.id === pid);
     (pl?.people || []).forEach(e => {
@@ -438,7 +438,7 @@ function instImgs(ins, text) {
 }
 const instsOf = id => INSTS.filter(ins => instRows(ins).some(r => r.p.id === id));
 const storiesOf = id => STORIES.filter(st => st.people.includes(id));
-const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}${r.amb ? ' <span class="which" title="Before 1919 the college and high school were one school; the source doesn\u2019t say which.">which school?</span>' : ''}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
+const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
 function peopleChips(rows) {
   const by = new Map();
   rows.forEach(r => by.set(r.p, (by.get(r.p) || 0) + 1));
