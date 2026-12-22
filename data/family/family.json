@@ -15,9 +15,9 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 212,
+   "people": 216,
    "with_page": 73,
-   "stubs": 139,
+   "stubs": 143,
    "families": 67,
    "places": 143
   }
@@ -5862,6 +5862,10 @@
     }
    ],
    "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
+    "patty-braeuning",
+    "marylee-braeuning",
     "angela-braeuning",
     "infant-girl-braeuning-1952",
     "mary-jo-braeuning",
@@ -14388,8 +14392,14 @@
     "text": "Born"
    },
    "death": {
-    "date": "2013",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "2013-07-08",
+    "source": "Online research, 2026",
+    "others": [
+     {
+      "date": "2013",
+      "source": "Family tree"
+     }
+    ]
    },
    "note": "Middle name Julius (confirmed by Jim). His parents' tabs record his birth as \"Julius is born\".",
    "stub": false,
@@ -14408,7 +14418,14 @@
     "lawrence-oshaughnessy",
     "baby-oshaughnessy-1925"
    ],
-   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy"
+   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Ordained a Jesuit priest by Archbishop Paul C. Schulte at West Baden College, Indiana, with 22 other Jesuits. He said his first Solemn High Mass at St. Lawrence Church, Lawrenceburg, on Sunday 19 June, the first member of that parish to become a priest.",
+     "date": "1955-06-15",
+     "source": "The Dearborn County Register, 9 Jun 1955 (\"ordained ... next Wednesday\")"
+    }
+   ]
   },
   {
    "id": "baby-oshaughnessy-1925",
@@ -22423,7 +22440,19 @@
    ],
    "children": [
     {
+     "id": "kay-braeuning"
+    },
+    {
+     "id": "lynn-braeuning"
+    },
+    {
      "id": "mary-beth-braeuning-schmidt"
+    },
+    {
+     "id": "patty-braeuning"
+    },
+    {
+     "id": "marylee-braeuning"
     },
     {
      "id": "angela-braeuning"
@@ -22486,7 +22515,7 @@
      }
     ]
    },
-   "note": "Her 2020 obituary lists her daughters Kay, Lynn, Beth (Bill), Patty and Marylee.",
+   "note": "Her 2020 obituary lists her daughters Kay (Ken), Lynn (Charlie), Beth (Bill), Patty (Suhas) and Marylee (Jim).",
    "stub": true,
    "parents": [
     {
@@ -22505,7 +22534,19 @@
    ],
    "children": [
     {
+     "id": "kay-braeuning"
+    },
+    {
+     "id": "lynn-braeuning"
+    },
+    {
      "id": "mary-beth-braeuning-schmidt"
+    },
+    {
+     "id": "patty-braeuning"
+    },
+    {
+     "id": "marylee-braeuning"
     },
     {
      "id": "angela-braeuning"
@@ -22803,7 +22844,11 @@
     }
    ],
    "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
     "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
     "infant-girl-braeuning-1952",
     "mary-jo-braeuning",
     "infant-boy-braeuning-1968"
@@ -22861,7 +22906,11 @@
     }
    ],
    "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
     "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
     "angela-braeuning",
     "mary-jo-braeuning",
     "infant-boy-braeuning-1968"
@@ -22920,7 +22969,11 @@
     }
    ],
    "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
     "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
     "angela-braeuning",
     "infant-girl-braeuning-1952",
     "infant-boy-braeuning-1968"
@@ -22976,7 +23029,11 @@
     }
    ],
    "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
     "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
     "angela-braeuning",
     "infant-girl-braeuning-1952",
     "mary-jo-braeuning"
@@ -22986,6 +23043,206 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/193768338"
+    }
+   ]
+  },
+  {
+   "id": "kay-braeuning",
+   "name": {
+    "full": "Kay Braeuning",
+    "display": "Kay Braeuning",
+    "given": "Kay",
+    "birth_surname": "Braeuning"
+   },
+   "sex": "F",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Ken. Her married name is not in our sources.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-a-braeuning"
+    },
+    {
+     "id": "mary-ann-matuska-braeuning"
+    }
+   ],
+   "siblings": [
+    "lynn-braeuning",
+    "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
+    "angela-braeuning",
+    "infant-girl-braeuning-1952",
+    "mary-jo-braeuning",
+    "infant-boy-braeuning-1968"
+   ],
+   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "about": [
+    {
+     "event": "Named as a daughter, with her husband Ken, in her mother Mary Ann Braeuning's obituary.",
+     "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
+     "url": "https://www.legacy.com/obituaries/name/braeuning",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/obituaries/name/braeuning"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/obituaries/name/braeuning"
+    }
+   ]
+  },
+  {
+   "id": "lynn-braeuning",
+   "name": {
+    "full": "Lynn Braeuning",
+    "display": "Lynn Braeuning",
+    "given": "Lynn",
+    "birth_surname": "Braeuning"
+   },
+   "sex": "F",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Charlie. Her married name is not in our sources.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-a-braeuning"
+    },
+    {
+     "id": "mary-ann-matuska-braeuning"
+    }
+   ],
+   "siblings": [
+    "kay-braeuning",
+    "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "marylee-braeuning",
+    "angela-braeuning",
+    "infant-girl-braeuning-1952",
+    "mary-jo-braeuning",
+    "infant-boy-braeuning-1968"
+   ],
+   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "about": [
+    {
+     "event": "Named as a daughter, with her husband Charlie, in her mother Mary Ann Braeuning's obituary.",
+     "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
+     "url": "https://www.legacy.com/obituaries/name/braeuning",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/obituaries/name/braeuning"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/obituaries/name/braeuning"
+    }
+   ]
+  },
+  {
+   "id": "patty-braeuning",
+   "name": {
+    "full": "Patty Braeuning",
+    "display": "Patty Braeuning",
+    "given": "Patty",
+    "birth_surname": "Braeuning"
+   },
+   "sex": "F",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Suhas. Her married name is not in our sources.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-a-braeuning"
+    },
+    {
+     "id": "mary-ann-matuska-braeuning"
+    }
+   ],
+   "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
+    "mary-beth-braeuning-schmidt",
+    "marylee-braeuning",
+    "angela-braeuning",
+    "infant-girl-braeuning-1952",
+    "mary-jo-braeuning",
+    "infant-boy-braeuning-1968"
+   ],
+   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "about": [
+    {
+     "event": "Named as a daughter, with her husband Suhas, in her mother Mary Ann Braeuning's obituary.",
+     "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
+     "url": "https://www.legacy.com/obituaries/name/braeuning",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/obituaries/name/braeuning"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/obituaries/name/braeuning"
+    }
+   ]
+  },
+  {
+   "id": "marylee-braeuning",
+   "name": {
+    "full": "Marylee Braeuning",
+    "display": "Marylee Braeuning",
+    "given": "Marylee",
+    "birth_surname": "Braeuning"
+   },
+   "sex": "F",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Jim. Her married name is not in our sources.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-a-braeuning"
+    },
+    {
+     "id": "mary-ann-matuska-braeuning"
+    }
+   ],
+   "siblings": [
+    "kay-braeuning",
+    "lynn-braeuning",
+    "mary-beth-braeuning-schmidt",
+    "patty-braeuning",
+    "angela-braeuning",
+    "infant-girl-braeuning-1952",
+    "mary-jo-braeuning",
+    "infant-boy-braeuning-1968"
+   ],
+   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "about": [
+    {
+     "event": "Named as a daughter, with her husband Jim, in her mother Mary Ann Braeuning's obituary.",
+     "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
+     "url": "https://www.legacy.com/obituaries/name/braeuning",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/obituaries/name/braeuning"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/obituaries/name/braeuning"
     }
    ]
   }
@@ -25770,7 +26027,19 @@
    ],
    "children": [
     {
+     "id": "kay-braeuning"
+    },
+    {
+     "id": "lynn-braeuning"
+    },
+    {
      "id": "mary-beth-braeuning-schmidt"
+    },
+    {
+     "id": "patty-braeuning"
+    },
+    {
+     "id": "marylee-braeuning"
     },
     {
      "id": "angela-braeuning"
@@ -25800,7 +26069,7 @@
      }
     ]
    },
-   "note": "Mary Beth's living sisters (Kay, Lynn, Patty, Marylee) are named in her mother's obituary but not added."
+   "note": "The four living sisters are listed in the order of their mother's obituary; their birth years are not in our sources."
   }
  ],
  "places": [

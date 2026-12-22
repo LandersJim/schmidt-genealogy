@@ -1,6 +1,6 @@
 # Family data
 
-- `family.json`: one structured file for the site. 212 people (73 with their own page, 139 named only in someone else's notes, marked `stub`), 67 families (couples and their children), 136 places (cleaned from 238 raw spellings, each with coordinates and a precision level), and a census index by year.
+- `family.json`: one structured file for the site. 216 people (73 with their own page, 139 named only in someone else's notes, marked `stub`), 67 families (couples and their children), 136 places (cleaned from 238 raw spellings, each with coordinates and a precision level), and a census index by year.
 - Questions and assumptions for Jim: `working/open-questions.md`.
 - Sources: the person pages plus the two family-tree PDFs (transcribed in `converted/sources/family-trees.md`).
 - **Rule (Jim, 2026-12-22, replaces the 2026-12-19 rule):** the trees are the source of truth for *relationships*. Their birth and death years may be slightly off, so where the tree, the notes and outside records (city birth/death records, church registers, Find a Grave, obituaries; see `research/findings.md`) disagree, the best-supported date is used. Each such date carries `source`, `basis` (why) and `others` (the other values seen). The decisions are in `DATES` at the end of `_tools/family_curated.py`.

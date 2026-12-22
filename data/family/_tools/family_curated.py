@@ -604,7 +604,7 @@ p('mary-ann-matuska-braeuning', 'Mary Ann', 'Matuska', married='Braeuning', sex=
   born=dict(date='1927-06-18', place='Cincinnati, OH', source=FGM, refs=['fag:276556871']),
   died=dict(date='2020-07-16', place='Cincinnati, OH', source=FGM + '; Cincinnati Enquirer obituary, July 2020',
             refs=['fag:276556871', 'https://www.legacy.com/obituaries/name/braeuning']),
-  note='Her 2020 obituary lists her daughters Kay, Lynn, Beth (Bill), Patty and Marylee.')
+  note='Her 2020 obituary lists her daughters Kay (Ken), Lynn (Charlie), Beth (Bill), Patty (Suhas) and Marylee (Jim).')
 p('anthony-matuska', 'Anthony', 'Matuska', middle='Joseph', prefix='Dr.', sex='M',
   born=dict(date='1892-12-18', place='Cincinnati, OH', source=FGM, refs=['fag:276426725']),
   died=dict(date='1974-06-13', place='Cincinnati, OH', source=FGM, refs=['fag:276426725']))
@@ -630,14 +630,24 @@ p('mary-jo-braeuning', 'Mary Jo', 'Braeuning', sex='F', nick=['Jody'], call='Jod
 p('infant-boy-braeuning-1968', 'Infant boy', 'Braeuning', sex='M',
   born=dict(date='1968-11-15', source=FGM, refs=['fag:193768338']),
   died=dict(date='1968-11-15', place='Cincinnati, OH', source=FGM, refs=['fag:193768338']))
+# Mary Beth's living sisters (Jim, 2026-12-22). The obituary gives first names and husbands' first names only.
+SIS_SRC = 'Mary Ann Braeuning\'s obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)'
+for _id, _g, _h in [('kay-braeuning', 'Kay', 'Ken'), ('lynn-braeuning', 'Lynn', 'Charlie'),
+                    ('patty-braeuning', 'Patty', 'Suhas'), ('marylee-braeuning', 'Marylee', 'Jim')]:
+    p(_id, _g, 'Braeuning', sex='F',
+      note=f'Mary Beth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}. Her married name is not in our sources.')
+    FACTS_SIS = globals().setdefault('FACTS_SIS', {})
+    FACTS_SIS[_id] = [dict(text=f'Named as a daughter, with her husband {_h}, in her mother Mary Ann Braeuning\'s obituary.',
+                           source=SIS_SRC, refs=['https://www.legacy.com/obituaries/name/braeuning'])]
 PROB = ('Probably Jack\'s parents: they are buried at St. James, White Oak, with Jack, and Jack\'s late brother Philip '
         '(1925-1976) is there too, but Find a Grave does not link them (research N4)')
 u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB)], guess=PROB)
 u('anthony-matuska', 'gertrude-albers-matuska', ['mary-ann-matuska-braeuning'], source=FGM)
 u('john-a-braeuning', 'mary-ann-matuska-braeuning',
-  ['mary-beth-braeuning-schmidt', 'angela-braeuning', 'infant-girl-braeuning-1952', 'mary-jo-braeuning', 'infant-boy-braeuning-1968'],
+  ['kay-braeuning', 'lynn-braeuning', 'mary-beth-braeuning-schmidt', 'patty-braeuning', 'marylee-braeuning',
+   'angela-braeuning', 'infant-girl-braeuning-1952', 'mary-jo-braeuning', 'infant-boy-braeuning-1968'],
   married='1948-09-08', source='Their shared gravestone ("Wed Sept 8, 1948"), Find a Grave',
-  note='Mary Beth\'s living sisters (Kay, Lynn, Patty, Marylee) are named in her mother\'s obituary but not added.')
+  note='The four living sisters are listed in the order of their mother\'s obituary; their birth years are not in our sources.')
 FAMILY_REFS['f-john-a-braeuning+mary-ann-matuska-braeuning'] = ['fag:171453159', 'fag:276556871']
 FAMILY_REFS['f-anthony-matuska+gertrude-albers-matuska'] = ['fag:276556871']
 
@@ -876,8 +886,18 @@ MORE_FACTS = {
              source='Xavier University scholarships (AcademicWorks)', refs=['https://xavier.academicworks.com/opportunities/12699']),
     ],
 }
+MORE_FACTS.update(FACTS_SIS)
 for k, v in MORE_FACTS.items():
     FACTS.setdefault(k, []).extend(v)
 FACTS['peter-oshaughnessy'].insert(2, dict(date='1883', text='Became a named partner in James Walsh & Co., with James, Nicholas J. and Denis F. Walsh. The firm\'s offices were in the Pike\'s Opera House building (1879-1902), then the Union Trust Building (1903-1917).',
                                           source='pre-pro.com distillery database', refs=['https://pre-pro.com/midacore/view_glass.php?sid=KWS809']))
 FACTS['peter-oshaughnessy'][3]['text'] = FACTS['peter-oshaughnessy'][3]['text'].replace(' He became a partner (1883) and finally sole owner', ' He became a partner and finally sole owner')
+
+# Fr. Don's ordination and death dates (Jim, 2026-12-22, Q12/Q75). Dates only; nothing else from finding G6.
+DATES['donald-oshaughnessy'] = dict(died=dict(date='2013-07-08', source='Online research, 2026',
+                                              others=[('2013', 'Family tree')]))
+FACTS.setdefault('donald-oshaughnessy', []).extend([
+    dict(date='1955-06-15', text='Ordained a Jesuit priest by Archbishop Paul C. Schulte at West Baden College, Indiana, with 22 other Jesuits. '
+         'He said his first Solemn High Mass at St. Lawrence Church, Lawrenceburg, on Sunday 19 June, the first member of that parish to become a priest.',
+         source='The Dearborn County Register, 9 Jun 1955 ("ordained ... next Wednesday")'),
+])
