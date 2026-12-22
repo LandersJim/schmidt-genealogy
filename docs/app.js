@@ -7,14 +7,6 @@ const ROOT_ID = 'william-j-schmidt-ii';
 const FEATURED = ['william-j-schmidt-ii','mary-beth-braeuning-schmidt','thomas-j-schmidt','rosemary-oshaughnessy-schmidt',
   'jj-schmidt','elsa-wenning-schmidt','william-peter-oshaughnessy','marie-agatha-uihlein-oshaughnessy','peter-oshaughnessy',
   'emma-daly-oshaughnessy','william-h-wenning','fannie-bruhl-wenning','gerhardt-schmidt','gustavus-bruhl','mother-celeste-oshaughnessy','julius-uihlein-i'];
-const LATER = [
-  ['Family tree','A classic top-down tree with spouses, children and cousins, alongside the fan chart.'],
-  ['Timeline and history','A person\u2019s life laid beside what was happening in Cincinnati and the world.'],
-  ['Census snapshots','Who lived in each household in 1850 through 1950, street by street.'],
-  ['More story pages','Dr. Gustavus Bruhl, Eugene\u2019s war, the grand tours, Celeste the art teacher.'],
-  ['How am I related?','Pick two people and see the path between them.'],
-  ['Faces gallery','Every portrait from the clippings, cropped and matched to a person.'],
-];
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
 const view = document.getElementById('view');
@@ -165,13 +157,12 @@ function home() {
   const years = S.people.map(p => year(p.birth?.date)).filter(Boolean);
   const pick = f => IMG[f]?.src || '';
   const cards = [
-    ['#fan', 'Fan chart', 'Six generations of Dad\u2019s ancestors on one page. Tap anyone to open their story.', null],
+    ['#fan', 'Bill\u2019s family', 'His ancestors above, Mary Beth, their daughters and grandchildren below. Tap anyone to open their story.', null],
     ['#person-thomas-j-schmidt', 'People', `${withPage} people with their own page, and ${S.people.length - withPage} more named in the notes.`, S.portraits['thomas-j-schmidt']?.src],
     ['#wall', 'Newspaper wall', `${Object.keys(IMG).length} clippings, photos and records, by decade, paper and person.`, pick('images/peter-oshaughnessy/peter-oshaughnessy-15.png')],
     ['#map', 'Map of places', `${S.places.length} addresses and towns from census rows, births, marriages and burials.`, pick('images/photos/photos-04.png')],
-    ['#family', 'Bill\u2019s family', 'Mary Beth, their daughters and grandchildren, and a page for each of them to write Bill a note.', null],
     ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, and three Jesuit priests.', pick('images/jj-schmidt/jj-schmidt-05.png')],
-    ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
+    ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses, St. Anne Convent and more.', pick('images/st-x-church-and-college/st-x-church-and-college-01.png')],
   ];
   view.innerHTML = `
   <section class="hero band"><div>
@@ -189,19 +180,16 @@ function home() {
   </section>
   <section class="band"><div class="wrap">
     <div class="sechead"><h2>Ways in</h2></div>
-    <div class="views">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}"><span class="pic" style="${img ? `background-image:url('${esc(img)}')` : 'background:var(--green)'}">${img ? '' : `<svg class="fan" id="${h === '#family' ? 'famcard' : 'cardfan'}" aria-hidden="true" style="padding:${h === '#family' ? '6px 0' : '10px 18px 0'}"></svg>`}</span><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
+    <div class="views">${cards.map(([h, t, d, img]) => `<a class="view" href="${h}"><span class="pic" style="${img ? `background-image:url('${esc(img)}')` : 'background:var(--green)'}">${img ? '' : `<svg class="fan" id="cardfan" aria-hidden="true" style="padding:6px 0"></svg>`}</span><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
   </div></section>
   <section class="band alt"><div class="wrap">
     <div class="sechead"><h2>Faces of the family</h2><a href="#people">Everyone \u2192</a></div>
     <div class="faces">${FEATURED.map(id => P[id]).filter(Boolean).map(p => `<a class="face" href="#person-${esc(p.id)}">${av(p)}<b>${esc(p.name.display)}</b><span>${esc(nick(p) ? `\u201c${nick(p)}\u201d ` : '')}${esc(lifeYears(p))}</span></a>`).join('')}</div>
   </div></section>
-  <section class="band"><div class="wrap">
-    <div class="sechead"><h2>Coming after the first version</h2></div>
-    <div class="later">${LATER.map(([t]) => `<span>${t}</span>`).join('')}</div>
-  </div></section>`;
-  const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan'), f3 = document.getElementById('famcard');
+`;
+  const f1 = document.getElementById('homefan'), f2 = document.getElementById('cardfan');
   const go = id => location.hash = 'person-' + id;
-  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, true); if (f3) drawFan(f3, ROOT_ID, 2, () => location.hash = 'family', null, true); if (f2) drawFan(f2, ROOT_ID, 3, () => location.hash = 'fan'); };
+  const draw = () => { drawFan(f1, ROOT_ID, f1.clientWidth < 520 ? 3 : 4, go, null, true); if (f2) drawFan(f2, ROOT_ID, 2, () => location.hash = 'fan', null, true); };
   observe([f1, f2].filter(Boolean), draw);
 }
 
@@ -224,7 +212,7 @@ function fan(rootId) {
       ${rootId !== ROOT_ID ? `<a class="btn" style="margin-left:auto" href="#fan">Back to Dad</a>` : ''}</div>
     <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg><div class="legend">${lineLegend(rootId)}</div></div>
     <aside class="fancard" id="fancard" aria-live="polite"></aside></div>
-  </div></section>`;
+  </div></section>${rootId === ROOT_ID ? famSection() : ''}`;
   const svg = document.getElementById('bigfan'), card = document.getElementById('fancard');
   const pick = id => { sel = id; draw(); showCard(id); };
   const draw = () => drawFan(svg, rootId, gens, pick, sel, rootId === ROOT_ID);
@@ -252,12 +240,13 @@ function fan(rootId) {
 
 function person(id) {
   const p = P[id];
-  if (p?.pet) return family();
+  if (p?.pet) return fan(ROOT_ID);
   if (!p) { view.innerHTML = `<section class="band wrap"><h1>Not found</h1><p><a href="#people">See everyone</a></p></section>`; return; }
   const pt = portrait(p);
   const b = year(p.birth?.date), d = year(p.death?.date);
   const age = b && d ? d - b - (p.birth.date.length > 4 && p.death.date.length > 4 && p.death.date.slice(5) < p.birth.date.slice(5) ? 1 : 0) : null;
-  const MINY = 1790, MAXY = 2030, pct = y => ((y - MINY) / (MAXY - MINY) * 100).toFixed(1);
+  const MINY = 1800, MAXY = 2025, pct = y => ((Math.max(MINY, Math.min(MAXY, y)) - MINY) / (MAXY - MINY) * 100).toFixed(1);
+  const living = b && !d && b >= 1925, endY = d || (living ? MAXY : b + 60);
   const parents = (p.parents || []).map(i => P[i]).filter(Boolean);
   const kids = (p.children || []).map(i => P[i]).filter(Boolean).sort((a, c) => (year(a.birth?.date) || 9999) - (year(c.birth?.date) || 9999));
   const sibs = (p.siblings || []).map(i => P[i]).filter(Boolean);
@@ -294,7 +283,7 @@ function person(id) {
       ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
       <div class="life">${[p.birth?.date && `Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`, p.death?.date && `died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`].filter(Boolean).map(esc).join(' \u00b7 ')}</div>
       ${intro ? `<p style="margin-top:8px;color:#dfe5dd">${esc(intro)}.</p>` : ''}
-      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || 'present'}"><i style="left:${pct(b)}%;width:${pct((d || 2026) - b + MINY)}%"></i></div><div class="ticks"><span>1800</span><span>1850</span><span>1900</span><span>1950</span><span>2000</span></div>` : ''}
+      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000, 2025].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       <div class="btns"><a class="btn solid" href="#fan-${esc(id)}">${pn[0].toUpperCase() + pn.slice(1)} fan chart</a>${imgs.length ? `<button id="toclips">${imgs.length} clipping${imgs.length > 1 ? 's' : ''}</button>` : ''}</div>
     </div>
   </section>
@@ -425,12 +414,12 @@ const INSTS = window.INST || [], STORIES = window.STORIES || [];
 const IGROUPS = [['school', 'Schools'], ['parish', 'Parishes'], ['religious', 'Jesuit houses and convents'], ['care', 'Hospitals and charities']];
 const ROLEWORD = {funeral: /funeral|mass/i, burial: /buri/i, marriage: /marri|wed/i, death: /died|death/i, birth: /born|birth/i};
 const rowText = r => (r.event || '') + ' ' + (r.source || '');
-const instHit = (ins, txt) => ins.rx.test(txt) && !(ins.not && ins.not.test(txt));
+const instHit = (ins, txt) => ins.test ? !!ins.test(txt) : ins.rx.test(txt) && !(ins.not && ins.not.test(txt));
 const _irows = {};
 function instRows(ins) {
   if (_irows[ins.id]) return _irows[ins.id];
   const rows = [];
-  S.people.forEach(p => (p.timeline || []).forEach(r => { if (instHit(ins, rowText(r))) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null}); }));
+  S.people.forEach(p => (p.timeline || []).forEach(r => { if (instHit(ins, rowText(r))) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null, amb: !!(ins.amb && ins.amb(rowText(r)))}); }));
   (ins.places || []).forEach(pid => {
     const pl = S.places.find(x => x.id === pid);
     (pl?.people || []).forEach(e => {
@@ -444,12 +433,12 @@ function instRows(ins) {
   return (_irows[ins.id] = rows);
 }
 function instImgs(ins, text) {
-  return Object.entries(IMG).filter(([f, i]) => (ins.docs || []).includes(i.doc) || (ins.paper && ins.paper.test(i.paper || '')) || (ins.ocr && text && ins.ocr.test(text[f] || '')))
+  return Object.entries(IMG).filter(([f, i]) => ins.img ? ins.img(f, i, text) : (ins.docs || []).includes(i.doc) || (ins.paper && ins.paper.test(i.paper || '')) || (ins.ocr && text && ins.ocr.test(text[f] || '')))
     .map(([file, i]) => ({...i, file}));
 }
 const instsOf = id => INSTS.filter(ins => instRows(ins).some(r => r.p.id === id));
 const storiesOf = id => STORIES.filter(st => st.people.includes(id));
-const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
+const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}${r.amb ? ' <span class="which" title="Before 1919 the college and high school were one school; the source doesn\u2019t say which.">which school?</span>' : ''}</div>${r.source ? `<div class="src">${/^https?:/.test(r.source) ? `<a href="${esc(r.source)}" rel="noopener">Online record</a>` : esc(r.source)}</div>` : ''}</li>`;
 function peopleChips(rows) {
   const by = new Map();
   rows.forEach(r => by.set(r.p, (by.get(r.p) || 0) + 1));
@@ -499,7 +488,7 @@ async function inst(id) {
       ${pls.length ? `<div><h3>On the map</h3><div class="chips">${pls.map(pl => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${esc(pl.area || '')}</small></span></a>`).join('')}</div></div>` : ''}
     </div></div></section>
   <section class="band alt" id="instclips" hidden><div class="wrap"><div class="sechead"><h2>Clippings, yearbooks and photos</h2><span class="muted" id="instn"></span></div><div class="wall"></div></div></section>`;
-  const text = (ins.ocr ? await loadText() : null);
+  const text = (ins.ocr || ins.img ? await loadText() : null);
   if (location.hash.slice(1) !== 'inst-' + id && !(id === 'xavier' && location.hash === '#xavier')) return;
   const clips = instImgs(ins, text).sort((a, b) => (year(a.date) || 9999) - (year(b.date) || 9999));
   if (clips.length) {
@@ -543,7 +532,7 @@ function story(id) {
   bindClips();
 }
 
-/* ---------- Bill's family and notes to him ---------- */
+/* ---------- Bill's family (shown under his fan chart) ---------- */
 function familyOf() {
   const root = P[ROOT_ID];
   const wife = (root.spouses || []).map(x => P[x.id]).find(Boolean);
@@ -551,66 +540,23 @@ function familyOf() {
   const kids = (root.children || []).map(id => P[id]).filter(Boolean).sort(byAge).map(k => ({k,
     sp: (k.spouses || []).map(x => [P[x.id], x]).filter(x => x[0]),
     gk: (k.children || []).map(id => P[id]).filter(Boolean).sort(byAge)}));
-  return {root, wife, kids, writers: [wife, ...kids.flatMap(b => [b.k, ...b.sp.map(x => x[0]), ...b.gk])].filter(Boolean)};
+  return {root, wife, kids};
 }
-function family() {
-  const {root, wife, kids, writers} = familyOf();
+function famSection() {
+  const {root, wife, kids} = familyOf();
   const ws = root.spouses?.[0];
-  view.innerHTML = `<section class="band ph"><div class="wrap famhero"><div>
-      <p class="kicker"><span class="draftflag">DRAFT</span></p>
-      <h1>Bill\u2019s family</h1>
-      <p>Everything else on this site looks back. This page looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren so far.</p>
-      <div class="btns"><a class="btn solid" href="#fan">Open the full fan chart</a><a class="btn" href="#notes">Notes for Bill</a></div></div>
-    <div class="fanbox"><svg class="fan" id="famfan" role="img" aria-label="Fan chart: Bill's ancestors above, his descendants below"></svg></div></div></section>
-  <section class="band"><div class="wrap pgrid"><div>
+  return `<section class="band"><div class="wrap">
+    <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren so far.</p>
+    <div class="pgrid"><div>
     <h2>Bill and Mary Beth</h2>
     <div class="chips">${chip(root)}${chip(wife)}</div>
     ${ws?.married ? `<p class="muted" style="margin-top:8px">Married ${esc(fmtDate(ws.married))}.</p>` : ''}
-    <h2 style="margin-top:28px">Their daughters</h2>
+  </div><div>
+    <h2>Their daughters</h2>
     ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
       <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
       <div class="chips">${sp.map(([s]) => chip(s, 'son-in-law')).join('')}${gk.map(c => chip(c)).join('')}${(window.PETS || []).filter(x => x.owner === k.id).map(x => `<span class="chip"><span class="av">\u{1F43E}</span><span>${esc(x.name)}<small>${esc(x.note)}</small></span></span>`).join('')}</div></div>`).join('')}
-  </div><div>
-    <h2>Notes for Bill</h2>
-    <p>Each person in the family will have a page to write Bill a message: a memory, a thank-you, a story he told. The words come later. These are the empty pages, ready for them.</p>
-    <div class="notes">${writers.map(noteCard).join('')}</div>
-  </div></div></section>`;
-  const svg = document.getElementById('famfan');
-  const draw = () => drawFan(svg, ROOT_ID, svg.clientWidth < 520 ? 3 : 4, id => location.hash = 'person-' + id, null, true);
-  requestAnimationFrame(draw);
-}
-const noteCard = p => `<a class="note" href="#note-${esc(p.id)}">${av(p)}<span><b>${esc(p.name.display)}</b><small>Message coming</small></span></a>`;
-function notes() {
-  const {writers} = familyOf();
-  view.innerHTML = `<section class="band ph"><div class="wrap"><p class="kicker"><span class="draftflag">DRAFT</span></p><h1>Notes for Bill</h1>
-    <p>One page for each person in Bill\u2019s family to write him a message. They are empty for now.</p></div></section>
-  <section class="band"><div class="wrap"><div class="notes">${writers.map(noteCard).join('')}</div>
-  <p style="margin-top:20px"><a href="#family">\u2190 Bill\u2019s family</a></p></div></section>`;
-}
-function note(id) {
-  const {root, writers} = familyOf();
-  const p = writers.find(w => w.id === id);
-  if (!p) return notes();
-  const i = writers.indexOf(p), prev = writers[i - 1], next = writers[i + 1];
-  const rel = relTo(p);
-  view.innerHTML = `<section class="band ph"><div class="wrap"><p class="kicker"><a href="#notes">Notes for Bill</a> \u00b7 <span class="draftflag">DRAFT</span></p>
-    <div class="row" style="display:flex;gap:16px;align-items:center">${av(p, 'av big')}<div><h1 style="margin:0">From ${esc(p.name.display)}</h1><p style="margin:2px 0 0;color:#dfe5dd">${esc(rel)}</p></div></div></div></section>
-  <section class="band"><div class="wrap"><div class="letter">
-    <p style="font-family:'Libre Caslon Text',Georgia,serif;font-size:20px;margin-top:0">Dear ${p.id === (root.spouses?.[0]?.id) ? 'Bill' : rel.startsWith('Grand') ? 'Grandpa' : rel.startsWith('Daughter') ? 'Dad' : 'Bill'},</p>
-    <div class="placeholder">${esc(p.name.display.split(' ')[0])}\u2019s message will go here. It can be a few lines or a few pages, and it can include a photo.</div>
-    <p class="muted" style="margin-top:14px">Space for a photo, and for the date it was written.</p></div>
-    <div style="display:flex;justify-content:space-between;gap:12px;margin-top:20px">${prev ? `<a href="#note-${esc(prev.id)}">\u2190 ${esc(prev.name.display)}</a>` : '<span></span>'}${next ? `<a href="#note-${esc(next.id)}">${esc(next.name.display)} \u2192</a>` : ''}</div>
-  </div></section>`;
-}
-function relTo(p) {
-  const root = P[ROOT_ID];
-  if ((root.spouses || []).some(x => x.id === p.id)) return 'Wife';
-  if ((root.children || []).includes(p.id)) return 'Daughter';
-  const kid = (root.children || []).map(id => P[id]).find(k => (k.children || []).includes(p.id));
-  if (kid) return `Grand${p.sex === 'F' ? 'daughter' : p.sex === 'M' ? 'son' : 'child'}, ${kid.name.display.split(' ')[0]}\u2019s ${p.sex === 'F' ? 'daughter' : p.sex === 'M' ? 'son' : 'child'}`;
-  const via = (root.children || []).map(id => P[id]).find(k => (k.spouses || []).some(x => x.id === p.id));
-  if (via) return `Son-in-law, married to ${via.name.display.split(' ')[0]}`;
-  return '';
+  </div></div></div></section>`;
 }
 
 /* ---------- map ---------- */
@@ -817,13 +763,10 @@ function showPlace(gr, scroll) {
 }
 
 function later() {
-  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>What is in the first version, and what comes after.</p></div></section>
+  view.innerHTML = `<section class="band ph"><div class="wrap"><h1>More</h1><p>Other ways into the family history.</p></div></section>
   <section class="band"><div class="wrap">
-    <h2>In the first version</h2>
-    <div class="views" style="margin-bottom:36px">${[['#family', 'Bill\u2019s family', 'His wife, daughters and grandchildren, and notes for Bill.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. Xavier, Sacred Heart, the Jesuit houses and more.'], ['#people', 'Everyone', 'All people, by family line.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
+    <div class="views">${[['#fan', 'Bill\u2019s family', 'His ancestors, his wife, daughters and grandchildren.'], ['#stories', 'Stories', 'The ice cream makers, the distillers, Mother Celeste, three Jesuits.'], ['#map', 'Map of places', 'Houses, churches and cemeteries on one map.'], ['#schools', 'Schools and parishes', 'St. X, Xavier University, Sacred Heart, the Jesuit houses and more.'], ['#wall', 'Newspaper wall', 'Every clipping by decade and paper.']]
       .map(([h, t, d]) => `<a class="view" href="${h}" style="grid-template-rows:auto"><div class="t"><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div>
-    <h2>Coming later</h2>
-    <ul class="list cards">${LATER.map(([t, d]) => `<li><b>${t}</b><br><span class="muted">${d}</span></li>`).join('')}</ul>
   </div></section>`;
 }
 
@@ -835,14 +778,14 @@ function route() {
   else if (h.startsWith('map-')) { map(h.slice(4)); nav = 'map'; }
   else if (h.startsWith('inst-')) { inst(h.slice(5)); nav = 'schools'; }
   else if (h.startsWith('story-')) { story(h.slice(6)); nav = 'stories'; }
-  else if (h.startsWith('note-')) { note(h.slice(5)); nav = 'family'; }
-  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, family, notes, later}[h] || home)();
-  if (nav === 'notes') nav = 'family';
+  else if (h.startsWith('note-')) { fan(ROOT_ID); nav = 'fan'; }
+  else ({home, fan: () => fan(ROOT_ID), people, wall, map: () => map(), xavier, schools, stories, family: () => fan(ROOT_ID), notes: () => fan(ROOT_ID), later}[h] || home)();
+  if (nav === 'notes' || nav === 'family') nav = 'fan';
   if (nav === 'xavier') nav = 'schools';
   const inMore = ['map', 'schools', 'stories'].includes(nav);
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav || (inMore && a.closest('.tabs') && a.dataset.nav === 'later')));
   const it = h.startsWith('inst-') && INSTS.find(i => i.id === h.slice(5)), sy = h.startsWith('story-') && STORIES.find(i => i.id === h.slice(6));
-  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'St. Xavier' : ({fan: 'Fan chart', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', family: 'Bill\u2019s family', later: 'More'}[nav]);
+  const name = h.startsWith('person-') && P[h.slice(7)] ? P[h.slice(7)].name.display : it ? it.name : sy ? sy.title : h === 'xavier' ? 'Xavier University' : ({fan: h.startsWith('fan-') ? 'Fan chart' : 'Bill\u2019s family', people: 'Everyone', wall: 'Newspaper wall', map: 'Map', schools: 'Schools and parishes', stories: 'Stories', later: 'More'}[nav]);
   document.title = name && nav !== 'home' ? `${name} \u00b7 Schmidt family history` : 'Schmidt family history';
   scrollTo(0, 0);
 }

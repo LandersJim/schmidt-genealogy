@@ -131,7 +131,11 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .phead .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .span{position:relative;height:10px;border-radius:5px;background:rgba(255,255,255,.12);margin:14px 0 4px;max-width:520px}
 .span i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--gold)}
-.span+.ticks{display:flex;justify-content:space-between;max-width:520px;font-size:13px;color:#bfc9c0}
+.span+.ticks{position:relative;height:18px;max-width:520px;font-size:13px;color:#bfc9c0}
+.span+.ticks span{position:absolute;transform:translateX(-50%)}
+.span+.ticks span:first-child{transform:none}
+.span+.ticks span:last-child{transform:translateX(-100%)}
+.span i.open{background:linear-gradient(90deg,var(--gold) 60%,transparent)}
 @media(max-width:600px){.phead{grid-template-columns:minmax(0,1fr)}.phead .portrait{width:150px}}
 .pgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px)}
 @media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
@@ -295,3 +299,5 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 #famcard{height:170px!important}
 .av.big{width:72px;height:72px;font-size:26px}
 .clip .credit{font-size:13px;color:var(--muted);margin-top:2px}
+.which{display:inline-block;font-size:12px;background:#f3e6c4;color:#6b5314;border-radius:8px;padding:0 6px;margin-left:6px;cursor:help}
+@media(max-width:600px){.span+.ticks span:nth-child(5){display:none}}

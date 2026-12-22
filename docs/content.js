@@ -3,15 +3,48 @@
    says so, and the question is in open-questions.md.
    Story text markup: [[person-id|text]] links a person, {{inst-id|text}} an institution page,
    <<story-id|text>> another story. */
+/* Xavier University (once St. Xavier College) and St. Xavier High School were one school downtown until 1919.
+   XAV sorts each note row and picture to one or both. Rows the sources don't settle show on both pages,
+   marked "which school?" (open questions Q77-Q80). */
+const XAV = {
+  any: /\bXU\b|xavier|\bSt\.? ?X\b|athenaeum/i,
+  skip: /Francis Xavier|Xavier Church|Free Day Nursery/i,
+  hs: /(\bSt\.? ?X\.?|Xavier)\s*(HS|High)\b|High Sch|St\.? X\.? year ?book|Scrivener|St\. X basketball|Dad'?s Club/i,
+  xu: /\bXU\b|Xavier U|College|Athenaeum|Bellarmine/i,
+  amb: /school hall|Attending St\. Xavier University|^Student (at St\. Xavier College|Xavier University)/i,
+  of(t) {
+    if (!this.any.test(t) || this.skip.test(t)) return {};
+    if (this.amb.test(t)) return {hs: true, xu: true, amb: true};
+    const hs = this.hs.test(t);
+    return {hs, xu: !hs || this.xu.test(t.replace(/St\.? X\.? year ?book/i, ''))};
+  },
+  hsImg: ['images/celeste/celeste-08.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-09.png'],
+  img(f, i, text) {
+    if (this.hsImg.includes(f)) return {hs: true};
+    const cap = (i.paper || '') + ' ' + (i.caption || '');
+    if (/St\.? X(avier)? (HS|High)/i.test(cap)) return {hs: true};
+    if (/Xavier yearbook|Musketeer|XU yearbook/i.test(cap) || i.doc === 'St X Church & College.docx') return {xu: true};
+    const o = text && text[f] || '';
+    return {hs: /Xavier[!,.]?\s+(High|Wirh)/i.test(o), xu: /Xavier\s+Univers|Xavier College/i.test(o)};
+  }
+};
 window.INST = [
   /* ---- schools ---- */
-  {id: 'xavier', group: 'school', name: 'St. Xavier', where: 'Downtown Cincinnati, Avondale and Finneytown',
-    rx: /\bXU\b|xavier|\bSt\.? ?X\b|athenaeum/i, not: /daughter, Francis Xavier|Francis Xavier Award/i,
-    places: ['xavier-university', 'st-xavier-high-school', 'st-xavier-church', 'bellarmine-chapel'],
-    docs: ['St X Church & College.docx'], paper: /xavier/i, ocr: /St\.? Xavier|Xavier University|Xavier High/i,
+  {id: 'xavier', group: 'school', name: 'Xavier University', where: 'St. Xavier College on Sycamore Street, then Avondale from 1919',
+    test: t => XAV.of(t).xu, amb: t => XAV.of(t).amb,
+    places: ['xavier-university', 'bellarmine-chapel'],
+    img: (f, i, text) => XAV.img(f, i, text).xu,
     pic: 'images/st-x-church-and-college/st-x-church-and-college-01.png',
-    about: ['The Jesuits\u2019 school in Cincinnati began in 1831 as the Athenaeum and became St. Xavier College in 1840, beside St. Francis Xavier Church on Sycamore Street. The college moved to Avondale in 1919 and became Xavier University in 1930. The high school stayed downtown until it moved to Finneytown in 1960.',
-      'No place shows up in the family papers more often. Papa was class president and football captain at Xavier, his brother Fr. William ran St. X High School, his brother Fr. Robert chaired Xavier\u2019s philosophy department, and the O\u2019Shaughnessy brothers were Xavier graduates a generation earlier.'],
+    about: ['The Jesuits\u2019 school in Cincinnati began in 1831 as the Athenaeum and became St. Xavier College in 1840, beside St. Francis Xavier Church on Sycamore Street. For its first 88 years the college and the high school were one school downtown. The college moved to Avondale in 1919 and became Xavier University in 1930, so older clippings call it St. Xavier College.',
+      'Papa was sophomore and senior class president here and played on the football team. His brother Fr. Robert came back to chair the philosophy department, the O\u2019Shaughnessy brothers graduated a generation earlier, and William H. Wenning was its oldest alumnus when he died in 1935. Bill graduated in 1968.'],
+    hist: /xavier|athen/i},
+  {id: 'st-x', group: 'school', name: 'St. Xavier High School', where: 'Sycamore Street downtown, then Finneytown from 1960',
+    test: t => XAV.of(t).hs, amb: t => XAV.of(t).amb,
+    places: ['st-xavier-high-school'],
+    img: (f, i, text) => XAV.img(f, i, text).hs,
+    pic: 'images/papa/papa-13.png',
+    about: ['St. X, the Jesuits\u2019 high school for boys, began as part of St. Xavier College on Sycamore Street. When the college moved to Avondale in 1919, the high school stayed downtown beside St. Francis Xavier Church. It moved to North Bend Road in Finneytown in 1960.',
+      'Papa lettered in football, basketball and tennis here, and his brother Fr. William came back as its president in 1950. Three O\u2019Shaughnessy boys came in from Lawrenceburg in the 1930s, and Bill graduated in 1964.'],
     hist: /xavier|athen/i},
   {id: 'summit', group: 'school', name: 'The Summit Country Day School', where: 'Hyde Park, Cincinnati',
     rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Mary Beth Braeuning, graduated from Summit in 1973.', 'So far the notes have only this one Summit connection. Yearbook pages or clippings would fill this page out.']},
@@ -77,7 +110,7 @@ window.STORIES = [
   {id: 'ice-cream', title: 'From milk wagon to ice cream maker', years: '1867\u20131979',
     dek: 'Three generations of Schmidts in the Cincinnati dairy business, from a Camp Washington dairy barn to J.J. Schmidt Inc. on Central Avenue.',
     people: ['gerhardt-schmidt', 'angela-nadermann-schmidt', 'jj-schmidt', 'thomas-j-schmidt', 'ted-schmidt'],
-    insts: ['sacred-heart', 'st-aloysius', 'xavier'],
+    insts: ['sacred-heart', 'st-aloysius', 'st-x', 'xavier'],
     hero: 'images/jj-schmidt/jj-schmidt-05.png',
     chapters: [
       {h: 'The dairy on Marshall Avenue', imgs: ['images/gerhardt-schmidt/gerhardt-schmidt-02.png'], text: [
@@ -139,19 +172,19 @@ window.STORIES = [
   {id: 'jesuits', title: 'Three Jesuits', years: 'from 1929',
     dek: 'Two of Papa\u2019s brothers and one of Rosemary\u2019s became Jesuit priests: a philosopher, a school founder, and a teacher of boys for nearly forty years.',
     people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'donald-oshaughnessy', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
-    insts: ['jesuits', 'xavier', 'msj'],
+    insts: ['jesuits', 'st-x', 'xavier', 'msj'],
     hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-19.png',
     chapters: [
       {h: 'Fr. Robert Schmidt, the philosopher', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-12.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-11.png'], text: [
-        '[[fr-robert-schmidt-sj|Bob]] was J.J. and Elsa\u2019s second son, born in 1909. At {{xavier|St. X}} he played in the orchestra and was on the debate team. At the college he was sophomore class president and competed in the intercollegiate Latin contest. In September 1929 he joined the Jesuits at the Milford novitiate.',
+        '[[fr-robert-schmidt-sj|Bob]] was J.J. and Elsa\u2019s second son, born in 1909. At {{st-x|St. X}} he played in the orchestra and was on the debate team. At the college he was sophomore class president and competed in the intercollegiate Latin contest. In September 1929 he joined the Jesuits at the Milford novitiate.',
         'His training took him far from home. He earned Latin degrees from Xavier, studied French at the University of Poitiers in 1935, and took a degree at the Jesuit college on the island of Jersey in 1937. He was ordained in 1942 and earned a doctorate in philosophy at the University of Toronto.',
         'For 17 years he taught metaphysics at West Baden College in Indiana. He translated part of St. Thomas Aquinas\u2019s <i>Truth</i> and wrote <i>The Domain of Logic According to Saint Thomas Aquinas</i>. In 1964 he came home to Xavier, where he chaired the philosophy department from 1967. His sister Betty remembered that he \u201cbaptized our babies, married our young and buried our loved ones. And he never forgot a birthday.\u201d He died in 1999 at 90.']},
       {h: 'Fr. William Schmidt, the builder', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-20.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-22.png'], text: [
         '[[fr-william-schmidt-sj|Bill]], born in 1911, followed his brother to St. X and then to Milford in 1930. He earned a master\u2019s at Loyola in Chicago with a thesis on Plato\u2019s use of the Socratic method, and he was ordained at West Baden in 1943.',
-        'He was a gifted administrator. He served as treasurer and assistant to the president at John Carroll University in Cleveland, then came back in 1950 as president of {{xavier|St. Xavier High School}}. In 1954 the head of the order named him Provincial of the Chicago Province, putting him at the head of the Jesuits of the Chicago Province.',
+        'He was a gifted administrator. He served as treasurer and assistant to the president at John Carroll University in Cleveland, then came back in 1950 as president of {{st-x|St. Xavier High School}}. In 1954 the head of the order named him Provincial of the Chicago Province, putting him at the head of the Jesuits of the Chicago Province.',
         'He then founded Brebeuf Preparatory School in Indianapolis and was its first president from 1962 to 1968. He died in Oak Park, Illinois, in 1978, and his funeral was in the St. Xavier High School chapel.']},
       {h: 'Fr. Don O\u2019Shaughnessy, the teacher', imgs: ['images/oshaughnessy-brothers/oshaughnessy-brothers-24.png'], text: [
-        '[[donald-oshaughnessy|Donald Julius O\u2019Shaughnessy]], born in 1923, was the youngest son of William Peter and Marie. The 1937 flood closed {{st-lawrence|St. Lawrence School}} during his last year there, so he finished eighth grade with a tutor. He went on to St. X High School and spent a year at Xavier. On August 8, 1942, he entered the Jesuit novitiate at Milford. The Aurora Bulletin noted that he would be a priest \u201cafter 13 years\u2019 study.\u201d',
+        '[[donald-oshaughnessy|Donald Julius O\u2019Shaughnessy]], born in 1923, was the youngest son of William Peter and Marie. The 1937 flood closed {{st-lawrence|St. Lawrence School}} during his last year there, so he finished eighth grade with a tutor. He went on to {{st-x|St. X High School}} and spent a year at Xavier. On August 8, 1942, he entered the Jesuit novitiate at Milford. The Aurora Bulletin noted that he would be a priest \u201cafter 13 years\u2019 study.\u201d',
         'He studied at West Baden and taught at St. Ignatius High School in Cleveland. A 1955 Lawrenceburg clipping appears to report his ordination. Then came the work of his life: more than 30 years at Loyola Academy in Wilmette, Illinois, with a stint at Brebeuf in between. His later years were spent at the Colombiere Center in Michigan and other Jesuit communities.']},
       {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png', 'images/sam/sam-02.png'], text: [
         'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.',
