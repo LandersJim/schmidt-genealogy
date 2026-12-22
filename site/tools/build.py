@@ -228,6 +228,14 @@ for p in fam['people']:
             tl.insert(at, r)
     people.append(q)
 
+# carry "probably" (research 60-84% sure) from a person's fact onto the place record that shows it
+FACT = {'birth': 'birth', 'death': 'death', 'burial': 'burial', 'funeral': 'funeral'}
+famP = {p['id']: p for p in fam['people']}
+for pl in fam['places']:
+    for e in pl.get('people', []):
+        f = famP.get(e['id'], {}).get(FACT.get(e['role'], ''), None)
+        if isinstance(f, dict) and f.get('probably') and (f.get('place_id') in (None, pl['id'])):
+            e['probably'] = True
 site = {'generated': fam['meta']['generated'], 'people': people,
         'families': fam['families'], 'images': images, 'history': hist, 'portraits': portraits,
         'places': [{k: pl.get(k) for k in ('id', 'name', 'kind', 'area', 'lat', 'lng', 'precision', 'people')}

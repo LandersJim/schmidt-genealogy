@@ -231,32 +231,41 @@ for pid, fx in getattr(C, 'DATES', {}).items():
         if r:
             cur['refs'] = list(r)
         others = [dict(date=d, source=src) for d, src in new.get('others', [])]
-        if before and before != cur['date'] and not cur['date'].startswith(before) \
+        if before and cur.get('date') and before != cur['date'] and not cur['date'].startswith(before) \
                 and not any(o['date'] == before for o in others):
             others.append(dict(date=before, source='previous value'))
-        if cur.get('page_says') == cur['date'] or any(o['date'] == cur.get('page_says') for o in others):
+        if cur.get('page_says') and (cur.get('page_says') == cur.get('date') or any(o['date'] == cur.get('page_says') for o in others)):
             cur.pop('page_says', None)
         if others:
             cur['others'] = others
         people[pid][out_key] = cur
-for pid, b in getattr(C, 'BURIALS', {}).items():
-    cur = dict(people[pid].get('burial') or {})
-    if cur.get('place') and cur['place'] != b['place']:
+for (pid, key), fx in getattr(C, 'PLACE_FIX', {}).items():
+    out_key = 'birth' if key == 'born' else 'death'
+    cur = dict(people[pid].get(out_key) or {})
+    if cur.get('place') and cur['place'] != fx['place']:
         cur['place_was'] = cur['place']
-    cur.update(b)
-    if getattr(C, 'BURIAL_REFS', {}).get(pid):
-        cur['refs'] = list(C.BURIAL_REFS[pid])
-    people[pid]['burial'] = cur
-
-# images: prefer the pass-two index (covers people without pages too)
-IDX = os.path.join(CONV, 'index', 'people-files.json')
-if os.path.exists(IDX):
-    idx = json.load(open(IDX, encoding='utf-8'))
-    for pid, ent in idx.items():
-        if pid in people:
-            people[pid]['images'] = [{k: v for k, v in f.items() if v} for f in ent.get('files', [])]
-        else:
-            problems.append((pid, 'error', 'Image index has an id that is not in family.json'))
+    cur.pop('place_id', None)
+    refs = cur.get('refs', []) + list(fx.get('refs', []))
+    cur.update({k: v for k, v in fx.items() if k != 'refs'})
+    if refs:
+        cur['refs'] = refs
+    people[pid][out_key] = cur
+for pid, b in list(getattr(C, 'BURIALS', {}).items()) + [(k, dict(v, _kind='funeral')) for k, v in getattr(C, 'FUNERALS', {}).items()]:
+    kind = b.pop('_kind', 'burial')
+    cur = dict(people[pid].get(kind) or {})
+    if b.get('place') and cur.get('place') and cur['place'] != b['place']:
+        cur['place_was'] = cur['place']
+        cur.pop('place_id', None)
+    if b.get('place') and not cur.get('date') and (people[pid].get('death') or {}).get('date'):
+        cur['date'] = people[pid]['death']['date'][:4]
+        cur['date_estimated'] = 'death year'
+    if 'source' in b and cur.get('source') and cur['source'] != b['source']:
+        b = dict(b, source=cur['source'] + '; ' + b['source'])
+    refs = list(b.get('refs', [])) + (list(getattr(C, 'BURIAL_REFS', {}).get(pid, [])) if kind == 'burial' else [])
+    cur.update({k: v for k, v in b.items() if k != 'refs'})
+    if refs:
+        cur['refs'] = refs
+    people[pid][kind] = cur
 
 # pages not used
 for pid in pages:
@@ -512,6 +521,8 @@ for pid, p in people.items():
     if srcs:
         p['sources'] = srcs
 for fam in families:
+    if fam['id'] in getattr(C, 'PROBABLY_FAMILIES', set()) and fam.get('marriage'):
+        fam['marriage']['probably'] = True
     if fam.get('marriage'):
         for r in getattr(C, 'FAMILY_REFS', {}).get(fam['id'], []):
             fam['marriage'].setdefault('refs', []).append(r)
@@ -519,6 +530,26 @@ for fam in families:
     elif getattr(C, 'FAMILY_REFS', {}).get(fam['id']):
         fam['marriage'] = dict(refs=list(C.FAMILY_REFS[fam['id']]))
         linkify(fam['marriage'])
+
+for (pid, plid), (when, why) in getattr(C, 'RESIDENCE_WHEN', {}).items():
+    for r in people[pid].get('residences') or []:
+        if r.get('place_id') == plid and not r.get('when'):
+            r.update(when=when, when_estimated=True, when_basis=why)
+    for pl in place_list:
+        if pl['id'] == plid:
+            for e in pl['people']:
+                if e['id'] == pid and e.get('role') == 'residence' and not e.get('when'):
+                    e.update(when=when, when_estimated=True)
+# images: prefer the pass-two index (covers people without pages too)
+IDX = os.path.join(CONV, 'index', 'people-files.json')
+if os.path.exists(IDX):
+    idx = json.load(open(IDX, encoding='utf-8'))
+    for pid, ent in idx.items():
+        if pid in people:
+            people[pid]['images'] = [{k: v for k, v in f.items() if v} for f in ent.get('files', [])]
+        else:
+            problems.append((pid, 'error', 'Image index has an id that is not in family.json'))
+
 
 def strip_research(o):
     if isinstance(o, dict):
@@ -548,6 +579,7 @@ out = dict(
                   'page_says': 'The notes (person page) give a different date that was not used; source/basis say why.',
                   'date_rule': 'Jim, 2026-12-22: the family trees are the source of truth for relationships, but their birth and death years may be slightly off. Where the tree, the notes and outside records disagree, the best-supported date is used. source = where the date comes from; basis = why it was chosen; others = the other values seen (tree, notes, earlier value).',
                   'links': 'Source links (Jim, 2026-12-22: link out every source we have an address for). Any record with a source may carry url (main link) and links[{label, url}]; source stays the citation text; research = internal finding ids (not for display). people[].sources = every link used on that person. extra_timeline[{date, event, source, url, links}] = dated facts not in the notes; about[{event, source, url, links}] = undated facts.',
+                  'probably': 'probably=true (on a date, place, burial, funeral, marriage or fact) = research confidence 60-84%: show it marked "probably" (Jim, 2026-12-22). when_estimated=true on a residence = estimated period, when_basis says why.',
                   'stub': 'stub=true: named in someone else\'s notes but has no page of their own.',
                   'images': 'From converted/index/people-files.json (pass two). Paths are relative to working/converted/. link = confirmed | likely | uncertain; why says how the link was made; kind = clipping, yearbook page, certificate...',
                   'places': 'One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id.',

@@ -9,6 +9,7 @@
    "page_says": "The notes (person page) give a different date that was not used; source/basis say why.",
    "date_rule": "Jim, 2026-12-22: the family trees are the source of truth for relationships, but their birth and death years may be slightly off. Where the tree, the notes and outside records disagree, the best-supported date is used. source = where the date comes from; basis = why it was chosen; others = the other values seen (tree, notes, earlier value).",
    "links": "Source links (Jim, 2026-12-22: link out every source we have an address for). Any record with a source may carry url (main link) and links[{label, url}]; source stays the citation text; research = internal finding ids (not for display). people[].sources = every link used on that person. extra_timeline[{date, event, source, url, links}] = dated facts not in the notes; about[{event, source, url, links}] = undated facts.",
+   "probably": "probably=true (on a date, place, burial, funeral, marriage or fact) = research confidence 60-84%: show it marked \"probably\" (Jim, 2026-12-22). when_estimated=true on a residence = estimated period, when_basis says why.",
    "stub": "stub=true: named in someone else's notes but has no page of their own.",
    "images": "From converted/index/people-files.json (pass two). Paths are relative to working/converted/. link = confirmed | likely | uncertain; why says how the link was made; kind = clipping, yearbook page, certificate...",
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
@@ -18,7 +19,7 @@
    "with_page": 73,
    "stubs": 139,
    "families": 67,
-   "places": 136
+   "places": 143
   }
  },
  "people": [
@@ -222,7 +223,14 @@
     "place": "St. Joseph Mausoleum",
     "date": "1923",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/290756912",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/290756912"
+     }
+    ]
    },
    "birth": {
     "date": "1841-05",
@@ -263,6 +271,12 @@
     {
      "id": "schmidt-child-unknown",
      "guess": "1900 census: 6 births, 5 living; only 5 children are named"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/290756912"
     }
    ]
   },
@@ -799,7 +813,7 @@
      "file": "images/jj-schmidt/jj-schmidt-07.png",
      "link": "likely",
      "why": "from JJ Schmidt.docx; named in the image text (initials): \"}, brate his 80th birthday - same day, is president of J. J Schmidt Inc., 2133 Central ave\"",
-     "caption": "Cincinnati Post 8/4/1954",
+     "caption": "Cincinnati Post 8/4/1956",
      "source_doc": "JJ Schmidt.docx",
      "kind": "clipping or document"
     },
@@ -1277,7 +1291,14 @@
     "place": "St. Joesph Cemetery",
     "date": "1930",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/290756523",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/290756523"
+     }
+    ]
    },
    "birth": {
     "date": "1880",
@@ -1305,7 +1326,13 @@
     "cecilia-schmidt-tobin",
     "schmidt-child-unknown"
    ],
-   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt"
+   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/290756523"
+    }
+   ]
   },
   {
    "id": "mayme-schmidt-meyer",
@@ -1652,7 +1679,14 @@
     "place": "St. Mary's Cemetery",
     "date": "1965",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/168671111",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/168671111"
+     }
+    ]
    },
    "birth": {
     "date": "1886",
@@ -1699,7 +1733,13 @@
     "cecilia-schmidt-tobin",
     "schmidt-child-unknown"
    ],
-   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt"
+   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/168671111"
+    }
+   ]
   },
   {
    "id": "cecilia-schmidt-tobin",
@@ -1864,7 +1904,14 @@
     "place": "St. Joseph Cemetery",
     "date": "1962",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/61305091",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/61305091"
+     }
+    ]
    },
    "birth": {
     "date": "1889",
@@ -1903,7 +1950,13 @@
     "clara-schmidt-kiefer",
     "schmidt-child-unknown"
    ],
-   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt"
+   "parent_family": "f-gerhardt-schmidt+angela-nadermann-schmidt",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/61305091"
+    }
+   ]
   },
   {
    "id": "elsa-wenning-schmidt",
@@ -1998,7 +2051,7 @@
      "file": "images/jj-schmidt/jj-schmidt-07.png",
      "link": "likely",
      "why": "named in the image text (Mrs. + husband's name): \": | Mr, and Mrs. John J. Schmidt,|: 6201 Ridge avenue, Pleasant). Ridge, will celebra\"",
-     "caption": "Cincinnati Post 8/4/1954",
+     "caption": "Cincinnati Post 8/4/1956",
      "source_doc": "JJ Schmidt.docx",
      "kind": "clipping or document"
     },
@@ -2225,6 +2278,9 @@
       "source": "Family tree"
      }
     ],
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
     "research": "B1",
     "url": "https://drc.libraries.uc.edu/items/65abd6da-7c51-4e85-98a7-f54833bb286c",
     "links": [
@@ -2248,6 +2304,21 @@
    },
    "note": "The family tree names her Mary Elsa Wenning. Merged with the \"Maria Elizabeth Wenning\" page (same birth date in the notes, 1880-11-13); the tree has no separate Maria Elizabeth.",
    "stub": false,
+   "burial": {
+    "date": "1962",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "probably": true,
+    "source": "Find a Grave",
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/257288059",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/257288059"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "william-h-wenning"
@@ -2302,6 +2373,10 @@
     {
      "label": "City record (UC Libraries)",
      "url": "https://drc.libraries.uc.edu/items/0d19676d-431c-45ef-9903-e2569da39dcc"
+    },
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/257288059"
     }
    ]
   },
@@ -2391,7 +2466,7 @@
      "file": "images/jj-schmidt/jj-schmidt-07.png",
      "link": "likely",
      "why": "named in the image text (given name): \", Othler children of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr\"",
-     "caption": "Cincinnati Post 8/4/1954",
+     "caption": "Cincinnati Post 8/4/1956",
      "source_doc": "JJ Schmidt.docx",
      "kind": "clipping or document"
     },
@@ -2560,11 +2635,27 @@
     "place": "St. Mary's Cemetery",
     "date": "1987",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/257288096",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/257288096"
+     }
+    ]
    },
    "birth": {
     "date": "1907-06-20",
-    "text": "Birth"
+    "text": "Birth",
+    "place": "449 Riddle Road, Cincinnati, OH",
+    "place_id": "riddle-road-449",
+    "url": "https://drc.libraries.uc.edu/items/02469c04-d8a8-41a6-a378-b1ddb790ad32",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/02469c04-d8a8-41a6-a378-b1ddb790ad32"
+     }
+    ]
    },
    "death": {
     "date": "1987-01-05",
@@ -2604,7 +2695,17 @@
     "dr-richard-schmidt",
     "betty-schmidt-schoettinger"
    ],
-   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt"
+   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/02469c04-d8a8-41a6-a378-b1ddb790ad32"
+    },
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/257288096"
+    }
+   ]
   },
   {
    "id": "clara-schrand-schmidt",
@@ -3089,10 +3190,19 @@
     }
    ],
    "funeral": {
-    "place": "Bellarmine",
+    "place": "Bellarmine Chapel, Xavier University",
+    "place_was": "Bellarmine",
     "date": "1999",
     "date_estimated": "death year",
-    "place_id": "bellarmine-chapel"
+    "source": "His 1999 death notice (GenLookups transcription)",
+    "place_id": "bellarmine-chapel",
+    "url": "https://genlookups.com/oh/webbbs_config.pl/read/681",
+    "links": [
+     {
+      "label": "GenLookups",
+      "url": "https://genlookups.com/oh/webbbs_config.pl/read/681"
+     }
+    ]
    },
    "burial": {
     "place": "Jesuit Cemetery, Milford, OH",
@@ -3126,7 +3236,74 @@
     "betty-schmidt-schoettinger"
    ],
    "parent_family": "f-jj-schmidt+elsa-wenning-schmidt",
+   "extra_timeline": [
+    {
+     "event": "As a sophomore at St. Xavier College, led a corps of sophomores in a student \"vigilance committee\".",
+     "date": "1928-10",
+     "probably": true,
+     "source": "Catholic Telegraph, 4 Oct 1928",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19281004-01.2.53",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19281004-01.2.53"
+      }
+     ]
+    },
+    {
+     "event": "Entered the Jesuits after two years at Xavier. He earned a BA in Latin (1932) and an MA in Latin (1934) from Xavier, was ordained in 1942, and took a PhD in philosophy at the University of Toronto in 1947. He taught at West Baden College, Indiana.",
+     "date": "1929",
+     "source": "His 1999 death notice (GenLookups transcription)",
+     "url": "https://genlookups.com/oh/webbbs_config.pl/read/681",
+     "links": [
+      {
+       "label": "GenLookups",
+       "url": "https://genlookups.com/oh/webbbs_config.pl/read/681"
+      }
+     ]
+    },
+    {
+     "event": "Published \"L'emploi de la séparation en métaphysique\" in the Revue Philosophique de Louvain.",
+     "date": "1960-08",
+     "source": "Jesuit Educational Quarterly, Jan 1962",
+     "url": "https://web.bc.edu/jsdc/jsl/jeq_19620101.pdf",
+     "links": [
+      {
+       "label": "Jesuit Educational Quarterly (Boston College)",
+       "url": "https://web.bc.edu/jsdc/jsl/jeq_19620101.pdf"
+      }
+     ]
+    },
+    {
+     "event": "Taught philosophy at Xavier University from 1964, chaired the department 1967-74 and became professor emeritus in 1980; then worked in Xavier's community relations. Active in Victory Neighborhood Services, the Walnut Hills Area Council and Jobs for People.",
+     "date": "1964/1980",
+     "source": "His 1999 death notice (GenLookups transcription)",
+     "url": "https://genlookups.com/oh/webbbs_config.pl/read/681",
+     "links": [
+      {
+       "label": "GenLookups",
+       "url": "https://genlookups.com/oh/webbbs_config.pl/read/681"
+      }
+     ]
+    },
+    {
+     "event": "Moved to the Colombiere Center for senior Jesuits in Clarkston, Michigan.",
+     "date": "1997-12",
+     "source": "His 1999 death notice (GenLookups transcription)",
+     "url": "https://genlookups.com/oh/webbbs_config.pl/read/681",
+     "links": [
+      {
+       "label": "GenLookups",
+       "url": "https://genlookups.com/oh/webbbs_config.pl/read/681"
+      }
+     ]
+    }
+   ],
    "sources": [
+    {
+     "label": "GenLookups",
+     "url": "https://genlookups.com/oh/webbbs_config.pl/read/681"
+    },
     {
      "label": "scribd.com",
      "url": "https://www.scribd.com/document/405349612/Robert-W-Schmidt-SI-The-Domain-of-Logic-According-to-Saint-Thomas-Aquinas"
@@ -3138,6 +3315,14 @@
     {
      "label": "exhibit.xavier.edu",
      "url": "https://www.exhibit.xavier.edu/cgi/viewcontent.cgi?article=1274&context=student_newspaper"
+    },
+    {
+     "label": "Catholic News Archive",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19281004-01.2.53"
+    },
+    {
+     "label": "Jesuit Educational Quarterly (Boston College)",
+     "url": "https://web.bc.edu/jsdc/jsl/jeq_19620101.pdf"
     }
    ]
   },
@@ -3400,7 +3585,16 @@
    },
    "birth": {
     "date": "1911-12-02",
-    "text": "Birth"
+    "text": "Birth",
+    "place": "449 Riddle Road, Cincinnati, OH",
+    "place_id": "riddle-road-449",
+    "url": "https://drc.libraries.uc.edu/items/0d19676d-431c-45ef-9903-e2569da39dcc",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/0d19676d-431c-45ef-9903-e2569da39dcc"
+     }
+    ]
    },
    "death": {
     "date": "1978-09-21",
@@ -3455,6 +3649,10 @@
     }
    ],
    "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/0d19676d-431c-45ef-9903-e2569da39dcc"
+    },
     {
      "label": "ecommons.luc.edu",
      "url": "https://ecommons.luc.edu/cgi/viewcontent.cgi?article=1360&context=luc_theses"
@@ -3584,7 +3782,7 @@
      "file": "images/jj-schmidt/jj-schmidt-07.png",
      "link": "likely",
      "why": "named in the image text (given name (only adult of that name then)): \"n of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr. ard T. Schmidt\"",
-     "caption": "Cincinnati Post 8/4/1954",
+     "caption": "Cincinnati Post 8/4/1956",
      "source_doc": "JJ Schmidt.docx",
      "kind": "clipping or document"
     },
@@ -3680,7 +3878,7 @@
      "file": "images/papa/papa-15.png",
      "link": "likely",
      "why": "from Papa.docx",
-     "caption": "The Lawrenceburg Press 3/19/1943",
+     "caption": "Tennis team photo, probably from a Xavier or St. Xavier yearbook (year unknown)",
      "source_doc": "Papa.docx",
      "kind": "photo or image (little or no text)"
     },
@@ -3891,6 +4089,21 @@
     "text": "Died"
    },
    "stub": false,
+   "burial": {
+    "date": "2002",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "probably": true,
+    "source": "Find a Grave",
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/257288080",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/257288080"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "jj-schmidt"
@@ -3925,7 +4138,49 @@
     "dr-richard-schmidt",
     "betty-schmidt-schoettinger"
    ],
-   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt"
+   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Freshman class secretary at Xavier.",
+     "date": "1932",
+     "probably": true,
+     "source": "Xavier Musketeer yearbook, 1932",
+     "url": "https://core.ac.uk/download/217222735.pdf",
+     "links": [
+      {
+       "label": "core.ac.uk",
+       "url": "https://core.ac.uk/download/217222735.pdf"
+      }
+     ]
+    }
+   ],
+   "about": [
+    {
+     "event": "His family created the Thomas J. Schmidt '35 Memorial Scholarship at Xavier University, for students with financial need, in memory of \"a fine athlete and student leader\".",
+     "source": "Xavier University scholarships (AcademicWorks)",
+     "url": "https://xavier.academicworks.com/opportunities/12699",
+     "links": [
+      {
+       "label": "xavier.academicworks.com",
+       "url": "https://xavier.academicworks.com/opportunities/12699"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/257288080"
+    },
+    {
+     "label": "core.ac.uk",
+     "url": "https://core.ac.uk/download/217222735.pdf"
+    },
+    {
+     "label": "xavier.academicworks.com",
+     "url": "https://xavier.academicworks.com/opportunities/12699"
+    }
+   ]
   },
   {
    "id": "dr-richard-schmidt",
@@ -4342,7 +4597,14 @@
     "source": "Findagrave",
     "date": "2007",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/257288033",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/257288033"
+     }
+    ]
    },
    "birth": {
     "date": "1918-09-23",
@@ -4392,7 +4654,13 @@
     "thomas-j-schmidt",
     "betty-schmidt-schoettinger"
    ],
-   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt"
+   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/257288033"
+    }
+   ]
   },
   {
    "id": "peg-manchester-schmidt",
@@ -4815,7 +5083,15 @@
     "place": "St. Mary's Church, Hyde Park",
     "date": "2004",
     "date_estimated": "death year",
-    "place_id": "st-marys-church-hyde-park"
+    "source": "Her 2004 obituary (Legacy.com)",
+    "place_id": "st-marys-church-hyde-park",
+    "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027"
+     }
+    ]
    },
    "burial": {
     "place": "Gate of Heaven Cemetery, Montgomery",
@@ -4877,7 +5153,27 @@
     "thomas-j-schmidt",
     "dr-richard-schmidt"
    ],
-   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt"
+   "parent_family": "f-jj-schmidt+elsa-wenning-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Died. Her obituary names her brother Dr. Richard T. F. Schmidt and her late brothers Ted, Fr. Robert, Fr. William and Thomas.",
+     "date": "2004-01-21",
+     "source": "Her 2004 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027"
+    }
+   ]
   },
   {
    "id": "robert-schoettinger",
@@ -4986,7 +5282,40 @@
      "id": "ted-schoettinger"
     }
    ],
-   "parent_family": "f-arthur-schoettinger+marie-schoenberger-schoettinger"
+   "parent_family": "f-arthur-schoettinger+marie-schoenberger-schoettinger",
+   "extra_timeline": [
+    {
+     "event": "Married Joan (Cline) Vester, after Betty's death.",
+     "date": "2006",
+     "source": "His 2021 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669"
+      }
+     ]
+    }
+   ],
+   "about": [
+    {
+     "event": "Went to St. Xavier High School and joined the Jesuits (vows 1943). He earned an MA in philosophy at Saint Louis University in 1949, then left the order.",
+     "source": "His 2021 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/robert-schoettinger-obituary?id=8548669"
+    }
+   ]
   },
   {
    "id": "william-anthony-meyer",
@@ -5256,7 +5585,14 @@
     "place": "St. Joseph Cemetery",
     "date": "1922",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/61305091",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/61305091"
+     }
+    ]
    },
    "birth": {
     "date": "1888-05-24",
@@ -5291,7 +5627,35 @@
      "id": "eleanore-tobin-bender"
     }
    ],
-   "parent_family": "f-john-tobin+ellen-haslam-tobin"
+   "parent_family": "f-john-tobin+ellen-haslam-tobin",
+   "extra_timeline": [
+    {
+     "event": "Born at Plum and McFarland Streets, son of John Joseph Tobin, a clerk, and Ella (Haslam). He is named on the Haslam family monument at St. Joseph Cemetery with his mother and his wife Cecilia.",
+     "date": "1888-05-24",
+     "source": "Cincinnati birth record; Find a Grave",
+     "url": "https://drc.libraries.uc.edu/items/02267a38-0c71-4657-820d-0b2e4b909f79",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/02267a38-0c71-4657-820d-0b2e4b909f79"
+      },
+      {
+       "label": "Find a Grave",
+       "url": "https://www.findagrave.com/memorial/61305091"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/61305091"
+    },
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/02267a38-0c71-4657-820d-0b2e4b909f79"
+    }
+   ]
   },
   {
    "id": "william-j-schmidt-ii",
@@ -7316,6 +7680,8 @@
    "birth": {
     "date": "1912-09-29",
     "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (Joseph Jacob John Kiefer)",
+    "place": "646 Riddle Road, Cincinnati, OH",
+    "place_id": "riddle-road-646",
     "research": "C3",
     "url": "https://drc.libraries.uc.edu/items/d5b2142d-7872-4dca-96d4-cca2ad15ca94",
     "links": [
@@ -7927,7 +8293,14 @@
     "place": "St. Anne's Convent, Melbourne, KY",
     "date": "1926",
     "date_estimated": "death year",
-    "place_id": "st-annes-convent"
+    "place_id": "st-annes-convent",
+    "url": "https://www.findagrave.com/memorial/92446116",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/92446116"
+     }
+    ]
    },
    "birth": {
     "date": "1843-01-18",
@@ -7960,6 +8333,20 @@
     ]
    },
    "stub": false,
+   "funeral": {
+    "date": "1926",
+    "date_estimated": "death year",
+    "place": "Immaculate Conception Church, Newport, KY",
+    "source": "Catholic Telegraph obituary, 5 Aug 1926",
+    "place_id": "immaculate-conception-newport",
+    "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49",
+    "links": [
+     {
+      "label": "Catholic News Archive",
+      "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "hugh-oshaughnessy"
@@ -8032,6 +8419,18 @@
      ]
     },
     {
+     "event": "Became a named partner in James Walsh & Co., with James, Nicholas J. and Denis F. Walsh. The firm's offices were in the Pike's Opera House building (1879-1902), then the Union Trust Building (1903-1917).",
+     "date": "1883",
+     "source": "pre-pro.com distillery database",
+     "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809",
+     "links": [
+      {
+       "label": "pre-pro.com",
+       "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809"
+      }
+     ]
+    },
+    {
      "event": "Died at home, 835 York Street, Newport, months after a fall down the stairs. Bishop Francis W. Howard led the Requiem Mass at Immaculate Conception. His older sister, Mrs. Esther Spain, still lived in the old home in Ireland.",
      "date": "1926-08-01",
      "source": "Catholic Telegraph obituary, 5 Aug 1926; Catholic Telegraph, 12 Nov 1925",
@@ -8050,7 +8449,7 @@
    ],
    "about": [
     {
-     "event": "James Walsh, a fellow parishioner, hired him as a clerk and later put him in charge of the plant. He became a partner (1883) and finally sole owner, and retired after the move to Lawrenceburg, leaving the business to his three sons.",
+     "event": "James Walsh, a fellow parishioner, hired him as a clerk and later put him in charge of the plant. He became a partner and finally sole owner, and retired after the move to Lawrenceburg, leaving the business to his three sons.",
      "source": "Catholic Telegraph obituary, 5 Aug 1926",
      "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49",
      "links": [
@@ -8088,6 +8487,10 @@
     {
      "label": "Library of Congress, Chronicling America",
      "url": "https://www.loc.gov/resource/sn96061150/1893-03-19/ed-1/?sp=4"
+    },
+    {
+     "label": "pre-pro.com",
+     "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809"
     },
     {
      "label": "Catholic News Archive",
@@ -8186,8 +8589,12 @@
     "date": "1923",
     "date_estimated": "death year",
     "place_id": "st-annes-convent",
-    "url": "https://www.thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64&srpos=84&e=-------en-20--81--txt-txIN-o%27shaughnessy--------",
+    "url": "https://www.findagrave.com/memorial/92446136",
     "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/92446136"
+     },
      {
       "label": "Catholic News Archive",
       "url": "https://www.thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64&srpos=84&e=-------en-20--81--txt-txIN-o%27shaughnessy--------"
@@ -8202,8 +8609,16 @@
     "date": "1923-07-25",
     "source": "The Louisville Times 7/26/1923",
     "text": "Death - Newport, KY after 2 year illness",
-    "place": "Newport, KY",
-    "place_id": "town-newport-ky"
+    "place": "835 York Street, Newport, KY",
+    "place_was": "Newport, KY",
+    "place_id": "york-street-835",
+    "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64",
+    "links": [
+     {
+      "label": "Catholic News Archive",
+      "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64"
+     }
+    ]
    },
    "stub": false,
    "parents": [
@@ -8248,6 +8663,24 @@
     }
    ],
    "parent_family": "f-michael-v-daly+mary-a-sullivan-daly",
+   "extra_timeline": [
+    {
+     "event": "Died at home, 835 York St., Newport, aged 67, of cancer after a long illness. She had been baptized, married and a lifelong member at Immaculate Conception.",
+     "date": "1923-07-25",
+     "source": "Catholic Telegraph, 26 Jul 1923; Immaculate Conception burial list",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64"
+      },
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1922deaths.htm"
+      }
+     ]
+    }
+   ],
    "about": [
     {
      "event": "Gave the family's second house on Fifth Street to the Sisters of Charity for a convent and academy.",
@@ -8264,11 +8697,23 @@
    "sources": [
     {
      "label": "Catholic News Archive",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64"
+    },
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/92446136"
+    },
+    {
+     "label": "Catholic News Archive",
      "url": "https://www.thecatholicnewsarchive.org/?a=d&d=TCT19230726-01.2.64&srpos=84&e=-------en-20--81--txt-txIN-o%27shaughnessy--------"
     },
     {
      "label": "Catholic News Archive",
      "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49"
+    },
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1922deaths.htm"
     }
    ]
   },
@@ -8355,7 +8800,7 @@
      "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
      "link": "likely",
      "why": "named in the image text (given name): \"versiek - O'Shaghnessy The nuptials of Mr, Victor Michael -|O'Shaughnessy and Miss Agnes L\"",
-     "caption": "The Aurora Bulletin 8/19/1921",
+     "caption": "The Aurora Bulletin, about 1934 (estimated; the Word doc says 8/19/1921)",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
     },
@@ -8595,10 +9040,44 @@
     "eugene-oshaughnessy"
    ],
    "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Godparents: James Walsh and another.",
+     "date": "1875-07-25",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm"
+      }
+     ]
+    },
+    {
+     "event": "Listed with his father as a partner of James Walsh & Co., at Lawrenceburg, Indiana.",
+     "date": "1912",
+     "source": "Cincinnati Chamber of Commerce listing, 1912 (via pre-pro.com)",
+     "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809",
+     "links": [
+      {
+       "label": "pre-pro.com",
+       "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "zillow.com",
      "url": "https://www.zillow.com/homedetails/545-Ridge-Ave-Greendale-IN-47025/85166594_zpid/"
+    },
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm"
+    },
+    {
+     "label": "pre-pro.com",
+     "url": "https://pre-pro.com/midacore/view_glass.php?sid=KWS809"
     }
    ]
   },
@@ -8625,7 +9104,7 @@
      "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-05.png",
      "link": "confirmed",
      "why": "caption matches the source cited for undated \"Employee of Rossville Co\"",
-     "caption": "The Aurora Bulletin 8/19/1921",
+     "caption": "The Aurora Bulletin, about 1934 (estimated; the Word doc says 8/19/1921)",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
     },
@@ -8633,7 +9112,7 @@
      "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
      "link": "confirmed",
      "why": "caption matches the source cited for undated \"Employee of Rossville Co\"",
-     "caption": "The Aurora Bulletin 8/19/1921",
+     "caption": "The Aurora Bulletin, about 1934 (estimated; the Word doc says 8/19/1921)",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
     },
@@ -9050,7 +9529,14 @@
     "source": "findagrave",
     "date": "1979",
     "date_estimated": "death year",
-    "place_id": "all-saints-des-plaines"
+    "place_id": "all-saints-des-plaines",
+    "url": "https://www.findagrave.com/memorial/202748829",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/202748829"
+     }
+    ]
    },
    "birth": {
     "date": "1877-12-11",
@@ -9096,10 +9582,32 @@
     "eugene-oshaughnessy"
    ],
    "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Her godparents were James Walsh, the distillery's founder, and his wife Margaret.",
+     "date": "1877-12-16",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm"
+      }
+     ]
+    }
+   ],
    "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/202748829"
+    },
     {
      "label": "Catholic News Archive",
      "url": "https://www.thecatholicnewsarchive.org/?a=d&d=TCT18960702-01.2.39&srpos=26&e=-------en-20--21--txt-txIN-o%27shaughnessy-------Cincinnati%2C+Ohio-"
+    },
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculatebaptisms.htm"
     }
    ]
   },
@@ -9390,7 +9898,10 @@
    "residences": [
     {
      "address": "York Street",
-     "place_id": "york-street-newport"
+     "place_id": "york-street-newport",
+     "when": "1880/1920",
+     "when_estimated": true,
+     "when_basis": "the family home; she is listed there 1900-1920"
     },
     {
      "when": "1949",
@@ -9406,7 +9917,10 @@
     },
     {
      "address": "The Netherland Plaza",
-     "place_id": "netherland-plaza"
+     "place_id": "netherland-plaza",
+     "when": "1949/1956",
+     "when_estimated": true,
+     "when_basis": "between the Phelps (1949) and her death"
     }
    ],
    "census": [
@@ -9480,7 +9994,14 @@
     "source": "findagrave.com",
     "date": "1956",
     "date_estimated": "death year",
-    "place_id": "st-annes-convent"
+    "place_id": "st-annes-convent",
+    "url": "https://www.findagrave.com/memorial/92446145",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/92446145"
+     }
+    ]
    },
    "birth": {
     "date": "1880-07-29",
@@ -9531,10 +10052,28 @@
     "eugene-oshaughnessy"
    ],
    "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Godparents: M. V. Daly (her grandfather) and Elizabeth Masset.",
+     "date": "1880-08-01",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Campbell County, KY records (KYGenWeb)",
      "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm"
+    },
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/92446145"
     },
     {
      "label": "marriott.com",
@@ -9716,7 +10255,14 @@
     "place": "St Ann Convent",
     "date": "1971",
     "date_estimated": "death year",
-    "place_id": "st-annes-convent"
+    "place_id": "st-annes-convent",
+    "url": "https://www.findagrave.com/memorial/92448613",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/92448613"
+     }
+    ]
    },
    "birth": {
     "date": "1882-11-22",
@@ -9787,9 +10333,25 @@
        "url": "https://www.findagrave.com/memorial/92448613"
       }
      ]
+    },
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Godparents: her aunt and uncle Esther and James Spain of Ireland, by proxy.",
+     "date": "1882-12-03",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm"
+      }
+     ]
     }
    ],
    "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/92448613"
+    },
     {
      "label": "Catholic News Archive",
      "url": "https://thecatholicnewsarchive.org/?a=d&d=CC19070209-01.2.50"
@@ -9799,8 +10361,8 @@
      "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19090318-01.2.48"
     },
     {
-     "label": "Find a Grave",
-     "url": "https://www.findagrave.com/memorial/92448613"
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm"
     }
    ]
   },
@@ -10090,6 +10652,20 @@
     "text": "Death"
    },
    "stub": false,
+   "burial": {
+    "date": "1971",
+    "date_estimated": "death year",
+    "place": "Calvary Cemetery, Memphis, TN",
+    "source": "Find a Grave",
+    "place_id": "calvary-cemetery-memphis",
+    "url": "https://www.findagrave.com/memorial/155571955",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/155571955"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "peter-oshaughnessy"
@@ -10119,7 +10695,13 @@
     "william-peter-oshaughnessy",
     "eugene-oshaughnessy"
    ],
-   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy"
+   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/155571955"
+    }
+   ]
   },
   {
    "id": "samuel-ogden-bates",
@@ -10642,7 +11224,14 @@
     "place": "Greendale Cemetery, IN",
     "date": "1948",
     "date_estimated": "death year",
-    "place_id": "greendale-cemetery"
+    "place_id": "greendale-cemetery",
+    "url": "https://www.findagrave.com/memorial/68786543",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/68786543"
+     }
+    ]
    },
    "birth": {
     "date": "1887-11-11",
@@ -10703,7 +11292,31 @@
     "rosalia-oshaughnessy-bates",
     "eugene-oshaughnessy"
    ],
-   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy"
+   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Godparents: John Daly and Bell Daly.",
+     "date": "1887-11-20",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886baptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886baptisms.htm"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/68786543"
+    },
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886baptisms.htm"
+    }
+   ]
   },
   {
    "id": "marie-agatha-uihlein-oshaughnessy",
@@ -11130,6 +11743,8 @@
    "birth": {
     "date": "1891-01-14",
     "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati) (at 425 Vine St.)",
+    "place": "425 Vine St., Cincinnati, OH",
+    "place_id": "vine-street-425",
     "research": "D1",
     "url": "https://drc.libraries.uc.edu/items/a0b94255-e4bc-4638-9b14-b461ba77514c",
     "links": [
@@ -11418,7 +12033,7 @@
      "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-05.png",
      "link": "uncertain",
      "why": "from Eugene O_Shaughnessy.docx",
-     "caption": "The Aurora Bulletin 8/19/1921",
+     "caption": "The Aurora Bulletin, about 1934 (estimated; the Word doc says 8/19/1921)",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
     },
@@ -11426,7 +12041,7 @@
      "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
      "link": "uncertain",
      "why": "from Eugene O_Shaughnessy.docx",
-     "caption": "The Aurora Bulletin 8/19/1921",
+     "caption": "The Aurora Bulletin, about 1934 (estimated; the Word doc says 8/19/1921)",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
     },
@@ -11666,7 +12281,27 @@
     "rosalia-oshaughnessy-bates",
     "william-peter-oshaughnessy"
    ],
-   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy"
+   "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Baptized at Immaculate Conception, Newport. Godparents: Jacob McNerney and his sister Rita O'Shaughnessy.",
+     "date": "1894-05-13",
+     "source": "Immaculate Conception, Newport, baptism register (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1890baptisms.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1890baptisms.htm"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1890baptisms.htm"
+    }
+   ]
   },
   {
    "id": "florence-semrad-oshaughnessy",
@@ -12189,6 +12824,20 @@
    },
    "note": "Not the same person as her aunt Mother Celeste (1882-1971).",
    "stub": false,
+   "burial": {
+    "date": "1968",
+    "date_estimated": "death year",
+    "place": "Greendale Cemetery, IN",
+    "source": "Find a Grave (lot L-56, with her father)",
+    "place_id": "greendale-cemetery",
+    "url": "https://www.findagrave.com/memorial/68786459",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/68786459"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "william-peter-oshaughnessy"
@@ -12206,6 +12855,10 @@
    ],
    "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy",
    "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/68786459"
+    },
     {
      "label": "ohiomemory.org",
      "url": "https://ohiomemory.org/digital/collection/p16007coll72/id/7928/rec/3"
@@ -12569,7 +13222,14 @@
     "place": "St. Mary Cemetery",
     "date": "1978",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/257288042",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/257288042"
+     }
+    ]
    },
    "birth": {
     "date": "1917-02-11"
@@ -12615,7 +13275,13 @@
     "donald-oshaughnessy",
     "baby-oshaughnessy-1925"
    ],
-   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy"
+   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/257288042"
+    }
+   ]
   },
   {
    "id": "william-peter-oshaughnessy-ii",
@@ -13001,10 +13667,19 @@
     }
    ],
    "funeral": {
-    "place": "St. James of the Valley",
+    "place": "St. James of the Valley, Wyoming, OH",
+    "place_was": "St. James of the Valley",
     "date": "2011",
     "date_estimated": "death year",
-    "place_id": "st-james-of-the-valley"
+    "source": "Her 2011 obituary (Legacy.com)",
+    "place_id": "st-james-of-the-valley",
+    "url": "https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427"
+     }
+    ]
    },
    "burial": {
     "place": "St. James Cemetry in White Oak",
@@ -13060,7 +13735,27 @@
      "guess": "Listed as W.P. II's child; mother not stated"
     }
    ],
-   "parent_family": "f-jacob-klein+mary-barbara-mendel-klein"
+   "parent_family": "f-jacob-klein+mary-barbara-mendel-klein",
+   "extra_timeline": [
+    {
+     "event": "Died aged 86. Her obituary names all six children as hers.",
+     "date": "2011-10-23",
+     "source": "Her 2011 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/ruth-o-shaughnessy-obituary?id=24599427"
+    }
+   ]
   },
   {
    "id": "lawrence-oshaughnessy",
@@ -13222,7 +13917,10 @@
     },
     {
      "address": "5100 Mason Road, Memphis",
-     "place_id": "mason-road-5100"
+     "place_id": "mason-road-5100",
+     "when": "1975/2011",
+     "when_estimated": true,
+     "when_basis": "after his 1975 address on Gwynne"
     }
    ],
    "census": [
@@ -13284,10 +13982,19 @@
     }
    ],
    "funeral": {
-    "place": "St. Louis Catholic Church",
+    "place": "St. Louis Catholic Church, Memphis",
+    "place_was": "St. Louis Catholic Church",
     "date": "2011",
     "date_estimated": "death year",
-    "place_id": "st-louis-church-memphis"
+    "source": "His 2011 obituary (Legacy.com)",
+    "place_id": "st-louis-church-memphis",
+    "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375"
+     }
+    ]
    },
    "burial": {
     "place": "Memorial Park Cemetery, Memphis",
@@ -13347,7 +14054,39 @@
     "donald-oshaughnessy",
     "baby-oshaughnessy-1925"
    ],
-   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy"
+   "parent_family": "f-william-peter-oshaughnessy+marie-agatha-uihlein-oshaughnessy",
+   "extra_timeline": [
+    {
+     "event": "Served in the Navy in World War II, on a destroyer in the Pacific.",
+     "date": "1941/1945",
+     "source": "His 2011 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375"
+      }
+     ]
+    },
+    {
+     "event": "Retired from National Distillers. He was active in Kiwanis.",
+     "date": "1979",
+     "source": "His 2011 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/commercialappeal/name/lawrence-o-shaughnessy-obituary?id=13717375"
+    }
+   ]
   },
   {
    "id": "charlotte-bracke-oshaughnessy",
@@ -13730,6 +14469,21 @@
     "date": "1875-12-03"
    },
    "stub": true,
+   "burial": {
+    "date": "1875",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "probably": true,
+    "source": "Find a Grave (the death date matches; no family links)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129306020",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129306020"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "bridgett-mcdermott",
@@ -13742,6 +14496,12 @@
     },
     {
      "id": "esther-spain"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/129306020"
     }
    ]
   },
@@ -13814,17 +14574,39 @@
    "siblings": [
     "peter-oshaughnessy"
    ],
-   "parent_family": "f-hugh-oshaughnessy+bridgett-mcdermott"
+   "parent_family": "f-hugh-oshaughnessy+bridgett-mcdermott",
+   "about": [
+    {
+     "event": "Married James Spain. She was Peter's older sister and still lived in the old home in Ireland in 1926.",
+     "source": "Catholic Telegraph obituary, 5 Aug 1926",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Catholic News Archive",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19260805-01.2.49"
+    }
+   ]
   },
   {
    "id": "michael-v-daly",
    "name": {
-    "full": "Michael V. Daly",
+    "full": "Michael Victor Daly",
     "display": "Michael Daly",
     "given": "Michael",
-    "middle": "V.",
+    "middle": "Victor",
     "birth_surname": "Daly"
    },
+   "also_known_as": [
+    "M. V. Daly"
+   ],
    "sex": "M",
    "images": [
     {
@@ -13843,10 +14625,29 @@
     "date": "1898"
    },
    "stub": true,
+   "burial": {
+    "date": "1898",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave; Immaculate Conception, Newport, burial list",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/51511762",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/51511762"
+     },
+     {
+      "label": "Campbell County, KY records (KYGenWeb)",
+      "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "mary-a-sullivan-daly",
-     "family": "f-michael-v-daly+mary-a-sullivan-daly"
+     "family": "f-michael-v-daly+mary-a-sullivan-daly",
+     "married": "1850-09-12"
     }
    ],
    "children": [
@@ -13874,9 +14675,29 @@
        "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19251112-01.2.82"
       }
      ]
+    },
+    {
+     "event": "Remembered in the Newport church burial list as \"M. V. Daly\", aged 76, buried at St. Joseph, Cincinnati. He married again after Mary's death.",
+     "date": "1898",
+     "source": "Immaculate Conception, Newport, burial list (KYGenWeb transcription)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm",
+     "links": [
+      {
+       "label": "Campbell County, KY records (KYGenWeb)",
+       "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm"
+      }
+     ]
     }
    ],
    "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/51511762"
+    },
+    {
+     "label": "Campbell County, KY records (KYGenWeb)",
+     "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm"
+    },
     {
      "label": "The Political Graveyard",
      "url": "https://politicalgraveyard.com/geo/KY/ofc/newport.html"
@@ -13901,6 +14722,9 @@
     "birth_surname": "Sullivan",
     "married_surname": "Daly"
    },
+   "also_known_as": [
+    "Maria Agnes Sullivan"
+   ],
    "sex": "F",
    "birth": {
     "date": "1830",
@@ -13934,10 +14758,29 @@
     "date": "1887"
    },
    "stub": true,
+   "burial": {
+    "date": "1887",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave; Immaculate Conception, Newport, burial list",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/51511692",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/51511692"
+     },
+     {
+      "label": "Campbell County, KY records (KYGenWeb)",
+      "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "michael-v-daly",
-     "family": "f-michael-v-daly+mary-a-sullivan-daly"
+     "family": "f-michael-v-daly+mary-a-sullivan-daly",
+     "married": "1850-09-12"
     }
    ],
    "children": [
@@ -14925,6 +15768,20 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1944",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Section 1, Lot 10, the Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228128",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228128"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "philippus-uihlein"
@@ -15042,7 +15899,10 @@
    "residences": [
     {
      "address": "704 Wakefield Dr",
-     "place_id": "wakefield-dr-704"
+     "place_id": "wakefield-dr-704",
+     "when": "1930/1934",
+     "when_estimated": true,
+     "when_basis": "her last years"
     }
    ],
    "schools": [
@@ -15083,6 +15943,20 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1934",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228116",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228116"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "john-wetterer"
@@ -15224,7 +16098,10 @@
    "residences": [
     {
      "address": "8953 Harrison Lane, Mt. Carmel",
-     "place_id": "harrison-lane-8953"
+     "place_id": "harrison-lane-8953",
+     "when": "1950/1957",
+     "when_estimated": true,
+     "when_basis": "his last years"
     }
    ],
    "schools": [
@@ -15268,6 +16145,20 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1957",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228139",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228139"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "julius-uihlein-i"
@@ -15421,7 +16312,10 @@
    "residences": [
     {
      "address": "3845 Earlsview Court",
-     "place_id": "earlsview-court-3845"
+     "place_id": "earlsview-court-3845",
+     "when": "1974",
+     "when_estimated": true,
+     "when_basis": "address in his 1974 obituary"
     }
    ],
    "schools": [
@@ -15458,6 +16352,20 @@
     "text": "Died"
    },
    "stub": false,
+   "burial": {
+    "date": "1974",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228209",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228209"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "julius-uihlein-i"
@@ -15553,7 +16461,10 @@
    "residences": [
     {
      "address": "3640 Grandin Road",
-     "place_id": "grandin-road-3640"
+     "place_id": "grandin-road-3640",
+     "when": "1950/1958",
+     "when_estimated": true,
+     "when_basis": "his last years"
     }
    ],
    "birth": {
@@ -15581,6 +16492,20 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1958",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228141",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228141"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "julius-uihlein-i"
@@ -15716,7 +16641,10 @@
    "residences": [
     {
      "address": "6265 Rogers Park Place",
-     "place_id": "rogers-park-place-6265"
+     "place_id": "rogers-park-place-6265",
+     "when": "1960/1970",
+     "when_estimated": true,
+     "when_basis": "her last years"
     }
    ],
    "birth": {
@@ -15747,6 +16675,21 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1970",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "probably": true,
+    "source": "Find a Grave (Section 14, Lot 7)",
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/116276108",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/116276108"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "julius-uihlein-i"
@@ -15875,7 +16818,10 @@
    "residences": [
     {
      "address": "1212 Meriweather Ave, Mt Lookout",
-     "place_id": "meriweather-ave-1212"
+     "place_id": "meriweather-ave-1212",
+     "when": "2002",
+     "when_estimated": true,
+     "when_basis": "address in his 2002 obituary"
     },
     {
      "address": "345 Stathem Ave, Westwood",
@@ -15937,7 +16883,28 @@
     "paul-uihlein",
     "horace-stephen-uihlein"
    ],
-   "parent_family": "f-julius-uihlein-ii+marie-thoman-uihlein"
+   "parent_family": "f-julius-uihlein-ii+marie-thoman-uihlein",
+   "extra_timeline": [
+    {
+     "event": "Died aged 81. His obituary names his wife Elizabeth S. (Schuch), sons James P. and Dr. Thomas W., and brothers Paul and the late H. Stephen.",
+     "date": "2002-02-13",
+     "probably": true,
+     "source": "His 2002 obituary (Legacy.com)",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/julius-uihlein-obituary?id=48013003",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://www.legacy.com/us/obituaries/cincinnati/name/julius-uihlein-obituary?id=48013003"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://www.legacy.com/us/obituaries/cincinnati/name/julius-uihlein-obituary?id=48013003"
+    }
+   ]
   },
   {
    "id": "capt-leo-uihlein",
@@ -15966,11 +16933,17 @@
    "residences": [
     {
      "address": "1130 Winfield Place, Price Hill",
-     "place_id": "winfield-place-1130"
+     "place_id": "winfield-place-1130",
+     "when": "1890/1915",
+     "when_estimated": true,
+     "when_basis": "before his wife's death in 1915"
     },
     {
      "address": "3514 West Eighth Street",
-     "place_id": "west-eighth-street-3514"
+     "place_id": "west-eighth-street-3514",
+     "when": "1890/1915",
+     "when_estimated": true,
+     "when_basis": "before his wife's death in 1915"
     }
    ],
    "birth": {
@@ -16002,6 +16975,20 @@
    },
    "note": "Older brother of Julius Uihlein I (Find a Grave; the notes and tree do not say). Born in Dromersheim, near Bingen, Germany. A fire company captain by 1892.",
    "stub": false,
+   "burial": {
+    "date": "1938",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Section 8, Lot 32)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228123",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228123"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "philippus-uihlein",
@@ -16041,10 +17028,44 @@
     "julius-uihlein-i"
    ],
    "parent_family": "f-philippus-uihlein+mariae-c-thoully-uihlein",
+   "extra_timeline": [
+    {
+     "event": "A driver, living on Harrison Avenue, when his daughter Agnes was born.",
+     "date": "1883",
+     "source": "Cincinnati birth record",
+     "url": "https://drc.libraries.uc.edu/items/621f6c2d-4d6e-4546-8293-9465b465e52c",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/621f6c2d-4d6e-4546-8293-9465b465e52c"
+      }
+     ]
+    },
+    {
+     "event": "Captain of a Cincinnati fire company, living at 565 Gest St.",
+     "date": "1892",
+     "source": "Cincinnati birth record of his son Frederick",
+     "url": "https://drc.libraries.uc.edu/items/fe1ad0b1-d65f-46c3-b82a-2d6c731cf9c7",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/fe1ad0b1-d65f-46c3-b82a-2d6c731cf9c7"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228123"
+    },
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/621f6c2d-4d6e-4546-8293-9465b465e52c"
+    },
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/fe1ad0b1-d65f-46c3-b82a-2d6c731cf9c7"
     }
    ]
   },
@@ -16933,6 +17954,20 @@
     ]
    },
    "stub": true,
+   "burial": {
+    "date": "1883",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Find a Grave (Uihlein family lot)",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://www.findagrave.com/memorial/129228191",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228191"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "mariae-c-thoully-uihlein",
@@ -16969,6 +18004,10 @@
    "birth": {
     "date": "1818-11-22",
     "source": "Find a Grave",
+    "place": "Belgium",
+    "probably": true,
+    "place_source": "Her 1897 death record says born in Belgium",
+    "place_id": "town-belgium",
     "research": "H1",
     "url": "https://www.findagrave.com/memorial/129228190",
     "links": [
@@ -16996,6 +18035,24 @@
    },
    "guess": "Possibly the \"Kate\" tab in Uihlein.xlsx (Maria Catharina); not confirmed",
    "stub": true,
+   "burial": {
+    "date": "1897",
+    "date_estimated": "death year",
+    "place": "St. Joseph Cemetery, Price Hill",
+    "source": "Cincinnati death record; Find a Grave",
+    "place_id": "st-joseph-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f"
+     },
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/129228190"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "philippus-uihlein",
@@ -17010,6 +18067,21 @@
     {
      "id": "capt-leo-uihlein",
      "guess": "Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Died at 2709 Kleine Ave., aged 79, a widow, born in Belgium.",
+     "date": "1897-07-04",
+     "probably": true,
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f"
+      }
+     ]
     }
    ],
    "sources": [
@@ -17071,8 +18143,24 @@
     "source": "Family tree (raw inputs, 2026-12-19)"
    },
    "death": {
-    "date": "1911",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1911-11-07",
+    "place": "835 Dayton St., Cincinnati, OH",
+    "probably": true,
+    "source": "Cincinnati death record",
+    "others": [
+     {
+      "date": "1911",
+      "source": "Family tree"
+     }
+    ],
+    "place_id": "dayton-street-835",
+    "url": "https://drc.libraries.uc.edu/items/f6ac1361-ad3f-4e49-93ad-b150f2beec70",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/f6ac1361-ad3f-4e49-93ad-b150f2beec70"
+     }
+    ]
    },
    "stub": true,
    "spouses": [
@@ -17084,6 +18172,12 @@
    "children": [
     {
      "id": "euphronia-rose-uihlein"
+    }
+   ],
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/f6ac1361-ad3f-4e49-93ad-b150f2beec70"
     }
    ]
   },
@@ -17240,10 +18334,23 @@
     }
    ],
    "burial": {
-    "place": "St. Josesph Cemetery",
+    "place": "St. Joseph Old Cemetery",
+    "place_was": "St. Josesph Cemetery",
     "date": "1907",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "source": "Cincinnati death record; Find a Grave (Sect. 5, Lot 54)",
+    "place_id": "st-joseph-old-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce"
+     },
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/131468961"
+     }
+    ]
    },
    "birth": {
     "date": "1822-06-05",
@@ -17254,7 +18361,16 @@
    },
    "death": {
     "date": "1907-02-24",
-    "text": "Died"
+    "text": "Died",
+    "place": "1329 Linn St., Cincinnati, OH",
+    "place_id": "linn-street-1329",
+    "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce"
+     }
+    ]
    },
    "note": "Baptised 1822-06-06 at Sankt Johannes, Altenberge, Westfalen.",
    "stub": false,
@@ -17270,7 +18386,7 @@
     {
      "id": "elizabeth-goas-wenning",
      "family": "f-wilhelm-wenning+elizabeth-goas-wenning",
-     "married": "1850",
+     "married": "1849",
      "ended": "1907-02-24 (his death)"
     }
    ],
@@ -17295,6 +18411,20 @@
     }
    ],
    "parent_family": "f-nicolaus-wenning+gertrudis-hillebrand-wenning",
+   "extra_timeline": [
+    {
+     "event": "Died at home, 1329 Linn St., aged 84; his son Dr. W. H. Wenning attended.",
+     "date": "1907-02-24",
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce"
+      }
+     ]
+    }
+   ],
    "about": [
     {
      "event": "A jeweler by trade.",
@@ -17309,6 +18439,10 @@
     }
    ],
    "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/38bef030-49ab-4338-a4c0-d7f1e29ec2ce"
+    },
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/131468961"
@@ -17328,7 +18462,9 @@
     "Lizzy"
    ],
    "also_known_as": [
-    "Elizett"
+    "Elizett",
+    "Lizette",
+    "Lizetta Goos"
    ],
    "sex": "F",
    "family": "Wenning",
@@ -17356,7 +18492,7 @@
      "file": "images/wenning/wenning-03.png",
      "link": "confirmed",
      "why": "caption matches the source cited for 1917-08-14 \"Died at St. Mary's Hospital after 6 yrs in the hospital\"",
-     "caption": "The Catholic Telegraph 8/16/1919",
+     "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
     }
@@ -17394,10 +18530,20 @@
     "place_id": "st-marys-hospital"
    },
    "burial": {
-    "place": "St. Joseph Cemetery",
+    "place": "St. Joseph Old Cemetery",
+    "place_was": "St. Joseph Cemetery",
     "date": "1917",
     "date_estimated": "death year",
-    "place_id": "st-joseph-cemetery"
+    "probably": true,
+    "source": "Find a Grave (Sect. 5, Lot 54, beside Wilhelm)",
+    "place_id": "st-joseph-old-cemetery",
+    "url": "https://www.findagrave.com/memorial/131469250",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/131469250"
+     }
+    ]
    },
    "birth": {
     "date": "1826-09-23",
@@ -17426,7 +18572,7 @@
     {
      "id": "wilhelm-wenning",
      "family": "f-wilhelm-wenning+elizabeth-goas-wenning",
-     "married": "1850",
+     "married": "1849",
      "ended": "1907-02-24 (his death)"
     }
    ],
@@ -17450,7 +18596,13 @@
      "id": "louis-wenning"
     }
    ],
-   "parent_family": "f-johann-heinrich-goas+margaret-kohrs-goas"
+   "parent_family": "f-johann-heinrich-goas+margaret-kohrs-goas",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/131469250"
+    }
+   ]
   },
   {
    "id": "william-h-wenning",
@@ -17508,7 +18660,7 @@
      "file": "images/wenning/wenning-03.png",
      "link": "likely",
      "why": "named in the image text (given name): \"out Catholic. She is survived by three sons, Dr. William H. Wenning, Charles Wenning anc L\"",
-     "caption": "The Catholic Telegraph 8/16/1919",
+     "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
     },
@@ -17945,6 +19097,9 @@
       "source": "Family tree; her parents' tabs"
      }
     ],
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
     "research": "B1",
     "url": "https://drc.libraries.uc.edu/items/68ae094d-36d9-4611-9fc2-f2df78a9bbf7",
     "links": [
@@ -18031,7 +19186,17 @@
    "birth": {
     "date": "1879-01-05",
     "source": "Family bible",
-    "text": "Born"
+    "text": "Born",
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
+    "url": "https://drc.libraries.uc.edu/items/50e270cc-8e70-4182-800f-cffd269d5501",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/50e270cc-8e70-4182-800f-cffd269d5501"
+     }
+    ]
    },
    "death": {
     "date": "1882-09-25",
@@ -18056,7 +19221,13 @@
     "margarette-wenning",
     "eleanor-wenning-davies"
    ],
-   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning"
+   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/50e270cc-8e70-4182-800f-cffd269d5501"
+    }
+   ]
   },
   {
    "id": "myra-wenning",
@@ -18115,8 +19286,7 @@
    },
    "also_known_as": [
     "Theodore Henry",
-    "Theo",
-    "Theodore H Wenning Jr"
+    "Theo"
    ],
    "sex": "M",
    "family": "Wenning",
@@ -18208,7 +19378,10 @@
    "residences": [
     {
      "address": "1960 Madison Road",
-     "place_id": "madison-road-1960"
+     "place_id": "madison-road-1960",
+     "when": "1960/1977",
+     "when_estimated": true,
+     "when_basis": "his last years"
     }
    ],
    "schools": [
@@ -18231,8 +19404,17 @@
    "birth": {
     "date": "1885-01-14",
     "text": "Born in Cincinnati",
-    "place": "Cincinnati, OH",
-    "place_id": "town-cincinnati"
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_was": "Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
+    "url": "https://drc.libraries.uc.edu/items/7c3ea3b4-9921-4e21-ba11-b087aa6e6871",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/7c3ea3b4-9921-4e21-ba11-b087aa6e6871"
+     }
+    ]
    },
    "death": {
     "date": "1977-02",
@@ -18242,7 +19424,23 @@
     "approx": true,
     "guess": "Year from the death row; month from its source, Cincinnati Post 2/14/1977"
    },
+   "note": "The family tree calls him \"Theodore H Wenning Jr\", but his father was William H.; the \"Jr\" looks like a quirk of the tree.",
    "stub": false,
+   "burial": {
+    "date": "1977",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "probably": true,
+    "source": "Find a Grave",
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/181855665",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/181855665"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "william-h-wenning"
@@ -18261,7 +19459,17 @@
     "margarette-wenning",
     "eleanor-wenning-davies"
    ],
-   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning"
+   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/7c3ea3b4-9921-4e21-ba11-b087aa6e6871"
+    },
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/181855665"
+    }
+   ]
   },
   {
    "id": "alma-wenning",
@@ -18344,6 +19552,9 @@
       "source": "Family tree"
      }
     ],
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
     "research": "B1",
     "url": "https://drc.libraries.uc.edu/items/16890b83-9a1e-468d-af3f-39c70e38175e",
     "links": [
@@ -18534,7 +19745,17 @@
    "birth": {
     "date": "1889-07-05",
     "source": "Death certificate",
-    "text": "Birth"
+    "text": "Birth",
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
+    "url": "https://drc.libraries.uc.edu/items/f08bf94f-be7d-4ef8-8c0e-2e35612621de",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/f08bf94f-be7d-4ef8-8c0e-2e35612621de"
+     }
+    ]
    },
    "death": {
     "date": "1941-02-03",
@@ -18560,7 +19781,13 @@
     "margarette-wenning",
     "eleanor-wenning-davies"
    ],
-   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning"
+   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/f08bf94f-be7d-4ef8-8c0e-2e35612621de"
+    }
+   ]
   },
   {
    "id": "margarette-wenning",
@@ -18586,7 +19813,17 @@
    "birth": {
     "date": "1891-07-06",
     "source": "Family",
-    "text": "Born"
+    "text": "Born",
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
+    "url": "https://drc.libraries.uc.edu/items/5c89c4c5-557f-408f-a5b2-b23e0eb331aa",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/5c89c4c5-557f-408f-a5b2-b23e0eb331aa"
+     }
+    ]
    },
    "death": {
     "date": "1892-02-22",
@@ -18612,7 +19849,13 @@
     "laura-wenning",
     "eleanor-wenning-davies"
    ],
-   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning"
+   "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/5c89c4c5-557f-408f-a5b2-b23e0eb331aa"
+    }
+   ]
   },
   {
    "id": "eleanor-wenning-davies",
@@ -18914,6 +20157,9 @@
       "source": "Family tree"
      }
     ],
+    "place": "Laurel Street, Cincinnati, OH",
+    "place_source": "City birth record (the family lived at 146, later 126, Laurel St.)",
+    "place_id": "laurel-street",
     "research": "B1",
     "url": "https://drc.libraries.uc.edu/items/5bf92f7b-54eb-4831-979f-6c74b0a65259",
     "links": [
@@ -19114,7 +20360,7 @@
      "file": "images/wenning/wenning-03.png",
      "link": "likely",
      "why": "named in the image text (given name): \"ning anc Louis Wenning, all of this city and Mis. Henrietta Allard, of Columbus, O. The fu\"",
-     "caption": "The Catholic Telegraph 8/16/1919",
+     "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
     }
@@ -19135,6 +20381,21 @@
     ]
    },
    "stub": true,
+   "burial": {
+    "date": "1927",
+    "date_estimated": "death year",
+    "place": "Mount Calvary Cemetery (Holy Cross section)",
+    "source": "Find a Grave",
+    "probably": true,
+    "place_id": "mount-calvary-cemetery",
+    "url": "https://www.findagrave.com/memorial/99894626",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/99894626"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "wilhelm-wenning"
@@ -19173,7 +20434,7 @@
      "file": "images/wenning/wenning-03.png",
      "link": "likely",
      "why": "named in the image text (given name): \"is survived by three sons, Dr. William H. Wenning, Charles Wenning anc Louis Wenning, all \"",
-     "caption": "The Catholic Telegraph 8/16/1919",
+     "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
     }
@@ -19232,6 +20493,20 @@
     ]
    },
    "stub": true,
+   "burial": {
+    "date": "1893",
+    "date_estimated": "death year",
+    "place": "St. Joseph Old Cemetery",
+    "source": "Cincinnati death record",
+    "place_id": "st-joseph-old-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/a8e77459-4e25-4693-8693-f57c44fc83ba",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/a8e77459-4e25-4693-8693-f57c44fc83ba"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "wilhelm-wenning"
@@ -19248,6 +20523,20 @@
     "louis-wenning"
    ],
    "parent_family": "f-wilhelm-wenning+elizabeth-goas-wenning",
+   "extra_timeline": [
+    {
+     "event": "Died at 221 Linn St., aged 35, unmarried; his brother Dr. W. H. Wenning attended.",
+     "date": "1893-10-02",
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/a8e77459-4e25-4693-8693-f57c44fc83ba",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/a8e77459-4e25-4693-8693-f57c44fc83ba"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -19302,7 +20591,7 @@
      "file": "images/wenning/wenning-03.png",
      "link": "likely",
      "why": "named in the image text (given name): \"ree sons, Dr. William H. Wenning, Charles Wenning anc Louis Wenning, all of this city and \"",
-     "caption": "The Catholic Telegraph 8/16/1919",
+     "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
     }
@@ -19545,10 +20834,10 @@
    },
    "stub": false,
    "burial": {
-    "place": "St. Mary Cemetery, St. Bernard, OH",
-    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); Find a Grave (Section 1, Lot 102)",
     "date": "1903",
     "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "source": "Cincinnati Birth and Death Records, 1865-1912 (Univ. of Cincinnati); Find a Grave (Section 1, Lot 102)",
     "place_id": "st-marys-cemetery",
     "research": "A1, H4",
     "url": "https://drc.libraries.uc.edu/items/aa98eac1-0c12-456d-af4c-94382df34bd9",
@@ -19597,6 +20886,27 @@
     }
    ],
    "parent_family": "f-johann-peter-bruhl+maria-bender-bruhl",
+   "about": [
+    {
+     "event": "Physician, author and poet. He has entries in Wikipedia, the Max Kade Institute's biographies and the Neue Deutsche Biographie.",
+     "source": "Wikipedia; Max Kade Institute; Neue Deutsche Biographie",
+     "url": "https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)",
+     "links": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)"
+      },
+      {
+       "label": "Max Kade Institute",
+       "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903/"
+      },
+      {
+       "label": "deutsche-biographie.de",
+       "url": "https://www.deutsche-biographie.de/search?name=Br%C3%BChl"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -19609,6 +20919,14 @@
     {
      "label": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)"
+    },
+    {
+     "label": "Max Kade Institute",
+     "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903/"
+    },
+    {
+     "label": "deutsche-biographie.de",
+     "url": "https://www.deutsche-biographie.de/search?name=Br%C3%BChl"
     }
    ]
   },
@@ -19676,6 +20994,20 @@
     ]
    },
    "stub": false,
+   "burial": {
+    "date": "1891",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "source": "Cincinnati death record",
+    "place_id": "st-marys-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/08a32aa6-9d2f-48de-8470-9feab7ce3883",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/08a32aa6-9d2f-48de-8470-9feab7ce3883"
+     }
+    ]
+   },
    "parents": [
     {
      "id": "johann-georg-reis"
@@ -19710,6 +21042,20 @@
     }
    ],
    "parent_family": "f-johann-georg-reis+katharina-fussel-reis",
+   "extra_timeline": [
+    {
+     "event": "Died of chronic Bright's disease at the family home, Hopkins and John Streets, aged 57.",
+     "date": "1891-04-06",
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/08a32aa6-9d2f-48de-8470-9feab7ce3883",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/08a32aa6-9d2f-48de-8470-9feab7ce3883"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -19928,7 +21274,14 @@
     "source": "Findagrave.com",
     "date": "1925",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/104597857",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/104597857"
+     }
+    ]
    },
    "birth": {
     "date": "1856-10-23",
@@ -19988,7 +21341,13 @@
     "theodore-a-bruhl",
     "oscar-bruhl"
    ],
-   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl"
+   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl",
+   "sources": [
+    {
+     "label": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/104597857"
+    }
+   ]
   },
   {
    "id": "kittie-deepe-bruhl",
@@ -20113,7 +21472,10 @@
     {
      "address": "John & Clark Streets",
      "source": "Cincinnati Enquirer 12/15/1936",
-     "place_id": "john-street-1301"
+     "place_id": "john-street-1301",
+     "when": "1900",
+     "when_estimated": true,
+     "when_basis": "same house as his 1900 census row"
     },
     {
      "when": "1936",
@@ -20175,9 +21537,9 @@
    "burial": {
     "place": "St. Mary Cemetery, St. Bernard, OH",
     "place_was": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill",
-    "source": "Find a Grave (Section 1, Lot 102, the Bruhl/Wenning lot)",
     "date": "1936",
     "date_estimated": "death year",
+    "source": "Find a Grave (Section 1, Lot 102, the Bruhl/Wenning lot)",
     "place_id": "st-marys-cemetery",
     "research": "H3",
     "url": "https://www.findagrave.com/memorial/104597870",
@@ -20260,7 +21622,14 @@
     "source": "Findagrave",
     "date": "1880",
     "date_estimated": "death year",
-    "place_id": "st-marys-cemetery"
+    "place_id": "st-marys-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/a0fd7d43-78c1-4297-b760-81b58a78450c",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/a0fd7d43-78c1-4297-b760-81b58a78450c"
+     }
+    ]
    },
    "birth": {
     "date": "1874",
@@ -20286,7 +21655,27 @@
     "charles-w-bruhl",
     "theodore-a-bruhl"
    ],
-   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl"
+   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Died of typhoid fever at 32 Hopkins St., aged 6; his father attended him.",
+     "date": "1880-08-18",
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/a0fd7d43-78c1-4297-b760-81b58a78450c",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/a0fd7d43-78c1-4297-b760-81b58a78450c"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/a0fd7d43-78c1-4297-b760-81b58a78450c"
+    }
+   ]
   },
   {
    "id": "johann-peter-bruhl",
@@ -20600,6 +21989,20 @@
     ]
    },
    "stub": true,
+   "burial": {
+    "date": "1884",
+    "date_estimated": "death year",
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "source": "Cincinnati death record",
+    "place_id": "st-marys-cemetery",
+    "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969"
+     }
+    ]
+   },
    "spouses": [
     {
      "id": "charles-w-bruhl",
@@ -20607,6 +22010,20 @@
      "married": "1879-11-19",
      "order": 1,
      "ended": "1884 (her death)"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Died at the Bruhl family home, Hopkins and John Streets, aged 26, of an infection after childbirth.",
+     "date": "1884-06-14",
+     "source": "Cincinnati death record",
+     "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969"
+      }
+     ]
     }
    ],
    "sources": [
@@ -20685,6 +22102,20 @@
     "regina-bruhl-stertsman"
    ],
    "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman (the family tree shows Kittie Deepe; Jim is checking with Kristen).",
+     "date": "1880-09-05",
+     "source": "Cincinnati birth record",
+     "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -20707,7 +22138,23 @@
    ],
    "sex": "F",
    "birth": {
-    "date": "1887"
+    "date": "1887-08-24",
+    "probably": true,
+    "source": "Cincinnati birth record, mis-indexed under \"Claas\"",
+    "basis": "Same street and trade as her sister Ida's record, mother Katie, and her uncle Dr. W. H. Wenning attending.",
+    "others": [
+     {
+      "date": "1887",
+      "source": "Family tree"
+     }
+    ],
+    "url": "https://drc.libraries.uc.edu/items/8148cc56-6434-43d6-be47-78fe91a4afb1",
+    "links": [
+     {
+      "label": "City record (UC Libraries)",
+      "url": "https://drc.libraries.uc.edu/items/8148cc56-6434-43d6-be47-78fe91a4afb1"
+     }
+    ]
    },
    "death": {
     "date": "1938"
@@ -20727,7 +22174,13 @@
     "ruth-bruhl",
     "regina-bruhl-stertsman"
    ],
-   "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl"
+   "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl",
+   "sources": [
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/8148cc56-6434-43d6-be47-78fe91a4afb1"
+    }
+   ]
   },
   {
    "id": "ida-bruhl-fanger",
@@ -20788,6 +22241,20 @@
     "regina-bruhl-stertsman"
    ],
    "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Born on Fifth Street; her uncle Dr. W. H. Wenning attended.",
+     "date": "1889-09-04",
+     "source": "Cincinnati birth record",
+     "url": "https://drc.libraries.uc.edu/items/5b0348ab-cbc7-4a86-b2cb-3ccb1e61a76d",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/5b0348ab-cbc7-4a86-b2cb-3ccb1e61a76d"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -20798,16 +22265,18 @@
   {
    "id": "john-fanger-jr",
    "name": {
-    "full": "John Fanger Jr.",
-    "display": "John Fanger Jr.",
+    "full": "John C. Fanger",
+    "display": "John Fanger",
     "given": "John",
-    "birth_surname": "Fanger",
-    "suffix": "Jr."
+    "middle": "C.",
+    "birth_surname": "Fanger"
    },
    "also_known_as": [
-    "John Farger, Jr"
+    "John Farger, Jr",
+    "John Fanger Jr."
    ],
    "sex": "M",
+   "note": "\"John C. Fanger\" on his son's 1911 birth record.",
    "stub": true,
    "spouses": [
     {
@@ -23549,7 +25018,22 @@
     {
      "id": "emma-daly-oshaughnessy"
     }
-   ]
+   ],
+   "marriage": {
+    "date": "1850-09-12",
+    "place": "Corpus Christi Church, Newport, KY",
+    "source": "Corpus Christi, Newport, marriage register (KYGenWeb transcription)",
+    "place_id": "corpus-christi-newport",
+    "probably": true,
+    "url": "https://www.usgenwebsites.org/KYCampbell/corpus1845marriages.htm",
+    "links": [
+     {
+      "label": "Campbell County, KY records (KYGenWeb)",
+      "url": "https://www.usgenwebsites.org/KYCampbell/corpus1845marriages.htm"
+     }
+    ]
+   },
+   "note": "Probably this couple: the names are common, but the town and years fit."
   },
   {
    "id": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
@@ -24030,10 +25514,18 @@
     }
    ],
    "marriage": {
-    "date": "1850",
-    "source": "1850, 1900 Census"
+    "date": "1849",
+    "source": "Find a Grave",
+    "url": "https://www.findagrave.com/memorial/131468961",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/131468961"
+     }
+    ]
    },
-   "ended": "1907-02-24 (his death)"
+   "ended": "1907-02-24 (his death)",
+   "note": "The 1850 and 1900 censuses suggest 1850; Find a Grave gives 1849, which fits their son's birth in June 1850."
   },
   {
    "id": "f-william-h-wenning+fannie-bruhl-wenning",
@@ -24410,7 +25902,7 @@
    "target_precision": "landmark",
    "geocode_query": "Bellarmine Chapel, Xavier University, Cincinnati, OH",
    "raw_names": [
-    "Bellarmine",
+    "Bellarmine Chapel, Xavier University",
     "Bellarmine Chapel",
     "Bellarmine Chapel, Xavier University, Cincinnati, OH"
    ],
@@ -24497,6 +25989,27 @@
      "id": "charlotte-bracke-oshaughnessy",
      "role": "marriage",
      "when": "1947-10"
+    }
+   ]
+  },
+  {
+   "id": "calvary-cemetery-memphis",
+   "name": "Calvary Cemetery, Memphis, TN",
+   "kind": "cemetery",
+   "area": "Memphis, TN",
+   "lat": 35.1495,
+   "lng": -90.049,
+   "precision": "town",
+   "target_precision": "landmark",
+   "geocode_query": "Calvary Cemetery, Memphis, TN",
+   "raw_names": [
+    "Calvary Cemetery, Memphis, TN"
+   ],
+   "people": [
+    {
+     "id": "rosalia-oshaughnessy-bates",
+     "role": "burial",
+     "when": "1971"
     }
    ]
   },
@@ -24797,6 +26310,32 @@
    ]
   },
   {
+   "id": "corpus-christi-newport",
+   "name": "Corpus Christi Church, Newport, KY",
+   "kind": "church",
+   "area": "Newport, KY",
+   "lat": 39.0914,
+   "lng": -84.4958,
+   "precision": "town",
+   "target_precision": "town",
+   "note": "Newport's German parish; exact site not looked up.",
+   "raw_names": [
+    "Corpus Christi Church, Newport, KY"
+   ],
+   "people": [
+    {
+     "id": "michael-v-daly",
+     "role": "marriage",
+     "when": "1850-09-12"
+    },
+    {
+     "id": "mary-a-sullivan-daly",
+     "role": "marriage",
+     "when": "1850-09-12"
+    }
+   ]
+  },
+  {
    "id": "covington-cathedral",
    "name": "Cathedral Basilica of the Assumption, Covington, KY",
    "kind": "church",
@@ -24835,6 +26374,27 @@
      "id": "rosalia-oshaughnessy-bates",
      "role": "residence",
      "when": "1910"
+    }
+   ]
+  },
+  {
+   "id": "dayton-street-835",
+   "name": "835 Dayton Street, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.1031,
+   "lng": -84.512,
+   "precision": "town",
+   "target_precision": "address",
+   "geocode_query": "835 Dayton St, Cincinnati, OH",
+   "raw_names": [
+    "835 Dayton St., Cincinnati, OH"
+   ],
+   "people": [
+    {
+     "id": "john-wetterer",
+     "role": "death",
+     "when": "1911-11-07"
     }
    ]
   },
@@ -24881,7 +26441,9 @@
    "people": [
     {
      "id": "h-calmer-uihlein",
-     "role": "residence"
+     "role": "residence",
+     "when": "1974",
+     "when_estimated": true
     }
    ]
   },
@@ -25278,7 +26840,9 @@
    "people": [
     {
      "id": "robert-f-uihlein",
-     "role": "residence"
+     "role": "residence",
+     "when": "1950/1958",
+     "when_estimated": true
     }
    ]
   },
@@ -25318,6 +26882,11 @@
      "id": "florence-semrad-oshaughnessy",
      "role": "burial",
      "when": "1982"
+    },
+    {
+     "id": "marie-celeste-oshaughnessy",
+     "role": "burial",
+     "when": "1968"
     }
    ]
   },
@@ -25358,7 +26927,9 @@
    "people": [
     {
      "id": "julius-uihlein-ii",
-     "role": "residence"
+     "role": "residence",
+     "when": "1950/1957",
+     "when_estimated": true
     }
    ]
   },
@@ -25415,10 +26986,15 @@
    "target_precision": "landmark",
    "geocode_query": "Immaculate Conception Church, Newport, KY",
    "raw_names": [
-    "Immaculate Conception",
-    "Immaculate Conception Church, Newport, KY"
+    "Immaculate Conception Church, Newport, KY",
+    "Immaculate Conception"
    ],
    "people": [
+    {
+     "id": "peter-oshaughnessy",
+     "role": "funeral",
+     "when": "1926"
+    },
     {
      "id": "emma-daly-oshaughnessy",
      "role": "funeral",
@@ -25504,7 +27080,9 @@
     },
     {
      "id": "theodore-a-bruhl",
-     "role": "residence"
+     "role": "residence",
+     "when": "1900",
+     "when_estimated": true
     },
     {
      "id": "theodore-a-bruhl",
@@ -25565,6 +27143,7 @@
    "geocode_query": "Laurel St, Cincinnati, OH",
    "note": "Dr. William H. Wenning's home and office: 146 Laurel (1880), 126 Laurel office (1894), 722 Laurel (1900-1908). Cincinnati renumbered its streets in the 1890s, so this pre-1896 house number may not match today's numbering; mapped to the street only.",
    "raw_names": [
+    "Laurel Street, Cincinnati, OH",
     "146 Laurel Street",
     "722 Laurel Street",
     "126 Laurel",
@@ -25572,6 +27151,11 @@
     "Laurel St w/ parents & Sylvia"
    ],
    "people": [
+    {
+     "id": "elsa-wenning-schmidt",
+     "role": "birth",
+     "when": "1880-11-13"
+    },
     {
      "id": "william-h-wenning",
      "role": "residence",
@@ -25599,13 +27183,33 @@
     },
     {
      "id": "sylvia-wenning",
+     "role": "birth",
+     "when": "1877-01-20"
+    },
+    {
+     "id": "sylvia-wenning",
      "role": "census",
      "when": "1880"
     },
     {
      "id": "gustav-bruno-wenning",
+     "role": "birth",
+     "when": "1879-01-05"
+    },
+    {
+     "id": "gustav-bruno-wenning",
      "role": "census",
      "when": "1880"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "birth",
+     "when": "1885-01-14"
+    },
+    {
+     "id": "alma-wenning",
+     "role": "birth",
+     "when": "1887-04-27"
     },
     {
      "id": "alma-wenning",
@@ -25614,8 +27218,23 @@
     },
     {
      "id": "laura-wenning",
+     "role": "birth",
+     "when": "1889-07-05"
+    },
+    {
+     "id": "laura-wenning",
      "role": "census",
      "when": "1900"
+    },
+    {
+     "id": "margarette-wenning",
+     "role": "birth",
+     "when": "1891-07-06"
+    },
+    {
+     "id": "eleanor-wenning-davies",
+     "role": "birth",
+     "when": "1892-07-15"
     },
     {
      "id": "eleanor-wenning-davies",
@@ -25636,10 +27255,16 @@
    "geocode_query": "1329 Linn St, Cincinnati, OH",
    "note": "The 1900 census row spells it \"Sinn Street\".",
    "raw_names": [
+    "1329 Linn St., Cincinnati, OH",
     "1329 Linn Street, CIncinnati",
     "1329 Sinn Street"
    ],
    "people": [
+    {
+     "id": "wilhelm-wenning",
+     "role": "death",
+     "when": "1907-02-24"
+    },
     {
      "id": "wilhelm-wenning",
      "role": "residence",
@@ -25689,7 +27314,9 @@
    "people": [
     {
      "id": "dr-theodore-wenning",
-     "role": "residence"
+     "role": "residence",
+     "when": "1960/1977",
+     "when_estimated": true
     }
    ]
   },
@@ -25796,7 +27423,9 @@
    "people": [
     {
      "id": "lawrence-oshaughnessy",
-     "role": "residence"
+     "role": "residence",
+     "when": "1975/2011",
+     "when_estimated": true
     }
    ]
   },
@@ -25863,7 +27492,9 @@
    "people": [
     {
      "id": "julius-p-uihlein-iii",
-     "role": "residence"
+     "role": "residence",
+     "when": "2002",
+     "when_estimated": true
     }
    ]
   },
@@ -26065,6 +27696,27 @@
    ]
   },
   {
+   "id": "mount-calvary-cemetery",
+   "name": "Mount Calvary Cemetery",
+   "kind": "cemetery",
+   "area": "Cincinnati, OH",
+   "lat": 39.1031,
+   "lng": -84.512,
+   "precision": "town",
+   "target_precision": "town",
+   "note": "City not confirmed.",
+   "raw_names": [
+    "Mount Calvary Cemetery (Holy Cross section)"
+   ],
+   "people": [
+    {
+     "id": "henriette-wenning-allard",
+     "role": "burial",
+     "when": "1927"
+    }
+   ]
+  },
+  {
    "id": "muskingum-ave-41-zanesville",
    "name": "41 Muskingum Ave, Zanesville, OH",
    "kind": "residence",
@@ -26128,7 +27780,9 @@
    "people": [
     {
      "id": "rita-oshaughnessy",
-     "role": "residence"
+     "role": "residence",
+     "when": "1949/1956",
+     "when_estimated": true
     }
    ]
   },
@@ -26615,6 +28269,7 @@
    "geocode_query": "449 Riddle Rd, Cincinnati, OH",
    "raw_names": [
     "449 Riddle Road",
+    "449 Riddle Road, Cincinnati, OH",
     "449 Riddle Road, Cincinnati"
    ],
    "people": [
@@ -26629,9 +28284,19 @@
      "when": "1910"
     },
     {
+     "id": "ted-schmidt",
+     "role": "birth",
+     "when": "1907-06-20"
+    },
+    {
      "id": "fr-robert-schmidt-sj",
      "role": "census",
      "when": "1910"
+    },
+    {
+     "id": "fr-william-schmidt-sj",
+     "role": "birth",
+     "when": "1911-12-02"
     }
    ]
   },
@@ -26646,7 +28311,8 @@
    "target_precision": "address",
    "geocode_query": "646 Riddle Rd, Cincinnati, OH",
    "raw_names": [
-    "646 Riddle Road"
+    "646 Riddle Road",
+    "646 Riddle Road, Cincinnati, OH"
    ],
    "people": [
     {
@@ -26698,6 +28364,11 @@
      "id": "joseph-peter-kiefer",
      "role": "census",
      "when": "1950"
+    },
+    {
+     "id": "joseph-j-kiefer",
+     "role": "birth",
+     "when": "1912-09-29"
     }
    ]
   },
@@ -26895,7 +28566,9 @@
    "people": [
     {
      "id": "rose-uihlein-eckert",
-     "role": "residence"
+     "role": "residence",
+     "when": "1960/1970",
+     "when_estimated": true
     }
    ]
   },
@@ -27143,7 +28816,7 @@
    "target_precision": "landmark",
    "geocode_query": "St. James of the Valley, Wyoming, OH",
    "raw_names": [
-    "St. James of the Valley"
+    "St. James of the Valley, Wyoming, OH"
    ],
    "people": [
     {
@@ -27195,7 +28868,7 @@
     "St. Joseph Catholic Mousoleum",
     "St. Joesph Cemetery",
     "St. Joseph Cemetery",
-    "St. Josesph Cemetery"
+    "St. Joseph Cemetery, Price Hill"
    ],
    "people": [
     {
@@ -27224,6 +28897,77 @@
      "when": "1922"
     },
     {
+     "id": "hugh-oshaughnessy",
+     "role": "burial",
+     "when": "1875"
+    },
+    {
+     "id": "michael-v-daly",
+     "role": "burial",
+     "when": "1898"
+    },
+    {
+     "id": "mary-a-sullivan-daly",
+     "role": "burial",
+     "when": "1887"
+    },
+    {
+     "id": "julius-uihlein-i",
+     "role": "burial",
+     "when": "1944"
+    },
+    {
+     "id": "euphronia-rose-uihlein",
+     "role": "burial",
+     "when": "1934"
+    },
+    {
+     "id": "julius-uihlein-ii",
+     "role": "burial",
+     "when": "1957"
+    },
+    {
+     "id": "h-calmer-uihlein",
+     "role": "burial",
+     "when": "1974"
+    },
+    {
+     "id": "robert-f-uihlein",
+     "role": "burial",
+     "when": "1958"
+    },
+    {
+     "id": "capt-leo-uihlein",
+     "role": "burial",
+     "when": "1938"
+    },
+    {
+     "id": "philippus-uihlein",
+     "role": "burial",
+     "when": "1883"
+    },
+    {
+     "id": "mariae-c-thoully-uihlein",
+     "role": "burial",
+     "when": "1897"
+    }
+   ]
+  },
+  {
+   "id": "st-joseph-old-cemetery",
+   "name": "St. Joseph (Old) Cemetery, Price Hill, Cincinnati",
+   "kind": "cemetery",
+   "area": "Price Hill, Cincinnati, OH",
+   "lat": 39.1095,
+   "lng": -84.588,
+   "precision": "neighborhood",
+   "target_precision": "landmark",
+   "geocode_query": "Old St. Joseph Cemetery, Cincinnati, OH",
+   "raw_names": [
+    "St. Joseph Old Cemetery"
+   ],
+   "people": [
+    {
      "id": "wilhelm-wenning",
      "role": "burial",
      "when": "1907"
@@ -27232,6 +28976,11 @@
      "id": "elizabeth-goas-wenning",
      "role": "burial",
      "when": "1917"
+    },
+    {
+     "id": "gustave-h-wenning",
+     "role": "burial",
+     "when": "1893"
     }
    ]
   },
@@ -27279,7 +29028,7 @@
    "target_precision": "landmark",
    "geocode_query": "St. Louis Catholic Church, Memphis, TN",
    "raw_names": [
-    "St. Louis Catholic Church"
+    "St. Louis Catholic Church, Memphis"
    ],
    "people": [
     {
@@ -27324,9 +29073,9 @@
    "raw_names": [
     "St. Mary's Cemetery, St. Bernard",
     "St. Mary's Cemetery",
+    "St. Mary Cemetery, St. Bernard, OH",
     "St. Mary Cemetery",
     "St. Mary's",
-    "St. Mary Cemetery, St. Bernard, OH",
     "St Mary's Cemetery"
    ],
    "people": [
@@ -27341,9 +29090,19 @@
      "when": "1965"
     },
     {
+     "id": "elsa-wenning-schmidt",
+     "role": "burial",
+     "when": "1962"
+    },
+    {
      "id": "ted-schmidt",
      "role": "burial",
      "when": "1987"
+    },
+    {
+     "id": "thomas-j-schmidt",
+     "role": "burial",
+     "when": "2002"
     },
     {
      "id": "dr-richard-schmidt",
@@ -27359,6 +29118,11 @@
      "id": "rosemary-oshaughnessy-schmidt",
      "role": "burial",
      "when": "1978"
+    },
+    {
+     "id": "rose-uihlein-eckert",
+     "role": "burial",
+     "when": "1970"
     },
     {
      "id": "william-h-wenning",
@@ -27381,6 +29145,11 @@
      "when": "1882"
     },
     {
+     "id": "dr-theodore-wenning",
+     "role": "burial",
+     "when": "1977"
+    },
+    {
      "id": "alma-wenning",
      "role": "burial",
      "when": "1915"
@@ -27401,6 +29170,11 @@
      "when": "1903"
     },
     {
+     "id": "magdalena-reis-bruhl",
+     "role": "burial",
+     "when": "1891"
+    },
+    {
      "id": "charles-w-bruhl",
      "role": "burial",
      "when": "1925"
@@ -27414,6 +29188,11 @@
      "id": "oscar-bruhl",
      "role": "burial",
      "when": "1880"
+    },
+    {
+     "id": "phillie-feldman-bruhl",
+     "role": "burial",
+     "when": "1884"
     }
    ]
   },
@@ -27648,6 +29427,26 @@
    ]
   },
   {
+   "id": "town-belgium",
+   "name": "Belgium",
+   "kind": "area",
+   "area": "Belgium",
+   "lat": 50.6403,
+   "lng": 4.6667,
+   "precision": "region",
+   "target_precision": "region",
+   "raw_names": [
+    "Belgium"
+   ],
+   "people": [
+    {
+     "id": "mariae-c-thoully-uihlein",
+     "role": "birth",
+     "when": "1818-11-22"
+    }
+   ]
+  },
+  {
    "id": "town-campbell-county-ky",
    "name": "Campbell County, KY",
    "kind": "area",
@@ -27710,11 +29509,6 @@
     "Cincinnati, OH"
    ],
    "people": [
-    {
-     "id": "dr-theodore-wenning",
-     "role": "birth",
-     "when": "1885-01-14"
-    },
     {
      "id": "mary-ann-matuska-braeuning",
      "role": "birth",
@@ -28092,11 +29886,6 @@
    ],
    "people": [
     {
-     "id": "emma-daly-oshaughnessy",
-     "role": "death",
-     "when": "1923-07-25"
-    },
-    {
      "id": "victor-oshaughnessy",
      "role": "birth",
      "when": "1875-07-22"
@@ -28320,6 +30109,28 @@
    ]
   },
   {
+   "id": "vine-street-425",
+   "name": "425 Vine Street, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.1031,
+   "lng": -84.512,
+   "precision": "town",
+   "target_precision": "street",
+   "geocode_query": "Vine St, Cincinnati, OH",
+   "note": "Pre-1896 house number (Marie Agatha Uihlein's birthplace, 1891).",
+   "raw_names": [
+    "425 Vine St., Cincinnati, OH"
+   ],
+   "people": [
+    {
+     "id": "marie-agatha-uihlein-oshaughnessy",
+     "role": "birth",
+     "when": "1891-01-14"
+    }
+   ]
+  },
+  {
    "id": "vinton-ave-136",
    "name": "136 Vinton Ave, Memphis, TN",
    "kind": "residence",
@@ -28356,7 +30167,9 @@
    "people": [
     {
      "id": "euphronia-rose-uihlein",
-     "role": "residence"
+     "role": "residence",
+     "when": "1930/1934",
+     "when_estimated": true
     }
    ]
   },
@@ -28431,7 +30244,9 @@
    "people": [
     {
      "id": "capt-leo-uihlein",
-     "role": "residence"
+     "role": "residence",
+     "when": "1890/1915",
+     "when_estimated": true
     }
    ]
   },
@@ -28451,7 +30266,9 @@
    "people": [
     {
      "id": "capt-leo-uihlein",
-     "role": "residence"
+     "role": "residence",
+     "when": "1890/1915",
+     "when_estimated": true
     }
    ]
   },
@@ -28488,6 +30305,7 @@
    "geocode_query": "835 York St, Newport, KY",
    "raw_names": [
     "835 York Street, Newport KY (built 1874)",
+    "835 York Street, Newport, KY",
     "835 York St"
    ],
    "people": [
@@ -28495,6 +30313,11 @@
      "id": "peter-oshaughnessy",
      "role": "residence",
      "when": "1900"
+    },
+    {
+     "id": "emma-daly-oshaughnessy",
+     "role": "death",
+     "when": "1923-07-25"
     },
     {
      "id": "mary-oshaughnessy-tocher",
@@ -28573,7 +30396,9 @@
     },
     {
      "id": "rita-oshaughnessy",
-     "role": "residence"
+     "role": "residence",
+     "when": "1880/1920",
+     "when_estimated": true
     },
     {
      "id": "rita-oshaughnessy",
