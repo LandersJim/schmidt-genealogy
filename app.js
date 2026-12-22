@@ -194,7 +194,7 @@ function home() {
         <div><b>${Object.keys(IMG).length}</b><span>clippings and photos</span></div>
         <div><b>${Math.min(...years)}</b><span>earliest birth</span></div>
       </div>
-      <div class="btns"><a class="btn solid" href="#fan">Open Bill\u2019s family</a></div>
+      <div class="btns"><a class="btn solid" href="#fan">See Bill\u2019s family</a><a class="btn" href="#person-thomas-j-schmidt">Meet Papa</a></div>
     </div>
     <div class="fanbox"><svg class="fan" id="homefan" role="img" aria-label="Fan chart of ${esc(fullName(root))}'s ancestors"></svg>
       <div class="legend">${lineLegend(ROOT_ID)}</div></div>
@@ -555,7 +555,10 @@ function lifeTab(host, p) {
     ? `<li class="world"><span class="yr">${year(r.date)}</span><div class="ev"><b>In the world</b>${esc(r.event)}</div></li>`
     : `<li><span class="yr">${r.date ? year(r.date) + (r.approx ? '~' : '') : '\u2014'}</span><div class="ev">${r.fromSrc ? srcHtml(r.event) : esc(r.event || '(no description in the notes)')}${evMark(r)}${r.age && /^\d+$/.test(r.age) ? `<span class="age">age ${esc(r.age)}</span>` : ''}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`).join('');
 
-  host.innerHTML = `<section class="band"><div class="wrap pgrid">
+  const stars = starsIn(id);
+  host.innerHTML = `<section class="band"><div class="wrap">
+    ${stars.length ? `<div class="stars">${stars.map(st => `<a class="star" href="#story-${esc(st.id)}"><span class="kind">Read the story</span><b>${esc(st.title)}</b><span>${esc(st.about[id])}</span></a>`).join('')}</div>` : ''}
+    <div class="pgrid">
     <div>
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && srcFor(e)).map(([k, e]) => `${k}: ${srcFor(e)}`))}
@@ -570,12 +573,12 @@ function lifeTab(host, p) {
       ${kids.length ? `<div><h3>Children</h3><div class="chips">${kids.map(x => chip(x)).join('')}</div></div>` : ''}
       ${sibs.length ? `<div><h3>Brothers and sisters</h3><div class="chips">${sibs.map(x => chip(x)).join('')}</div></div>` : ''}
       ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''), year(s.date) && year(p.birth?.date) ? year(s.date) - year(p.birth.date) : null)))}</p>${s.source || srcUrl(s) ? `<p class="muted">${srcHtml(s.source, srcUrl(s))}</p>` : ''}</div>`).join('')}</div></div>` : ''}
-      ${storyLinks(storiesOf(id))}
+      ${storyLinks(storiesOf(id).filter(st => !st.about?.[id]))}
       ${instsOf(id).length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${instsOf(id).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
       ${placesOf(id).length ? `<div><h3>Places</h3><div class="chips">${placesOf(id).map(([pl, roles]) => `<a class="chip" style="padding-left:14px" href="#map-${esc(pl.id)}"><span>${esc(pl.name)}<small>${roles}</small></span></a>`).join('')}</div></div>` : ''}
       ${censusCards(p)}
     </div>
-  </div></section>`;
+  </div></div></section>`;
   const t = document.getElementById('worldtoggle');
   if (t) t.onchange = () => document.querySelectorAll('#tl .world').forEach(li => li.hidden = !t.checked);
 }
@@ -710,6 +713,7 @@ function instImgs(ins, text) {
     .map(([file, i]) => ({...i, file}));
 }
 const instsOf = id => INSTS.filter(ins => instRows(ins).some(r => r.p.id === id));
+const starsIn = id => STORIES.filter(st => st.about?.[id]); // stories about this person, not just naming them
 const storiesOf = id => STORIES.filter(st => st.people.includes(id));
 const rowLi = (r, who = true) => `<li><span class="yr">${r.date ? year(r.date) : '\u2014'}</span><div class="ev">${who ? `<a href="#person-${esc(r.p.id)}"><b>${esc(r.p.name.display)}</b></a> ` : ''}${esc(r.event || '')}</div>${srcFor(r) ? `<div class="src">${srcFor(r)}</div>` : ''}</li>`;
 function peopleChips(rows) {

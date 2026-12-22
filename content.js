@@ -117,6 +117,13 @@ window.STORIES = [
   {id: 'ice-cream', title: 'From milk wagon to ice cream maker', years: '1867\u20131979',
     dek: 'Three generations of Schmidts in the Cincinnati dairy business, from a Camp Washington dairy barn to J.J. Schmidt Inc. on Central Avenue.',
     people: ['gerhardt-schmidt', 'angela-nadermann-schmidt', 'jj-schmidt', 'thomas-j-schmidt', 'ted-schmidt'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'gerhardt-schmidt': 'His dairy in Camp Washington started the family in the business.',
+      'jj-schmidt': 'From railroad clerk to founder of J.J. Schmidt Inc., the maker of Sterling Ice Cream.',
+      'thomas-j-schmidt': 'He quit his job to help his father start J.J. Schmidt Inc., and drove a truck and kept the books.',
+      'ted-schmidt': 'He and Papa ran the ice cream company together until they sold it in 1979.',
+    },
     insts: ['sacred-heart', 'st-aloysius', 'st-x', 'xavier'],
     hero: 'images/jj-schmidt/jj-schmidt-05.png',
     chapters: [
@@ -139,6 +146,13 @@ window.STORIES = [
     sources: [['Rossville Distillery, sold to Seagram in September 1933 (Pre-Pro distillery database)', 'https://www.pre-pro.com/midacore/view_distillery.php?did=DST499'], ['\u201cThe Spirits of Lawrenceburg\u201d historical marker: the 1932 fire', 'https://indianaplaces.blogspot.com/2016/10/dearborn-county-historical-markers_14.html']],
     dek: 'Peter O\u2019Shaughnessy came from Tullamore, Ireland, and rose from parish schoolteacher to partner in James Walsh & Co. His three sons carried the business through Prohibition, the industrial alcohol years and the sale to Seagram.',
     people: ['peter-oshaughnessy', 'emma-daly-oshaughnessy', 'victor-oshaughnessy', 'william-peter-oshaughnessy', 'eugene-oshaughnessy'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'peter-oshaughnessy': 'From parish schoolteacher to partner in James Walsh & Co.',
+      'victor-oshaughnessy': 'The oldest of the three brothers, and president of a $21 million merger in 1930.',
+      'william-peter-oshaughnessy': 'He was president of the new James Walsh & Co. from 1933 until he died in 1948.',
+      'eugene-oshaughnessy': 'The youngest of the three brothers who took the business through Prohibition.',
+    },
     insts: ['immaculate-conception', 'st-lawrence', 'xavier', 'st-anne'],
     hero: 'images/james-walsh-distillery/james-walsh-distillery-01.png',
     chapters: [
@@ -161,6 +175,10 @@ window.STORIES = [
   {id: 'mother-celeste', title: 'Mother Celeste', years: '1882\u20131971',
     dek: 'The distiller\u2019s daughter who gave away her jewels at 23, entered the convent, and led the Sisters of Divine Providence in America for 28 years.',
     people: ['mother-celeste-oshaughnessy', 'peter-oshaughnessy', 'emma-daly-oshaughnessy', 'rita-oshaughnessy'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'mother-celeste-oshaughnessy': 'At 23 she gave away her jewels and entered the convent. She went on to lead the order in America for 28 years.',
+    },
     insts: ['st-anne', 'immaculate-conception', 'notre-dame', 'xavier', 'villa-madonna'],
     hero: 'images/oshaughnessy-girls/oshaughnessy-girls-01.png',
     chapters: [
@@ -180,6 +198,11 @@ window.STORIES = [
   {id: 'philosopher-and-builder', title: 'The Philosopher and the Builder', years: 'from 1929',
     dek: 'Two of Papa\u2019s brothers became Jesuit priests: Robert, the philosopher of West Baden and Xavier, and William, who ran St. X, led the Chicago Province and founded a school.',
     people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'fr-robert-schmidt-sj': 'He is the philosopher, who taught at West Baden for 17 years and then at Xavier.',
+      'fr-william-schmidt-sj': 'He is the builder, who ran St. X, led the Chicago Province and founded a school.',
+    },
     insts: ['jesuits', 'st-x', 'xavier', 'msj'],
     hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-19.png', heroPos: '50% 30%',
     chapters: [
@@ -199,6 +222,21 @@ window.STORIES = [
   {id: 'wars', title: 'The family at war', years: '1863\u20131956',
     dek: 'A signalman in France, a surgeon in Serbia, three brothers in uniform, an Army nurse behind the front lines, and a paratrooper who came down in Normandy on D-Day.',
     people: ['wilhelm-wenning', 'dr-theodore-wenning', 'laura-wenning', 'eugene-oshaughnessy', 'thomas-j-schmidt', 'ted-schmidt', 'dr-richard-schmidt', 'peg-manchester-schmidt', 'william-peter-oshaughnessy-ii', 'lawrence-oshaughnessy', 'julius-p-uihlein-iii', 'agnes-haverscek-oshaughnessy', 'john-a-braeuning'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'wilhelm-wenning': 'He was entered on the Civil War draft rolls in 1863, at about 41.',
+      'dr-theodore-wenning': 'A volunteer surgeon with the Serbian army in 1913, then an Army doctor in World War I.',
+      'eugene-oshaughnessy': 'A signalman in France in 1918, whose son was born nine days after the Armistice.',
+      'thomas-j-schmidt': 'He enlisted in January 1942 and served in the Army Air Forces until 1946.',
+      'ted-schmidt': 'He joined the Navy at 35 and served in the Pacific.',
+      'dr-richard-schmidt': 'An Army doctor in Alaska, where he met Peg.',
+      'peg-manchester-schmidt': 'An Army nurse who followed the front lines through North Africa and Italy.',
+      'william-peter-oshaughnessy-ii': 'A paratrooper the Enquirer said was \u201cknocked out of skies four times.\u201d',
+      'julius-p-uihlein-iii': 'A young Army pilot whose argument about the B-26 bomber went all the way to Congress.',
+      'lawrence-oshaughnessy': 'He spent 14 months at sea as a gunnery officer on the destroyer USS Hopewell.',
+      'agnes-haverscek-oshaughnessy': 'She directed the women\u2019s division of the county\u2019s Civilian Defense Council.',
+      'john-a-braeuning': 'He served in Patton\u2019s Third Army in the invasion of Europe.',
+    },
     insts: ['xavier', 'st-x', 'uc', 'jesuits'],
     hero: 'images/oshaughnessy-brothers/oshaughnessy-brothers-20.png',
     captions: {
@@ -253,6 +291,10 @@ window.STORIES = [
   {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl, physician and poet', years: '1826\u20131903',
     dek: 'Bill\u2019s great-great-grandfather meant to settle in St. Louis. Low water on the Ohio River kept him in Cincinnati, where he fought cholera, helped found a hospital, wrote poetry under a secret name and set off to study the ancient Americas.',
     people: ['gustavus-bruhl', 'magdalena-reis-bruhl', 'fannie-bruhl-wenning', 'william-h-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'dr-theodore-wenning'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'gustavus-bruhl': 'He fought cholera, helped found a hospital and wrote poetry under a secret name.',
+    },
     insts: ['st-marys-hospital', 'uc', 'xavier'],
     hero: 'research/gustav-bruhl-portrait-wikimedia.jpg', heroPos: '50% 38%',
     captions: {
