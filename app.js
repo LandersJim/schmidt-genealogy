@@ -530,7 +530,7 @@ function person(id) {
       <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && srcFor(e)).map(([k, e]) => `${k}: ${srcFor(e)}`))}
       ${intro ? `<p style="margin-top:8px;color:#dfe5dd">${esc(intro)}.</p>` : ''}
-      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000, 2025].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
+      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       <div class="btns"><a class="btn solid" href="#fan-${esc(id)}">${pn[0].toUpperCase() + pn.slice(1)} fan chart</a><a class="btn" href="#tree-${esc(id)}">Family tree</a>${imgs.length ? `<button id="toclips">${imgs.length} clipping${imgs.length > 1 ? 's' : ''}</button>` : ''}</div>
     </div>
   </section>
