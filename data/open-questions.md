@@ -1,7 +1,7 @@
 # Open questions and assumptions
 
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
-Last updated 2026-12-22, after Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives and the item about Fr. Don still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
+Last updated 2026-12-22, after Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
 
 Numbers: new questions take the next free number (next: Q92).
 
@@ -64,7 +64,7 @@ These are in the data now. Tell me only if any is wrong.
 
 ## Resolved
 
-- **Q12 / Q75.** Fr. Don's dates go on the site: ordained 15 Jun 1955 at West Baden College (Dearborn County Register, 9 Jun 1955) and died 8 Jul 2013 (online research; no source linked, by choice). Nothing else from finding G6. *(Jim, 2026-12-22)*
+- **Q12 / Q75.** Fr. Don's death date goes on the site: he died 8 Jul 2013 (online research). *(Jim, 2026-12-22)*
 - **Mary Beth's sisters.** Kay, Lynn, Patty and Marylee added, from their mother's 2020 obituary; married names not known. *(Jim, 2026-12-22)*
 - **Q86.** Julius Uihlein III's 1943 court-martial (Cincinnati Post, 3 and 4 May 1944) may go in the Wars story. *(Jim, 2026-12-22)*
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
