@@ -3,20 +3,23 @@
    says so, and the question is in open-questions.md.
    Story text markup: [[person-id|text]] links a person, {{inst-id|text}} an institution page,
    <<story-id|text>> another story. */
-/* Xavier University (once St. Xavier College) and St. Xavier High School were one school downtown until 1919.
-   XAV sorts each note row and picture to one or both. Rows the sources don't settle show on both pages,
-   marked "which school?" (open questions Q77-Q80). */
+/* Xavier University and St. Xavier High School were one school (St. Xavier College) downtown until they split
+   (1919-1934). Jim's rule (2026-12-21): sort students by age, under about 17-18 to the high school, older to the
+   university, whatever the school was called then. Other rows go by what they say; the 1913 event in the shared
+   downtown hall shows on both. */
 const XAV = {
   any: /\bXU\b|xavier|\bSt\.? ?X\b|athenaeum/i,
   skip: /Francis Xavier|Xavier Church|Free Day Nursery/i,
   hs: /(\bSt\.? ?X\.?|Xavier)\s*(HS|High)\b|High Sch|St\.? X\.? year ?book|Scrivener|St\. X basketball|Dad'?s Club/i,
   xu: /\bXU\b|Xavier U|College|Athenaeum|Bellarmine/i,
-  amb: /school hall|Attending St\. Xavier University|^Student (at St\. Xavier College|Xavier University)/i,
-  of(t) {
+  both: /school hall/i,
+  student: /student|attend|enroll|graduat/i,
+  of(t, age) {
     if (!this.any.test(t) || this.skip.test(t)) return {};
-    if (this.amb.test(t)) return {hs: true, xu: true, amb: true};
-    const hs = this.hs.test(t);
-    return {hs, xu: !hs || this.xu.test(t.replace(/St\.? X\.? year ?book/i, ''))};
+    if (this.both.test(t)) return {hs: true, xu: true};
+    if (this.hs.test(t)) return {hs: true, xu: this.xu.test(t.replace(/St\.? X\.? year ?book/i, ''))};
+    if (age != null && age < 17 && this.student.test(t)) return {hs: true};
+    return {xu: true};
   },
   hsImg: ['images/celeste/celeste-08.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-09.png'],
   img(f, i, text) {
@@ -31,19 +34,21 @@ const XAV = {
 window.INST = [
   /* ---- schools ---- */
   {id: 'xavier', group: 'school', name: 'Xavier University', where: 'St. Xavier College on Sycamore Street, then Avondale from 1919',
-    test: t => XAV.of(t).xu, amb: t => XAV.of(t).amb,
+    test: (t, age) => XAV.of(t, age).xu,
     places: ['xavier-university', 'bellarmine-chapel'],
     img: (f, i, text) => XAV.img(f, i, text).xu,
     pic: 'images/st-x-church-and-college/st-x-church-and-college-01.png',
-    about: ['The Jesuits\u2019 school in Cincinnati began in 1831 as the Athenaeum and became St. Xavier College in 1840, beside St. Francis Xavier Church on Sycamore Street. For its first 88 years the college and the high school were one school downtown. The college moved to Avondale in 1919 and became Xavier University in 1930, so older clippings call it St. Xavier College.',
+    about: ['Xavier University and <a href="#inst-st-x">St. Xavier High School</a> started as one school. Bishop Fenwick opened the Athenaeum on Sycamore Street downtown in 1831, and in 1840 the Jesuits took it over as St. Xavier College, teaching boys of high school and college age together. From 1869 its catalog listed the high school (\u201cacademic\u201d) course separately. In 1919 the college bought land in Avondale and began moving there, while the high school stayed downtown. College classes on the new campus were under way by 1924, the college took the name Xavier University in 1930, and the two schools separated for good in 1934.',
+      'So the older clippings say \u201cSt. Xavier College\u201d for both. On this site, family members of about college age and older are listed here, and younger students are on the <a href="#inst-st-x">St. Xavier High School</a> page.',
       'Papa was sophomore and senior class president here and played on the football team. His brother Fr. Robert came back to chair the philosophy department, the O\u2019Shaughnessy brothers graduated a generation earlier, and William H. Wenning was its oldest alumnus when he died in 1935. Bill graduated in 1968.'],
     hist: /xavier|athen/i},
   {id: 'st-x', group: 'school', name: 'St. Xavier High School', where: 'Sycamore Street downtown, then Finneytown from 1960',
-    test: t => XAV.of(t).hs, amb: t => XAV.of(t).amb,
+    test: (t, age) => XAV.of(t, age).hs,
     places: ['st-xavier-high-school'],
     img: (f, i, text) => XAV.img(f, i, text).hs,
     pic: 'images/papa/papa-13.png',
-    about: ['St. X, the Jesuits\u2019 high school for boys, began as part of St. Xavier College on Sycamore Street. When the college moved to Avondale in 1919, the high school stayed downtown beside St. Francis Xavier Church. It moved to North Bend Road in Finneytown in 1960.',
+    about: ['St. X and <a href="#inst-xavier">Xavier University</a> started as one school. Bishop Fenwick opened the Athenaeum on Sycamore Street downtown in 1831, and in 1840 the Jesuits took it over as St. Xavier College, teaching boys of high school and college age together. From 1869 its catalog listed the high school (\u201cacademic\u201d) course separately. When the college began moving to Avondale in 1919, the high school stayed downtown beside St. Francis Xavier Church, and the two separated for good in 1934. St. X moved to North Bend Road in Finneytown in 1960.',
+      'So the older clippings say \u201cSt. Xavier College\u201d even for boys in their early teens. On this site, family members of high school age are listed here, and older students are on the <a href="#inst-xavier">Xavier University</a> page.',
       'Papa lettered in football, basketball and tennis here, and his brother Fr. William came back as its president in 1950. Three O\u2019Shaughnessy boys came in from Lawrenceburg in the 1930s, and Bill graduated in 1964.'],
     hist: /xavier|athen/i},
   {id: 'summit', group: 'school', name: 'The Summit Country Day School', where: 'Hyde Park, Cincinnati',
