@@ -85,7 +85,7 @@ window.INST = [
     rx: /milford novit|novitiate|entered milford|jesuit|west baden|loyola|brebeuf|colombiere|columbiere|john carroll|ignatius high|bellarmine|provincial of (the )?society|society of jesus/i,
     not: /milford retreat|stock farm|milford farm|st\.? andrew|\bdon\b/i,
     places: ['milford-novitiate', 'west-baden-college', 'bellarmine-chapel'],
-    about: ['Two of Dad\u2019s uncles, Papa\u2019s brothers <a href="#person-fr-robert-schmidt-sj">Fr. Robert</a> and <a href="#person-fr-william-schmidt-sj">Fr. William Schmidt</a>, became Jesuit priests. Between them they lived and taught in many of the Chicago Province\u2019s houses. Their story is told in <a href="#story-jesuits">The Philosopher and the Builder</a>.'],
+    about: ['Two of Dad\u2019s uncles, Papa\u2019s brothers <a href="#person-fr-robert-schmidt-sj">Fr. Robert</a> and <a href="#person-fr-william-schmidt-sj">Fr. William Schmidt</a>, became Jesuit priests. Between them they lived and taught in many of the Chicago Province\u2019s houses. Their story is told in <a href="#story-philosopher-and-builder">The Philosopher and the Builder</a>.'],
     houses: [
       ['Milford Novitiate', 'Milford, Ohio. Where both brothers began, and where Fr. Robert is buried.', /milford|novitiate/i],
       ['West Baden College', 'The old West Baden Springs Hotel in Indiana, a Jesuit seminary from 1934 to 1964.', /west baden/i],
@@ -177,7 +177,7 @@ window.STORIES = [
         'She retired in 1965 and died in August 1971, at 88. Her funeral was at the Cathedral Basilica of the Assumption in Covington, which her father had helped build. She is buried at St. Anne, near her parents and her sister [[rita-oshaughnessy|Rita]].']},
     ]},
 
-  {id: 'jesuits', title: 'The Philosopher and the Builder', years: 'from 1929',
+  {id: 'philosopher-and-builder', title: 'The Philosopher and the Builder', years: 'from 1929',
     dek: 'Two of Papa\u2019s brothers became Jesuit priests: Robert, the philosopher of West Baden and Xavier, and William, who ran St. X, led the Chicago Province and founded a school.',
     people: ['fr-robert-schmidt-sj', 'fr-william-schmidt-sj', 'jj-schmidt', 'elsa-wenning-schmidt', 'mary-ann-schmidt-benedict'],
     insts: ['jesuits', 'st-x', 'xavier', 'msj'],
@@ -191,8 +191,9 @@ window.STORIES = [
         '[[fr-william-schmidt-sj|Bill]], born in 1911, followed his brother to St. X and then to Milford in 1930. He earned a master\u2019s at Loyola in Chicago with a thesis on Plato\u2019s use of the Socratic method, and he was ordained at West Baden in 1943.',
         'He was a gifted administrator. He served as treasurer and assistant to the president at John Carroll University in Cleveland, then came back in 1950 as president of {{st-x|St. Xavier High School}}. In 1954 the head of the order named him Provincial of the Chicago Province, putting him at the head of the Jesuits of the Chicago Province.',
         'He then founded Brebeuf Preparatory School in Indianapolis and was its first president from 1962 to 1968. He died in Oak Park, Illinois, in 1978, and his funeral was in the St. Xavier High School chapel.']},
-      {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png'], text: [
-        'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.']},
+      {h: 'Together', imgs: ['images/jj-schmidt/jj-schmidt-06.png', 'images/sam/sam-02.png'], text: [
+        'On J.J. and Elsa\u2019s 50th wedding anniversary in August 1956, which was also J.J.\u2019s 80th birthday, Fr. Robert said the anniversary Mass at the Church of the Nativity, with Fr. William assisting.',
+        'Fifteen years later the brothers stood together at the altar for their niece. In May 1971 Papa\u2019s daughter [[mary-ann-schmidt-benedict|Mary Anne]] married Paul Benedict in the Mater Dei Chapel at {{msj|Mount St. Joseph}}. Fr. William performed the ceremony, and Fr. Robert assisted.']},
     ]},
 
   {id: 'wars', title: 'The family at war', years: '1863\u20131956',
@@ -226,7 +227,7 @@ window.STORIES = [
         'He trained at Camp Custer, near Battle Creek, Michigan, in Company A of the 310th Field Signal Battalion, part of the 85th Division. His parents and his brother Victor came up to see him that spring. In July 1918 he sailed from New York on the <i>Minnekahda</i>, and by early August he was crossing from Southampton to France.',
         'The Armistice came on 11 November. Nine days later, in Chicago, Florence gave birth to their son, Robert. Eugene was made a corporal and stayed on through the winter. He sailed from Marseille on 8 March 1919 and reached Brooklyn on the 25th. In April the Lawrenceburg Register reported him home and honorably discharged. He later commanded the Lawrenceburg post of the American Legion, and the Legion held a service at his house when he died in 1961.']},
       {h: 'World War II: the Schmidt brothers', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-07.png', 'images/papa/papa-16.png', 'images/papa/papa-12.png'], text: [
-        'Three of J.J. and Elsa\u2019s sons went into uniform. The other two, Robert and William, were <<jesuits|Jesuits>>.',
+        'Three of J.J. and Elsa\u2019s sons went into uniform. The other two, Robert and William, were <<philosopher-and-builder|Jesuits>>.',
         '[[thomas-j-schmidt|Papa]] enlisted in January 1942 at Lockbourne Army Air Base in Columbus. By the spring of 1943 he was a lieutenant, teaching in the Adjutant General\u2019s office at Fort Washington, Maryland. He married [[rosemary-oshaughnessy-schmidt|Rosemary O\u2019Shaughnessy]] that March in Bellarmine Chapel. Robert performed the ceremony, and Richard, also a lieutenant, was best man. The Army Air Forces then sent Papa to Carlsbad, New Mexico, and in 1944 to the Materiel Command at Wright Field in Dayton. He came home to the <<ice-cream|ice cream business>> in 1946.',
         '[[ted-schmidt|Ted]] joined the Navy in June 1942, at 35, and worked at the Cincinnati recruiting station. On the last day of March 1943 he was sworn in as an officer, and the Enquirer ran a picture. He served in the Pacific as a lieutenant and was discharged in August 1945.',
         '[[dr-richard-schmidt|Richard]] had led Xavier\u2019s R.O.T.C. battalion as a senior. He was in medical school when he enlisted in April 1943, and he finished his degree there. He served at Halloran General Hospital, and from 1946 to 1948 he was chief of obstetrics and gynecology at the 183rd General Hospital at Fort Richardson, Alaska.']},
