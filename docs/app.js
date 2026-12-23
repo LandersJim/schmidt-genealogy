@@ -1268,6 +1268,7 @@ function route() {
 
 async function load() {
   const res = await fetch('data/site.json');
+  LOADED = Date.parse(res.headers.get('Last-Modified')) || 0;
   const total = +res.headers.get('Content-Length') || 0;
   const reader = res.body.getReader(), chunks = [];
   let got = 0;
@@ -1285,5 +1286,24 @@ async function load() {
   let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (document.getElementById('mapsvg') && window.d3 && BASE) drawMap(); }, 200); });
   route();
 }
-load().catch(e => { view.innerHTML = `<p class="band">Could not load the family data (${esc(e.message)}).</p>`; });
+// Browsers can keep showing an old copy of the site, or a tab left open for days. Every publish gives all files a
+// new date, so when a page opens or is come back to, compare dates and reload if the site is newer than this copy.
+let LOADED = 0, checking = false;
+async function checkForUpdate() {
+  if (!LOADED || checking || document.hidden) return;
+  checking = true;
+  try {
+    const head = await fetch('data/site.json', {method: 'HEAD', cache: 'no-store'});
+    const live = head.ok && Date.parse(head.headers.get('Last-Modified')) || 0;
+    if (live > LOADED && sessionStorage.getItem('updated') !== String(live)) {
+      // refresh the browser's saved copies first, or the reload could bring the old ones back
+      const got = await Promise.all(['./', 'index.html', 'style.css', 'content.js', 'census.js', 'app.js', 'data/site.json'].map(f => fetch(f, {cache: 'reload'}).then(async r => (await r.arrayBuffer(), r.ok))));
+      if (got.every(Boolean)) { sessionStorage.setItem('updated', live); location.reload(); return; } // once per version, so it can never loop
+    }
+  } catch { /* offline or storage blocked: keep showing this copy */ }
+  checking = false;
+}
+document.addEventListener('visibilitychange', checkForUpdate);
+addEventListener('pageshow', e => { if (e.persisted) checkForUpdate(); });
+load().then(checkForUpdate).catch(e => { view.innerHTML = `<p class="band">Could not load the family data (${esc(e.message)}).</p>`; });
 }
