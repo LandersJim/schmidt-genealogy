@@ -322,7 +322,8 @@ def tidy(o, person=False):
     elif isinstance(o, dict):
         for k in HIDE:
             if not (k == 'note' and person and o.get('stub') and not re.search(r'\btab\b|\btree\b|\bnotes\b', o.get('note', ''))): o.pop(k, None)
-        if o.get('guess'): o['guess'] = True   # the page only needs to know that it is one
+        # the page only needs to know that it is one, and whether only the mother is in doubt (the relationship page uses that)
+        if o.get('guess'): o['guess'] = 'mother' if re.search(r"mother not stated|as Kittie's son", str(o['guess'])) else True
         if isinstance(o.get('source'), str):
             c = clean_source(o['source'])
             if c: o['source'] = c
