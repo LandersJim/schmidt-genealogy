@@ -15,9 +15,9 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 217,
+   "people": 219,
    "with_page": 73,
-   "stubs": 144,
+   "stubs": 146,
    "families": 68,
    "places": 145
   }
@@ -7476,6 +7476,14 @@
      "married": "1976"
     }
    ],
+   "children": [
+    {
+     "id": "stephen-schmidt"
+    },
+    {
+     "id": "julia-schmidt"
+    }
+   ],
    "siblings": [
     "marcie-schmidt"
    ],
@@ -8863,7 +8871,63 @@
      "family": "f-michael-richard-schmidt+judith-ann-spraul",
      "married": "1976"
     }
+   ],
+   "children": [
+    {
+     "id": "stephen-schmidt"
+    },
+    {
+     "id": "julia-schmidt"
+    }
    ]
+  },
+  {
+   "id": "stephen-schmidt",
+   "name": {
+    "full": "Stephen Schmidt",
+    "display": "Stephen Schmidt",
+    "given": "Stephen",
+    "birth_surname": "Schmidt"
+   },
+   "sex": "M",
+   "note": "Named in his father Mike's obituary, March 2025.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "michael-richard-schmidt"
+    },
+    {
+     "id": "judith-ann-spraul"
+    }
+   ],
+   "siblings": [
+    "julia-schmidt"
+   ],
+   "parent_family": "f-michael-richard-schmidt+judith-ann-spraul"
+  },
+  {
+   "id": "julia-schmidt",
+   "name": {
+    "full": "Julia Schmidt",
+    "display": "Julia Schmidt",
+    "given": "Julia",
+    "birth_surname": "Schmidt"
+   },
+   "sex": "F",
+   "note": "Died before her father, Mike. His March 2025 obituary asks for gifts to the scholarship fund in her name at St. Ursula Academy.",
+   "stub": true,
+   "parents": [
+    {
+     "id": "michael-richard-schmidt"
+    },
+    {
+     "id": "judith-ann-spraul"
+    }
+   ],
+   "siblings": [
+    "stephen-schmidt"
+   ],
+   "parent_family": "f-michael-richard-schmidt+judith-ann-spraul"
   },
   {
    "id": "jennifer-mary-burke",
@@ -25868,6 +25932,14 @@
    "partners": [
     "michael-richard-schmidt",
     "judith-ann-spraul"
+   ],
+   "children": [
+    {
+     "id": "stephen-schmidt"
+    },
+    {
+     "id": "julia-schmidt"
+    }
    ],
    "marriage": {
     "date": "1976",

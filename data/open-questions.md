@@ -12,7 +12,6 @@ Numbers: new questions take the next free number (next: Q94).
 Each question gives the background, what the sources say, what the site shows now, and my suggestion. Answer by number (for example "Q58: yes").
 
 - **Q81. New relatives found in the research.** The research turned up about 20 people who aren't in the family data yet: Emma Daly's brothers and sisters and her father's second wife, Henriette Wenning's husband and children, Louis Wenning's wife and sons, the parents of Philippus and Catharine Uihlein, some Bruhl cousins, and a possible sister of Peter O'Shaughnessy. Each one is set out in [q81-people-to-review.md](research/q81-people-to-review.md) with the relationship, the evidence, how sure I am (45% to 90%) and a link to the source. *The site shows none of them.* **Suggestion:** add the ones at 85% or more (Carrie and Joseph Daly, John B. Daly, John Bruhl Fanger) and the "probably" ones you're comfortable with. Reply "Q81: add ..." or "all".
-- **Q93. Mike Schmidt's children.** Mike's 2025 obituary (Papa's nephew, Ted's son) names a son, Stephen, and a daughter, Julia, who died before him. *They aren't on the site.* **Suggestion:** add both.
 ## For Kristen
 
 The same layout: background, what we have, what the site shows, and my guess.
@@ -70,6 +69,7 @@ These are in the data now. Tell me only if any is wrong.
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
 - **Q16.** Juliane and Larry Brown married in **June 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** The grandchildren's birth years stay off the site and out of the published data, Jack's and Quincy's included. *(Jim, 2026-12-22)*
+- **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*
 - **Kristen's December 2026 answers.** **Q4:** Gerhardt's 1923 death certificate names his father as John Schmidt, born in Germany, and gives his mother's maiden name as "Unknown". His home town is still not known. **Q29:** Bill is named after his uncle, Fr. William J. Schmidt, SJ. **Q45 (part):** Pat is Patrick Ray Oelrich, born 1984-08-23. **Q63:** the four youths clipping is the Enquirer of 4/28/1949. **Q87:** "1047 Kries" is 1047 Kreis Lane, Cincinnati, now pinned. **Q88:** the 1940 census page shows two children and a father-in-law at the Meyers', not three children. Also corrected: Bill graduated from Xavier in 1969 (not 1968), and Papa died on October 6, 2002 (not October 7).
 **Settled by Jim's three rules (2026-12-22).** In `family.json` each item carries its source and link; "probably" and estimates are marked.
 - **Dates and spellings (rule 1):**
