@@ -55,4 +55,4 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 |---|---|---|---|---|
 | ![](../images/wenning/wenning-01.png) <br>`images/wenning/wenning-01.png` | Hamilton County probate record: inventory of the estate of Lizette Wenning, September 1917 | Wenning.docx | confirmed | pass two: the image text shows this item is about them |
 | ![](../images/wenning/wenning-02.png) <br>`images/wenning/wenning-02.png` | Hamilton County probate record: estate of Lisette Wenning (continued), 1917 | Wenning.docx | confirmed | pass two: the image text shows this item is about them |
-| ![](../images/wenning/wenning-03.png) <br>`images/wenning/wenning-03.png` | The Catholic Telegraph 8/16/1919 | Wenning.docx | confirmed | caption matches the source cited for 1917-08-14 "Died at St. Mary's Hospital after 6 yrs in the hospital" |
+| ![](../images/wenning/wenning-03.png) <br>`images/wenning/wenning-03.png` | The Catholic Telegraph 8/16/1917 | Wenning.docx | confirmed | caption matches the source cited for 1917-08-14 "Died at St. Mary's Hospital after 6 yrs in the hospital" |

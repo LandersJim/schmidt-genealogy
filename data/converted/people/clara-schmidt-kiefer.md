@@ -42,7 +42,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1923 |  |  | Death of father |  |
 | 1930 |  |  | Death of mother, Angela |  |
 | 1930 |  |  | 646 Riddle Road; living w/ mother-in-law, husband, & 4 kids | 1930 Census |
-| 1935/1937 | 1935 - 1937 |  | Owner of Peggy's Dress Shop, 344 Ludlow Ave | Cincinnati Enquirer Ads |
+| 1934/1937 | 1935 - 1937 |  | Owner of Peggy's Dress Shop, 344 Ludlow Ave | Cincinnati Enquirer Ads; The Cincinnati Post 11/15/1934 |
 | 1940 |  |  | 646 Riddle Road; living w/ husband & Joe Jr (lumber clerk, $1,080, worked 73 wks), Ed (clerk, $1,200 worked 52 wks), Rosemary (childcare, $50, worked 6 wks); highest grade completed - 3yr high school | 1940 Census |
 | 1950 |  | 64 | 646 Riddle Road; living w/ husband & Joe Jr (saleseman, Sash & Door Co), Ed (accountant, retail grocery), Rosemary (secretary, hospital), Helen (draftsman, Cemerial Co) | 1950 Census |
 | 1958-08-06 |  | 72 | Death of husband |  |

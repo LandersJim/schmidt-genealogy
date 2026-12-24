@@ -71,7 +71,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1925/1927 | 1925-1927 |  | Orchestra & Sodality | St. X year book |
 | 1927 |  | 18 | Debate Team | St. X year book |
 | 1928/1929 | 1928-1929 |  | XU |  |
-| 1929-01-16 |  |  | Selected to compete in annual Intercolleguate Latin Contest for maintaing A in Latin | The Xaverian News 1/16/29; https://www.exhibit.xavier.edu/cgi/viewcontent.cgi?article=1217&context=student_newspaper |
+| 1929-01-16 |  |  | Selected to compete in annual Intercolleguate Latin Contest for maintaing A in Latin | The Xaverian News 1/16/29 |
 | 1929-02 ~ | 1929-02-01 |  | Member of German Dramatic Society & Philophedian Debating Society St. X. College | Cincinnati Post 2/28/1929, Cincinnati Post 1/23/1929 |
 | 1929 |  |  | Sophomore Class President St. Xavier College | Cincinnati Post 4/4/1929 |
 | 1929-09-02 |  | 20 | Joined the Jesuits | Gravestone |
@@ -95,7 +95,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1954 |  | 45 | Truth - St. Thomas Aquinas Volume III Questions XXI-XXIX' St. Thomas Aquinas translated from the definitive Leonine text published | https://www.amazon.co.jp/-/en/Domain-Logic-According-Thomas-Aquinas/dp/1021172529 |
 | 1955/1956 | 1955 - 1956 |  | President of Indiana Philosophy Association |  |
 | 1963-11 ~ | 1963-11-01 | 54 | Wrote chapter for 'The Modern Schoolman, Vol 41, Issue 1' titled "The Translation of Terms like Ens Rationis" | https://www.pdcnet.org/pdc/bvdb.nsf/purchase26?openform&fp=schoolman&id=schoolman_1963_0041_0001_0073_0075 |
-| 1964 |  | 55 | Started teaching at XU | The Xavier News 10/23/1964; https://www.exhibit.xavier.edu/cgi/viewcontent.cgi?article=1274&context=student_newspaper |
+| 1964 |  | 55 | Started teaching at XU | The Xavier News 10/23/1964 |
 | 1966 |  | 57 | The Domain of Logic According to Saint Thomas Aquinas' published |  |
 | 1967/1974 | 1967 - 1974 |  | Chairman for philosphy department | Cincinnati Post 8/10/1967 |
 | 1965/1973 | 1965 - 1973 |  | Trustee for philosphy department |  |

@@ -39,6 +39,7 @@ Built 2026-12-19 from `raw inputs/` (nothing there was changed). Pass two (same 
 ## Changes
 
 - **2026-12-19, pass two.** OCR of every image; 26 captions fixed from the image text (Papa 4-8 are 1933 and 1935 Musketeer yearbook pages; Gerhardt 6 is his 1923 death notice and 12-15 his estate papers; Gerhardt/JJ 23 is the 1938 "Milk Firm" story; probate papers, death certificates and later obituaries in other runs); a `kind` for every image; names found in the text added as links; the family-id index in `index/`. New questions for Jim are Q59-Q65 in `working/open-questions.md`.
+- **2026-12-24, Kristen's 23.docx.** Added 35 new images as `images/kristen-2026-12/` (447 unique images in all) and swapped in her better scans for `gerhardt-schmidt-17`, `ice-cream-co-02` and `papa-03`. Captions, manifests, links to people and page rows were updated by `_tools/add_kristen_2026_12.py`. The counts higher up this page are from before this.
 - **2026-12-19, Book Pages.** `Book Pages_updated.docx` replaces `Book Pages_.docx`, which is now skipped. It has the same 12 images, but one moved: the old image 6 (Rosemary's birth certificate) is now image 12, and old images 7 to 12 are now 6 to 11. The new labels are kept in the manifests (`label` column) and on `sources/book-pages.md`, and they link 10 of the 12 images to people. Labels are also picked up in other docs where extra short lines follow a caption (Bruhl 5, Peter O'Shaughnessy 3, O'Shaughnessy Girls 21, Uihlein 18).
 - **2026-12-19, Don.** Middle name Julius added to his page.
 

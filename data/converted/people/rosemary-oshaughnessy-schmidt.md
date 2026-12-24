@@ -117,7 +117,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1946 |  |  | Birth of Bill |  |
 | 1948 |  |  | Father, William Peter II, died |  |
 | 1948-02-07 |  |  | Sam was born | The Cincinnati Post 2/12/1948 |
-| 1950 |  | 32 | 1047 Kries | 1950 Census |
+| 1950 |  | 32 | 1047 Kries Lane | 1950 Census |
 | 1952-09-15 |  | 35 | Hospitalized at Good Sam for what was thought to be a back injury. Moved to General Hospital after diagnosis of poliomylitis. | Mountings fall 1952; The Aurora Journal 1/29/1953; The Lawrenceberg Press 9/18/1952; https://ohiomemory.org/digital/collection/p16007coll85/id/8503/rec/6 |
 | 1953-03-04 |  |  | Returned to Good Sam for rehab. "Now able to be propped up in a chair for an hour and a half a day." | The Lawrenceberg Press 4/9/1953 |
 | 1971 |  |  | Mother died |  |

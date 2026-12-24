@@ -1,9 +1,9 @@
 /* Census households, put together by hand from the census rows on the person pages.
    One entry per household per census year. tools/check_census.py checks that every census row is used once.
    y year, f family key (links the same household across years), line family line, t title, a address, pl place id on the map,
-   home facts: own, val, radio (true), help (servants, boarders and others in the house), n note.
+   img clipping names of the census page itself (shown as links), home facts: own, val, radio (true), help (servants, boarders and others in the house), n note.
    m members: [person id, what the row says, flag]. No flag: this person has their own row in the notes for that year.
-     'r' named or counted in a relative's row; 'x' worked out from family dates, not in the notes.
+     'r' named or counted in a relative's row, or read from the census page itself; 'x' worked out from family dates, not in the notes.
    Ages come from the person's own row; for r and x they are worked out from the birth date. */
 // first names they went by, where the site's display name uses the formal one
 window.CENSUS_NAMES = {'jj-schmidt': 'J.J.', 'mayme-schmidt-meyer': 'Mayme', 'betty-schmidt-schoettinger': 'Betty', 'ted-schmidt': 'Ted',
@@ -29,7 +29,7 @@ window.CENSUS_YEARS = {
   1940: {asked: 'The first to ask how far people went in school, how many weeks they worked and what they were paid.',
     points: ['Thomas Schmidt (Papa) made $1,500 a year at the ice cream company. Rosemary O\u2019Shaughnessy was a hospital dietitian who had worked 15 weeks in 1939. They married three years later.', 'Joseph Kiefer had been out of work for 260 weeks. That is five years.', 'Every home we can compare had lost value since 1930.']},
   1950: {asked: 'The newest census open to the public. Records are sealed for 72 years, so 1960 opens in 2032.',
-    points: ['This is the only census here that Bill could be in. He was three, about to turn four, on census day.', 'Four men in the family were in ice cream: J.J., Ted, Thomas and Joseph Kiefer, who was keeping books for an ice cream maker.']},
+    points: ['This is the only census here that Bill could be in. The census taker wrote down that he was 4. He was really three weeks short of it.', 'Four men in the family were in ice cream: J.J., Ted, Thomas and Joseph Kiefer, who was keeping books for an ice cream maker.']},
 };
 
 window.CENSUS = [
@@ -51,7 +51,7 @@ window.CENSUS = [
   m: [['wilhelm-wenning', 'Watchmaker'], ['elizabeth-goas-wenning', ''], ['william-h-wenning', 'Physician, living with his parents']],
   n: 'The notes count five children but name only William. The others would be four of Henriette, Charles, Gustave, Emma and Louis.'},
 /* 1880 */
-{y: 1880, f: 'gerhardt', line: 'Schmidt', t: 'Gerhardt and Angela Schmidt', a: '29 Marshall Avenue, Cincinnati', pl: 'marshall-ave', help: '1 servant',
+{y: 1880, f: 'gerhardt', img: ['kristen-2026-12-08'], line: 'Schmidt', t: 'Gerhardt and Angela Schmidt', a: '29 Marshall Avenue, Cincinnati', pl: 'marshall-ave', help: '1 servant',
   m: [['gerhardt-schmidt', 'Dairy'], ['angela-nadermann-schmidt', ''], ['jj-schmidt', 'Their one child so far', 'r']]},
 {y: 1880, f: 'drwenning', line: 'Wenning', t: 'Dr. William and Fannie Wenning', a: '146 Laurel Street, Cincinnati', pl: 'laurel-street',
   m: [['william-h-wenning', 'Physician'], ['fannie-bruhl-wenning', '', 'r'], ['sylvia-wenning', ''], ['gustav-bruno-wenning', '']], n: 'Elsa was born that November.'},
@@ -62,7 +62,7 @@ window.CENSUS = [
 {y: 1880, f: 'peter', line: 'O\u2019Shaughnessy', t: 'Peter and Emma O\u2019Shaughnessy', a: '225 York Street, Newport, Kentucky', pl: 'york-street-newport',
   m: [['peter-oshaughnessy', 'Compounder at a distillery'], ['emma-daly-oshaughnessy', '', 'x'], ['victor-oshaughnessy', ''], ['mary-oshaughnessy-tocher', '']], n: 'Rita was born that July.'},
 /* 1900 */
-{y: 1900, f: 'gerhardt', line: 'Schmidt', t: 'Gerhardt and Angela Schmidt', a: '2803 Marshall Avenue, Cincinnati', pl: 'marshall-ave', own: 'Owned, no mortgage (a farm)', help: '4 German-born farm hands boarding',
+{y: 1900, f: 'gerhardt', img: ['kristen-2026-12-23'], line: 'Schmidt', t: 'Gerhardt and Angela Schmidt', a: '2803 Marshall Avenue, Cincinnati', pl: 'marshall-ave', own: 'Owned, no mortgage (a farm)', help: '4 German-born farm hands boarding',
   m: [['gerhardt-schmidt', 'Dairyman'], ['angela-nadermann-schmidt', 'Listed as \u201cEugel\u201d. 6 children born, 5 living'], ['lillian-schmidt', 'Not in school'], ['mayme-schmidt-meyer', 'In school'], ['clara-schmidt-kiefer', 'In school'], ['cecilia-schmidt-tobin', 'In school']],
   n: 'Lillian\u2019s and Mayme\u2019s notes put them on Riddle Road this year, but Gerhardt\u2019s row counts all four daughters at home on Marshall Avenue.'},
 {y: 1900, f: 'drwenning', line: 'Wenning', t: 'Dr. William and Fannie Wenning', a: '722 Laurel Street, Cincinnati', pl: 'laurel-street', own: 'Owned, no mortgage',
@@ -81,7 +81,7 @@ window.CENSUS = [
 /* 1910 */
 {y: 1910, f: 'gerhardt', line: 'Schmidt', t: 'Gerhardt and Angela Schmidt', a: '650 Riddle Road, Cincinnati', pl: 'riddle-road-650', own: 'Owned, no mortgage',
   m: [['gerhardt-schmidt', 'Living on his own income'], ['angela-nadermann-schmidt', ''], ['lillian-schmidt', ''], ['clara-schmidt-kiefer', ''], ['cecilia-schmidt-tobin', 'No longer in school']]},
-{y: 1910, f: 'jj', line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '449 Riddle Road, Cincinnati', pl: 'riddle-road-449', own: 'Owned, no mortgage', help: 'The other side rented to a family of 4',
+{y: 1910, f: 'jj', img: ['kristen-2026-12-09'], line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '449 Riddle Road, Cincinnati', pl: 'riddle-road-449', own: 'Owned, no mortgage', help: 'The other side rented to a family of 4',
   m: [['jj-schmidt', 'Office manager, ice cream company'], ['elsa-wenning-schmidt', '2 children born, 2 living'], ['ted-schmidt', ''], ['fr-robert-schmidt-sj', '']]},
 {y: 1910, f: 'kiefer', line: 'Schmidt', t: 'Joseph Kiefer', a: '646 Riddle Road, Cincinnati', pl: 'riddle-road-646',
   m: [['joseph-peter-kiefer', 'Meat salesman, retail meat store']], n: 'He married Clara Schmidt from 650 Riddle Road on June 6, 1911.'},
@@ -108,7 +108,7 @@ window.CENSUS = [
 {y: 1920, f: 'kiefer', line: 'Schmidt', t: 'Joseph and Clara Kiefer', a: '646 Riddle Road, Cincinnati', pl: 'riddle-road-646',
   m: [['joseph-peter-kiefer', 'Manager, packing house'], ['clara-schmidt-kiefer', ''], ['catherine-vogel-kiefer', 'His mother', 'r'], ['joseph-j-kiefer', '', 'x'], ['edward-gerard-kiefer', '', 'x'], ['rosemary-agnes-kiefer', '', 'x']],
   n: 'The notes count three children without naming them. These are the three born by then.'},
-{y: 1920, f: 'jj', line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '66 Morris Avenue, Athens, Ohio', pl: 'morris-ave-athens', own: 'Owned, no mortgage',
+{y: 1920, f: 'jj', img: ['kristen-2026-12-04'], line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '66 Morris Avenue, Athens, Ohio', pl: 'morris-ave-athens', own: 'Owned, no mortgage',
   m: [['jj-schmidt', 'Manager, ice cream company'], ['elsa-wenning-schmidt', '5 children at home, 4 in school'], ['ted-schmidt', 'In school'], ['fr-robert-schmidt-sj', 'In school'], ['fr-william-schmidt-sj', 'In school'], ['thomas-j-schmidt', 'In school'], ['dr-richard-schmidt', '']]},
 {y: 1920, f: 'drwenning', line: 'Wenning', t: 'Dr. William and Fannie Wenning', a: '3466 Cornell Place, Cincinnati', pl: 'cornell-place-3466', own: 'Owned, no mortgage',
   m: [['william-h-wenning', 'Medical doctor'], ['fannie-bruhl-wenning', '', 'r'], ['laura-wenning', 'No occupation'], ['eleanor-wenning-davies', 'No occupation listed']]},
@@ -135,7 +135,7 @@ window.CENSUS = [
 {y: 1930, f: 'kiefer', line: 'Schmidt', t: 'Joseph and Clara Kiefer', a: '646 Riddle Road, Cincinnati', pl: 'riddle-road-646', val: 'Home worth $10,000', radio: true,
   m: [['joseph-peter-kiefer', 'Manager, packing house'], ['clara-schmidt-kiefer', ''], ['catherine-vogel-kiefer', 'His mother', 'r'], ['joseph-j-kiefer', '', 'x'], ['edward-gerard-kiefer', '', 'x'], ['rosemary-agnes-kiefer', '', 'x'], ['helen-kiefer-kruse', '', 'x']],
   n: 'The notes count four children without naming them. These are their four.'},
-{y: 1930, f: 'jj', line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577', own: 'Owned', val: 'Home worth $14,000', radio: true,
+{y: 1930, f: 'jj', img: ['kristen-2026-12-05'], line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577', own: 'Owned', val: 'Home worth $14,000', radio: true,
   m: [['jj-schmidt', 'General manager, ice cream'], ['elsa-wenning-schmidt', '6 children at home'], ['ted-schmidt', 'Grocery salesman'], ['fr-robert-schmidt-sj', 'Seminary student'], ['fr-william-schmidt-sj', '', 'x'], ['thomas-j-schmidt', 'In school'], ['dr-richard-schmidt', 'In school'], ['betty-schmidt-schoettinger', '']],
   n: 'Robert was counted twice: here at home and at the Milford Novitiate. William has no 1930 row, but it takes him to make six children.'},
 {y: 1930, f: 'robert', line: 'Schmidt', t: 'Robert Schmidt, Jesuit student', a: 'Milford Novitiate, Milford, Ohio', pl: 'milford-novitiate',
@@ -157,16 +157,16 @@ window.CENSUS = [
 {y: 1930, f: 'celeste', line: 'O\u2019Shaughnessy', t: 'Mother Celeste O\u2019Shaughnessy', a: 'St. Anne\u2019s Convent, Melbourne, Kentucky', pl: 'st-annes-convent',
   m: [['mother-celeste-oshaughnessy', 'Assistant to the head of the convent']]},
 /* 1940 */
-{y: 1940, f: 'jj', line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577', own: 'Owned', val: 'Home worth $10,000',
+{y: 1940, f: 'jj', img: ['kristen-2026-12-06', 'kristen-2026-12-07'], line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577', own: 'Owned', val: 'Home worth $10,000',
   m: [['jj-schmidt', 'Ice cream proprietor, 52 hours a week. 3 years of college'], ['elsa-wenning-schmidt', 'Finished high school'], ['ted-schmidt', 'Sales promotion, his own business, 60 hours a week, $2,500 a year. Finished college'], ['thomas-j-schmidt', 'Executive, ice cream company, 52 hours a week, $1,500 a year. 5 years of college'], ['dr-richard-schmidt', 'In college. Earned $27 for 6 weeks\u2019 work in 1939'], ['betty-schmidt-schoettinger', 'In school, finished 6th grade']]},
-{y: 1940, f: 'robert', line: 'Schmidt', t: 'Robert Schmidt, Jesuit student', a: 'West Baden College, Indiana', pl: 'west-baden-college',
+{y: 1940, f: 'robert', img: ['kristen-2026-12-14'], line: 'Schmidt', t: 'Robert Schmidt, Jesuit student', a: 'West Baden College, Indiana', pl: 'west-baden-college',
   m: [['fr-robert-schmidt-sj', 'Student, 5 years of college']], n: 'This census also asked where people had lived in April 1935. For Robert it was Jersey, in the Channel Islands.'},
-{y: 1940, f: 'meyer', line: 'Schmidt', t: 'William and Mayme Meyer', a: 'Riddle Road, Cincinnati', pl: 'riddle-road', val: 'Home worth $7,500',
-  m: [['william-anthony-meyer', 'Organist, 52 weeks a year, $1,000 a year. 3 years of college'], ['mayme-schmidt-meyer', '3 years of college'], ['anthony-meyer', 'His father', 'r'], ['paul-gerald-meyer', '', 'x'], ['mary-virginia-meyer', '', 'x']],
-  n: 'Mayme\u2019s row counts three children at home. We know of only two living then, Paul and Mary, so the third is a puzzle.'},
-{y: 1940, f: 'kiefer', line: 'Schmidt', t: 'Joseph and Clara Kiefer', a: '646 Riddle Road, Cincinnati', pl: 'riddle-road-646', val: 'Home worth $8,000',
-  m: [['joseph-peter-kiefer', 'Packing house assistant manager, out of work 260 weeks and looking'], ['clara-schmidt-kiefer', '3 years of high school'], ['joseph-j-kiefer', 'Lumber clerk, $1,080 a year', 'r'], ['edward-gerard-kiefer', 'Clerk, $1,200 a year', 'r'], ['rosemary-agnes-kiefer', 'Child care, $50 for 6 weeks', 'r']],
-  n: 'Helen, about 18, isn\u2019t mentioned this year. She is back in the 1950 row.'},
+{y: 1940, f: 'meyer', img: ['kristen-2026-12-29'], line: 'Schmidt', t: 'William and Mayme Meyer', a: '656 Riddle Road, Cincinnati', pl: 'riddle-road-656', val: 'Home worth $7,500',
+  m: [['william-anthony-meyer', 'Organist, 52 weeks a year, $1,000 a year. 3 years of college'], ['mayme-schmidt-meyer', '3 years of college'], ['anthony-meyer', 'His father', 'r'], ['paul-gerald-meyer', 'Age given as 26, teacher at a parochial school, $1,000 a year', 'r'], ['mary-virginia-meyer', 'Age given as 23', 'r']],
+  n: 'The census page shows two children and William\u2019s father at home. An earlier count of three children in the notes was a slip.'},
+{y: 1940, f: 'kiefer', img: ['kristen-2026-12-29'], line: 'Schmidt', t: 'Joseph and Clara Kiefer', a: '646 Riddle Road, Cincinnati', pl: 'riddle-road-646', val: 'Home worth $8,000',
+  m: [['joseph-peter-kiefer', 'Packing house assistant manager, out of work 260 weeks and looking'], ['clara-schmidt-kiefer', '3 years of high school'], ['joseph-j-kiefer', 'Lumber clerk, $1,080 a year', 'r'], ['edward-gerard-kiefer', 'Clerk, $1,200 a year', 'r'], ['rosemary-agnes-kiefer', 'Child care, $50 for 6 weeks', 'r'], ['helen-kiefer-kruse', 'Age given as 17, in school', 'r']],
+  n: 'The Kiefers and the Meyers are on the same census page, a few doors apart.'},
 {y: 1940, f: 'drwenning', line: 'Wenning', t: 'Theodore, Laura and Eleanor Wenning', a: '3466 Cornell Place, Cincinnati', pl: 'cornell-place-3466', help: '1 servant',
   m: [['dr-theodore-wenning', '', 'r'], ['laura-wenning', 'No occupation. Finished high school'], ['eleanor-wenning-davies', 'Private music teacher, 15 hours a week. Finished college']]},
 {y: 1940, f: 'wp', line: 'O\u2019Shaughnessy', t: 'William Peter and Marie O\u2019Shaughnessy', a: 'Oakey Avenue, Lawrenceburg, Indiana', pl: 'oakey-ave',
@@ -180,10 +180,10 @@ window.CENSUS = [
 {y: 1940, f: 'celeste', line: 'O\u2019Shaughnessy', t: 'Mother Celeste O\u2019Shaughnessy', a: 'St. Anne\u2019s Convent, Melbourne, Kentucky', pl: 'st-annes-convent',
   m: [['mother-celeste-oshaughnessy', 'Mother Superior and head of the household. 50 weeks\u2019 work, no pay']]},
 /* 1950 */
-{y: 1950, f: 'thomas', line: 'Schmidt', t: 'Thomas and Rosemary Schmidt', a: '1047 Kries (as the notes spell it)',
-  m: [['thomas-j-schmidt', 'Treasurer, ice cream maker, 60 hours a week'], ['rosemary-oshaughnessy-schmidt', ''], ['tom-schmidt', '', 'x'], ['william-j-schmidt-ii', 'Bill, three weeks short of his 4th birthday', 'x'], ['mary-ann-schmidt-benedict', '\u201cSam\u201d', 'x']],
-  n: 'The notes have rows only for Thomas and Rosemary. The children are placed here by their birth dates.'},
-{y: 1950, f: 'jj', line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577',
+{y: 1950, f: 'thomas', img: ['kristen-2026-12-13'], line: 'Schmidt', t: 'Thomas and Rosemary Schmidt', a: '1047 Kreis Lane, Cincinnati', pl: 'kreis-lane-1047',
+  m: [['thomas-j-schmidt', 'Treasurer, ice cream maker, 60 hours a week'], ['rosemary-oshaughnessy-schmidt', ''], ['tom-schmidt', 'Age given as 5', 'r'], ['william-j-schmidt-ii', 'Age given as 4, three weeks short of his 4th birthday', 'r'], ['mary-ann-schmidt-benedict', 'Age given as 2, \u201cSam\u201d', 'r']],
+  n: 'The notes cover only Thomas and Rosemary. The children are read from the census page itself, which Kristen found in 2026.'},
+{y: 1950, f: 'jj', img: ['kristen-2026-12-21'], line: 'Schmidt', t: 'J.J. and Elsa Schmidt', a: '1577 Elizabeth Place, Cincinnati', pl: 'elizabeth-place-1577',
   m: [['jj-schmidt', 'Ice cream proprietor, wholesale and retail, 40 hours a week'], ['elsa-wenning-schmidt', ''], ['betty-schmidt-schoettinger', 'Home lighting advisor, gas and electric company, 40 hours a week']]},
 {y: 1950, f: 'ted', line: 'Schmidt', t: 'Ted and Clara Schmidt', a: '6659 Montgomery Road, Apartment 1, Cincinnati', pl: 'montgomery-rd-6659',
   m: [['ted-schmidt', 'Owner, ice cream manufacturing, 60 hours a week'], ['clara-schrand-schmidt', 'No children yet']]},

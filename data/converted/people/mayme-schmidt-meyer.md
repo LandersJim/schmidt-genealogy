@@ -54,7 +54,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1928 |  |  | Son, Richard John (age 10), died at Good Sam Hospital of probable tuberculosis | The Cincinnati Post 7/13/1928; Death Certificate |
 | 1930 |  | 46 | Living on Riddle Road w/ in-laws, husband, & 2 kids | 1930 Census |
 | 1930 |  |  | Death of sister (Lillian) & mother |  |
-| 1940 |  | 56 | Living on Riddle Road w/ father-in-law, & 3 kids; highest grade completed - 3 yrs college | 1940 Census |
+| 1940 |  | 56 | Living on Riddle Road w/ husband, father-in-law, & 2 kids; highest grade completed - 3 yrs college | 1940 Census |
 | 1950 |  | 66 | Living on Riddle Road w/ husband & daughter (Mary) | 1950 Census |
 |  |  |  | Member of the May Festival Chorus; member of Sodality of the Holy Maternity, Sacred Heart Woman's Club & Clifton Music Club | Cincinnati Enquirer 9/29/1957 |
 | 1957-09-28 |  | 73 | Died from a heart attack |  |

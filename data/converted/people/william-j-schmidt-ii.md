@@ -38,8 +38,8 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1954 |  | 8 |  |  |
 | 1961 |  | 15 | Grandfather, J.J. Schmidt, died |  |
 | 1962 |  |  | Grandmother, Elsa, died |  |
-| 1964 |  | 18 | Graduated from St. X HS |  |
-| 1968 |  | 22 | Graduated XU |  |
+| 1964 |  | 18 | Graduated from St. X HS | The Cincinnati Post 6/10/1964 |
+| 1969-06-04 | 1968 | 23 | Graduated XU with a B.S. in Business Administration | The Cincinnati Post 6/5/1969 |
 | ? | ? |  | Vietnam |  |
 | 1978-03-12 |  | 32 | Mom died |  |
 | ? | ? |  | Grad school |  |

@@ -3,5 +3,8 @@
   "thomas-j-schmidt": {"file": "images/papa/papa-02.png", "box": [0, 0, 1, 0.86], "caption": "Xavier yearbook, 1935"},
   "rosemary-oshaughnessy-schmidt": {"file": "images/photos/photos-09.png", "box": [0.31, 0.16, 0.67, 0.53], "caption": "Atlantic City, Press-Union photo"},
   "peter-oshaughnessy": {"file": "images/peter-oshaughnessy/peter-oshaughnessy-02.png", "box": [0.675, 0.22, 0.98, 0.375], "caption": "Courtesy of St. Anne Convent"},
-  "william-h-wenning": {"file": "images/wenning/wenning-10.png", "box": [0.04, 0.25, 0.98, 0.63], "caption": "Obituary portrait"}
+  "william-h-wenning": {"file": "images/wenning/wenning-10.png", "box": [0.04, 0.25, 0.98, 0.63], "caption": "Obituary portrait"},
+  "ted-schmidt": {"file": "images/kristen-2026-12/kristen-2026-12-19.png", "box": [0.02, 0.03, 0.32, 0.99], "caption": "Athens High School yearbook, 1925"},
+  "dr-richard-schmidt": {"file": "images/kristen-2026-12/kristen-2026-12-20.png", "box": [0.495, 0.745, 0.64, 0.872], "caption": "University of Cincinnati yearbook, 1944"},
+  "michael-richard-schmidt": {"file": "images/kristen-2026-12/kristen-2026-12-18.png", "box": [0.52, 0.065, 0.965, 0.285], "caption": "Obituary, March 2025"}
 }

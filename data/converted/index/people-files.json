@@ -37,7 +37,7 @@
     "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-05.png",
     "link": "confirmed",
     "why": "caption matches the source cited for undated \"Employee of Rossville Co\"",
-    "caption": "The Aurora Bulletin 8/19/1921",
+    "caption": "The Aurora Bulletin, about 1934 (estimated)",
     "source_doc": "Eugene O_Shaughnessy.docx",
     "kind": "clipping or document"
    },
@@ -45,7 +45,7 @@
     "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
     "link": "confirmed",
     "why": "caption matches the source cited for undated \"Employee of Rossville Co\"",
-    "caption": "The Aurora Bulletin 8/19/1921",
+    "caption": "The Aurora Bulletin, about 1934 (estimated)",
     "source_doc": "Eugene O_Shaughnessy.docx",
     "kind": "clipping or document"
    },
@@ -146,6 +146,30 @@
     "caption": "Family Search",
     "source_doc": "Schmidt.docx",
     "kind": "cemetery record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-08.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1880 census page, Gerhardt and Angela Schmidt, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-22.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Death certificate of Gerhard Schmidt, 27 Jan 1923",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -160,6 +184,14 @@
     "caption": "The Cincinnati Enquirer 12/3/1933",
     "source_doc": "Gerhardt Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -402,6 +434,30 @@
     "caption": "The Lawrenceburg Register 11/18/1948",
     "source_doc": "William P O_S & Marie U.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-07.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page (next sheet), Thomas, Richard and Betty Schmidt, Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-21.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, J.J. and Elsa Schmidt and Betty, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -552,6 +608,14 @@
     "caption": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9X7-GSHG?view=fullText&keywords=Cecilia+Tobin&searchForm=simple&lang=en",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -563,7 +627,7 @@
     "file": "images/wenning/wenning-03.png",
     "link": "likely",
     "why": "named in the image text (given name): \"is survived by three sons, Dr. William H. Wenning, Charles Wenning anc Louis Wenning, all \"",
-    "caption": "The Catholic Telegraph 8/16/1919",
+    "caption": "The Catholic Telegraph 8/16/1917",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
    }
@@ -696,6 +760,46 @@
     "caption": "The Cincinnati Post 4/1/1943",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-26.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Hamilton County property card for 650 Riddle Road, 1937-1961",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-27.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 11/15/1934",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-28.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 8/7/1958",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -1190,6 +1294,38 @@
     "caption": "Cincinnati Enquirer 10/29/1962",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-07.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page (next sheet), Thomas, Richard and Betty Schmidt, Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-20.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "University of Cincinnati yearbook, 1944, page 118: Richard T. Schmidt, M.D.",
+    "source_doc": "23.docx",
+    "kind": "yearbook page"
    }
   ]
  },
@@ -1290,6 +1426,14 @@
     "caption": "The Cincinnati Enquirer 6/23/1965",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -1605,7 +1749,7 @@
     "file": "images/wenning/wenning-03.png",
     "link": "confirmed",
     "why": "caption matches the source cited for 1917-08-14 \"Died at St. Mary's Hospital after 6 yrs in the hospital\"",
-    "caption": "The Catholic Telegraph 8/16/1919",
+    "caption": "The Catholic Telegraph 8/16/1917",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
    }
@@ -1705,7 +1849,7 @@
     "file": "images/jj-schmidt/jj-schmidt-07.png",
     "link": "likely",
     "why": "named in the image text (Mrs. + husband's name): \": | Mr, and Mrs. John J. Schmidt,|: 6201 Ridge avenue, Pleasant). Ridge, will celebra\"",
-    "caption": "Cincinnati Post 8/4/1954",
+    "caption": "Cincinnati Post 8/4/1956",
     "source_doc": "JJ Schmidt.docx",
     "kind": "clipping or document"
    },
@@ -1868,6 +2012,62 @@
     "caption": "The Lawrenceburg Register 11/18/1948",
     "source_doc": "William P O_S & Marie U.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-01.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Marriage license and return, J.J. Schmidt and Elsa Wenning, Hamilton County, 10-11 Aug 1906",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-02.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWI draft card, J.J. Schmidt, 12 Sep 1918",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-06.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, J.J. and Elsa Schmidt and Ted, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-09.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1910 census page, J.J. and Elsa Schmidt, 449 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-21.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, J.J. and Elsa Schmidt and Betty, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -2163,7 +2363,7 @@
     "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-05.png",
     "link": "uncertain",
     "why": "from Eugene O_Shaughnessy.docx",
-    "caption": "The Aurora Bulletin 8/19/1921",
+    "caption": "The Aurora Bulletin, about 1934 (estimated)",
     "source_doc": "Eugene O_Shaughnessy.docx",
     "kind": "clipping or document"
    },
@@ -2171,7 +2371,7 @@
     "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
     "link": "uncertain",
     "why": "from Eugene O_Shaughnessy.docx",
-    "caption": "The Aurora Bulletin 8/19/1921",
+    "caption": "The Aurora Bulletin, about 1934 (estimated)",
     "source_doc": "Eugene O_Shaughnessy.docx",
     "kind": "clipping or document"
    },
@@ -2566,6 +2766,46 @@
     "caption": "The Cincinnati Enquirer 7/21/1954",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-09.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1910 census page, J.J. and Elsa Schmidt, 449 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-14.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, Robert W. Schmidt, West Baden College, Indiana",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-15.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Athens High School yearbook (The Arena), 1925, page 83: the orchestra, with Robert Schmidt on clarinet",
+    "source_doc": "23.docx",
+    "kind": "yearbook page"
    }
   ]
  },
@@ -2681,7 +2921,7 @@
     "file": "images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-18.png",
     "link": "likely",
     "why": "named in the image text (given name + title (Rev./Fr./Mother)): \"XU Grad Now Prexy Of St. X Very Rev. William J. Schmidt, S..J., a graduate of Xavier (Milf\"",
-    "caption": "https://www.exhibit.xavier.edu/cgi/viewcontent.cgi?params=/context/student_newspaper/article/2869/&path_info=1950_11_09.pdf",
+    "caption": "The Xavier News 11/9/1950",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
    },
@@ -2708,6 +2948,22 @@
     "caption": "Cincinnati Enquirer 1/6/1948",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -2878,6 +3134,54 @@
     "caption": "The Cincinnati Post 1/4/1918",
     "source_doc": "Gerhardt Schmidt.docx",
     "kind": "photo or image (little or no text)"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-08.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1880 census page, Gerhardt and Angela Schmidt, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-22.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Death certificate of Gerhard Schmidt, 27 Jan 1923",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-24.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Passenger list of the steamer Union, New York, 16 Mar 1867 (first page)",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-25.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Passenger list of the steamer Union, New York, 16 Mar 1867 (page with Gerhard Schmidt)",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-26.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Hamilton County property card for 650 Riddle Road, 1937-1961",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -3059,7 +3363,7 @@
     "file": "images/wenning/wenning-03.png",
     "link": "likely",
     "why": "named in the image text (given name): \"ning anc Louis Wenning, all of this city and Mis. Henrietta Allard, of Columbus, O. The fu\"",
-    "caption": "The Catholic Telegraph 8/16/1919",
+    "caption": "The Catholic Telegraph 8/16/1917",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
    }
@@ -3485,7 +3789,7 @@
     "file": "images/ice-cream-co/ice-cream-co-01.png",
     "link": "likely",
     "why": "from Ice cream Co.docx",
-    "caption": "Cincinnati Post 17 Mar 1952",
+    "caption": "Photo of the old Sterling Ice Cream building (date not known)",
     "source_doc": "Ice cream Co.docx",
     "kind": "photo or image (little or no text)"
    },
@@ -3493,7 +3797,7 @@
     "file": "images/ice-cream-co/ice-cream-co-02.png",
     "link": "likely",
     "why": "from Ice cream Co.docx",
-    "caption": "Cincinnati Post 17 Mar 1952",
+    "caption": "The Cincinnati Enquirer 4/28/1949",
     "source_doc": "Ice cream Co.docx",
     "kind": "clipping or document"
    },
@@ -3557,7 +3861,7 @@
     "file": "images/jj-schmidt/jj-schmidt-07.png",
     "link": "likely",
     "why": "from JJ Schmidt.docx; named in the image text (initials): \"}, brate his 80th birthday - same day, is president of J. J Schmidt Inc., 2133 Central ave\"",
-    "caption": "Cincinnati Post 8/4/1954",
+    "caption": "Cincinnati Post 8/4/1956",
     "source_doc": "JJ Schmidt.docx",
     "kind": "clipping or document"
    },
@@ -3728,6 +4032,94 @@
     "caption": "The Cincinnati Post 1/6/1987",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-01.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Marriage license and return, J.J. Schmidt and Elsa Wenning, Hamilton County, 10-11 Aug 1906",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-02.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWI draft card, J.J. Schmidt, 12 Sep 1918",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-03.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Enquirer 5/1/1953",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-06.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, J.J. and Elsa Schmidt and Ted, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-08.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1880 census page, Gerhardt and Angela Schmidt, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-09.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1910 census page, J.J. and Elsa Schmidt, 449 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-21.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, J.J. and Elsa Schmidt and Betty, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-26.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Hamilton County property card for 650 Riddle Road, 1937-1961",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-33.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 11/17/1961",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
    }
   ]
  },
@@ -3894,6 +4286,14 @@
     "caption": "The Cincinnati Enquirer 8/8/1958",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -3908,6 +4308,22 @@
     "caption": "The Cincinnati Enquirer 8/8/1958",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-28.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 8/7/1958",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -4542,6 +4958,14 @@
     "caption": "Ohio certificate of death (probably Lillian Schmidt, 1930)",
     "source_doc": "Schmidt.docx",
     "kind": "death certificate"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -4637,7 +5061,7 @@
     "file": "images/wenning/wenning-03.png",
     "link": "likely",
     "why": "named in the image text (given name): \"ree sons, Dr. William H. Wenning, Charles Wenning anc Louis Wenning, all of this city and \"",
-    "caption": "The Catholic Telegraph 8/16/1919",
+    "caption": "The Catholic Telegraph 8/16/1917",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
    }
@@ -5520,6 +5944,14 @@
     "caption": "The Kentucky Post 2/12/1968",
     "source_doc": "Celeste.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-13.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -5962,6 +6394,22 @@
     "caption": "The Lawrenceburg Register 11/18/1948",
     "source_doc": "William P O_S & Marie U.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-23.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1900 census page, Gerhardt and Angela Schmidt, Marshall Avenue, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -6055,6 +6503,14 @@
     "why": "named in the image text (given name): \"hmidt, died in July, 1986, Survivors include a son, Michael Schmidt, Westwood; a daughter,\"",
     "caption": "The Cincinnati Enquirer 1/7/1987",
     "source_doc": "Schmidt Uncles + Aunt.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-18.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Obituary of Michael R. \"Mike\" Schmidt, March 2025",
+    "source_doc": "23.docx",
     "kind": "clipping or document"
    }
   ]
@@ -6206,6 +6662,14 @@
     "caption": "The Cincinnati Enquirer 10/3/1960",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -7084,6 +7548,14 @@
     "caption": "The Cincinnati Enquirer 6/23/1965",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -7354,6 +7826,22 @@
     "caption": "Obituary of Mrs. Marie Uihlein O'Shaughnessy, 1971 (paper not shown)",
     "source_doc": "William P O_S & Marie U.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-12.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Papa's house at 1047 Kreis Lane, Cincinnati, as it looks now (Google Maps, 2026)",
+    "source_doc": "23.docx",
+    "kind": "photo or image (little or no text)"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-13.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -7551,7 +8039,7 @@
     "file": "images/jj-schmidt/jj-schmidt-07.png",
     "link": "likely",
     "why": "named in the image text (given name): \", Othler children of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr\"",
-    "caption": "Cincinnati Post 8/4/1954",
+    "caption": "Cincinnati Post 8/4/1956",
     "source_doc": "JJ Schmidt.docx",
     "kind": "clipping or document"
    },
@@ -7625,6 +8113,78 @@
     "why": "caption date matches the source date (different paper) for 1929/1933 \"Attended night school at University of Cincinnati for business courses\"; caption date matches the source date (different paper) for 1940 \"Working at G.P. Gundlach Co. dairy in sales & advertising\"; caption date matches the source date (different paper) for 1942-06-19 \"Enlisted in Navy at Cincinnati Navy Recruiting Station; Lieutenant assigned to C\"",
     "caption": "The Cincinnati Post 4/1/1943",
     "source_doc": "Schmidt Uncles + Aunt.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-06.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, J.J. and Elsa Schmidt and Ted, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-09.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1910 census page, J.J. and Elsa Schmidt, 449 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-16.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWII draft card, Theodore G. Schmidt (front), 16 Oct 1940",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-17.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWII draft card, Theodore G. Schmidt (back), 16 Oct 1940",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-18.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Obituary of Michael R. \"Mike\" Schmidt, March 2025",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-19.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Athens High School yearbook, 1925: Ted Schmidt, \"The sunshine of our High School\"",
+    "source_doc": "23.docx",
+    "kind": "yearbook page"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-30.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Enquirer 12/13/1956",
+    "source_doc": "23.docx",
     "kind": "clipping or document"
    }
   ]
@@ -7753,7 +8313,7 @@
     "file": "images/jj-schmidt/jj-schmidt-07.png",
     "link": "likely",
     "why": "named in the image text (given name (only adult of that name then)): \"n of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr. ard T. Schmidt\"",
-    "caption": "Cincinnati Post 8/4/1954",
+    "caption": "Cincinnati Post 8/4/1956",
     "source_doc": "JJ Schmidt.docx",
     "kind": "clipping or document"
    },
@@ -7849,7 +8409,7 @@
     "file": "images/papa/papa-15.png",
     "link": "likely",
     "why": "from Papa.docx",
-    "caption": "The Lawrenceburg Press 3/19/1943",
+    "caption": "Tennis team photo, probably from a Xavier or St. Xavier yearbook (year unknown)",
     "source_doc": "Papa.docx",
     "kind": "photo or image (little or no text)"
    },
@@ -7996,6 +8556,70 @@
     "caption": "The Cincinnati Enquirer 1/23/2004",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-04.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1920 census page, J.J. and Elsa Schmidt, 66 Morris Avenue, Athens, Ohio",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-05.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1930 census page, J.J. and Elsa Schmidt, 1577 Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-07.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page (next sheet), Thomas, Richard and Betty Schmidt, Elizabeth Place, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-10.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWII draft card, Thomas J. Schmidt (front), 16 Oct 1940",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-11.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "WWII draft card, Thomas J. Schmidt (back), 16 Oct 1940",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-12.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Papa's house at 1047 Kreis Lane, Cincinnati, as it looks now (Google Maps, 2026)",
+    "source_doc": "23.docx",
+    "kind": "photo or image (little or no text)"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-13.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-30.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Enquirer 12/13/1956",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
    }
   ]
  },
@@ -8066,6 +8690,14 @@
     "caption": "The Cincinnati Enquirer 1/23/2004",
     "source_doc": "Schmidt Uncles + Aunt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-13.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -8163,7 +8795,7 @@
     "file": "images/eugene-oshaughnessy/eugene-oshaughnessy-06.png",
     "link": "likely",
     "why": "named in the image text (given name): \"versiek - O'Shaghnessy The nuptials of Mr, Victor Michael -|O'Shaughnessy and Miss Agnes L\"",
-    "caption": "The Aurora Bulletin 8/19/1921",
+    "caption": "The Aurora Bulletin, about 1934 (estimated)",
     "source_doc": "Eugene O_Shaughnessy.docx",
     "kind": "clipping or document"
    },
@@ -8368,6 +9000,14 @@
     "caption": "The Cincinnati Enquirer 9/29/1957",
     "source_doc": "Schmidt.docx",
     "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  },
@@ -8411,7 +9051,7 @@
     "file": "images/wenning/wenning-03.png",
     "link": "likely",
     "why": "named in the image text (given name): \"out Catholic. She is survived by three sons, Dr. William H. Wenning, Charles Wenning anc L\"",
-    "caption": "The Catholic Telegraph 8/16/1919",
+    "caption": "The Catholic Telegraph 8/16/1917",
     "source_doc": "Wenning.docx",
     "kind": "clipping or document"
    },
@@ -8491,6 +9131,30 @@
     "why": "named in the image text (given name): \"and three grandchildren, Thomas J. Schmidt; dr., William J. Schmidt, and Mary Anna Schmidt\"",
     "caption": "The Lawrenceburg Register 11/18/1948",
     "source_doc": "William P O_S & Marie U.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-13.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-34.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 6/5/1969: Xavier University graduates, with William J. Schmidt",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   },
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-35.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "The Cincinnati Post 6/10/1964: St. Xavier High School graduates, with William J. Schmidt",
+    "source_doc": "23.docx",
     "kind": "clipping or document"
    }
   ]
@@ -8918,6 +9582,48 @@
     "caption": "Cincinnati Enquirer 21 Mar 1956",
     "source_doc": "O_Shaughnessy Girls.docx",
     "kind": "clipping or document"
+   }
+  ]
+ },
+ "judith-ann-spraul": {
+  "name": "judith-ann-spraul",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-18.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "Obituary of Michael R. \"Mike\" Schmidt, March 2025",
+    "source_doc": "23.docx",
+    "kind": "clipping or document"
+   }
+  ]
+ },
+ "mary-virginia-meyer": {
+  "name": "mary-virginia-meyer",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
+   }
+  ]
+ },
+ "helen-kiefer-kruse": {
+  "name": "helen-kiefer-kruse",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/kristen-2026-12/kristen-2026-12-29.png",
+    "link": "confirmed",
+    "why": "from Kristen's December 2026 research; read from the image",
+    "caption": "1940 census page, the Meyers at 656 and the Kiefers at 646 Riddle Road, Cincinnati",
+    "source_doc": "23.docx",
+    "kind": "record"
    }
   ]
  }

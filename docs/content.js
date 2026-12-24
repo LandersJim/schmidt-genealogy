@@ -41,7 +41,7 @@ window.INST = [
     pic: 'images/st-x-church-and-college/st-x-church-and-college-01.png',
     about: ['Xavier University and <a href="#inst-st-x">St. Xavier High School</a> started as one school. Bishop Fenwick opened the Athenaeum on Sycamore Street downtown in 1831, and in 1840 the Jesuits took it over as St. Xavier College, teaching boys of high school and college age together. From 1869 its catalog listed the high school (\u201cacademic\u201d) course separately. In 1919 the college bought land in Avondale and began moving there, while the high school stayed downtown. College classes on the new campus were under way by 1924, the college took the name Xavier University in 1930, and the two schools separated for good in 1934.',
       'So the older clippings say \u201cSt. Xavier College\u201d for both. On this site, family members of about college age and older are listed here, and younger students are on the <a href="#inst-st-x">St. Xavier High School</a> page.',
-      'Papa was sophomore and senior class president here and played on the football team. His brother Fr. Robert came back to chair the philosophy department, the O\u2019Shaughnessy brothers graduated a generation earlier, and William H. Wenning was its oldest alumnus when he died in 1935. Bill graduated in 1968.'],
+      'Papa was sophomore and senior class president here and played on the football team. His brother Fr. Robert came back to chair the philosophy department, the O\u2019Shaughnessy brothers graduated a generation earlier, and William H. Wenning was its oldest alumnus when he died in 1935. Bill graduated in 1969.'],
     hist: /xavier|athen/i},
   {id: 'st-x', group: 'school', name: 'St. Xavier High School',
     sources: [['Xavier University archives', 'https://libguides.xavier.edu/archives/xavier_history'], ['Wikipedia: St. Xavier High School', 'https://en.wikipedia.org/wiki/St._Xavier_High_School_(Ohio)'], ['Wikipedia: Xavier University', 'https://en.wikipedia.org/wiki/Xavier_University']], where: 'Sycamore Street downtown, then Finneytown from 1960',
@@ -114,7 +114,7 @@ window.INST = [
 ];
 
 window.STORIES = [
-  {id: 'ice-cream', title: 'From milk wagon to ice cream maker', years: '1867\u20131979',
+  {id: 'ice-cream', title: 'From milk wagon to ice cream maker', years: '1867\u20131992',
     dek: 'Three generations of Schmidts in the Cincinnati dairy business, from a Camp Washington dairy barn to J.J. Schmidt Inc. on Central Avenue.',
     people: ['gerhardt-schmidt', 'angela-nadermann-schmidt', 'jj-schmidt', 'thomas-j-schmidt', 'ted-schmidt'],
     // who the story is really about, with the line shown at the top of their page
@@ -136,10 +136,17 @@ window.STORIES = [
         'J.J., born in 1876, started out as a railroad freight clerk and bookkeeper. By 1909 he was secretary and treasurer of the Bauer Ice Cream Company. When Bauer merged with French Bros. in 1910 he kept the same job in the larger firm.',
         'In 1917 he left to manage the Merchants\u2019 Ice and Cold Storage Company on Freeman Avenue. He then ran the Cline Ice Cream Company, which had plants in Athens, Ohio, and in West Virginia. The family lived on Morris Avenue in Athens in 1920. He came back to Cincinnati around 1925 as general manager of French Bros.-Bauer, the milk and ice cream arm of the Cooperative Pure Milk Association.',
         'He became a well-known voice for the trade. In 1926 he told a dairy journal that \u201cice cream is the philanthropist of the dairy family,\u201d because it soaked up the summer milk surplus. He was an officer of the national ice cream manufacturers\u2019 association and president of the Ohio Dairy Products Association.']},
-      {h: 'J.J. Schmidt Inc.', imgs: ['images/jj-schmidt/jj-schmidt-08.png', 'images/jj-schmidt/jj-schmidt-05.png'], text: [
-        'In March 1938, after 13 years running French-Bauer, J.J. resigned \u201cto engage in other business\u201d and would not say what it was. In 1939 he founded J.J. Schmidt Inc. at 2133 Central Avenue, later known for Sterling Ice Cream and Snowman novelties.',
+      {h: 'J.J. Schmidt Inc.', imgs: ['images/jj-schmidt/jj-schmidt-08.png', 'images/gerhardt-schmidt/gerhardt-schmidt-17.png', 'images/jj-schmidt/jj-schmidt-05.png'], text: [
+        'In March 1938, after 13 years running French-Bauer, J.J. resigned \u201cto engage in other business\u201d and would not say what it was. The answer came in February 1939. The Enquirer reported that J.J. Schmidt, Inc. had leased a one-story building at 2140-44 Freeman Avenue for a new ice cream plant, with production to start about May 1. The company became known for Sterling Ice Cream and Snowman novelties, and by the mid-1950s it had moved to 2133 Central Avenue.',
         '[[thomas-j-schmidt|Papa]] quit his job to help get it started. His obituary says he drove a truck, kept the books and worked in sales and manufacturing. After the Army Air Corps he came back in 1946 to work alongside his father and his brother [[ted-schmidt|Ted]]. The 1950 census lists Papa as treasurer of an ice cream manufacturer, working 60 hours a week.',
-        'J.J. died in 1961 at 85. Papa and Ted ran the company together until they sold it in 1979.']},
+        'Other relatives worked there too. [[joseph-peter-kiefer|Joseph Kiefer]], the husband of J.J.\u2019s sister Clara, had run a meat packing company and spent years out of work in the 1930s. By 1950 he was a bookkeeper for an ice cream maker, and his 1958 death notice names J.J. Schmidt, Inc. Papa\u2019s nephew [[michael-richard-schmidt|Mike]] grew up working at the plant, near old Crosley Field.']},
+      {h: 'In the papers', imgs: ['images/ice-cream-co/ice-cream-co-02.png', 'images/ice-cream-co/ice-cream-co-03.png', 'images/kristen-2026-12/kristen-2026-12-30.png', 'images/kristen-2026-12/kristen-2026-12-33.png'], text: [
+        'The company turned up in the news in small ways. In April 1949 police caught four 16-year-olds trying to force a door at the Freeman Avenue plant. They had already helped themselves to four dozen doughnuts from a bakery. In March 1952 the federal wage board approved shorter hours, with pay adjusted to match, for nine of the company\u2019s workers.',
+        'In December 1956 Ted and Papa read that the manager of the Capitol Theater was letting orphans in free for Christmas. They phoned to ask if they could send 3,000 chocolate-covered ice cream sticks for the children to eat at the show. The Enquirer ran it under \u201cMore Santa Clauses.\u201d',
+        'In November 1961 the workers voted 7 to 0 to stay with their independent milk drivers\u2019 union instead of rejoining Jimmy Hoffa\u2019s Teamsters.']},
+      {h: 'After J.J.', imgs: ['images/ice-cream-co/ice-cream-co-01.png', 'images/kristen-2026-12/kristen-2026-12-32.png', 'images/kristen-2026-12/kristen-2026-12-31.png'], text: [
+        'J.J. died in 1961 at 85. Papa and Ted ran the company together until they sold it in 1979.',
+        'In February 1992 a suspicious fire did about $1,000 of damage at the old Sterling plant on Central Avenue. J.J. Schmidt, Inc. still existed on paper, with its office at the same address, until it was dissolved on December 30, 1992.']},
     ]},
 
   {id: 'distillers', title: 'The distillers of Newport and Lawrenceburg', years: '1865\u20131958',

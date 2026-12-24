@@ -29,6 +29,8 @@ H = 'Good Samaritan Hospital, Cincinnati, OH'
 # ----------------------------- Schmidt -------------------------------------
 p('gerhardt-schmidt', 'Gerhardt', 'Schmidt', sex='M', aka=['Gerhard'],
   born=dict(place='Hannover, Lower Saxony, Germany'))
+p('john-schmidt-father-of-gerhardt', 'John', 'Schmidt', sex='M',
+  note='Father of Gerhardt Schmidt. Known only from Gerhardt\'s 1923 death certificate, where Gerhardt\'s widow Angela gave the name and said he was born in Germany.')
 p('angela-nadermann-schmidt', 'Angela', 'Nadermann', married='Schmidt', sex='F', aka=['Eugel', 'Angela Naderman'],
   born=dict(place='Hannover, Germany'))
 p('jj-schmidt', 'John', 'Schmidt', middle='Joseph', sex='M', nick=['J.J.'], born=dict(date='1877', source=TREE), died=dict(place=H))
@@ -74,8 +76,8 @@ p('laura-schmidt', 'Laura', 'Schmidt', married='Landers', sex='F', born=dict(dat
 p('jim-landers', 'James', 'Landers', middle='David', call='Jim', sex='M', nick=['Jim'], born=dict(date='1981-04-22', source=JIM))
 p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', nick=['Jack'])  # birth year kept off the site (Jim, 2026-12-22)
 p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M')  # birth year kept off the site (Jim, 2026-12-22)
-p('kristen-schmidt', 'Kristen', 'Schmidt', married='Oelrich', sex='F', born=dict(date='1984-11-30'))
-p('patrick-oelrich', 'Patrick', 'Oelrich', sex='M')
+p('kristen-schmidt', 'Kristen', 'Schmidt', middle='Elizabeth', married='Oelrich', sex='F', born=dict(date='1984-11-30'))
+p('patrick-oelrich', 'Patrick', 'Oelrich', middle='Ray', sex='M', born=dict(date='1984-08-23'))
 p('juliane-schmidt', 'Juliane', 'Schmidt', married='Brown', sex='F', born=dict(date='1986-02-12'))
 p('larry-brown', 'Lawrence', 'Brown', call='Larry', sex='M', nick=['Larry'])
 p('connor-brown', 'Connor', 'Brown', sex='M')
@@ -83,11 +85,12 @@ p('hannah-brown', 'Hannah', 'Brown', sex='F')
 p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M')
 p('heinrich-nadermann', 'Heinrich', 'Nadermann', sex='M')
 p('mary-dames-nadermann', 'Mary', 'Dames', married='Nadermann', sex='F')
-p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela.',
+p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. Kristen found no other record; the child most likely died within days of birth.',
   guess='Implied by the 1900 census only')
 p('joseph-j-schrand', 'Joseph', 'Schrand', middle='J.', sex='M')
 p('mary-tillan-schrand', 'Mary', 'Tillan', married='Schrand', sex='F')
-p('michael-richard-schmidt', 'Michael', 'Schmidt', middle='Richard', sex='M', born=dict(date='1951'), died=dict(date='2025'))
+p('michael-richard-schmidt', 'Michael', 'Schmidt', middle='Richard', sex='M', nick=['Mike'],
+  born=dict(date='1951'), died=dict(date='2025-03-21', age='73', place='Cincinnati, OH', source='Obituary, March 2025'))
 p('marcie-schmidt', 'Marcie', 'Schmidt', middle='M.', sex='F')
 p('raymond-manchester', 'Raymond', 'Manchester', middle='Day', sex='M', died=dict(date='1929'))
 p('minnie-keye-manchester', 'Minnie', 'Keye', married='Manchester', sex='F', died=dict(date='1964'))
@@ -312,6 +315,8 @@ def u(a, b, children=(), married=None, place=None, source=None, order=None, ende
 
 
 # Schmidt
+u('john-schmidt-father-of-gerhardt', None, ['gerhardt-schmidt'], source='Gerhardt\'s death certificate, 1923',
+  note='The certificate says "Unknown" for his mother\'s maiden name.')
 u('heinrich-nadermann', 'mary-dames-nadermann', ['angela-nadermann-schmidt'])
 u('gerhardt-schmidt', 'angela-nadermann-schmidt',
   ['jj-schmidt', 'lillian-schmidt', 'mayme-schmidt-meyer', 'clara-schmidt-kiefer', 'cecilia-schmidt-tobin',
@@ -881,7 +886,7 @@ MORE_FACTS = {
         dict(date='1997-12', text='Moved to the Colombiere Center for senior Jesuits in Clarkston, Michigan.', source='His 1999 death notice (GenLookups transcription)', refs=[RS_OBIT]),
     ],
     'thomas-j-schmidt': [
-        dict(date='1932', text='Freshman class secretary at Xavier.', probably=True, source='Xavier Musketeer yearbook, 1932', refs=['https://core.ac.uk/download/217222735.pdf']),
+        dict(date='1932', text='Freshman class secretary at Xavier.', probably=True, source='Xavier Musketeer yearbook, 1932'),  # link removed: Kristen found it dead (Dec 2026)
         dict(text='His family created the Thomas J. Schmidt \'35 Memorial Scholarship at Xavier University, for students with financial need, in memory of "a fine athlete and student leader".',
              source='Xavier University scholarships (AcademicWorks)', refs=['https://xavier.academicworks.com/opportunities/12699']),
     ],
@@ -902,3 +907,64 @@ _HELD_DON_FACTS = ([
          'He said his first Solemn High Mass at St. Lawrence Church, Lawrenceburg, on Sunday 19 June, the first member of that parish to become a priest.',
          source='The Dearborn County Register, 9 Jun 1955 ("ordained ... next Wednesday")'),
 ])
+
+# ---------------------------------------------------------------------------
+# Kristen's December 2026 research (raw inputs/23.docx; images under converted/images/kristen-2026-12).
+# Her unconfirmed Vietnam record for Bill is NOT here: Jim sees anything about his service first.
+# ---------------------------------------------------------------------------
+KRIS = 'Kristen Oelrich, December 2026'
+OBIT02 = 'The Cincinnati Enquirer 10/15/2002'
+DATES['thomas-j-schmidt'] = dict(died=dict(date='2002-10-06', place=H, source=OBIT02,
+    basis='The Enquirer obituary says he "died Oct. 6 of acute renal failure at Good Samaritan Hospital".',
+    others=[('2002-10-07', 'His own tab')]))
+FUNERALS['michael-richard-schmidt'] = dict(place='St. Xavier Church, Cincinnati', date='2025-04-05', source='Obituary, March 2025')
+BURIALS['michael-richard-schmidt'] = dict(place='Spring Grove Cemetery, Cincinnati', source='Obituary, March 2025')
+KRISTEN_FACTS = {
+    'gerhardt-schmidt': [
+        dict(text='His death certificate names his father as John Schmidt, born in Germany. It gives his mother\'s maiden name as "Unknown". His widow, Angela, supplied the details.',
+             source='Death certificate, 1923'),
+    ],
+    'jj-schmidt': [
+        dict(date='1906-08-10', text='Took out the marriage license: 29, a secretary, living at 650 Riddle Road. Elsa was 25, of 722 Laurel Street. They married the next day.',
+             source='Marriage license and return, Hamilton County'),
+        dict(date='1918-09-12', text='Registered for the WWI draft at 42: manager and president of Merchants Ice and Cold Storage at Freeman and Bank, living at 449 Riddle Road.', source='WWI draft card'),
+        dict(date='1939-02-05', text='Announced a new ice cream plant: J.J. Schmidt, Inc. leased the one-story building at 2140-44 Freeman Avenue, with production to start about May 1.',
+             source='The Cincinnati Enquirer 2/5/1939'),
+        dict(date='1953-05-01', text='Vice president and a director of the Hamilton County Mutual Insurance Company.', source='The Cincinnati Enquirer 5/1/1953'),
+    ],
+    'thomas-j-schmidt': [
+        dict(date='1940-10-16', text='Registered for the draft at 26, giving the ice cream company at 2140 Freeman Avenue as his employer. The card says 6 feet, 175 pounds, brown eyes, brown hair.', source='WWII draft card'),
+        dict(date='1956-12-13', text='He and Ted offered 3,000 chocolate-covered ice cream sticks to orphans going to a free show at the Capitol Theater.', source='The Cincinnati Enquirer 12/13/1956'),
+        dict(date='1998', text='Moved from Price Hill to the Scarlet Oaks Retirement Community in Clifton.', source=OBIT02),
+    ],
+    'ted-schmidt': [
+        dict(date='1925', text='Athens High School yearbook, "The sunshine of our High School": class president, Megaphone business manager, debate, operetta, football, basketball, student council and honor society.',
+             source='Athens High School yearbook, 1925'),
+        dict(date='1940-10-16', text='Registered for the draft at 33 in Scranton, Pennsylvania, while working for G.P. Gundlach of Norwood. The card says 5 feet 9, 165 pounds, blue eyes, brown hair.', source='WWII draft card'),
+        dict(date='1956-12-13', text='He and Papa offered 3,000 chocolate-covered ice cream sticks to orphans going to a free show at the Capitol Theater.', source='The Cincinnati Enquirer 12/13/1956'),
+    ],
+    'fr-robert-schmidt-sj': [
+        dict(date='1925', text='Played clarinet in the Athens High School orchestra.', source='Athens High School yearbook, 1925, page 83'),
+    ],
+    'clara-schmidt-kiefer': [
+        dict(date='1937-08', text='Her parents\' house at 650 Riddle Road, held by J.J. and others in quarter shares, was put in her name on August 24. Six days later it went to a construction company.',
+             source='Hamilton County property card'),
+    ],
+    'joseph-peter-kiefer': [
+        dict(text='His death notice says he was associated with J.J. Schmidt, Inc., the makers of Sterling ice cream. Some 30 years earlier he had been general manager of the Vogel Meat Packing Company and president of the Meat Packers Association.',
+             source='The Cincinnati Post 8/7/1958'),
+    ],
+    'michael-richard-schmidt': [
+        dict(text='Graduated from St. Xavier High School, Xavier University and the Salmon P. Chase College of Law, and practiced law in downtown Cincinnati for more than four decades.', source='Obituary, March 2025'),
+        dict(text='Grew up working at his dad\'s business, the J.J. Schmidt Ice Cream Co. near old Crosley Field. He met his wife, Judith Spraul, when both were teenage counselors at Fort Scott Camp.', source='Obituary, March 2025'),
+        dict(text='Gave his time to Legal Aid, Volunteer Lawyers for the Poor, St. Vincent de Paul and reading for the blind.', source='Obituary, March 2025'),
+    ],
+    'william-j-schmidt-ii': [dict(text='Named after his uncle, Fr. William J. Schmidt, SJ.', source=KRIS)],
+    'kristen-schmidt': [dict(date='2007', text='Graduated from the College of Mount St. Joseph.', source=KRIS)],
+    'patrick-oelrich': [
+        dict(date='2007', text='Graduated from the University of Cincinnati.', source=KRIS),
+        dict(date='2015', text='Graduated from the University of Cincinnati law school.', source=KRIS),
+    ],
+}
+for k, v in KRISTEN_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
