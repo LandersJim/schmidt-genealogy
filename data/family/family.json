@@ -15,10 +15,10 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 219,
+   "people": 221,
    "with_page": 73,
-   "stubs": 146,
-   "families": 68,
+   "stubs": 148,
+   "families": 69,
    "places": 145
   }
  },
@@ -6572,6 +6572,18 @@
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
    "extra_timeline": [
     {
+     "event": "A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.",
+     "date": "1976/1977",
+     "source": "Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452"
+      }
+     ]
+    },
+    {
      "event": "Married Bill Schmidt",
      "date": "1980-07-12"
     },
@@ -6598,6 +6610,12 @@
     {
      "event": "Juliane marries",
      "date": "2009-06"
+    }
+   ],
+   "sources": [
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452"
     }
    ]
   },
@@ -23441,11 +23459,32 @@
      "id": "infant-boy-braeuning-1968"
     }
    ],
+   "siblings": [
+    "barbara-braeuning-moore"
+   ],
    "parent_family": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
+   "extra_timeline": [
+    {
+     "event": "Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.",
+     "date": "1974",
+     "source": "Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/171453159"
+    },
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
     }
    ]
   },
@@ -23536,6 +23575,20 @@
     }
    ],
    "parent_family": "f-anthony-matuska+gertrude-albers-matuska",
+   "extra_timeline": [
+    {
+     "event": "Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.",
+     "date": "1974",
+     "source": "Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
@@ -23544,6 +23597,10 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    },
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
     }
    ]
   },
@@ -23709,6 +23766,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "sources": [
@@ -23764,6 +23825,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "sources": [
@@ -24159,6 +24224,20 @@
     "infant-boy-braeuning-1968"
    ],
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "extra_timeline": [
+    {
+     "event": "Graduated from the University of Cincinnati College of Medicine. She is Dr. Mary Patricia Braeuning, a radiologist.",
+     "date": "1988",
+     "source": "Doctor.com",
+     "url": "https://www.doctor.com/Dr-Mary-Braeuning",
+     "links": [
+      {
+       "label": "doctor.com",
+       "url": "https://www.doctor.com/Dr-Mary-Braeuning"
+      }
+     ]
+    }
+   ],
    "about": [
     {
      "event": "Named as a daughter, with her husband Suhas, in her mother Mary Ann Braeuning's obituary.",
@@ -24176,6 +24255,10 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    },
+    {
+     "label": "doctor.com",
+     "url": "https://www.doctor.com/Dr-Mary-Braeuning"
     }
    ]
   },
@@ -24229,6 +24312,101 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    }
+   ]
+  },
+  {
+   "id": "barbara-braeuning-moore",
+   "name": {
+    "full": "Barbara Braeuning Moore",
+    "display": "Bobbi Moore",
+    "given": "Barbara",
+    "birth_surname": "Braeuning",
+    "married_surname": "Moore"
+   },
+   "nicknames": [
+    "Bobbi"
+   ],
+   "sex": "F",
+   "birth": {
+    "date": "1923",
+    "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+    "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+     }
+    ]
+   },
+   "death": {
+    "date": "2013-03-03",
+    "age": "89",
+    "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+    "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+     }
+    ]
+   },
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-ambrose-braeuning-sr",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "helen-runser-braeuning",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    }
+   ],
+   "spouses": [
+    {
+     "id": "john-f-moore",
+     "family": "f-john-f-moore+barbara-braeuning-moore"
+    }
+   ],
+   "siblings": [
+    "john-a-braeuning"
+   ],
+   "parent_family": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
+   "about": [
+    {
+     "event": "Jack Braeuning's sister, and the wife of a veterinarian, Dr. John F. Moore.",
+     "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+     "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+    }
+   ]
+  },
+  {
+   "id": "john-f-moore",
+   "name": {
+    "full": "John F. Moore",
+    "display": "John Moore",
+    "given": "John",
+    "middle": "F.",
+    "birth_surname": "Moore"
+   },
+   "sex": "M",
+   "stub": true,
+   "spouses": [
+    {
+     "id": "barbara-braeuning-moore",
+     "family": "f-john-f-moore+barbara-braeuning-moore"
     }
    ]
   }
@@ -26995,6 +27173,13 @@
    }
   },
   {
+   "id": "f-john-f-moore+barbara-braeuning-moore",
+   "partners": [
+    "john-f-moore",
+    "barbara-braeuning-moore"
+   ]
+  },
+  {
    "id": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
    "partners": [
     "john-ambrose-braeuning-sr",
@@ -27004,6 +27189,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
