@@ -464,3 +464,53 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .star .kind::after{content:" \2192"}
 .star b{display:block;font:700 21px/1.2 var(--serif);margin:2px 0 4px}
 .star:hover b{text-decoration:underline}
+
+/* how are they related */
+.kinlink{display:inline-block;padding:4px 0;color:var(--gold);font-weight:600}
+.kinpick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:end;max-width:860px;margin-top:20px}
+.kinbox{position:relative}
+.kinbox label{display:block;font-size:15px;font-weight:600;margin-bottom:4px}
+.kinfield{display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;border-radius:12px;background:var(--card);color:var(--ink);border:2px solid transparent}
+.kinfield:focus-within{border-color:var(--gold)}
+.kinfield .av{width:42px;height:42px;flex:none;font-size:16px}
+.kinfield input{flex:1;border:0;padding:0;min-height:42px;background:none;color:inherit;font:600 18px var(--sans);outline:none;text-overflow:ellipsis}
+#kinswap{width:48px;height:48px;padding:0;justify-content:center;margin-bottom:5px}
+#kinswap svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kinlist{position:absolute;z-index:15;top:100%;left:0;right:0;margin:6px 0 0;padding:6px;list-style:none;max-height:min(340px,42vh);overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.kinlist li{display:flex;align-items:center;gap:10px;min-height:48px;padding:5px 8px;border-radius:8px;cursor:pointer;line-height:1.25}
+.kinlist li.none{cursor:default;color:var(--muted)}
+.kinlist .av{width:36px;height:36px;flex:none;font-size:14px}
+.kinlist small{display:block;color:var(--muted);font-size:14px}
+.kinlist li[aria-selected=true],.kinlist li[data-i]:hover{background:light-dark(#f6e7c3,#3a3220)}
+.kinsay{max-width:44em}
+.kinsay h2{margin:0 0 12px;font-size:clamp(25px,3.4vw,38px);line-height:1.15;outline:none;text-wrap:balance}
+.kinsay p{margin:0 0 8px}
+.kindoubt{margin-top:14px;padding:12px 16px;border:2px dashed var(--muted);border-radius:12px;font-size:16px}
+.kindoubt p{margin:4px 0 0}
+.kinchart{margin:28px 0 0}
+.kinmap{position:relative}
+.kinmap svg{position:absolute;inset:0;overflow:visible}
+.kinmap path{fill:none;stroke:var(--muted);stroke-width:2}
+.kinmap path.wed{stroke:var(--gold);stroke-width:5}
+.kinmap path.guess{stroke-dasharray:6 5}
+.kp{position:absolute;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4px 6px;border-radius:10px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.18;overflow:hidden}
+.kp b{font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.kp small{font-size:13px;color:var(--muted)}
+.kp.end{background:var(--gold);border-color:var(--gold);color:#1b1f1c}
+.kp.end small{color:#3d3520}
+.kp:hover{border-color:var(--link)}
+.kinkey{display:flex;flex-wrap:wrap;gap:6px 20px;margin:18px 0 0;font-size:14px;color:var(--muted)}
+.kinkey span{display:flex;align-items:center;gap:8px}
+.kinkey i{width:26px;border-top:2px solid var(--muted)}
+.kinkey i.wed{border-top:5px solid var(--gold)}
+.kinkey i.guess{border-top-style:dashed}
+.kinchart.steps ol{list-style:none;margin:0;padding:0}
+.kinchart.steps .chip{width:fit-content}
+.kinchart.steps .chip.end{background:var(--gold);border-color:var(--gold);color:#1b1f1c}
+.kinchart.steps .chip.end small{color:#3d3520}
+.kinchart.steps .by{display:block;margin-left:22px;padding:7px 0 7px 16px;border-left:2px solid var(--muted);font-size:15px;color:var(--muted)}
+.kinchart.steps .by.guess{border-left-style:dashed}
+.kintry{margin-top:36px}
+.kinsay+.kintry{margin-top:28px}
+.kintry .chip{padding:8px 16px}
+@media(max-width:700px){.kinpick{grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:14px}.kinbox{grid-column:1}.kinpick .kinbox:first-child{grid-row:1}.kinpick .kinbox:last-child{grid-row:2}#kinswap{grid-column:2;grid-row:1/3;align-self:center;margin:22px 0 0}#kinswap svg{transform:rotate(90deg)}.kp b{font-size:14px}}
