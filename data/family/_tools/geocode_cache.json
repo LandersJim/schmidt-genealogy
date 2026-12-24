@@ -765,5 +765,20 @@
   "source": "OpenStreetMap Nominatim",
   "precision": "landmark",
   "osm_type": "amenity/hospital"
+ },
+ "1047 Kreis Ln, Cincinnati, OH": {
+  "lat": 39.111798,
+  "lng": -84.58912,
+  "match": "1047 KREIS LN, CINCINNATI, OH, 45205",
+  "source": "US Census geocoder",
+  "precision": "address"
+ },
+ "Spring Grove Cemetery, Cincinnati, OH": {
+  "lat": 39.177389,
+  "lng": -84.530319,
+  "match": "Spring Grove Cemetery and Arboretum, Cincinnati, Hamilton County, Ohio, United States",
+  "source": "OpenStreetMap Nominatim",
+  "precision": "landmark",
+  "osm_type": "landuse/cemetery"
  }
 }

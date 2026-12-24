@@ -72,6 +72,17 @@ CAPTION_FIXES = {
                                                       'text: "Mrs. O\'Shaughnessy former resident dies ... survived by one daughter Mrs. Thomas Schmidt ... brother H. C. Uihlein"; she died 1971'),
     ('william-p-oshaughnessy-and-marie-uihlein', 8): ('Death notice of Marie O\'Shaughnessy, 1971 (paper not shown)',
                                                       'text: "Marie, widow of the late William O\'Shaughnessy of Lawrenceburg ... sister of Mr. H. C. Uihlein"'),
+    # Settled 2026-12-22 under Jim's rules (best-supported date; mark estimates).
+    ('wenning', 3): ('The Catholic Telegraph 8/16/1917',
+                     'Lizette Goas Wenning died 1917-08-14; 8/16/1917 was a Thursday, the Telegraph day; 1919 is a typo (Q59)'),
+    ('eugene-oshaughnessy', 5): ('The Aurora Bulletin, about 1934 (estimated)',
+                                 'the story mentions Seagram and repeal, so about 1934 (Q72, estimate)'),
+    ('eugene-oshaughnessy', 6): ('The Aurora Bulletin, about 1934 (estimated)',
+                                 'same clipping as image 5 (Q72, estimate)'),
+    ('papa', 15): ('Tennis team photo, probably from a Xavier or St. Xavier yearbook (year unknown)',
+                  'seated: Dorsey, Schmidt, McMullen; the 1943 caption belongs to the wedding clipping next to it (Q84, estimate)'),
+    ('jj-schmidt', 7): ('Cincinnati Post 8/4/1956',
+                        'his 80th birthday and 50th anniversary were in 1956 (born 1876, married 1906) (Q73)'),
 }
 
 # Kind of item, from the fixed caption or the image text. First match wins.

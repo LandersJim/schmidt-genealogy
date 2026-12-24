@@ -111,6 +111,8 @@ p('evanswood-place-621', '621 Evanswood Place, Cincinnati', 'residence', 'cincin
 p('ridge-ave-6201', '6201 Ridge Ave, Cincinnati', 'residence', 'pleasant-ridge', '6201 Ridge Ave, Cincinnati, OH', 'address')
 p('montgomery-rd-6441', '6441 Montgomery Rd, Pleasant Ridge', 'residence', 'pleasant-ridge', '6441 Montgomery Rd, Cincinnati, OH', 'address')
 p('montgomery-rd-6659', '6659 Montgomery Rd, Apt 1, Cincinnati', 'residence', 'pleasant-ridge', '6659 Montgomery Rd, Cincinnati, OH', 'address')
+p('kreis-lane-1047', '1047 Kreis Lane, Cincinnati', 'residence', 'price-hill', '1047 Kreis Ln, Cincinnati, OH', 'address',
+  note='Papa and Rosemary\'s home in the 1950 census.')
 p('michael-dr-6524', '6524 Michael Drive, Cincinnati', 'residence', 'cincinnati', '6524 Michael Dr, Cincinnati, OH', 'address')
 p('grandin-road-3640', '3640 Grandin Road, Cincinnati', 'residence', 'hyde-park', '3640 Grandin Rd, Cincinnati, OH', 'address')
 p('earlsview-court-3845', '3845 Earlsview Court, Cincinnati', 'residence', 'cincinnati', '3845 Earlsview Ct, Cincinnati, OH', 'address')
@@ -204,6 +206,7 @@ p('mater-dei-chapel', 'Mater Dei Chapel, College of Mount St. Joseph', 'church',
 p('st-marys-cemetery', "St. Mary's Cemetery, St. Bernard, OH", 'cemetery', 'st-bernard', 'St. Mary Cemetery, St. Bernard, OH', 'landmark')
 p('st-joseph-cemetery', 'St. Joseph Cemetery, Price Hill, Cincinnati', 'cemetery', 'price-hill', 'St. Joseph New Cemetery, Cincinnati, OH', 'landmark',
   note='Assumed to be St. Joseph New Cemetery (with its mausoleum); there is also an older St. Joseph Cemetery on W. 8th St.')
+p('spring-grove-cemetery', 'Spring Grove Cemetery, Cincinnati', 'cemetery', 'cincinnati', 'Spring Grove Cemetery, Cincinnati, OH', 'landmark')
 p('greendale-cemetery', 'Greendale Cemetery, Greendale, IN', 'cemetery', 'greendale-in', 'Greendale Cemetery, Greendale, IN', 'landmark')
 p('st-james-cemetery-white-oak', 'St. James Cemetery, White Oak, OH', 'cemetery', 'white-oak', 'St. James Cemetery, White Oak, Cincinnati, OH', 'landmark')
 p('gate-of-heaven-cemetery', 'Gate of Heaven Cemetery, Montgomery, OH', 'cemetery', 'montgomery', 'Gate of Heaven Cemetery, Cincinnati, OH', 'landmark')
@@ -272,6 +275,7 @@ GEONOTES = {
     'cincinnati-ward-8': 'The 1850 to 1870 censuses numbered the households, not the street addresses.',
     'riddle-road': 'Records that name the road without a house number, or name several houses.',
     'earlsview-court-3845': 'Today\'s street name is Earls Court View.',
+    'kreis-lane-1047': 'The family notes spell the street "Kries".',
     'ferncraft-drive-3401': 'Today\'s street name is Ferncroft Drive.',
     'stathem-ave-345': 'No number 345 exists on the street today.',
     'harrison-lane-8953': 'This street could not be found on today\'s maps.',
@@ -295,6 +299,7 @@ GEONOTES = {
 
 ALIASES = [
     (r'st\.? joseph old|old st\.? joseph', 'st-joseph-old-cemetery'),
+    (r'spring grove cem', 'spring-grove-cemetery'),
     (r'calvary cemetery, memphis', 'calvary-cemetery-memphis'), (r'mount calvary', 'mount-calvary-cemetery'),
     (r'corpus christi', 'corpus-christi-newport'), (r'^425 vine', 'vine-street-425'), (r'^835 dayton', 'dayton-street-835'),
     (r'^belgium$', 'town-belgium'),
@@ -326,6 +331,7 @@ ALIASES = [
     (r'6441 montgomery', 'montgomery-rd-6441'),
     (r'6659 montgomery', 'montgomery-rd-6659'),
     (r'^montgomery rd apartment', 'montgomery-rd-apartment'),
+    (r'1047 kr(ie|ei)s', 'kreis-lane-1047'),
     (r'michael dr', 'michael-dr-6524'),
     (r'grandin', 'grandin-road-3640'),
     (r'earlsview', 'earlsview-court-3845'),

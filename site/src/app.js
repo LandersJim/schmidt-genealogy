@@ -506,7 +506,7 @@ function person(id, tab = 'life') {
 function personHead(p) {
   const pt = portrait(p);
   const b = year(p.birth?.date), d = year(p.death?.date);
-  const age = b && d ? d - b - (p.birth.date.length > 4 && p.death.date.length > 4 && p.death.date.slice(5) < p.birth.date.slice(5) ? 1 : 0) : null;
+  const age = p.death?.age ? +p.death.age : b && d ? d - b - (p.birth.date.length > 4 && p.death.date.length > 4 && p.death.date.slice(5) < p.birth.date.slice(5) ? 1 : 0) : null;
   const parents = (p.parents || []).map(i => P[i]).filter(Boolean);
   const spouses = (p.spouses || []).map(s => [P[s.id], s]).filter(x => x[0]);
   const intro = [
@@ -1183,6 +1183,7 @@ function censusHouse(h) {
     ${facts.length ? `<ul class="hfacts">${facts.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
     <ul class="hpeople">${h.m.map(m => censusMember(m, h)).join('')}</ul>
     ${h.n ? `<p class="hnote">${esc(h.n)}</p>` : ''}
+    ${h.img ? `<p class="hpage">${h.img.map((f, i) => `<a href="#clip-${esc(f)}" data-clip="${esc(f)}">${i ? 'and the next page' : 'See the census page'}</a>`).join(' ')}</p>` : ''}
     ${raw.length ? `<details><summary>The family notes, word for word</summary>${raw.map(([p, r]) => `<p><b>${esc(p.name.display)}</b> ${esc(r.event || '(no details)')} <span class="muted">${srcFor(r)}</span></p>`).join('')}</details>` : ''}
     ${others.length > 1 ? `<div class="hyears"><span>This household in</span>${others.map(y => y === h.y ? `<b>${y}</b>` : `<a href="#census-${y}-${esc(h.f)}">${y}</a>`).join('')}</div>` : ''}
   </article>`;
@@ -1205,9 +1206,15 @@ function census(y, house) {
     <div class="houses" id="houses"></div>
     <div class="cnext">${i > 0 ? `<a class="btn" href="#census-${years[i - 1]}">\u2190 ${years[i - 1]}</a>` : '<span></span>'}${i < years.length - 1 ? `<a class="btn" href="#census-${years[i + 1]}">${years[i + 1]} \u2192</a>` : ''}</div>
     <div class="ckey"><h3>How to read this</h3>
-      <p>Households are pieced together from the census rows in the family notes, not from the census pages themselves. A name with a <span class="guess">dashed ring</span> isn\u2019t in the notes for that year. It is placed there because of birth, marriage and death dates.</p>
+      <p>Households are pieced together from the census rows in the family notes. Where we have a picture of the census page, the card links to it. A name with a <span class="guess">dashed ring</span> isn\u2019t in the notes or on a census page we have for that year. It is placed there because of birth, marriage and death dates.</p>
       <p>Ages are the ones in the notes, and can be a year off. Where one is far from the birth date, both are shown.</p></div>
   </div></section>`;
+  // open the census page over this one, so closing it brings the reader back to the same house
+  document.getElementById('houses').onclick = e => {
+    const a = e.target.closest('[data-clip]');
+    const file = a && Object.keys(IMG).find(f => f.endsWith('/' + a.dataset.clip + '.png'));
+    if (file && !e.metaKey && !e.ctrlKey) { e.preventDefault(); openLB(file); }
+  };
   const render = () => { document.getElementById('houses').innerHTML = all.filter(h => !censusLine || h.line === censusLine).map(censusHouse).join(''); };
   view.querySelectorAll('.clines button').forEach(b => b.onclick = () => {
     censusLine = b.dataset.l;
@@ -1245,6 +1252,7 @@ const MOVED = {'story-jesuits': 'story-philosopher-and-builder'}; // old address
 function route() {
   if (MOVED[location.hash.slice(1)]) return location.replace('#' + MOVED[location.hash.slice(1)]);
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  if (!lb.hidden) closeLB(); // the Back button also leaves an open clipping
   let nav = h.split('-')[0], keep = false;
   const tab = /^(person|fan|tree|clips)-(.+)$/.exec(h);
   if (tab) { keep = person(tab[2], tab[1] === 'person' ? 'life' : tab[1]); nav = 'family'; }

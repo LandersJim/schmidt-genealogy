@@ -118,12 +118,12 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1944 |  |  | Transferred from the Carlsbad Army Air Field, N.M. to AAF Materiel Command, Wright Field, Dayton, O |  |
 | 1945 |  |  | Connecticut | Tom's birth certificate |
 | 1949 |  |  | Godfather to Michael O'Shaughnessy | The Lawrenceburg Register 4/27/1950 |
-| 1950 |  | 36 | Treasurer - Ice cream mfg; working 60h/wk | 1950 Census |
+| 1950 |  | 36 | 1047 Kries Lane; treasurer - Ice cream mfg; working 60h/wk | 1950 Census |
 | 1961 |  |  |  | Death of Father |
 | 1962 |  |  |  | Death of Mother |
 | 1971-05-28 |  |  | Sam married Paul Benedict at MSJ's Mater Dei Chapel |  |
 | 1978 |  |  |  | Death of Wife |
-| 2002-10-07 |  |  | Died |  |
+| 2002-10-06 | 10/7/2002 |  | Died at Good Samaritan Hospital | The Cincinnati Enquirer 10/15/2002 |
 
 ## Images
 
@@ -142,7 +142,7 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/book-pages/book-pages-09.png) <br>`images/book-pages/book-pages-09.png` | The Lawrenceburg Register 11/18/1948 (William P. O’Shaughnessy) | Book Pages_updated.docx | likely | named in the image text (given name (only adult of that name then)): "essy. both of this city, and three grandchildren, Thomas J. Schmidt; dr., William J. Schmi" |
 | ![](../images/jj-schmidt/jj-schmidt-01.png) <br>`images/jj-schmidt/jj-schmidt-01.png` | Cincinnati Enquirer 22 Nov 1961 | JJ Schmidt.docx | likely | named in the image text (given name (only adult of that name then)): "am J. Schmidt, SJ., Indianapolis, Ted G. Schmidt, Thomas J. Schmidt and Dr. Richard T Schm" |
 | ![](../images/jj-schmidt/jj-schmidt-06.png) <br>`images/jj-schmidt/jj-schmidt-06.png` | Cincinnati Enquirer 5 Aug 1956 | JJ Schmidt.docx | likely | named in the image text (given name (only adult of that name then)): "at the Maketewah Country Club, rciode Ted G. Schmidt, Tom J chmidt and Dr. Richard T. Bony" |
-| ![](../images/jj-schmidt/jj-schmidt-07.png) <br>`images/jj-schmidt/jj-schmidt-07.png` | Cincinnati Post 8/4/1954 | JJ Schmidt.docx | likely | named in the image text (given name (only adult of that name then)): "n of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr. ard T. Schmidt" |
+| ![](../images/jj-schmidt/jj-schmidt-07.png) <br>`images/jj-schmidt/jj-schmidt-07.png` | Cincinnati Post 8/4/1956 | JJ Schmidt.docx | likely | named in the image text (given name (only adult of that name then)): "n of the couple who iwill attend are Ted G. Schmidt) Tom J. Schmidt and Dr. ard T. Schmidt" |
 | ![](../images/jj-schmidt/jj-schmidt-46.png) <br>`images/jj-schmidt/jj-schmidt-46.png` | The Cincinnati Enquirer 10/28/1962 | JJ Schmidt.docx | likely | named in the image text (given name (only adult of that name then)): "1 Mrs. Schmidt is survived y five sons, Ted Gi t, Thomas J. Schmidt and Dr. Richard, 'T. S" |
 | ![](../images/oshaughnessy-brothers/oshaughnessy-brothers-21.png) <br>`images/oshaughnessy-brothers/oshaughnessy-brothers-21.png` | The Lawrenceburg Press 6/23/1949 | O_Shaughnessy Brothers.docx | likely | named in the image text (given name (only adult of that name then)): "m Kien, brother. of ooo i the bridegroom, and Me. Thomas J. Schmidt of Cincingati, brother" |
 | ![](../images/papa/papa-01.png) <br>`images/papa/papa-01.png` | XU yearbook pg 111, 1935 | Papa.docx | likely | from Papa.docx; named in the image text (given name): "lder, who ran to the Loyola five-yard line and fumbled, Tom Schmidt pounced upon the oval," |
@@ -154,7 +154,7 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/papa/papa-12.png) <br>`images/papa/papa-12.png` | Enquirer 20 Oct 1943 | Papa.docx | likely | from Papa.docx; named in the image text (given name): "Lieutenant Thomas J, Schmidt, 6577 Elizabeth Place, a graduate of Xavier Universi" |
 | ![](../images/papa/papa-13.png) <br>`images/papa/papa-13.png` | St. X HS 1931 | Papa.docx | likely | from Papa.docx; named in the image text (given name): "Daddy dic it}. THOMAS SCHMID! “Toa” Football "30-51; Basketball, "30 31: Tennis, "" |
 | ![](../images/papa/papa-14.png) <br>`images/papa/papa-14.png` | St. X HS 1931 | Papa.docx | likely | from Papa.docx; named in the image text (given name): "THOMAS \|. SCHMIDT A fast, heady forward. Most of the plays ended up wi" |
-| ![](../images/papa/papa-15.png) <br>`images/papa/papa-15.png` | The Lawrenceburg Press 3/19/1943 | Papa.docx | likely | from Papa.docx |
+| ![](../images/papa/papa-15.png) <br>`images/papa/papa-15.png` | Tennis team photo, probably from a Xavier or St. Xavier yearbook (year unknown) | Papa.docx | likely | from Papa.docx |
 | ![](../images/papa/papa-16.png) <br>`images/papa/papa-16.png` | The Lawrenceburg Press 3/19/1943 | Papa.docx | likely | from Papa.docx; named in the image text (given name): ". William P. O'Shaughnessy, Oakey Avenuc, and Lt. Thomas J. Schmide, U.S. Army, son of Mr." |
 | ![](../images/papa/papa-17.png) <br>`images/papa/papa-17.png` | The Cincinnati Post 7/15/1944 | Papa.docx | likely | from Papa.docx |
 | ![](../images/rosemary-schmidt/rosemary-schmidt-05.png) <br>`images/rosemary-schmidt/rosemary-schmidt-05.png` | The Lawrenceberg Register 8/18/1943 | Rosemary Schmidt.docx | likely | named in the image text (given name): "P. O'Shaughnessy, will become the bride of Lieut, Thomas J. Sehmidt,\| U. S. army, son of M" |

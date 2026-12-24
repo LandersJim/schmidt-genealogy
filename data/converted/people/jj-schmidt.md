@@ -166,7 +166,6 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1911 |  |  | Became secretary of the Bauer Co | The Cincinnati Enquirer 10/19/1911 |
 | 1912 |  | 36 | Birth of Bill |  |
 | 1913 |  | 37 | Birth of Tom |  |
-| 1917 |  |  | Registered for WWI draft | WWI draft card |
 | 1917-10-07 |  |  | Resigned from French Bros. Bauer Company to become manager of the Merchants' Cold Storage on Freeman Ave | The Enquirer 10/7/1917; Cincinnati Post 1/3/1918 |
 | 1918-01-04 |  |  | Choosen for a jury trail for James Brown vs State of Ohio for the death of Sabin Hollister in  Longview Hospital | Cincinnati Post 1/4/1918 |
 | 1918-09-23 |  | 42 | Birth of Dick |  |
@@ -192,7 +191,6 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1940 |  | 64 | Elizabeth Place, owns home, home value $10,000; highest graded completed - college 3yr; Propietor, Ice cream, Employer, worked 38 hrs/wk in 1939, works 52 hr/wk, Income $0 | 1940 Census |
 | 1950 |  | 74 | Elizabeth Place; Propietor, Ice cream, Wholesale Retail, Employer, 40 hrs/wk | 1950 Census |
 | 1956 |  |  | Sold house on Elizabeth Place |  |
-|  |  |  | Vice President & Director of Hamilton Mutual Insurance Co of Cincinnati |  |
 | 1961 |  |  | Retired from Vice President & Director of Paramount Savings and Loan Association (5007 Reading Road, Bond Hill) | The Cincinnati Enquirer 8/11/1961 |
 |  |  |  | Director of International Association of Ice Cream Manufactures |  |
 |  |  |  | Member of National Dairy Council |  |
@@ -263,7 +261,7 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/jj-schmidt/jj-schmidt-04.png) <br>`images/jj-schmidt/jj-schmidt-04.png` | https://www.google.com/books/edition/Manufactured_Milk_Products_Journal/sAp-GjUlT4oC?hl=en&gbpv=1&dq=j.j.+schmidt+ice+cream+co&pg=RA19-PA16&printsec=frontcover | JJ Schmidt.docx | likely | from JJ Schmidt.docx |
 | ![](../images/jj-schmidt/jj-schmidt-05.png) <br>`images/jj-schmidt/jj-schmidt-05.png` | Cincinnati Enquirer 5 Aug 1956 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "An Adventure in Eating Pleasure J. J. SCHMIDT, INC. STERLING ICE CREAM and Snowman Novelti" |
 | ![](../images/jj-schmidt/jj-schmidt-06.png) <br>`images/jj-schmidt/jj-schmidt-06.png` | Cincinnati Enquirer 5 Aug 1956 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "te his 80th birthday on the same day, is president of J. J. Schmidt, Inc, 2133 Central Ave" |
-| ![](../images/jj-schmidt/jj-schmidt-07.png) <br>`images/jj-schmidt/jj-schmidt-07.png` | Cincinnati Post 8/4/1954 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "}, brate his 80th birthday - same day, is president of J. J Schmidt Inc., 2133 Central ave" |
+| ![](../images/jj-schmidt/jj-schmidt-07.png) <br>`images/jj-schmidt/jj-schmidt-07.png` | Cincinnati Post 8/4/1956 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "}, brate his 80th birthday - same day, is president of J. J Schmidt Inc., 2133 Central ave" |
 | ![](../images/jj-schmidt/jj-schmidt-13.png) <br>`images/jj-schmidt/jj-schmidt-13.png` | The Catholic Telegraph 10/28/1926 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "Se] —————————— TS Se > ee ee Gee OF ew OE PE ee J. J. SCHMIDT Mr. J. J. Schmidt, general m" |
 | ![](../images/jj-schmidt/jj-schmidt-15.png) <br>`images/jj-schmidt/jj-schmidt-15.png` | Cincinnati Enquirer 4/16/1937 | JJ Schmidt.docx | likely | from JJ Schmidt.docx; named in the image text (initials): "loff, President of the A. C. Construction Company, by J. J. Schmidt, executor of the Angel" |
 | ![](../images/jj-schmidt/jj-schmidt-16.png) <br>`images/jj-schmidt/jj-schmidt-16.png` | Cincinnati Enquirer 1/26/1929 | JJ Schmidt.docx | likely | from JJ Schmidt.docx |

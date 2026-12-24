@@ -53,8 +53,8 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
-| 1841-05 | May 1841 | 0 | Born in Hannover, Lower Saxony, Germany to (unknown parents) | Census |
-| 1867-03-16 | 3/16/1867 | 26 | Emigrated to New York, NY; occupation - butcher; depature port Bremen, Germany & Southampton, England; ship - Union |  |
+| 1841-05 | May 1841 | 0 | Born in Hannover, Lower Saxony, Germany to John Schmidt (mother unknown) | Census; Death certificate |
+| 1867-03-16 | 3/16/1867 | 26 | Emigrated to New York, NY; occupation - butcher; depature port Bremen, Germany & Southampton, England; ship - Union | Passenger list, 16 Mar 1867 |
 | 1869 |  | 28 | lab h.w.s. Ravine n. of Browne | 1869-1872 City Directory |
 | 1874 |  | 33 | Married Eugel Nadermann |  |
 | 1876 |  | 35 | Naturalized | 1920 Census |
