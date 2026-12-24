@@ -11,9 +11,7 @@ Numbers: new questions take the next free number (next: Q97).
 
 Each question gives the background, what the sources say, what the site shows now, and my suggestion. Answer by number (for example "Q58: yes").
 
-- **Q94. When Bill's Vietnam service began.** Your list says 1928 to 1972. 1928 must be a typo, and 1968 doesn't fit either if he graduated from Xavier in June 1969. A May 1971 Enquirer story calls him "Lt.", so the promotion to captain likely came after that. *The site says he served until 1972, as a captain in logistics, with no start year.* **Question:** what year did it start?
 - **Q95. Angela Braeuning's name.** It comes from Find a Grave (memorial 193768200), not from a birth certificate, and the death certificate says only "Infant". *The site still shows Angela.* **Question:** keep the name, or change it to "Infant girl"?
-- **Q96. Mary Beth's graduation year at the College of Mount St. Joseph.** The 1976-77 yearbook lists her with the seniors, in nursing, so 1977 is likely. *The site shows the yearbook listing, and the graduation without a year.* **Question:** was it 1977?
 - **Q81. New relatives found in the research.** The research turned up about 20 people who aren't in the family data yet: Emma Daly's brothers and sisters and her father's second wife, Henriette Wenning's husband and children, Louis Wenning's wife and sons, the parents of Philippus and Catharine Uihlein, some Bruhl cousins, and a possible sister of Peter O'Shaughnessy. Each one is set out in [q81-people-to-review.md](research/q81-people-to-review.md) with the relationship, the evidence, how sure I am (45% to 90%) and a link to the source. *The site shows none of them.* **Suggestion:** add the ones at 85% or more (Carrie and Joseph Daly, John B. Daly, John Bruhl Fanger) and the "probably" ones you're comfortable with. Reply "Q81: add ..." or "all".
 ## For Kristen
 
@@ -71,6 +69,8 @@ These are in the data now. Tell me only if any is wrong.
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
 - **Q16.** Juliane and Larry Brown married in **June 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** The grandchildren's birth years stay off the site and out of the published data, Jack's and Quincy's included. *(Jim, 2026-12-22)*
+- **Q94.** Bill served in Vietnam from 1968 to 1972 (1928 was a typo). His June 1969 Xavier graduation stays. *(Jim, 2026-12-24)*
+- **Q96.** Mary Beth graduated from the College of Mount St. Joseph in 1977. *(Jim, 2026-12-24)*
 - **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*
 - **Kristen's December 2026 answers.** **Q4:** Gerhardt's 1923 death certificate names his father as John Schmidt, born in Germany, and gives his mother's maiden name as "Unknown". His home town is still not known. **Q29:** Bill is named after his uncle, Fr. William J. Schmidt, SJ. **Q45 (part):** Pat is Patrick Ray Oelrich, born 1984-08-23. **Q63:** the four youths clipping is the Enquirer of 4/28/1949. **Q87:** "1047 Kries" is 1047 Kreis Lane, Cincinnati, now pinned. **Q88:** the 1940 census page shows two children and a father-in-law at the Meyers', not three children. Also corrected: Bill graduated from Xavier in 1969 (not 1968), and Papa died on October 6, 2002 (not October 7).
 **Settled by Jim's three rules (2026-12-22).** In `family.json` each item carries its source and link; "probably" and estimates are marked.

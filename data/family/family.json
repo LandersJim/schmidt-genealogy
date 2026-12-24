@@ -6458,6 +6458,10 @@
    "parent_family": "f-thomas-j-schmidt+rosemary-oshaughnessy-schmidt",
    "extra_timeline": [
     {
+     "event": "Began his service in Vietnam, which lasted until 1972.",
+     "date": "1968"
+    },
+    {
      "event": "Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.",
      "date": "1972"
     }
@@ -6516,7 +6520,7 @@
      "text": "Graduated from Summit Country Day"
     },
     {
-     "date": "?",
+     "date": "1977",
      "text": "Graduated from the College of Mount St. Joseph"
     }
    ],

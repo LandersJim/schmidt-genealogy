@@ -984,10 +984,11 @@ for k, v in KRISTEN_FACTS.items():
 # ---------------------------------------------------------------------------
 # Jim's corrections, 2026-12-24. No source is given where the only source is Jim: people and
 # note documents are never shown as sources on the site.
-# Bill's start date in Vietnam is left out until Jim confirms it.
+# Bill's Vietnam service: 1968 to 1972 (Jim confirmed 1968, knowing the June 1969 graduation).
 # ---------------------------------------------------------------------------
 JIM_FACTS = {
     'william-j-schmidt-ii': [
+        dict(date='1968', text='Began his service in Vietnam, which lasted until 1972.'),
         dict(date='1972', text='Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.'),
     ],
     'mary-beth-braeuning-schmidt': [
