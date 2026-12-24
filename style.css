@@ -385,6 +385,8 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .hpeople .off{margin-left:8px;font-size:14px;color:var(--muted)}
 .hpeople p{margin:1px 0 0;font-size:15px;color:var(--muted)}
 .hpeople .guess .av{outline:2px dashed var(--muted);outline-offset:1px}
+.hpage{font-size:15px;margin:10px 0 0}
+.hpage a+a::before{content:'\00b7';display:inline-block;margin:0 6px}
 .hnote{font-size:15px;margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line)}
 .house details{margin-top:8px;font-size:15px}
 .house summary{cursor:pointer;color:var(--link);font-weight:600;padding:10px 0}
