@@ -31,6 +31,18 @@ const XAV = {
     return {hs: /Xavier[!,.]?\s+(High|Wirh)/i.test(o), xu: /Xavier\s+Univers|Xavier College/i.test(o)};
   }
 };
+/* Mount St. Joseph was an academy for girls and a college on the same hill. A row naming the academy, or a girl under 18, goes to the
+   academy; the rest go to the college. A row that names both shows on both. */
+const MSJ = {
+  any: /mount st\.? jose?ph|mount st\.? joesph|\bMSJ\b|mater dei|mother seton journal/i,
+  of(t, age) {
+    if (!this.any.test(t)) return {};
+    const academy = /academy/i.test(t) || (age != null && age < 17);
+    return {academy, college: !academy || /College of Mount/i.test(t)};
+  }
+};
+const MSJ_COLLEGE_IMG = ['images/rosemary-schmidt/rosemary-schmidt-15.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-44.png', 'images/sam/sam-01.png', 'images/sam/sam-02.png', 'images/sam/sam-04.png'];
+const MSJ_ACADEMY_IMG = ['images/rosemary-schmidt/rosemary-schmidt-01.png', 'images/rosemary-schmidt/rosemary-schmidt-02.png', 'images/rosemary-schmidt/rosemary-schmidt-03.png'];
 window.INST = [
   /* ---- schools ---- */
   {id: 'xavier', group: 'school', name: 'Xavier University',
@@ -55,15 +67,23 @@ window.INST = [
     hist: /xavier|athen/i},
   {id: 'summit', group: 'school', name: 'The Summit Country Day School', where: 'Hyde Park, Cincinnati',
     rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Mary Beth Braeuning, graduated from Summit in 1973.', 'So far the notes have only this one Summit connection. Yearbook pages or clippings would fill this page out.']},
-  {id: 'msj', group: 'school', name: 'Mount St. Joseph', where: 'Delhi Township, west of Cincinnati',
-    rx: /mount st\.? joseph|\bMSJ\b|mater dei/i, places: ['mater-dei-chapel'], ocr: /Mount St\.? Joseph|Mater Dei/i,
-    about: ['The Sisters of Charity\u2019s academy and college on the hill above the Ohio River. Both O\u2019Shaughnessy sisters went to the academy: Celeste around 1930, and Rosemary, who graduated in 1934 with a scholarship to the college. Papa\u2019s sister Betty graduated from the college magna cum laude in 1949.', 'Papa\u2019s daughter Mary Anne (\u201cSam\u201d) was married in its Mater Dei Chapel in 1971 by her three Jesuit uncles.']},
+  {id: 'msj', group: 'school', name: 'College of Mount St. Joseph', where: 'Delhi Township, west of Cincinnati. Now Mount St. Joseph University',
+    sources: [['Mount St. Joseph University', 'https://www.msj.edu/about/history-and-heritage/'], ['Wikipedia: Mount St. Joseph University', 'https://en.wikipedia.org/wiki/Mount_St._Joseph_University']],
+    test: (t, age) => MSJ.of(t, age).college, places: ['mater-dei-chapel'],
+    img: (f, i, text) => /College of Mount St\.? Joseph|Mount St\.? Joseph College|Mater Dei/i.test(text && text[f] || '') || MSJ_COLLEGE_IMG.includes(f),
+    about: ['Five women in the family graduated from here, across three generations: Rosemary O\u2019Shaughnessy in 1938, Papa\u2019s sister Betty in 1949, Rosemary\u2019s daughter Mary Anne (\u201cSam\u201d) in 1970, Bill\u2019s wife Mary Beth, and their daughter Kristen in 2007.',
+      'The Sisters of Charity of Cincinnati opened the college in 1920 with 20 students, beside their <a href="#inst-msj-academy">academy for girls</a> on the hill above the Ohio River. It moved to its own campus nearby in 1962 and took the name Mount St. Joseph University in 2014.',
+      'Sam was married in its Mater Dei Chapel in 1971 by her Jesuit uncles.']},
+  {id: 'msj-academy', group: 'school', name: 'Mount St. Joseph Academy', where: 'Delhi Township, west of Cincinnati',
+    test: (t, age) => MSJ.of(t, age).academy,
+    img: (f, i, text) => /Mount St\.? Joseph Academy/i.test(text && text[f] || '') || MSJ_ACADEMY_IMG.includes(f),
+    about: ['The Sisters of Charity\u2019s girls\u2019 school on the hill above the Ohio River. Both O\u2019Shaughnessy sisters came here from Lawrenceburg: Celeste around 1930, and Rosemary, who graduated in 1934 with a scholarship to the <a href="#inst-msj">College of Mount St. Joseph</a> next door.']},
   {id: 'notre-dame', group: 'school', name: 'Notre Dame schools', where: 'Cincinnati, Newport and South Bend',
     rx: /notre dame/i,
     about: ['Several family members went to schools named for Notre Dame: the Sisters of Notre Dame de Namur\u2019s academies in Cincinnati, the Academy of Notre Dame of Providence in Newport, Mount Notre Dame Academy, and the University of Notre Dame in Indiana. The rows below say which one each person attended.']},
   {id: 'uc', group: 'school', name: 'University of Cincinnati', where: 'Clifton, Cincinnati',
     rx: /university of cincinnati|\bUC\b/i, paper: /University of Cincinnati/i,
-    about: ['Medical school, art school and night school for the family: Dr. Richard Schmidt graduated from its College of Medicine and later taught there, Celeste O\u2019Shaughnessy studied applied arts, and Ted Schmidt took evening business courses.']},
+    about: ['Medical school, art school and night school for the family: Dr. Richard Schmidt graduated from its College of Medicine and later taught there, Celeste O\u2019Shaughnessy studied applied arts, and Ted Schmidt took evening business courses. In our own time, Jim Landers graduated in June 2004 and Patrick Oelrich in 2007, and Patrick finished law school here in 2015.']},
   {id: 'villa-madonna', group: 'school', name: 'Villa Madonna', where: 'Covington and Villa Hills, Kentucky',
     rx: /villa madonna|thomas mo+re/i, ocr: /Villa Madonna/i,
     about: ['Villa Madonna Academy and Villa Madonna College, which became Thomas More College in 1968. Celeste O\u2019Shaughnessy chaired the college\u2019s art department, and her aunt Mother Celeste was a trustee.']},
@@ -226,11 +246,12 @@ window.STORIES = [
         'Fifteen years later the brothers stood together at the altar for their niece. In May 1971 Papa\u2019s daughter [[mary-ann-schmidt-benedict|Mary Anne]] married Paul Benedict in the Mater Dei Chapel at {{msj|Mount St. Joseph}}. Fr. William performed the ceremony, and Fr. Robert assisted.']},
     ]},
 
-  {id: 'wars', title: 'The family at war', years: '1863\u20131956',
-    dek: 'A signalman in France, a surgeon in Serbia, three brothers in uniform, an Army nurse behind the front lines, and a paratrooper who came down in Normandy on D-Day.',
-    people: ['wilhelm-wenning', 'dr-theodore-wenning', 'laura-wenning', 'eugene-oshaughnessy', 'thomas-j-schmidt', 'ted-schmidt', 'dr-richard-schmidt', 'peg-manchester-schmidt', 'william-peter-oshaughnessy-ii', 'lawrence-oshaughnessy', 'julius-p-uihlein-iii', 'agnes-haverscek-oshaughnessy', 'john-a-braeuning'],
+  {id: 'wars', title: 'The family at war', years: '1863\u20131972',
+    dek: 'A signalman in France, a surgeon in Serbia, three brothers in uniform, an Army nurse behind the front lines, a paratrooper who came down in Normandy on D-Day, and Bill in Vietnam.',
+    people: ['wilhelm-wenning', 'dr-theodore-wenning', 'laura-wenning', 'eugene-oshaughnessy', 'thomas-j-schmidt', 'ted-schmidt', 'dr-richard-schmidt', 'peg-manchester-schmidt', 'william-peter-oshaughnessy-ii', 'lawrence-oshaughnessy', 'julius-p-uihlein-iii', 'agnes-haverscek-oshaughnessy', 'john-a-braeuning', 'william-j-schmidt-ii'],
     // who the story is really about, with the line shown at the top of their page
     about: {
+      'william-j-schmidt-ii': 'A captain who worked in logistics in Vietnam.',
       'wilhelm-wenning': 'He was entered on the Civil War draft rolls in 1863, at about 41.',
       'dr-theodore-wenning': 'A volunteer surgeon with the Serbian army in 1913, then an Army doctor in World War I.',
       'eugene-oshaughnessy': 'A signalman in France in 1918, whose son was born nine days after the Armistice.',
@@ -293,6 +314,10 @@ window.STORIES = [
         '[[lawrence-oshaughnessy|Lawrence O\u2019Shaughnessy]], William Jr.\u2019s younger brother, took a Navy commission after finishing his engineering degree in 1944. He spent 14 months at sea as a gunnery officer on the destroyer USS <i>Hopewell</i> with the Third Fleet. His ship operated in Japanese waters after the surrender and was back in Washington State that November.',
         'In Lawrenceburg, Victor\u2019s wife [[agnes-haverscek-oshaughnessy|Agnes]] directed the women\u2019s division of the county\u2019s Civilian Defense Council. She recruited drivers, nurses\u2019 aides and emergency food workers.',
         'On Mary Beth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
+      // Bill's start date and unit are left out until Jim confirms them
+      {h: 'Bill in Vietnam', imgs: ['images/sam/sam-04.png'], text: [
+        'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, and he served in Vietnam with the Air Force until 1972. He worked in logistics and held the rank of captain.',
+        'In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.']},
     ]},
 
   {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl, physician and poet', years: '1826\u20131903',

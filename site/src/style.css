@@ -174,9 +174,6 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .clip figcaption b{display:block;font-size:15px}
 .clip .who{color:var(--muted);font-size:13px;margin-top:4px}
 .badge{display:inline-block;font-size:13px;font-weight:600;border-radius:4px;padding:0 6px;margin-left:4px}
-.badge.confirmed{background:light-dark(#d5ecdc,#1f4630)}
-.badge.likely{background:light-dark(#f3e5bf,#4a3c18)}
-.badge.named{background:light-dark(#dfe3f3,#2c3352)}
 .clip .kind{float:right;font-size:13px;color:var(--muted);text-transform:capitalize}
 .lightbox details{margin-top:12px;background:rgba(255,255,255,.06);border-radius:8px;padding:10px 12px}
 .lightbox summary{cursor:pointer;font-weight:600;min-height:32px}
@@ -464,3 +461,8 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .star .kind::after{content:" \2192"}
 .star b{display:block;font:700 21px/1.2 var(--serif);margin:2px 0 4px}
 .star:hover b{text-decoration:underline}
+/* timeline entries that open a clipping */
+.evclip{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.evclip:hover{color:var(--link)}
+.cliplink{white-space:nowrap}span.cliplink{white-space:normal}
+span.cliplink a{display:inline-block;padding:2px 7px}

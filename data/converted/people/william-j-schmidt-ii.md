@@ -43,8 +43,8 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | ? | ? |  | Vietnam |  |
 | 1978-03-12 |  | 32 | Mom died |  |
 | ? | ? |  | Grad school |  |
-| 1980-07-12 |  | 34 | Married |  |
-| 1981-06-05 |  | 35 | Laura born |  |
+| 1980-07-12 |  | 34 | Married Mary Beth Braeuning |  |
+| 1982-06-05 | 1981-06-05 | 36 | Laura born |  |
 | 1984-11-30 |  | 38 | Kristen born |  |
 | 1986-02-12 |  |  | Juliane born |  |
 | 2002 |  |  | Papa died |  |

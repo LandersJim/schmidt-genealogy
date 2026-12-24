@@ -4,6 +4,9 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 `#home`, `#fan` (Dad), `#fan-<id>`, `#person-<id>`, `#people`, `#wall`, `#map`, `#xavier`, `#later`.
 
 - `src/`: index.html, style.css, app.js (no build step, no libraries).
+- `tools/clip_subjects.json`: who each clipping is really about. A person page shows a clipping only when they are a subject of it, not when it just names them.
+- `tools/row_clips.json`: clippings for timeline entries that the build can't match by paper and date, plus matches to leave out.
+- Sources that are only a person, a note document or the family tree are not shown (`clean_source` in build.py).
 - `tools/build.py`: reads `converted/` + `data/family.json`, writes `dist/` (data/site.json, web-sized JPEGs in img/, copies src/).
 - `tools/portraits.json`: hand-picked portrait crops per person (fractions of the source image).
 

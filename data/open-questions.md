@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-24 with Kristen's answers. On 2026-12-22 Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
 
-Numbers: new questions take the next free number (next: Q94).
+Numbers: new questions take the next free number (next: Q97).
 
 ---
 
@@ -11,13 +11,15 @@ Numbers: new questions take the next free number (next: Q94).
 
 Each question gives the background, what the sources say, what the site shows now, and my suggestion. Answer by number (for example "Q58: yes").
 
+- **Q94. When Bill's Vietnam service began.** Your list says 1928 to 1972. 1928 must be a typo, and 1968 doesn't fit either if he graduated from Xavier in June 1969. A May 1971 Enquirer story calls him "Lt.", so the promotion to captain likely came after that. *The site says he served until 1972, as a captain in logistics, with no start year.* **Question:** what year did it start?
+- **Q95. Angela Braeuning's name.** It comes from Find a Grave (memorial 193768200), not from a birth certificate, and the death certificate says only "Infant". *The site still shows Angela.* **Question:** keep the name, or change it to "Infant girl"?
+- **Q96. Mary Beth's graduation year at the College of Mount St. Joseph.** *The site lists it without a year.* **Question:** what year was it?
 - **Q81. New relatives found in the research.** The research turned up about 20 people who aren't in the family data yet: Emma Daly's brothers and sisters and her father's second wife, Henriette Wenning's husband and children, Louis Wenning's wife and sons, the parents of Philippus and Catharine Uihlein, some Bruhl cousins, and a possible sister of Peter O'Shaughnessy. Each one is set out in [q81-people-to-review.md](research/q81-people-to-review.md) with the relationship, the evidence, how sure I am (45% to 90%) and a link to the source. *The site shows none of them.* **Suggestion:** add the ones at 85% or more (Carrie and Joseph Daly, John B. Daly, John Bruhl Fanger) and the "probably" ones you're comfortable with. Reply "Q81: add ..." or "all".
 ## For Kristen
 
 The same layout: background, what we have, what the site shows, and my guess.
 
 - **Q39. Arthur Bruhl's mother.** Arthur G. Bruhl was born 5 Sep 1880 to Charles W. Bruhl. The family tree shows his mother as Kittie Deepe, but Charles married Kittie only in 1885. His first wife, Phillie (Philomena) Feldman, died in 1884, and Arthur's city birth record names his mother as Philomena Feldman. *The site follows the tree (Arthur under Kittie), with a note about the record.* **Guess:** Phillie was his birth mother and Kittie raised him.
-- **Bill's Air Force service in Vietnam.** Jim says Bill served in the Air Force in Vietnam. The only mention in the files is one undated line on Bill's own page. A 1971 Enquirer wedding story calls him "Lt. William John Schmidt II". *The site shows nothing yet; whatever is found goes to Jim before the site.* **Question:** when and where did he serve, in what unit or job, and are there photos or papers (orders, discharge, letters)? *(Dec 2026: Juliane is going to find out his dates of service and rank.)*
 - **Q57 / Q76. Family photos.** Most people on the site have no photo, so they appear as initials. Portraits were cropped from clippings for Papa, Rosemary, Peter O'Shaughnessy and Dr. William H. Wenning, and in December 2026 from Kristen's yearbook pages and an obituary for Ted, Dr. Richard and Mike Schmidt; gravestone photos come from Find a Grave. The Summit Country Day page has one entry (Mom, class of 1973) and looks thin. **Question:** are there family photos (portraits, weddings, houses) to scan, and any Summit yearbook pages for Mom?
 - **Q45 (rest). Larry's full name.** The site has Lawrence "Larry" Brown. **Question:** his middle name, and birth year if he'd like it shown. (Pat's is answered.)
 - **Q85 / Q8. William P. O'Shaughnessy Jr.'s first marriage.** In 1945, while in England during the war, he married a Marion: the papers call her Marion Green of Aldershot (May 1945) and Marion Haggart, born in County Cork (Nov 1945). He married Ruth Klein in 1949. Ruth's 2011 obituary lists all six of his children as hers. *The site shows both marriages and all six children under Ruth; the wars story leaves Marion out.* **Question:** what happened to the 1945 marriage?
