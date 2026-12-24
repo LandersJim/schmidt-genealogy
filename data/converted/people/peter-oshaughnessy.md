@@ -79,7 +79,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Served as warden of the Church | The Catholic Telegraph 8/25/26 |
 |  |  |  | Sole owner of distillery | The Catholic Telegraph 5 Aug 1928 |
 | 1872 |  |  | Foreman s.w.c. Oeark & Kilgour; residence Newport | 1872 City Directory |
-| 1874-06-30 | 6/30/1874 | 31 | Married Emma Daily | Campbell Co Marriage Records |
+| 1874-07-30 | 1874-06-30 | 31 | Married Emma Daily | Campbell Co Marriage Records |
 | 1875-07-22 | 7/22/1875 | 32 | Birth of son, Victor Michael |  |
 | 1875-12-03 | 12/3/1875 | 32 | Death of father, Hugh O'Shaughnessy |  |
 | 1877-12-11 | 12/11/1877 | 34 | Birth of daughter, Mary Eleanor |  |
