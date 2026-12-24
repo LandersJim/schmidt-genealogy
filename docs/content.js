@@ -71,7 +71,7 @@ window.INST = [
     sources: [['Mount St. Joseph University', 'https://www.msj.edu/about/history-and-heritage/'], ['Wikipedia: Mount St. Joseph University', 'https://en.wikipedia.org/wiki/Mount_St._Joseph_University']],
     test: (t, age) => MSJ.of(t, age).college, places: ['mater-dei-chapel'],
     img: (f, i, text) => /College of Mount St\.? Joseph|Mount St\.? Joseph College|Mater Dei/i.test(text && text[f] || '') || MSJ_COLLEGE_IMG.includes(f),
-    about: ['Five women in the family graduated from here, across three generations: Rosemary O\u2019Shaughnessy in 1938, Papa\u2019s sister Betty in 1949, Rosemary\u2019s daughter Mary Anne (\u201cSam\u201d) in 1970, Bill\u2019s wife Mary Beth, and their daughter Kristen in 2007.',
+    about: ['Five women in the family graduated from here, across three generations: Rosemary O\u2019Shaughnessy in 1938, Papa\u2019s sister Betty in 1949, Rosemary\u2019s daughter Mary Anne (\u201cSam\u201d) in 1970, Bill\u2019s wife Mary Beth in 1977, and their daughter Kristen in 2007.',
       'The Sisters of Charity of Cincinnati opened the college in 1920 with 20 students, beside their <a href="#inst-msj-academy">academy for girls</a> on the hill above the Ohio River. It moved to its own campus nearby in 1962 and took the name Mount St. Joseph University in 2014.',
       'Sam was married in its Mater Dei Chapel in 1971 by her Jesuit uncles.']},
   {id: 'msj-academy', group: 'school', name: 'Mount St. Joseph Academy', where: 'Delhi Township, west of Cincinnati',
@@ -316,7 +316,7 @@ window.STORIES = [
         'On Mary Beth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
       // Bill's start date and unit are left out until Jim confirms them
       {h: 'Bill in Vietnam', imgs: ['images/sam/sam-04.png'], text: [
-        'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, and he served in Vietnam with the Air Force until 1972. He worked in logistics and held the rank of captain.',
+        'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, and he served in Vietnam with the Air Force from 1968 to 1972. He worked in logistics and held the rank of captain.',
         'In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.']},
     ]},
 
