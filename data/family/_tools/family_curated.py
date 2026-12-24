@@ -651,7 +651,14 @@ for _id, _g, _c, _h in [('kay-braeuning', 'Mary Kay', 'Kay', 'Ken'), ('lynn-brae
                            source=SIS_SRC, refs=['https://www.legacy.com/obituaries/name/braeuning'])]
 PROB = ('Probably Jack\'s parents: they are buried at St. James, White Oak, with Jack, and Jack\'s late brother Philip '
         '(1925-1976) is there too, but Find a Grave does not link them (research N4)')
-u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB)], guess=PROB)
+# Jack's sister (Jim, 2026-12-24, finding MB4): sister per her obituary, so her parents are Jack's, with the same "probably"
+BOBBI = 'Barbara Moore\'s obituary, 2013 (Legacy.com)'
+p('barbara-braeuning-moore', 'Barbara', 'Braeuning', married='Moore', sex='F', nick=['Bobbi'], call='Bobbi',
+  born=dict(date='1923', source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026']),
+  died=dict(date='2013-03-03', age='89', source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026']))
+p('john-f-moore', 'John', 'Moore', middle='F.', sex='M')
+u('john-f-moore', 'barbara-braeuning-moore', source=BOBBI)
+u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB), ('barbara-braeuning-moore', 'Jack\'s sister, so the same parents as his: ' + PROB)], guess=PROB)
 u('anthony-matuska', 'gertrude-albers-matuska', ['mary-ann-matuska-braeuning'], source=FGM)
 u('john-a-braeuning', 'mary-ann-matuska-braeuning',
   ['kay-braeuning', 'lynn-braeuning', 'mary-beth-braeuning-schmidt', 'patty-braeuning', 'marylee-braeuning',
@@ -984,6 +991,8 @@ JIM_FACTS = {
         dict(date='1972', text='Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.'),
     ],
     'mary-beth-braeuning-schmidt': [
+        dict(date='1976/1977', text='A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.',
+             source='Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36', refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/5452']),
         dict(date='1980-07-12', text='Married Bill Schmidt'),
         dict(date='1982-06-05', text='Laura born'),
         dict(date='1984-11-30', text='Kristen born'),
@@ -998,6 +1007,15 @@ JIM_FACTS = {
         dict(date='1970', text='Graduated from the College of Mount St. Joseph with a degree in art.', source='Mountings 1971; Cincinnati Enquirer 5/29/1971'),
         dict(date='1971-05-28', text='Married Paul Benedict in the Mater Dei Chapel at the College of Mount St. Joseph.', source='Cincinnati Enquirer 5/29/1971'),
     ],
+    # findings MB2 to MB4, approved by Jim 2026-12-24
+    **{k: [dict(date='1974', text='Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.',
+                source='Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104',
+                refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/6512'])]
+       for k in ('john-a-braeuning', 'mary-ann-matuska-braeuning')},
+    'patty-braeuning': [dict(date='1988', text='Graduated from the University of Cincinnati College of Medicine. She is Dr. Mary Patricia Braeuning, a radiologist.',
+                             source='Doctor.com', refs=['https://www.doctor.com/Dr-Mary-Braeuning'])],
+    'barbara-braeuning-moore': [dict(text='Jack Braeuning\'s sister, and the wife of a veterinarian, Dr. John F. Moore.',
+                                     source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026'])],
     'jim-landers': [dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
 }
 for k, v in JIM_FACTS.items():
