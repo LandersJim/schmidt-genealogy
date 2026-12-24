@@ -37,7 +37,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |---|---|---|---|---|
 | 1856-04-27 | 4/27/1856 | 0 | Born |  |
 |  |  |  | Baptism Immaculte Conception Church |  |
-| 1874-06-30 | 6/30/1874 | 18 | Married Peter O'Shaughnessy | Campbell Co Marriage Records |
+| 1874-07-30 | 1874-06-30 | 18 | Married Peter O'Shaughnessy | Campbell Co Marriage Records |
 | 1875-07-22 | 7/22/1875 | 19 | Birth of son, Victor Michael |  |
 | 1877-12-11 | 12/11/1877 | 21 | Birth of daughter, Mary Eleanor |  |
 | 1880 |  | 24 | 2 kids (Victor & Mary), + nurse girl & family cook |  |

@@ -62,17 +62,17 @@ p('joseph-peter-kiefer', 'Joseph', 'Kiefer', middle='Peter', sex='M', died=dict(
 p('george-joseph-tobin', 'George', 'Tobin', middle='Joseph', sex='M', born=dict(place='Ohio'))
 p('william-j-schmidt-ii', 'William', 'Schmidt', middle='John', suffix='II', sex='M', nick=['Dad', 'Bill'],
   note='Grandchildren: Jack and Quincy Landers; Connor, Hannah and Elliot William Brown.')
-p('mary-beth-braeuning-schmidt', 'Mary Beth', 'Braeuning', married='Schmidt', sex='F', nick=['Mom'], aka=['Marybeth Braeuning'],
+p('mary-beth-braeuning-schmidt', 'Mary Beth', 'Braeuning', married='Schmidt', sex='F', nick=['Mom', 'Beth', 'Marybeth'], aka=['Marybeth Braeuning', 'Beth Braeuning'],
   born=dict(date='1956', source=TREE))
 p('mary-ann-schmidt-benedict', 'Mary Anne', 'Schmidt', aka=['Mary Ann'], married='Benedict', sex='F', nick=['Sam'],
-  born=dict(date='1948-02-07', source='Rosemary\'s tab ("Sam was born", Cincinnati Post 2/12/1948)'))
+  born=dict(date='1948-02-07', source='The Cincinnati Post 2/12/1948'))
 # no page
 p('tom-schmidt', 'Thomas', 'Schmidt', middle='J.', suffix='II', call='Tom', sex='M', nick=['Tom'], born=dict(date='1945-01-16', place='Connecticut',
-  source="Rosemary's tab; Papa's tab has 1945 \"Connecticut\" citing Tom's birth certificate"),
+  source="Tom's birth certificate"),
   note="Dad's older brother. The Schmidt tree names him Thomas J Schmidt, II.")
 p('linda-diane-crider', 'Linda', 'Crider', middle='Diane', married='Schmidt', sex='F', born=dict(date='1950', source=TREE))
 p('paul-benedict', 'Paul', 'Benedict', middle='C.', sex='M', born=dict(date='1949', source=TREE), died=dict(date='2017', source=TREE))
-p('laura-schmidt', 'Laura', 'Schmidt', married='Landers', sex='F', born=dict(date='1981-06-05'))
+p('laura-schmidt', 'Laura', 'Schmidt', married='Landers', sex='F', born=dict(date='1982-06-05'))
 p('jim-landers', 'James', 'Landers', middle='David', call='Jim', sex='M', nick=['Jim'], born=dict(date='1981-04-22', source=JIM))
 p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', nick=['Jack'])  # birth year kept off the site (Jim, 2026-12-22)
 p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M')  # birth year kept off the site (Jim, 2026-12-22)
@@ -85,7 +85,7 @@ p('hannah-brown', 'Hannah', 'Brown', sex='F')
 p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M')
 p('heinrich-nadermann', 'Heinrich', 'Nadermann', sex='M')
 p('mary-dames-nadermann', 'Mary', 'Dames', married='Nadermann', sex='F')
-p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. Kristen found no other record; the child most likely died within days of birth.',
+p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. No other record has turned up; the child most likely died within days of birth.',
   guess='Implied by the 1900 census only')
 p('joseph-j-schrand', 'Joseph', 'Schrand', middle='J.', sex='M')
 p('mary-tillan-schrand', 'Mary', 'Tillan', married='Schrand', sex='F')
@@ -641,16 +641,24 @@ p('infant-boy-braeuning-1968', 'Infant boy', 'Braeuning', sex='M',
   died=dict(date='1968-11-15', place='Cincinnati, OH', source=FGM, refs=['fag:193768338']))
 # Mary Beth's living sisters (Jim, 2026-12-22). The obituary gives first names and husbands' first names only.
 SIS_SRC = 'Mary Ann Braeuning\'s obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)'
-for _id, _g, _h in [('kay-braeuning', 'Kay', 'Ken'), ('lynn-braeuning', 'Lynn', 'Charlie'),
-                    ('patty-braeuning', 'Patty', 'Suhas'), ('marylee-braeuning', 'Marylee', 'Jim')]:
-    p(_id, _g, 'Braeuning', sex='F',
+# Full names from Jim, 2026-12-24; "call" is the name each one goes by.
+for _id, _g, _c, _h in [('kay-braeuning', 'Mary Kay', 'Kay', 'Ken'), ('lynn-braeuning', 'Mary Lynn', 'Lynn', 'Charlie'),
+                        ('patty-braeuning', 'Mary Patricia', 'Patty', 'Suhas'), ('marylee-braeuning', 'Marylee', 'Missy', 'Jim')]:
+    p(_id, _g, 'Braeuning', sex='F', call=_c, nick=[_c],
       note=f'Mary Beth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}. Her married name is not in our sources.')
     FACTS_SIS = globals().setdefault('FACTS_SIS', {})
     FACTS_SIS[_id] = [dict(text=f'Named as a daughter, with her husband {_h}, in her mother Mary Ann Braeuning\'s obituary.',
                            source=SIS_SRC, refs=['https://www.legacy.com/obituaries/name/braeuning'])]
 PROB = ('Probably Jack\'s parents: they are buried at St. James, White Oak, with Jack, and Jack\'s late brother Philip '
         '(1925-1976) is there too, but Find a Grave does not link them (research N4)')
-u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB)], guess=PROB)
+# Jack's sister (Jim, 2026-12-24, finding MB4): sister per her obituary, so her parents are Jack's, with the same "probably"
+BOBBI = 'Barbara Moore\'s obituary, 2013 (Legacy.com)'
+p('barbara-braeuning-moore', 'Barbara', 'Braeuning', married='Moore', sex='F', nick=['Bobbi'], call='Bobbi',
+  born=dict(date='1923', source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026']),
+  died=dict(date='2013-03-03', age='89', source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026']))
+p('john-f-moore', 'John', 'Moore', middle='F.', sex='M')
+u('john-f-moore', 'barbara-braeuning-moore', source=BOBBI)
+u('john-ambrose-braeuning-sr', 'helen-runser-braeuning', [('john-a-braeuning', PROB), ('barbara-braeuning-moore', 'Jack\'s sister, so the same parents as his: ' + PROB)], guess=PROB)
 u('anthony-matuska', 'gertrude-albers-matuska', ['mary-ann-matuska-braeuning'], source=FGM)
 u('john-a-braeuning', 'mary-ann-matuska-braeuning',
   ['kay-braeuning', 'lynn-braeuning', 'mary-beth-braeuning-schmidt', 'patty-braeuning', 'marylee-braeuning',
@@ -670,7 +678,7 @@ FACTS = {
              refs=['https://politicalgraveyard.com/geo/KY/ofc/newport.html', 'cna:TCT19230726-01.2.64', 'cna:TCT19251112-01.2.82']),
     ],
     'mother-celeste-oshaughnessy': [
-        dict(date='1907-02', text='Received the habit of the Sisters of Divine Providence. (Her timeline in the notes says "Ordained".)',
+        dict(date='1907-02', text='Received the habit of the Sisters of Divine Providence.',
              source='The Catholic Columbian, 9 Feb 1907, "A Beautiful Ceremony"', refs=['cna:CC19070209-01.2.50']),
         dict(date='1909-03', text='Made her vows with six other novices at the convent chapel, Bishop Maes presiding.',
              source='The Catholic Telegraph, 18 Mar 1909', refs=['cna:TCT19090318-01.2.48']),
@@ -834,7 +842,7 @@ MORE_FACTS = {
                          source='Cincinnati death record', refs=['uc:a0fd7d43'])],
     'phillie-feldman-bruhl': [dict(date='1884-06-14', text='Died at the Bruhl family home, Hopkins and John Streets, aged 26, of an infection after childbirth.',
                                    source='Cincinnati death record', refs=['uc:18c3f1a7'])],
-    'arthur-gustav-bruhl': [dict(date='1880-09-05', text='Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman (the family tree shows Kittie Deepe; Jim is checking with Kristen).',
+    'arthur-gustav-bruhl': [dict(date='1880-09-05', text='Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman.',
                                  source='Cincinnati birth record', refs=['uc:aee2dd1e'])],
     'ida-bruhl-fanger': [dict(date='1889-09-04', text='Born on Fifth Street; her uncle Dr. W. H. Wenning attended.', source='Cincinnati birth record', refs=['uc:5b0348ab'])],
     'wilhelm-wenning': [dict(date='1907-02-24', text='Died at home, 1329 Linn St., aged 84; his son Dr. W. H. Wenning attended.', source='Cincinnati death record', refs=['uc:38bef030'])],
@@ -971,4 +979,44 @@ KRISTEN_FACTS = {
     ],
 }
 for k, v in KRISTEN_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# Jim's corrections, 2026-12-24. No source is given where the only source is Jim: people and
+# note documents are never shown as sources on the site.
+# Bill's start date in Vietnam is left out until Jim confirms it.
+# ---------------------------------------------------------------------------
+JIM_FACTS = {
+    'william-j-schmidt-ii': [
+        dict(date='1972', text='Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.'),
+    ],
+    'mary-beth-braeuning-schmidt': [
+        dict(date='1976/1977', text='A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.',
+             source='Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36', refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/5452']),
+        dict(date='1980-07-12', text='Married Bill Schmidt'),
+        dict(date='1982-06-05', text='Laura born'),
+        dict(date='1984-11-30', text='Kristen born'),
+        dict(date='1986-02-12', text='Juliane born'),
+        dict(date='2007-08-11', text='Kristen marries'),
+        dict(date='2008-07-12', text='Laura marries'),
+        dict(date='2009-06', text='Juliane marries'),
+    ],
+    'thomas-j-schmidt': [dict(date='1980-07-12', text='Bill married Mary Beth Braeuning')],
+    # from the alumnae magazine (Mountings 1971, "Mary Ann Schmidt Benedict '70") and the wedding story
+    'mary-ann-schmidt-benedict': [
+        dict(date='1970', text='Graduated from the College of Mount St. Joseph with a degree in art.', source='Mountings 1971; Cincinnati Enquirer 5/29/1971'),
+        dict(date='1971-05-28', text='Married Paul Benedict in the Mater Dei Chapel at the College of Mount St. Joseph.', source='Cincinnati Enquirer 5/29/1971'),
+    ],
+    # findings MB2 to MB4, approved by Jim 2026-12-24
+    **{k: [dict(date='1974', text='Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.',
+                source='Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104',
+                refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/6512'])]
+       for k in ('john-a-braeuning', 'mary-ann-matuska-braeuning')},
+    'patty-braeuning': [dict(date='1988', text='Graduated from the University of Cincinnati College of Medicine. She is Dr. Mary Patricia Braeuning, a radiologist.',
+                             source='Doctor.com', refs=['https://www.doctor.com/Dr-Mary-Braeuning'])],
+    'barbara-braeuning-moore': [dict(text='Jack Braeuning\'s sister, and the wife of a veterinarian, Dr. John F. Moore.',
+                                     source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026'])],
+    'jim-landers': [dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
+}
+for k, v in JIM_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

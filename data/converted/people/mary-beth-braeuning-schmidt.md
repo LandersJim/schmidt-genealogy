@@ -26,6 +26,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |---|---|---|---|---|
 | 1954-12-22 |  |  | Born |  |
 | 1973 |  |  | Graduated from Summit Country Day |  |
+| ? |  |  | Graduated from the College of Mount St. Joseph |  |
 
 ## Images
 

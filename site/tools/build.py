@@ -14,6 +14,7 @@ timeline) and family.json, then writes:
 Nothing under <converted_dir> is changed.
 """
 import csv, json, re, shutil, sys
+import datetime
 from pathlib import Path
 from PIL import Image
 
@@ -208,7 +209,7 @@ for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
     portraits[pid] = {'src': str(dst.relative_to(out)), 'caption': cfg.get('caption'), 'from': cfg['file']}
 
 # ---------- people ----------
-DROP_ROWS = {('mother-celeste-oshaughnessy', 'Ordained')}
+DROP_ROWS = {('mother-celeste-oshaughnessy', 'Ordained'), ('william-j-schmidt-ii', 'Vietnam')}
 KEEP = ['id', 'name', 'nicknames', 'also_known_as', 'sex', 'family', 'birth', 'death', 'funeral',
         'burial', 'parents', 'spouses', 'children', 'siblings', 'residences', 'census', 'schools',
         'religious_life', 'note', 'guess', 'stub', 'sources', 'about']
@@ -284,6 +285,150 @@ for pl in fam['places']:
         f = famP.get(e['id'], {}).get(FACT.get(e['role'], ''), None)
         if isinstance(f, dict) and f.get('probably') and (f.get('place_id') in (None, pl['id'])):
             e['probably'] = True
+# ---------- whose page a clipping belongs on ----------
+# Jim (2026-12-24): a person's page shows a clipping only when they are a subject of it, not when they are
+# just named in it (survivors in an obituary, wedding guests). tools/clip_subjects.json has the ones read by hand.
+stem = lambda f: re.sub(r'\.\w+$', '', f.split('/')[-1])
+byid = {q['id']: q for q in people}
+for f, ids in json.loads((ROOT / 'tools/clip_subjects.json').read_text())['subjects'].items():
+    im = images.get(f)
+    if not im: continue
+    subj = {i.rstrip('?'): 'uncertain' if i.endswith('?') else 'confirmed' for i in ids if i.rstrip('?') not in NAME_ONLY}
+    for q in people:
+        had = any(i['file'] == f for i in q['images'])
+        q['images'] = [i for i in q['images'] if i['file'] != f or q['id'] in subj]
+        if q['id'] in subj:
+            for i in q['images']:
+                if i['file'] == f: i['link'] = subj[q['id']]
+            if not had: q['images'].append({'file': f, 'link': subj[q['id']]})
+        elif had:
+            im['named'] = sorted({*im.get('named', []), q['id']})
+    im['people'] = [{'id': i, 'link': l} for i, l in subj.items()]
+    im['named'] = [i for i in im.get('named', []) if i not in subj]
+    for k in ('people', 'named'):
+        if not im[k]: im.pop(k)
+
+# ---------- sources ----------
+# Jim (2026-12-24): no sources that are only a person, the family's own notes or a note document.
+def clean_source(s):
+    s = re.sub(r'\s*(\((his|her|their) tab\)|and (his|her) tab)', '', s or '')
+    keep = [x.strip() for x in s.split(';') if x.strip()]
+    keep = [x for x in keep if not re.search(r"^(jim landers|kristen oelrich|family tree|family$|family notes|online research|obit$|(newspaper )?clip(ping)?$)|\btabs?\b", x, re.I)]
+    return '; '.join(keep)
+HIDE = ('basis', 'others', 'note', 'why', 'as_written', 'when_basis')
+def tidy(o, person=False):
+    if isinstance(o, list):
+        for x in o: tidy(x)
+    elif isinstance(o, dict):
+        for k in HIDE:
+            if not (k == 'note' and person and o.get('stub') and not re.search(r'\btab\b|\btree\b|\bnotes\b', o.get('note', ''))): o.pop(k, None)
+        # the page only needs to know that it is one, and whether only the mother is in doubt (the relationship page uses that)
+        if o.get('guess'): o['guess'] = 'mother' if re.search(r"mother not stated|as Kittie's son", str(o['guess'])) else True
+        if isinstance(o.get('source'), str):
+            c = clean_source(o['source'])
+            if c: o['source'] = c
+            else: o.pop('source')
+        for v in o.values(): tidy(v)
+
+# ---------- timeline rows linked to their clippings ----------
+# Jim (2026-12-24): every timeline entry that has a clipping links to it. A row gets the clippings that match the
+# paper and date it cites, the census page for its year, the obituary or wedding story for a death or marriage,
+# and whatever tools/row_clips.json adds by hand.
+ROWS = json.loads((ROOT / 'tools/row_clips.json').read_text())
+by_stem, by_cite, by_url = {}, {}, {}
+for f, i in images.items():
+    by_stem[stem(f)] = f
+    for text in (i.get('caption'), i.get('label')):
+        p, d = parse_caption(text or '')
+        if p and d and p not in ('Records', 'Web'): by_cite.setdefault((p, d), []).append(f)
+    m = re.search(r'/collection/\w+/id/\d+', i.get('caption') or '')
+    if m: by_url.setdefault(m[0], []).append(f)
+subjects = {f: [x['id'] for x in i.get('people', [])] for f, i in images.items()}
+
+def cited(source):
+    """(paper, date) pairs in a citation; a date on its own belongs to the paper before it"""
+    res, paper = [], None
+    # the notes give 1928 for Peter O'Shaughnessy's August 1926 obituary
+    source = (source or '').replace('Catholic Telegraph 5 Aug 1928', 'Catholic Telegraph 5 Aug 1926')
+    for piece in re.split(r';|,| and (?=The )', source):
+        piece = re.sub(r'\b(\d{1,2}/\d{1,2})/(\d\d)\b(?!\d)', r'\1/19\2', piece.strip())
+        p, d = parse_caption(piece)
+        if re.match(r'\d', piece): p = paper
+        paper = p or paper
+        if p and d and p not in ('Records', 'Web'): res.append((p, d))
+    return res
+
+def days(a, b):
+    try: return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
+    except ValueError: return 0 if a[:len(b)] == b or b[:len(a)] == a else None   # one of them is only a year or month
+
+def near(when, lo, hi, ids):
+    """clippings and records about all of ids, dated between lo and hi days after when"""
+    res = []
+    for f, i in images.items():
+        if i.get('date') and set(ids) <= set(subjects[f]) and i.get('kind') != 'photo' and 'estate' not in i.get('caption', ''):
+            n = days(when, i['date'])
+            if n is not None and lo <= n <= hi and (n or len(i['date']) > 4 or re.search('obituary|death|certif', i.get('caption', ''), re.I)): res.append(f)
+    return sorted(res, key=lambda f: images[f]['date'])
+OBIT = {q['id']: near(q['death']['date'], -1, 45, [q['id']]) for q in people if (q.get('death') or {}).get('date')}
+WED = []
+for u in fam['families']:
+    d = (u.get('marriage') or {}).get('date')
+    if d and len(u.get('partners', [])) == 2: WED.append((d, u['partners'], near(d, -16, 40, u['partners'])))
+FEMALE, MALE = r'\b(wife|mother|mom|daughter|sister|grandmother)\b', r'\b(husband|father|dad|papa|son|brother|grandfather)\b'
+
+def row_clips(q, r):
+    ev, src, when = r.get('event') or '', r.get('source') or '', r.get('date') or ''
+    got = [f for c in cited(src) for f in by_cite.get(c, [])]
+    got += [f for u in re.findall(r'/collection/\w+/id/\d+', src) for f in by_url.get(u, [])]
+    m = re.match(r'(1[89]\d0)$', when)
+    if m and re.search('census', src, re.I):
+        got += [f for f in (i['file'] for i in q['images']) if (images[f].get('caption') or '').startswith(when + ' census page')]
+    text = ev or src
+    own = re.match(r'\W*(died|death\b(?! of)|funeral|buri|bural)', text, re.I)
+    if own:
+        got += OBIT.get(q['id'], [])
+    elif re.search(r'\b(died|dies|death)\b', text, re.I) and not re.search('certificate', text, re.I):
+        sibs, up = set(q.get('siblings', [])), set(q.get('parents', []))
+        kin = set()
+        for words, ids in ((r'mother|mom|father|dad|papa', up), (r'daughter|son', set(q.get('children', []))), (r'sister|brother', sibs),
+                           (r'wife|husband', {s['id'] for s in q.get('spouses', [])}),
+                           (r'grandfather|grandmother', {g for x in up for g in byid.get(x, {}).get('parents', [])})):
+            if re.search(rf'\b({words})\b', text, re.I): kin |= ids
+        if not kin: kin = sibs | up | set(q.get('children', []))   # named without the relation: "Celeste died"
+        sexes = {s for s, w in (('F', FEMALE), ('M', MALE)) if re.search(w, text, re.I)}
+        for k in sorted(kin):
+            x = byid.get(k) or {}
+            if when and (x.get('death') or {}).get('date', '')[:4] == when[:4] and (not sexes or x.get('sex') in sexes): got += OBIT.get(k, [])
+    if re.search(r'\b(marri|married|marries|marriage|wedding)', text, re.I) and not re.search('licen[sc]e|engag|announce', text, re.I):
+        for d, couple, clips in WED:
+            if when[:4] == d[:4] and (q['id'] in couple or set(couple) & (set(q.get('children', [])) | set(q.get('siblings', [])))): got += clips
+    for pid, d, words, clips in ROWS['add']:
+        if pid == q['id'] and d == when and words in ev:
+            used.add((pid, d, words)); got += [by_stem[c] for c in clips]
+    no = {by_stem[c] for pid, words, c in ROWS['exclude'] if pid == q['id'] and words in ev}
+    got = [f for f in dict.fromkeys(got) if f not in no and f in images]
+    return sorted(got, key=lambda f: images[f].get('kind') == 'record')   # newspapers first
+used, linked = set(), 0
+for q in people:
+    for r in q.get('timeline', []) + q.get('about', []):
+        c = row_clips(q, r)
+        if c: r['clips'] = c; linked += 1
+    for s in q.get('schools', []):   # same fact as a timeline row, so the same clippings
+        c = next((r['clips'] for r in q.get('timeline', []) if r.get('clips') and r.get('event') == s.get('text') and r.get('date') == s.get('date')), None)
+        if c: s['clips'] = c
+    for k in ('birth', 'death'):
+        c = [f for x in cited((q.get(k) or {}).get('source')) for f in by_cite.get(x, [])]
+        if c: q[k]['clips'] = list(dict.fromkeys(c))
+for a in ROWS['add']:
+    if tuple(a[:3]) not in used: sys.exit(f'row_clips.json: no such row {a[:3]}')
+print(linked, 'timeline rows linked to clippings')
+
+for q in people: tidy(q, person=True)
+tidy(fam['families']); tidy(fam['places'])
+# the Word document an image came from matters only for grouping two sets of images on the school pages
+for f, i in images.items():
+    if not i.get('credit') and i.get('doc') not in ('St X Church & College.docx', 'St Mary_s Hospital.docx'): i.pop('doc', None)
 site = {'generated': fam['meta']['generated'], 'people': people,
         'families': fam['families'], 'images': images, 'history': hist, 'portraits': portraits,
         'places': [{k: pl[k] for k in ('id', 'name', 'kind', 'area', 'lat', 'lng', 'precision', 'geo', 'geonote', 'people') if pl.get(k) is not None}

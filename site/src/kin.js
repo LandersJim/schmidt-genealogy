@@ -11,8 +11,8 @@ window.KIN = (families, P) => {
   const sex = id => P[id].sex;
   const word = (id, m, f, n) => sex(id) === 'M' ? m : sex(id) === 'F' ? f : n;
   // Some guesses are only about who the mother was. The link to the father is then certain.
-  // (If the wording in the data changes, both links count as guesses, which is the safe side.)
-  const motherOnly = g => /mother not stated|as Kittie's son/i.test(g);
+  // tools/build.py marks those guess: 'mother', and all others guess: true.
+  const motherOnly = g => g === 'mother';
   const edgeGuess = (kid, parent) => { const g = child[kid].guess; return g && !(motherOnly(g) && sex(parent) !== 'F') ? g : ''; };
 
   // Closest path. Fewest marriages first, then fewest generations, then fewest guesses.
@@ -104,11 +104,11 @@ window.KIN = (families, P) => {
       if (!p) return {kind: 'none', path: [], segs: []};
       const segs = segments(p), back = segments(flip(p));
       return {kind: segs.some(s => s.type === 'marriage') ? 'marriage' : 'blood', path: p, segs, terms: terms(segs), back: terms(back),
-        guesses: p.map((s, i) => s.guess && {child: s.by === 'up' ? p[i - 1].id : s.id, parent: s.by === 'up' ? s.id : p[i - 1].id, why: s.guess}).filter(Boolean),
-        maybeHalf: segs.flatMap(s => s.maybeHalf || []).map(id => ({id, why: child[id].guess})),
+        guesses: p.map((s, i) => s.guess && {child: s.by === 'up' ? p[i - 1].id : s.id, parent: s.by === 'up' ? s.id : p[i - 1].id}).filter(Boolean),
+        maybeHalf: segs.flatMap(s => s.maybeHalf || []).map(id => ({id})),
         // the link runs through the father to one of his other marriages, but who the mother was is a guess
         otherMother: p.map((s, i) => { const [k, f, w] = s.by === 'up' ? [p[i - 1].id, s.id, p[i + 1]] : [s.id, p[i - 1]?.id, p[i - 1]?.by === 'marriage' && p[i - 1]];
-          return i && s.by !== 'marriage' && sex(f) === 'M' && motherOnly(child[k].guess) && (w === p[i + 1] ? w?.by === 'marriage' : w) && {id: k, why: child[k].guess}; }).filter(Boolean)};
+          return i && s.by !== 'marriage' && sex(f) === 'M' && motherOnly(child[k].guess) && (w === p[i + 1] ? w?.by === 'marriage' : w) && {id: k}; }).filter(Boolean)};
     },
     termOf: s => s.type === 'marriage' ? spouse(s) : blood(s.up, s.down, s.to, s.half),
     ancestorTerm: (n, ids) => blood(n, 0, ids[0]) && great(n - 2) + (n > 1 ? 'grand' : '') + (ids.length > 1 ? 'parents' : word(ids[0], 'father', 'mother', 'parent')),

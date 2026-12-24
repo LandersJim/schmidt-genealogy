@@ -15,10 +15,10 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 219,
+   "people": 221,
    "with_page": 73,
-   "stubs": 146,
-   "families": 68,
+   "stubs": 148,
+   "families": 69,
    "places": 145
   }
  },
@@ -4719,6 +4719,10 @@
      "event": "Moved from Price Hill to the Scarlet Oaks Retirement Community in Clifton.",
      "date": "1998",
      "source": "The Cincinnati Enquirer 10/15/2002"
+    },
+    {
+     "event": "Bill married Mary Beth Braeuning",
+     "date": "1980-07-12"
     }
    ],
    "about": [
@@ -6452,6 +6456,12 @@
     "mary-ann-schmidt-benedict"
    ],
    "parent_family": "f-thomas-j-schmidt+rosemary-oshaughnessy-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.",
+     "date": "1972"
+    }
+   ],
    "about": [
     {
      "event": "Named after his uncle, Fr. William J. Schmidt, SJ.",
@@ -6469,16 +6479,19 @@
     "married_surname": "Schmidt"
    },
    "nicknames": [
-    "Mom"
+    "Mom",
+    "Beth",
+    "Marybeth"
    ],
    "also_known_as": [
-    "Marybeth Braeuning"
+    "Marybeth Braeuning",
+    "Beth Braeuning"
    ],
    "sex": "F",
    "family": "Schmidt / Braeuning",
    "page": "people/mary-beth-braeuning-schmidt.md",
    "source_tab": "raw inputs/Schmidt.xlsx, tab \"Dad\" (spouse columns from F)",
-   "timeline_rows": 2,
+   "timeline_rows": 3,
    "images": [
     {
      "file": "images/mom/mom-01.png",
@@ -6501,6 +6514,10 @@
     {
      "date": "1973",
      "text": "Graduated from Summit Country Day"
+    },
+    {
+     "date": "?",
+     "text": "Graduated from the College of Mount St. Joseph"
     }
    ],
    "birth": {
@@ -6552,7 +6569,55 @@
     "mary-jo-braeuning",
     "infant-boy-braeuning-1968"
    ],
-   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning"
+   "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "extra_timeline": [
+    {
+     "event": "A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.",
+     "date": "1976/1977",
+     "source": "Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452"
+      }
+     ]
+    },
+    {
+     "event": "Married Bill Schmidt",
+     "date": "1980-07-12"
+    },
+    {
+     "event": "Laura born",
+     "date": "1982-06-05"
+    },
+    {
+     "event": "Kristen born",
+     "date": "1984-11-30"
+    },
+    {
+     "event": "Juliane born",
+     "date": "1986-02-12"
+    },
+    {
+     "event": "Kristen marries",
+     "date": "2007-08-11"
+    },
+    {
+     "event": "Laura marries",
+     "date": "2008-07-12"
+    },
+    {
+     "event": "Juliane marries",
+     "date": "2009-06"
+    }
+   ],
+   "sources": [
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/5452"
+    }
+   ]
   },
   {
    "id": "mary-ann-schmidt-benedict",
@@ -6634,7 +6699,7 @@
    ],
    "birth": {
     "date": "1948-02-07",
-    "source": "Rosemary's tab (\"Sam was born\", Cincinnati Post 2/12/1948)"
+    "source": "The Cincinnati Post 2/12/1948"
    },
    "stub": false,
    "parents": [
@@ -6656,7 +6721,19 @@
     "tom-schmidt",
     "william-j-schmidt-ii"
    ],
-   "parent_family": "f-thomas-j-schmidt+rosemary-oshaughnessy-schmidt"
+   "parent_family": "f-thomas-j-schmidt+rosemary-oshaughnessy-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Graduated from the College of Mount St. Joseph with a degree in art.",
+     "date": "1970",
+     "source": "Mountings 1971; Cincinnati Enquirer 5/29/1971"
+    },
+    {
+     "event": "Married Paul Benedict in the Mater Dei Chapel at the College of Mount St. Joseph.",
+     "date": "1971-05-28",
+     "source": "Cincinnati Enquirer 5/29/1971"
+    }
+   ]
   },
   {
    "id": "tom-schmidt",
@@ -6749,7 +6826,7 @@
    "birth": {
     "date": "1945-01-16",
     "place": "Connecticut",
-    "source": "Rosemary's tab; Papa's tab has 1945 \"Connecticut\" citing Tom's birth certificate",
+    "source": "Tom's birth certificate",
     "place_id": "town-connecticut"
    },
    "note": "Dad's older brother. The Schmidt tree names him Thomas J Schmidt, II.",
@@ -6919,7 +6996,7 @@
    },
    "sex": "F",
    "birth": {
-    "date": "1981-06-05"
+    "date": "1982-06-05"
    },
    "stub": true,
    "parents": [
@@ -6982,6 +7059,12 @@
     },
     {
      "id": "quincy-landers"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Graduated from the University of Cincinnati.",
+     "date": "2004-06"
     }
    ]
   },
@@ -7337,7 +7420,7 @@
     "given": "(unknown)",
     "birth_surname": "Schmidt"
    },
-   "note": "Sixth child implied by the 1900 census (6 births, 5 living) for Angela. Kristen found no other record; the child most likely died within days of birth.",
+   "note": "Sixth child implied by the 1900 census (6 births, 5 living) for Angela. No other record has turned up; the child most likely died within days of birth.",
    "guess": "Implied by the 1900 census only",
    "stub": true,
    "parents": [
@@ -11195,7 +11278,7 @@
    "parent_family": "f-peter-oshaughnessy+emma-daly-oshaughnessy",
    "extra_timeline": [
     {
-     "event": "Received the habit of the Sisters of Divine Providence. (Her timeline in the notes says \"Ordained\".)",
+     "event": "Received the habit of the Sisters of Divine Providence.",
      "date": "1907-02",
      "source": "The Catholic Columbian, 9 Feb 1907, \"A Beautiful Ceremony\"",
      "url": "https://thecatholicnewsarchive.org/?a=d&d=CC19070209-01.2.50",
@@ -23024,7 +23107,7 @@
    "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl",
    "extra_timeline": [
     {
-     "event": "Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman (the family tree shows Kittie Deepe; Jim is checking with Kristen).",
+     "event": "Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman.",
      "date": "1880-09-05",
      "source": "Cincinnati birth record",
      "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d",
@@ -23376,11 +23459,32 @@
      "id": "infant-boy-braeuning-1968"
     }
    ],
+   "siblings": [
+    "barbara-braeuning-moore"
+   ],
    "parent_family": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
+   "extra_timeline": [
+    {
+     "event": "Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.",
+     "date": "1974",
+     "source": "Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/171453159"
+    },
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
     }
    ]
   },
@@ -23471,6 +23575,20 @@
     }
    ],
    "parent_family": "f-anthony-matuska+gertrude-albers-matuska",
+   "extra_timeline": [
+    {
+     "event": "Mr. and Mrs. Jack Braeuning are listed as patrons of the 1974 College of Mount St. Joseph yearbook.",
+     "date": "1974",
+     "source": "Those Were The Days, College of Mount St. Joseph yearbook, 1974, page 104",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512",
+     "links": [
+      {
+       "label": "ohiomemory.org",
+       "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
@@ -23479,6 +23597,10 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    },
+    {
+     "label": "ohiomemory.org",
+     "url": "https://ohiomemory.org/digital/collection/p16007coll85/id/6512"
     }
    ]
   },
@@ -23644,6 +23766,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "sources": [
@@ -23699,6 +23825,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "sources": [
@@ -23958,11 +24088,14 @@
   {
    "id": "kay-braeuning",
    "name": {
-    "full": "Kay Braeuning",
+    "full": "Mary Kay Braeuning",
     "display": "Kay Braeuning",
-    "given": "Kay",
+    "given": "Mary Kay",
     "birth_surname": "Braeuning"
    },
+   "nicknames": [
+    "Kay"
+   ],
    "sex": "F",
    "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Ken. Her married name is not in our sources.",
    "stub": true,
@@ -24008,11 +24141,14 @@
   {
    "id": "lynn-braeuning",
    "name": {
-    "full": "Lynn Braeuning",
+    "full": "Mary Lynn Braeuning",
     "display": "Lynn Braeuning",
-    "given": "Lynn",
+    "given": "Mary Lynn",
     "birth_surname": "Braeuning"
    },
+   "nicknames": [
+    "Lynn"
+   ],
    "sex": "F",
    "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Charlie. Her married name is not in our sources.",
    "stub": true,
@@ -24058,11 +24194,14 @@
   {
    "id": "patty-braeuning",
    "name": {
-    "full": "Patty Braeuning",
+    "full": "Mary Patricia Braeuning",
     "display": "Patty Braeuning",
-    "given": "Patty",
+    "given": "Mary Patricia",
     "birth_surname": "Braeuning"
    },
+   "nicknames": [
+    "Patty"
+   ],
    "sex": "F",
    "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Suhas. Her married name is not in our sources.",
    "stub": true,
@@ -24085,6 +24224,20 @@
     "infant-boy-braeuning-1968"
    ],
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
+   "extra_timeline": [
+    {
+     "event": "Graduated from the University of Cincinnati College of Medicine. She is Dr. Mary Patricia Braeuning, a radiologist.",
+     "date": "1988",
+     "source": "Doctor.com",
+     "url": "https://www.doctor.com/Dr-Mary-Braeuning",
+     "links": [
+      {
+       "label": "doctor.com",
+       "url": "https://www.doctor.com/Dr-Mary-Braeuning"
+      }
+     ]
+    }
+   ],
    "about": [
     {
      "event": "Named as a daughter, with her husband Suhas, in her mother Mary Ann Braeuning's obituary.",
@@ -24102,6 +24255,10 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    },
+    {
+     "label": "doctor.com",
+     "url": "https://www.doctor.com/Dr-Mary-Braeuning"
     }
    ]
   },
@@ -24109,10 +24266,13 @@
    "id": "marylee-braeuning",
    "name": {
     "full": "Marylee Braeuning",
-    "display": "Marylee Braeuning",
+    "display": "Missy Braeuning",
     "given": "Marylee",
     "birth_surname": "Braeuning"
    },
+   "nicknames": [
+    "Missy"
+   ],
    "sex": "F",
    "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Jim. Her married name is not in our sources.",
    "stub": true,
@@ -24152,6 +24312,101 @@
     {
      "label": "Legacy.com",
      "url": "https://www.legacy.com/obituaries/name/braeuning"
+    }
+   ]
+  },
+  {
+   "id": "barbara-braeuning-moore",
+   "name": {
+    "full": "Barbara Braeuning Moore",
+    "display": "Bobbi Moore",
+    "given": "Barbara",
+    "birth_surname": "Braeuning",
+    "married_surname": "Moore"
+   },
+   "nicknames": [
+    "Bobbi"
+   ],
+   "sex": "F",
+   "birth": {
+    "date": "1923",
+    "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+    "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+     }
+    ]
+   },
+   "death": {
+    "date": "2013-03-03",
+    "age": "89",
+    "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+    "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+    "links": [
+     {
+      "label": "Legacy.com",
+      "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+     }
+    ]
+   },
+   "stub": true,
+   "parents": [
+    {
+     "id": "john-ambrose-braeuning-sr",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "helen-runser-braeuning",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    }
+   ],
+   "spouses": [
+    {
+     "id": "john-f-moore",
+     "family": "f-john-f-moore+barbara-braeuning-moore"
+    }
+   ],
+   "siblings": [
+    "john-a-braeuning"
+   ],
+   "parent_family": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
+   "about": [
+    {
+     "event": "Jack Braeuning's sister, and the wife of a veterinarian, Dr. John F. Moore.",
+     "source": "Barbara Moore's obituary, 2013 (Legacy.com)",
+     "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026",
+     "links": [
+      {
+       "label": "Legacy.com",
+       "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Legacy.com",
+     "url": "https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026"
+    }
+   ]
+  },
+  {
+   "id": "john-f-moore",
+   "name": {
+    "full": "John F. Moore",
+    "display": "John Moore",
+    "given": "John",
+    "middle": "F.",
+    "birth_surname": "Moore"
+   },
+   "sex": "M",
+   "stub": true,
+   "spouses": [
+    {
+     "id": "barbara-braeuning-moore",
+     "family": "f-john-f-moore+barbara-braeuning-moore"
     }
    ]
   }
@@ -26918,6 +27173,13 @@
    }
   },
   {
+   "id": "f-john-f-moore+barbara-braeuning-moore",
+   "partners": [
+    "john-f-moore",
+    "barbara-braeuning-moore"
+   ]
+  },
+  {
    "id": "f-john-ambrose-braeuning-sr+helen-runser-braeuning",
    "partners": [
     "john-ambrose-braeuning-sr",
@@ -26927,6 +27189,10 @@
     {
      "id": "john-a-braeuning",
      "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
+    },
+    {
+     "id": "barbara-braeuning-moore",
+     "guess": "Jack's sister, so the same parents as his: Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
     }
    ],
    "guess": "Probably Jack's parents: they are buried at St. James, White Oak, with Jack, and Jack's late brother Philip (1925-1976) is there too, but Find a Grave does not link them"
