@@ -128,6 +128,10 @@ p('arthur-c-bender', 'Arthur', 'Bender', middle='C.', sex='M')
 p('joan-vester', 'Joan', 'Vester', sex='F')
 p('michael-james-habel', 'Michael', 'Habel', middle='James', sex='M')
 p('judith-ann-spraul', 'Judith', 'Spraul', middle='Ann', sex='F')
+# Mike's children, from his March 2025 obituary (Jim OK'd adding them 2026-12-24)
+p('stephen-schmidt', 'Stephen', 'Schmidt', sex='M', note='Named in his father Mike\'s obituary, March 2025.')
+p('julia-schmidt', 'Julia', 'Schmidt', sex='F',
+  note='Died before her father, Mike. His March 2025 obituary asks for gifts to the scholarship fund in her name at St. Ursula Academy.')
 p('jennifer-mary-burke', 'Jennifer', 'Burke', middle='Mary', sex='F')
 
 # --------------------------- O'Shaughnessy --------------------------------
@@ -340,7 +344,7 @@ u('eleanore-tobin-bender', 'arthur-c-bender', married='1940-04-24', place='Churc
 u('joseph-j-schrand', 'mary-tillan-schrand', ['clara-schrand-schmidt'])
 u('ted-schmidt', 'clara-schrand-schmidt', ['michael-richard-schmidt', 'marcie-schmidt'],
   married='1942', note="Ted's tab marks the year as approximate.")
-u('michael-richard-schmidt', 'judith-ann-spraul', married='1976', source='The Cincinnati Enquirer 6/19/1976')
+u('michael-richard-schmidt', 'judith-ann-spraul', ['stephen-schmidt', 'julia-schmidt'], married='1976', source='The Cincinnati Enquirer 6/19/1976')
 u('raymond-manchester', 'minnie-keye-manchester', ['peg-manchester-schmidt'])
 u('dr-richard-schmidt', 'peg-manchester-schmidt',
   ['kristen-schmidt-brady', 'gregory-schmidt', 'john-j-schmidt', 'steve-schmidt'],
