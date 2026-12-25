@@ -87,8 +87,10 @@ p('marshall-ave', 'Marshall Avenue, Cincinnati', 'residence', 'cincinnati', 'Mar
   note='Gerhardt Schmidt\'s dairy farm. 29 Marshall Ave (1880) and 2803 Marshall Ave (1900) are probably the same place before and after renumbering.')
 p('laurel-street', 'Laurel Street, Cincinnati', 'residence', 'cincinnati', 'Laurel St, Cincinnati, OH', 'street',
   note='Dr. William H. Wenning\'s home and office: 146 Laurel (1880), 126 Laurel office (1894), 722 Laurel (1900-1908). ' + OLD_CIN)
-p('evans-place-13a', '13A Evans Place, Cincinnati', 'residence', 'cincinnati', 'Evans Pl, Cincinnati, OH', 'street')
-p('cornell-place-3466', '3466 Cornell Place, Cincinnati', 'residence', 'cincinnati', '3466 Cornell Pl, Cincinnati, OH', 'address')
+p('cornell-place-3466', '3466 Cornell Place, Cincinnati', 'residence', 'cincinnati', '3466 Cornell Pl, Cincinnati, OH', 'address',
+  note='Evans Place in the 1910 census. "13A" in the older notes was the census sheet number, not the house number.')
+p('riddleview-lane-3121', '3121 Riddleview Lane, Cincinnati', 'residence', 'cincinnati', '3121 Riddle View Ln, Cincinnati, OH', 'address')
+p('crestwood-ave-1285', '1285 Crestwood Ave, Mt. Lookout', 'residence', 'mt-lookout', '1285 Crestwood Ave, Cincinnati, OH', 'address')
 p('garfield-place-5', '5 Garfield Place, Cincinnati (office)', 'office', 'cincinnati', 'Garfield Pl, Cincinnati, OH', 'street')
 p('trim-street-221', '221 Trim Street, Cincinnati', 'residence', 'cincinnati', None, 'town',
   note='Trim Street no longer exists. ' + OLD_CIN)
@@ -238,7 +240,8 @@ for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chic
 PINS = {
     'marshall-ave': (39.132105, -84.530296, 'address', 'US Census geocoder'),  # 2803 Marshall
     'laurel-street': (39.109319, -84.527327, 'street', 'US Census geocoder'),  # 722 Ezzard Charles Dr
-    'evans-place-13a': (39.146669, -84.524414, 'street', 'US Census geocoder'),  # 3466 Cornell Pl
+    'riddleview-lane-3121': (39.137350, -84.524597, 'address', 'US Census geocoder'),
+    'crestwood-ave-1285': (39.132918, -84.419226, 'address', 'US Census geocoder'),
     'garfield-place-5': (39.104398, -84.514079, 'address', 'US Census geocoder'),
     'earlsview-court-3845': (39.122407, -84.423554, 'address', 'US Census geocoder'),
     'fifth-street-lexington': (38.052070, -84.487959, 'street', 'US Census geocoder'),  # midway between 207 E and 207 W
@@ -268,7 +271,8 @@ NO_PIN = {'harrison-lane-8953'}
 GEONOTES = {
     'marshall-ave': 'Pinned at 2803 Marshall Avenue, the 1900 census address, at the corner of McMicken Avenue where city directories put the dairy.',
     'laurel-street': 'Laurel Street is now Ezzard Charles Drive. Pinned near 722, the family\'s number from 1900; the earlier numbers (146 and 126) are from before Cincinnati renumbered its streets in the 1890s.',
-    'evans-place-13a': 'Evans Place was renamed Cornell Place by 1913. The old house number can\'t be matched to today\'s.',
+    'cornell-place-3466': 'The Wennings\' home from about 1910 until 1940. The street was called Evans Place in the 1910 census. The house was built in 1900 and still stands.',
+    'riddleview-lane-3121': 'Today\'s street name is Riddle View Lane.',
     'john-street-382': 'An 1880 house number, from before Cincinnati renumbered its streets in the 1890s, so only the street is known.',
     'vine-street-425': 'An 1891 house number, from before Cincinnati renumbered its streets, so only the street is known.',
     'trim-street-221': 'Trim Street no longer exists, so this is pinned at the city.',
@@ -309,8 +313,9 @@ ALIASES = [
     (r'^sacred heart', 'sacred-heart-church'),
     (r'marshal+ ave', 'marshall-ave'),
     (r'^(146|722|126) laurel|^laurel st', 'laurel-street'),
-    (r'^13a evans|^evans pl', 'evans-place-13a'),
-    (r'cornell place', 'cornell-place-3466'),
+    (r'evans pl|cornell place', 'cornell-place-3466'),
+    (r'riddle ?view', 'riddleview-lane-3121'),
+    (r'1285 crestwood', 'crestwood-ave-1285'),
     (r'garfield place', 'garfield-place-5'),
     (r'trim street', 'trim-street-221'),
     (r'1329 [ls]inn', 'linn-street-1329'),

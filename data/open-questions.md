@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-24 with Kristen's answers. On 2026-12-22 Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
 
-Numbers: new questions take the next free number (next: Q97).
+Numbers: new questions take the next free number (next: Q99).
 
 ---
 
@@ -26,13 +26,14 @@ The same layout: background, what we have, what the site shows, and my guess.
 - **Q5. Two empty tabs.** The Uihlein spreadsheet has empty tabs named "Maria" and "Julius H" (the "Kate" tab turned out to be Catharine Toully Uihlein). **Question:** who were Maria and Julius H meant to be?
 - **Q27. Calmer Uihlein's 1931 engagement.** A 1931 clipping announces the engagement of Calmer Uihlein, "fellow UC student", to Mary Helen Layne. The tree shows Henry Calmer Uihlein (1892-1974) married to Margaret Ott (1906-1997), and in 1931 he would have been 38. *The clipping is linked to him as "uncertain".* **Question:** is it the same Calmer?
 - **Census questions.** **Q91:** the 1900 census says Emma O'Shaughnessy had 7 living children, but we know of 8 alive then. John (born 1882) has no 1900 row. Was he away?
+- **Q97. When did Dr. Theodore Wenning join the Army?** Kristen's December 24 timeline says he enlisted on 5/29/1918, with no source. The Official Roster page in her document gives July 27, 1918, as a first lieutenant from the Officers' Reserve Corps, and the Post of July 25 says he had just been given a commission. *The site uses July 27, 1918.* **Question:** where does 5/29 come from? It may be the entry just below his on the roster page (Charles Wenninger, May 29).
+- **Q98. Dr. Wenning clippings she cites but didn't include.** The Post 9/22/1926 (teaching biology), the Post 1/9/1936 and Enquirer 1/10/1936 (staff officers at St. Mary's), the Catholic Telegraph 10/28/1926 page 16 (his life story) and the ship Noordam list of 1913. *The site gives these as sources without a picture.* **Question:** could she send them?
 - **Q92. Addresses the map can't place.** (a) 8953 Harrison Lane, Mt. Carmel (Julius Uihlein II) and 663 Dedge Ave, Lawrenceburg (Eugene O'Shaughnessy, 1920): no such streets on today's maps. Are they spelled right? (b) 345 Stathem Ave, Westwood (Julius Uihlein III): the street exists, but not that number. (c) 207 5th Street, Lexington (Mary Tocher, 1910): East or West Fifth? *The first two are pinned at the town, the others on the street, all marked approximate.*
 - **Gaps, only if she knows.** These are missing facts; the site just leaves them blank:
-  - **Q10:** parents of the spouses Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, Kittie Deepe and Edward I. Davies.
+  - **Q10:** parents of the spouses Agnes Haversiek, James P. Tocher, Florence Semrad, Charlotte Bracke, and Kittie Deepe. (Kristen has looked for Edward I. Davies's parents and not found them.)
   - **Q11:** Wilhelm and Elizabeth Wenning had 7 children (1900 census), but only 6 are named. Who was the seventh?
   - **Q13:** Marie Agatha Uihlein O'Shaughnessy's full death date. The site shows only the year, 1971.
-  - **Q14:** when Dr. William H. Wenning married Fannie Bruhl. The tab has "?"; it was before their first child in 1877.
-  - **Q15:** Edward I. Davies's birth and death dates, and the death dates of Leo P. Bruhl and John O'Shaughnessy.
+  - **Q15:** Edward I. Davies's birth and death dates (he died before Eleanor, 1981), and the death dates of Leo P. Bruhl and John O'Shaughnessy.
   - **Q22:** Dorothy Tocher McFaul's birth year, 1906 or 1907. The site uses 1907.
   - **Q61:** records whose names I couldn't read: a Florida death certificate (Wenning 15), a Kentucky marriage license (Peter O'Shaughnessy 8) and a probate minister's license (Schmidt Uncles + Aunt 15). Others are linked as best guesses: Lillian (Schmidt 1), Laura Wenning (Wenning 16) and Fannie Wenning's estate (Wenning 35-36).
 
@@ -47,7 +48,6 @@ These are in the data now. Tell me only if any is wrong.
 - **A5.** Rosemary O'Shaughnessy Schmidt was named "Rita Rose Marie" at birth. The tree agrees: "Rita Rose M Oshaughnessy".
 - **A6.** "Mom died" (1978) on Dad's tab means his mother Rosemary, not Mary Beth.
 - **A8.** Rita O'Shaughnessy died in 1956 (the tree agrees). Peter's list says "(1881 - 1856)".
-- **A10.** Dr. Theodore Wenning died in February 1977. The year is from his death row and the tree, and the month is from the date of its source.
 - **A11.** Julius P. Uihlein III's birth (~1920) is still estimated from his age at death. The other estimated years are now replaced with the trees' years.
 - **A12.** Spellings used in the data (the pages keep the original spelling): Nadermann, Gerhardt, Semrad, Haversiek (as in the tree; the notes say Haverscek), Deepe, Goodman, Herdorf (Prussia).
 - **A13.** The two Celestes are separate people: Mother Celeste, SDP (1882-1971), and her niece Marie Celeste (1915-1968). The tree agrees.
@@ -57,7 +57,7 @@ These are in the data now. Tell me only if any is wrong.
 
 - **A17.** Place guesses for the map: St. Francis de Sales Church (the 1914 wedding) is the Walnut Hills church in Cincinnati, not Covington's. Blessed Sacrament (Larry and Charlotte's wedding) is in Fort Mitchell, KY. Our Lady of Lourdes (Greg Schmidt's wedding) is in Westwood. "St. Joseph Cemetery" is St. Joseph New Cemetery in Price Hill. St. Luke Hospital (Mother Celeste) is in Fort Thomas, KY. Jewish Hospital (Rose Eckert) is in Cincinnati. "Hannover" is pinned at the city, though it may mean the Kingdom of Hanover. "Westfalen" is pinned at Altenberge, where Wilhelm Wenning was baptised.
 - **A18.** The 1850-1870 census numbers such as "1633 8th Ward" are dwelling numbers, not street addresses, so they map to Cincinnati's 8th Ward as a whole. Pre-1896 Cincinnati house numbers (for example 146 Laurel and 382 John St) map to the street only, because the city renumbered its streets in the 1890s.
-- **A19.** Street-level map pins (2026-12-22): 13A Evans Place (Dr. Wenning, 1910) is on today's Cornell Place, because the 1913 county street index lists Evans Place as its former name. Laurel Street is today's Ezzard Charles Drive. The dairy is pinned at 2803 Marshall Avenue (1900 census), at the McMicken corner named in the directories. The Tochers' Oak Crest in Evanston is the Oak Crest building at 1570 Oak Avenue. House numbers from the late 1890s on are assumed to match today's numbering.
+- **A19.** Street-level map pins (2026-12-22): the Wennings' 1910 home, 3466 Evans Place, is today's 3466 Cornell Place ("13A" in the older notes was the census sheet number). Laurel Street is today's Ezzard Charles Drive. The dairy is pinned at 2803 Marshall Avenue (1900 census), at the McMicken corner named in the directories. The Tochers' Oak Crest in Evanston is the Oak Crest building at 1570 Oak Avenue. House numbers from the late 1890s on are assumed to match today's numbering.
 
 ---
 
@@ -72,6 +72,7 @@ These are in the data now. Tell me only if any is wrong.
 - **Q94.** Bill served in Vietnam from 1968 to 1972 (1928 was a typo). His June 1969 Xavier graduation stays. *(Jim, 2026-12-24)*
 - **Q96.** Mary Beth graduated from the College of Mount St. Joseph in 1977. *(Jim, 2026-12-24)*
 - **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*
+- **Kristen's Dr. Wenning document, 24 Dec 2026.** 24 images and a full timeline for Dr. Theodore Wenning. **Q14:** Dr. William H. Wenning married Fannie Bruhl on 20 Jan 1876 (the 1910 census, "married 34 years", fits). **A10:** Theodore died Saturday, 12 Feb 1977 (Post, 14 Feb 1977). His house number is 3466 Cornell Place, not 3468: the census pages, the property card and his Army records agree. The Social Security number on his headstone application is covered.
 - **Kristen's December 2026 answers.** **Q4:** Gerhardt's 1923 death certificate names his father as John Schmidt, born in Germany, and gives his mother's maiden name as "Unknown". His home town is still not known. **Q29:** Bill is named after his uncle, Fr. William J. Schmidt, SJ. **Q45 (part):** Pat is Patrick Ray Oelrich, born 1984-08-23. **Q63:** the four youths clipping is the Enquirer of 4/28/1949. **Q87:** "1047 Kries" is 1047 Kreis Lane, Cincinnati, now pinned. **Q88:** the 1940 census page shows two children and a father-in-law at the Meyers', not three children. Also corrected: Bill graduated from Xavier in 1969 (not 1968), and Papa died on October 6, 2002 (not October 7).
 **Settled by Jim's three rules (2026-12-22).** In `family.json` each item carries its source and link; "probably" and estimates are marked.
 - **Dates and spellings (rule 1):**

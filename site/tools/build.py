@@ -77,7 +77,7 @@ for l in (conv / 'context/historical-timeline.md').read_text().splitlines():
 # ---------- images ----------
 PAPERS = [
     # kinds of record and yearbooks, matched on how the caption starts, so they come before the newspapers
-    (r'^(ww(i|ii) draft|marriage licen|death certif|passenger list|\d{4} census|hamilton county property)', 'Records'),
+    (r'^(ww(i|ii) draft|marriage licen|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
     (r'^athens high', 'Athens High School yearbook'), (r'^university of cincinnati yearbook', 'UC yearbook'),
     (r'^obituary of', 'Obituary'), (r'google maps', 'Google Maps'), (r'^photo of', 'Family photos'),
     (r'enqu', 'Cincinnati Enquirer'), (r'cincinnati post|^(the )?post\b', 'Cincinnati Post'),

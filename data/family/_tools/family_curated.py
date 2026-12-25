@@ -256,7 +256,7 @@ p('gustav-bruno-wenning', 'Gustav', 'Wenning', middle='Bruno', sex='M', aka=['Gu
 p('myra-wenning', 'Myra', 'Wenning', middle='Henrietta Charlotte', sex='F')
 p('dr-theodore-wenning', 'Theodore', 'Wenning', middle='Heinrich', prefix='Dr.', sex='M', aka=['Theodore Henry', 'Theo'],
   note='The family tree calls him "Theodore H Wenning Jr", but his father was William H.; the "Jr" looks like a quirk of the tree.',
-  born=dict(place='Cincinnati, OH'), died=dict(date='1977-02', approx=True, guess='Year from the death row; month from its source, Cincinnati Post 2/14/1977'))
+  born=dict(place='Cincinnati, OH'))
 p('alma-wenning', 'Alma', 'Wenning', middle='Maria', sex='F', born=dict(date='1888', source=TREE), died=dict(place='St. Petersburg, FL'))
 p('laura-wenning', 'Laura', 'Wenning', middle='Lizette', sex='F', aka=['Laura Elizabeth'])
 p('margarette-wenning', 'Margarette', 'Wenning', middle='Bernardina', sex='F')
@@ -434,7 +434,8 @@ u('wilhelm-wenning', 'elizabeth-goas-wenning',
 u('william-h-wenning', 'fannie-bruhl-wenning',
   ['sylvia-wenning', 'gustav-bruno-wenning', 'elsa-wenning-schmidt', 'myra-wenning', 'dr-theodore-wenning',
    'alma-wenning', 'laura-wenning', 'margarette-wenning', 'eleanor-wenning-davies'],
-  note='Marriage date is "?" on the tab; before 1877.', ended='1929-01-11 (her death)')
+  married='1876-01-20', ended='1929-01-11 (her death)',
+  note='Date from Kristen, Dec 2026 (Q14). The 1910 census says married 34 years, which fits.')
 u('eleanor-wenning-davies', 'edward-i-davies', married='1941-05', place='Christ the King Church, Cincinnati, OH',
   source='Cincinnati Post 5/29/1941')
 
@@ -1032,4 +1033,32 @@ JIM_FACTS = {
         dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
 }
 for k, v in JIM_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# Kristen's updated Dr. Theodore Wenning document, 24 Dec 2026 (images: converted/images/wenning-2026-12).
+# His own timeline is on his person page; these are the dates it settles and facts for his relatives.
+# Not used: her 5/29/1918 enlistment date (the roster says 27 July 1918; Q97) and house number 3468 (it was 3466).
+# ---------------------------------------------------------------------------
+POST77 = 'The Cincinnati Post 2/14/1977'
+DATES['dr-theodore-wenning'] = dict(died=dict(date='1977-02-12', place='1960 Madison Road, Cincinnati, OH', source=POST77,
+    basis='The Post of Monday, February 14 says he "died Saturday at home".', others=[('1977', 'Family tree')]))
+FUNERALS['dr-theodore-wenning'] = dict(place='Bellarmine Chapel', date='1977-02-16', date_estimated=None, source=POST77)
+BURIALS['dr-theodore-wenning'] = dict(place=STM, source='Headstone application, 1977', refs=['fag:181855665'])
+WENNING_FACTS = {
+    'dr-theodore-wenning': [  # here and not on his page, where "Academy" and "college" would read as schools
+        dict(date='1960-11-16', text='Honored by the Cincinnati Academy of Medicine and the Ohio State Medical Association for 50 years as a doctor.', source='The Cincinnati Enquirer 11/17/1960'),
+        dict(text='Member of several college alumni associations, the Knights of Columbus, the Catholic Knights of Ohio, the Academy of Medicine and the American Medical Association.',
+             source='The Catholic Telegraph 10/28/1926, page 16', refs=['cna:TCT19261028-01.1.48']),
+    ],
+    'william-h-wenning': [
+        dict(date='1921-04-21', text='St. Mary\'s Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup.',
+             source='The Cincinnati Post 4/22/1921'),
+    ],
+    'laura-wenning': [dict(date='1940-11-07', text='She, Theodore and Eleanor sold the family house at 3466 Cornell Place.', source='Hamilton County property card')],
+    'eleanor-wenning-davies': [dict(date='1940-11-07', text='She, Theodore and Laura sold the family house at 3466 Cornell Place.', source='Hamilton County property card')],
+    'edward-i-davies': [dict(text='He died before Eleanor, who died in 1981.')],
+    'ted-schmidt': [dict(date='1977-02-15', text='Applied for the veteran\'s gravestone of his uncle, Dr. Theodore Wenning.', source='Headstone application, 1977')],
+}
+for k, v in WENNING_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

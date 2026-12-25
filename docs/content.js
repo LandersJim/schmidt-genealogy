@@ -90,7 +90,7 @@ window.INST = [
 
   /* ---- parishes ---- */
   {id: 'sacred-heart', group: 'parish', name: 'Sacred Heart Church', where: 'Marshall Avenue, Camp Washington, Cincinnati',
-    rx: /sacred heart/i, not: /novitiate|academy/i, places: ['sacred-heart-church'],
+    rx: /sacred heart/i, not: /novitiate|academy|college/i, places: ['sacred-heart-church'],
     about: ['The Camp Washington parish of Gerhardt and Angela Schmidt, on the same street as the family dairy. Their funerals were here, and so were those of their daughters Lillian, Mayme and Clara and of their sons-in-law Joseph Kiefer and George Tobin. Mayme\u2019s husband William Meyer was the church organist until 1960.']},
   {id: 'immaculate-conception', group: 'parish', name: 'Immaculate Conception, Newport', where: 'Newport, Kentucky',
     rx: /immaculat/i, places: ['immaculate-conception-newport'], ocr: /Immaculat/i,
@@ -127,7 +127,7 @@ window.INST = [
     about: ['The Sisters of Charity\u2019s hospital in Clifton, where more of the family were born, treated and died than anywhere else. J.J. Schmidt led its Cooperators\u2019 Society in the early 1930s.']},
   {id: 'st-marys-hospital', group: 'care', name: 'St. Mary\u2019s Hospital', where: 'Betts and Linn Streets, Cincinnati',
     rx: /st\.? mary'?s hospital|betts/i, places: ['st-marys-hospital'], docs: ['St Mary_s Hospital.docx'],
-    about: ['Founded in 1858\u20131859 by the Sisters of the Poor of St. Francis in the West End. Dr. Gustavus Bruhl helped organize it and was one of its physicians. His grandson Dr. Theodore Wenning was its vice president in the mid-1930s.']},
+    about: ['Founded in 1858\u20131859 by the Sisters of the Poor of St. Francis in the West End. Dr. Gustavus Bruhl helped organize it and was one of its physicians. His son-in-law Dr. William H. Wenning joined the staff in 1871 and was honored for 50 years there in 1921. William\u2019s son, Dr. Theodore Wenning, was a surgeon here, vice president of the staff in 1935 and president in 1936.']},
   {id: 'st-aloysius', group: 'care', name: 'St. Aloysius Orphanage', where: 'Cincinnati',
     rx: /aloysius'? ?(orphan|asylum|society)|orphan society|orphanage/i, paper: /Aloysius/i,
     about: ['A Catholic orphanage that two family lines supported: Gerhardt Schmidt was a trustee, and both J.J. Schmidt and William H. Wenning belonged to its orphan society.']},
@@ -253,7 +253,7 @@ window.STORIES = [
     about: {
       'william-j-schmidt-ii': 'A captain who worked in logistics in Vietnam.',
       'wilhelm-wenning': 'He was entered on the Civil War draft rolls in 1863, at about 41.',
-      'dr-theodore-wenning': 'A volunteer surgeon with the Serbian army in 1913, then an Army doctor in World War I.',
+      'dr-theodore-wenning': 'A volunteer surgeon with the Serbian army in 1913, then an Army doctor who reached France just after the Armistice.',
       'eugene-oshaughnessy': 'A signalman in France in 1918, whose son was born nine days after the Armistice.',
       'thomas-j-schmidt': 'He enlisted in January 1942 and served in the Army Air Forces until 1946.',
       'ted-schmidt': 'He joined the Navy at 35 and served in the Pacific.',
@@ -269,12 +269,17 @@ window.STORIES = [
     hero: 'images/oshaughnessy-brothers/oshaughnessy-brothers-20.png',
     captions: {
       'images/wwi/wwi-01.png': 'Eugene\u2019s trip home: Army passenger list of the Venezia, Marseille to Brooklyn, March 1919 (line 4)',
+      'images/wenning-2026-12/wenning-2026-12-13.png': 'Theodore registers with the American consul in Belgrade, April 1913',
+      'images/wenning-2026-12/wenning-2026-12-12.png': 'Theodore\u2019s trip home: Army passenger list of the Leviathan, Brest to Hoboken, 29 June to 5 July 1919 (line 17)',
       'images/wwi/wwi-02.png': 'Eugene\u2019s draft registration card, Lawrenceburg, 5 June 1917',
     },
     more: ['images/oshaughnessy-brothers/oshaughnessy-brothers-15.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-16.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-18.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-06.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-08.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-08.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-24.png', 'images/papa/papa-17.png', 'images/wwi/wwi-03.png', 'images/eugene-oshaughnessy/eugene-oshaughnessy-01.png'],
     sources: [
       ['Muster rolls and rosters, Company A, 310th Field Signal Battalion, 1917\u20131919 (Eugene O\u2019Shaughnessy)', ''],
       ['U.S. Army WWI Transport Service passenger lists, 1918\u20131919 (Eugene O\u2019Shaughnessy)', ''],
+      ['U.S. Consular registration certificate, Belgrade, April 1913 (Dr. Theodore Wenning)', ''],
+      ['The Catholic Telegraph, 28 October 1926, page 16 (Dr. Theodore Wenning)', 'https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48'],
+      ['Official Roster of Ohio Soldiers, Sailors and Marines in the World War, page 18463 (Dr. Theodore Wenning)', ''],
       ['The Lawrenceburg Register 4/24/1919 (Eugene\u2019s return)', ''],
       ['National Archives, WWII Army enlistment records: Thomas J. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=893&mtch=14&cat=GP23&tf=F&q=thomas+j+schmidt&bc=sl&rpp=10&pg=1&rid=1068988'],
       ['National Archives, WWII Army enlistment records: Richard T. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=929&mtch=1&cat=WR26&tf=F&q=richard+t+schmidt&bc=sl&rpp=10&pg=1&rid=171893'],
@@ -284,11 +289,11 @@ window.STORIES = [
       ['Civil War draft registration, 1863 (Wilhelm Wenning)', ''],
     ],
     chapters: [
-      {h: 'Before the world wars', text: [
+      {h: 'Before the world wars', imgs: ['images/wenning-2026-12/wenning-2026-12-13.png'], text: [
         'The earliest military record in the family files is a registration, not a service record. In 1863 [[wilhelm-wenning|Wilhelm Wenning]], a soapmaker in Cincinnati\u2019s Eighth Ward who had come from Westphalia, was entered on the Civil War draft rolls. He was about 41. Nothing in the files suggests he was called up.',
-        'His grandson, [[dr-theodore-wenning|Dr. Theodore Wenning]], went to a war before his own country did. Three years after finishing at Johns Hopkins, he arrived in Belgrade in April 1913 to help with Red Cross work, and he served as a volunteer physician with the Serbian army during the Balkan War.']},
-      {h: 'World War I: a surgeon and a signalman', imgs: ['images/wwi/wwi-02.png', 'images/wenning/wenning-12.png', 'images/wwi/wwi-01.png'], text: [
-        'In July 1918 Theodore was commissioned in the Army Medical Corps and sent to the Rockefeller Institute in New York for a course in treating infected wounds. His 1977 obituary calls him an Army surgeon of the war. The family notes say he was deployed, but not where. After the war his sister [[laura-wenning|Laura]] joined the Mothers of Democracy, who planted a memorial tree, put flags on soldiers\u2019 graves and entertained the wounded at General Hospital.',
+        'His grandson, [[dr-theodore-wenning|Dr. Theodore Wenning]], went to a war before his own country did. After finishing at Johns Hopkins in 1910 and an internship in New York, he toured clinics in Scotland, England, Germany and Austria. On 3 April 1913 he arrived in Belgrade to help with Red Cross work. He spent that April and May as a volunteer surgeon with the Serbian army in the Balkan War, at the military hospital in Kragujevac, and landed back in New York in August.']},
+      {h: 'World War I: a surgeon and a signalman', imgs: ['images/wwi/wwi-02.png', 'images/wenning/wenning-12.png', 'images/wenning-2026-12/wenning-2026-12-12.png', 'images/wwi/wwi-01.png'], text: [
+        'In July 1918 Theodore was commissioned in the Army Medical Corps and sent to the Rockefeller Institute in New York for a course in treating infected wounds. He made captain on 25 September. His overseas service began on 12 November 1918, the day after the Armistice, and he spent that winter and spring in France with the Army\u2019s base hospitals. He sailed home from Brest on the <i>Leviathan</i> and landed at Hoboken on 5 July 1919. Three days later he was discharged. When he died in 1977, his nephew [[ted-schmidt|Ted]] applied for a veteran\u2019s gravestone for him: \u201cCapt US Army, WW I.\u201d After the war his sister [[laura-wenning|Laura]] joined the Mothers of Democracy, who planted a memorial tree, put flags on soldiers\u2019 graves and entertained the wounded at General Hospital.',
         '[[eugene-oshaughnessy|Eugene O\u2019Shaughnessy]], the youngest of the <<distillers|distiller brothers>>, registered for the draft in Lawrenceburg on 5 June 1917. He was 23 and managing an industrial alcohol distillery for James Walsh & Co. Asked whether he claimed an exemption, he answered \u201cYes, Industrial Reserve.\u201d By December he was in the Army all the same. He enrolled on the 11th, and on the 22nd he married Florence Semrad of Chicago.',
         'He trained at Camp Custer, near Battle Creek, Michigan, in Company A of the 310th Field Signal Battalion, part of the 85th Division. His parents and his brother Victor came up to see him that spring. In July 1918 he sailed from New York on the <i>Minnekahda</i>, and by early August he was crossing from Southampton to France.',
         'The Armistice came on 11 November. Nine days later, in Chicago, Florence gave birth to their son, Robert. Eugene was made a corporal and stayed on through the winter. He sailed from Marseille on 8 March 1919 and reached Brooklyn on the 25th. In April the Lawrenceburg Register reported him home and honorably discharged. He later commanded the Lawrenceburg post of the American Legion, and the Legion held a service at his house when he died in 1961.']},
