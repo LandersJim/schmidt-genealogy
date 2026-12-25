@@ -562,6 +562,7 @@ function lifeTab(host, p) {
       ${p.statement ? `<div class="statement">${p.statement.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">Source: ${esc(p.statement_source)}</div></div>` : ''}
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && (srcFor(e) || e.clips)).map(([k, e]) => `${k}: ${[srcFor(e), clipLinks(e)].filter(Boolean).join(' \u00b7 ')}`))}
+      ${p.bio ? `<div class="bio"><h3>${esc(p.bio.title)}</h3>${p.bio.text.map(x => `<p>${esc(x)}</p>`).join('')}<p class="biosrc">${esc(p.bio.note)}</p></div>` : ''}
       ${p.stub ? `<p class="muted">${esc(fullName(p))} has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
       ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : (!p.stub ? '<p class="muted">No timeline rows yet.</p>' : '')}
       ${(p.about || []).length ? `<h3 style="margin-top:24px">More about ${esc(p.name.display.split(' ')[0])}</h3><ul class="about">${p.about.map(x => `<li>${evText(x)}${evMark(x)}${srcLine(x)}</li>`).join('')}</ul>` : ''}
