@@ -523,3 +523,8 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .evclip:hover{color:var(--link)}
 .cliplink{white-space:nowrap}span.cliplink{white-space:normal}
 span.cliplink a{display:inline-block;padding:2px 7px}
+
+/* a person page that opens with a written statement */
+.statement{margin-bottom:34px}
+.statement p{font:400 20px/1.6 var(--serif);margin:0 0 18px}
+.statement .src{font-size:16px}
