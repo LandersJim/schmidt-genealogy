@@ -443,6 +443,9 @@ for pid, cfg in json.loads((ROOT / 'tools/page_statements.json').read_text()).it
     q['statement'], q['statement_source'] = cfg['statement'], cfg['source']
 
 for q in people: tidy(q, person=True)
+# short written passages above the timeline; added after tidy so the wording stays exactly as approved
+for pid, bio in json.loads((ROOT / 'tools/page_bios.json').read_text()).items():
+    if not pid.startswith('_'): byid[pid]['bio'] = bio
 tidy(fam['families']); tidy(fam['places'])
 # the Word document an image came from matters only for grouping two sets of images on the school pages
 for f, i in images.items():

@@ -528,3 +528,6 @@ span.cliplink a{display:inline-block;padding:2px 7px}
 .statement{margin-bottom:34px}
 .statement p{font:400 20px/1.6 var(--serif);margin:0 0 18px}
 .statement .src{font-size:16px}
+.bio{margin:26px 0 34px}
+.bio p{margin:10px 0 0}
+.bio .biosrc{font-size:15px;font-style:italic;color:var(--muted)}
