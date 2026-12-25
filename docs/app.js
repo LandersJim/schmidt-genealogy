@@ -559,6 +559,7 @@ function lifeTab(host, p) {
     ${stars.length ? `<div class="stars">${stars.map(st => `<a class="star" href="#story-${esc(st.id)}"><span class="kind">Read the story</span><b>${esc(st.title)}</b><span>${esc(st.about[id])}</span></a>`).join('')}</div>` : ''}
     <div class="pgrid">
     <div>
+      ${p.statement ? `<div class="statement">${p.statement.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">Source: ${esc(p.statement_source)}</div></div>` : ''}
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && (srcFor(e) || e.clips)).map(([k, e]) => `${k}: ${[srcFor(e), clipLinks(e)].filter(Boolean).join(' \u00b7 ')}`))}
       ${p.stub ? `<p class="muted">${esc(fullName(p))} has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
@@ -709,7 +710,8 @@ const _irows = {};
 function instRows(ins) {
   if (_irows[ins.id]) return _irows[ins.id];
   const rows = [];
-  S.people.forEach(p => (p.timeline || []).forEach(r => { const age = year(r.date) && year(p.birth?.date) ? year(r.date) - year(p.birth.date) : null; if (instHit(ins, rowText(r), age)) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null, url: srcUrl(r), links: r.links, clips: r.clips}); }));
+  // someone whose page opens with a statement is told about there, not in lists that would leave it out
+  S.people.filter(p => !p.statement).forEach(p => (p.timeline || []).forEach(r => { const age = year(r.date) && year(p.birth?.date) ? year(r.date) - year(p.birth.date) : null; if (instHit(ins, rowText(r), age)) rows.push({p, date: r.date, event: r.event || r.source, source: r.event ? r.source : null, url: srcUrl(r), links: r.links, clips: r.clips}); }));
   (ins.places || []).forEach(pid => {
     const pl = S.places.find(x => x.id === pid);
     (pl?.people || []).forEach(e => {
