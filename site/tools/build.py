@@ -425,6 +425,23 @@ for a in ROWS['add']:
     if tuple(a[:3]) not in used: sys.exit(f'row_clips.json: no such row {a[:3]}')
 print(linked, 'timeline rows linked to clippings')
 
+# ---------- pages that open with a statement ----------
+# Added after the clippings are linked, so these rows stay plain text (the family asked for no links on the page).
+for pid, cfg in json.loads((ROOT / 'tools/page_statements.json').read_text()).items():
+    if pid.startswith('_'): continue
+    q = byid[pid]
+    page = next(x['page'] for x in fam['people'] if x['id'] == pid)
+    rows = timeline(page)
+    for fix in cfg.get('fix_rows', []):
+        r = next((r for r in rows if r.get('date') == fix['date'] and r.get('event') == fix['event']), None)
+        if not r: sys.exit(f"page_statements.json: no such row {fix['date']} {fix['event']}")
+        r.update(fix['set'])
+        for k in [k for k, v in r.items() if v is None]: r.pop(k)
+    # stable sort: added rows go before the notes' own rows of the same date
+    q['timeline'] = sorted([dict(r) for r in cfg.get('add_rows', [])] + rows, key=lambda r: r.get('date') or '9999')
+    q['name'] = cfg['name']
+    q['statement'], q['statement_source'] = cfg['statement'], cfg['source']
+
 for q in people: tidy(q, person=True)
 tidy(fam['families']); tidy(fam['places'])
 # the Word document an image came from matters only for grouping two sets of images on the school pages

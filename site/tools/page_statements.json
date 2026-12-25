@@ -1,0 +1,23 @@
+{
+  "_": "People whose page opens with a written statement and a short hand-checked timeline. Everything else about them stays limited to name, dates and family links (NAME_ONLY in build.py). Wording agreed by the family, December 2026: don't change it without asking Jim.",
+  "donald-oshaughnessy": {
+    "name": {"full": "Donald Julius O'Shaughnessy", "display": "Donald O'Shaughnessy", "given": "Donald", "middle": "Julius", "birth_surname": "O'Shaughnessy"},
+    "statement": [
+      "Donald O\u2019Shaughnessy, Rosemary\u2019s youngest brother, was a Jesuit priest. In 2018, five years after his death, the Jesuits named him among priests with established allegations of sexually abusing minors. We are deeply sorry for the harm done to the people who were abused. Our family was devastated to learn of it.",
+      "He was born in 1923, entered the Jesuits in 1942 and was ordained in 1955. He taught at Brebeuf in Indianapolis and Loyola Academy in Wilmette, Illinois. To his family he was also a son, a brother and an uncle, and in 1971 he assisted at his niece\u2019s wedding. We tell both parts of his life here because both are true."
+    ],
+    "source": "The Jesuits\u2019 list, December 2018",
+    "fix_rows": [
+      {"date": "1930", "event": "Living on Oake Ave", "set": {"age": null}},
+      {"date": "1931-05", "event": "First Communtion", "set": {"event": "First Communion"}},
+      {"date": "1942/1947", "event": "Studying at West Baden", "set": {"date": "1946/1949", "source": "The Dearborn County Register 6/9/1955"}}
+    ],
+    "add_rows": [
+      {"date": "1942-08-08", "event": "Entered the Jesuit novitiate at Milford, Ohio", "source": "The Aurora Bulletin 9/3/1942"},
+      {"date": "1955", "event": "Ordained a Jesuit priest", "source": "The Dearborn County Register 6/9/1955"},
+      {"date": "2004", "event": "Removed from ministry after allegations of sexual abuse", "source": "BishopAccountability.org; Illinois Attorney General"},
+      {"date": "2013-07-08", "event": "Died", "source": "BishopAccountability.org"},
+      {"date": "2018-12-17", "event": "Named by the Jesuits on their list of priests with established allegations of sexually abusing minors", "source": "The Jesuits\u2019 list, December 2018; Illinois Attorney General"}
+    ]
+  }
+}
