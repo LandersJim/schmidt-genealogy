@@ -1000,7 +1000,7 @@ JIM_FACTS = {
         dict(date='1986-02-12', text='Juliane born'),
         # finding MB11, confirmed by Jim from the page itself
         dict(date='1991-05-08', text='A nurse at Jewish Hospital, listed when the hospital thanked its nurses on National Nurses\' Day.',
-             source='Cincinnati Enquirer, 8 May 1991, page 7'),
+             source='Cincinnati Enquirer, 8 May 1991, page A-7'),
         dict(date='2007-08-11', text='Kristen marries'),
         dict(date='2008-07-12', text='Laura marries'),
         dict(date='2009-06', text='Juliane marries'),
