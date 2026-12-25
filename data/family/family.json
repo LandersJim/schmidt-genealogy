@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "description": "Structured family data for the William J Schmidt II genealogy site.",
   "built_from": "working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth for relationships), and hand-curated relationships (family_curated.py)",
   "conventions": {
@@ -6602,6 +6602,11 @@
     {
      "event": "Juliane born",
      "date": "1986-02-12"
+    },
+    {
+     "event": "A nurse at Jewish Hospital, listed when the hospital thanked its nurses on National Nurses' Day.",
+     "date": "1991-05-08",
+     "source": "Cincinnati Enquirer, 8 May 1991, page 7"
     },
     {
      "event": "Kristen marries",
