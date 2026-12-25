@@ -66,7 +66,7 @@ window.INST = [
       'Papa lettered in football, basketball and tennis here, and his brother Fr. William came back as its president in 1950. Three O\u2019Shaughnessy boys came in from Lawrenceburg in the 1930s, and Bill graduated in 1964.'],
     hist: /xavier|athen/i},
   {id: 'summit', group: 'school', name: 'The Summit Country Day School', where: 'Hyde Park, Cincinnati',
-    rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Mary Beth Braeuning, graduated from Summit in 1973.', 'So far the notes have only this one Summit connection. Yearbook pages or clippings would fill this page out.']},
+    rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Mary Beth Braeuning, graduated from Summit in 1973.', 'The year before, the Enquirer listed her with its \u201cStraight A\u201d students. She is the only Summit connection found so far.']},
   {id: 'msj', group: 'school', name: 'College of Mount St. Joseph', where: 'Delhi Township, west of Cincinnati. Now Mount St. Joseph University',
     sources: [['Mount St. Joseph University', 'https://www.msj.edu/about/history-and-heritage/'], ['Wikipedia: Mount St. Joseph University', 'https://en.wikipedia.org/wiki/Mount_St._Joseph_University']],
     test: (t, age) => MSJ.of(t, age).college, places: ['mater-dei-chapel'],
