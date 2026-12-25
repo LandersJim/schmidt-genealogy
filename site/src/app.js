@@ -519,7 +519,7 @@ function personHead(p) {
       ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
       <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
     </div>
-    <p class="intro">${intro ? esc(intro) + '.' : ''} <a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a></p>
+    <p class="intro">${intro ? esc(intro) + '.' : ''} ${p.statement ? '' : `<a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a>`}</p>
   </section>`;
 }
 
