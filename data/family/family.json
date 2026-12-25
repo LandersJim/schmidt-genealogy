@@ -6512,6 +6512,30 @@
      "caption": "Obituary of Paul Cannon Benedict, died March 5, about 2017 (paper not shown)",
      "source_doc": "Sam.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/library-2026-12/library-2026-12-01.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Enquirer 6/14/1972: \"Straight A\" students at Summit Country Day, with Beth Braeuning",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/library-2026-12/library-2026-12-02.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Enquirer 6/14/1972: \"Straight A\" Students, page 14 (full page)",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/library-2026-12/library-2026-12-03.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Enquirer 5/8/1991: The Jewish Hospitals salute their nurses, with Marybeth Schmidt",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
     }
    ],
    "schools": [
@@ -6575,6 +6599,11 @@
    ],
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
    "extra_timeline": [
+    {
+     "event": "On the Enquirer's list of \"Straight A\" students, at Summit Country Day.",
+     "date": "1972-06-14",
+     "source": "Cincinnati Enquirer, 14 Jun 1972, \"Straight A\" supplement, page 14"
+    },
     {
      "event": "A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.",
      "date": "1976/1977",
@@ -7050,6 +7079,32 @@
     "Jim"
    ],
    "sex": "M",
+   "images": [
+    {
+     "file": "images/library-2026-12/library-2026-12-04.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Enquirer 3/19/1995: Anderson High School honor roll, eighth grade, with James Landers",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/library-2026-12/library-2026-12-05.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Post 9/24/1998: \"Anderson learns from best\"",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/library-2026-12/library-2026-12-06.jpg",
+     "link": "confirmed",
+     "why": "named in the clipping; confirmed by Jim, December 2026",
+     "caption": "The Cincinnati Enquirer 6/11/1999: All-Star track and field honorable mention, with Jim Landers",
+     "source_doc": "Cincinnati Library newspaper archive",
+     "kind": "clipping or document"
+    }
+   ],
    "birth": {
     "date": "1981-04-22",
     "source": "Jim Landers, 2026-12-19"
@@ -7071,6 +7126,21 @@
     }
    ],
    "extra_timeline": [
+    {
+     "event": "On the eighth-grade honor roll at Anderson High School, with an \"A\" average.",
+     "date": "1995-03-19",
+     "source": "Cincinnati Enquirer, 19 Mar 1995, page E4"
+    },
+    {
+     "event": "Played tight end for the Anderson High School football team.",
+     "date": "1998-09-24",
+     "source": "Cincinnati Post, 24 Sep 1998, page 3C"
+    },
+    {
+     "event": "Honorable mention in the discus, for Anderson High School, on the Enquirer's All-Star track and field teams.",
+     "date": "1999-06-11",
+     "source": "Cincinnati Enquirer, 11 Jun 1999, page B4"
+    },
     {
      "event": "Graduated from the University of Cincinnati.",
      "date": "2004-06"
@@ -24097,16 +24167,17 @@
   {
    "id": "kay-braeuning",
    "name": {
-    "full": "Mary Kay Braeuning",
-    "display": "Kay Braeuning",
+    "full": "Mary Kay Braeuning Flanigan",
+    "display": "Kay Flanigan",
     "given": "Mary Kay",
-    "birth_surname": "Braeuning"
+    "birth_surname": "Braeuning",
+    "married_surname": "Flanigan"
    },
    "nicknames": [
     "Kay"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Ken. Her married name is not in our sources.",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Ken.",
    "stub": true,
    "parents": [
     {
@@ -24129,6 +24200,10 @@
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
    "about": [
     {
+     "event": "Married Ken Flanigan.",
+     "source": "John A. Braeuning's obituary, Cincinnati Enquirer, 15 Nov 2008, page 30"
+    },
+    {
      "event": "Named as a daughter, with her husband Ken, in her mother Mary Ann Braeuning's obituary.",
      "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
      "url": "https://www.legacy.com/obituaries/name/braeuning",
@@ -24150,16 +24225,17 @@
   {
    "id": "lynn-braeuning",
    "name": {
-    "full": "Mary Lynn Braeuning",
-    "display": "Lynn Braeuning",
+    "full": "Mary Lynn Braeuning Wolff",
+    "display": "Lynn Wolff",
     "given": "Mary Lynn",
-    "birth_surname": "Braeuning"
+    "birth_surname": "Braeuning",
+    "married_surname": "Wolff"
    },
    "nicknames": [
     "Lynn"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Charlie. Her married name is not in our sources.",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Charles.",
    "stub": true,
    "parents": [
     {
@@ -24182,7 +24258,11 @@
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
    "about": [
     {
-     "event": "Named as a daughter, with her husband Charlie, in her mother Mary Ann Braeuning's obituary.",
+     "event": "Married Charles Wolff.",
+     "source": "John A. Braeuning's obituary, Cincinnati Enquirer, 15 Nov 2008, page 30"
+    },
+    {
+     "event": "Named as a daughter, with her husband Charles, in her mother Mary Ann Braeuning's obituary.",
      "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
      "url": "https://www.legacy.com/obituaries/name/braeuning",
      "links": [
@@ -24212,7 +24292,7 @@
     "Patty"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Suhas. Her married name is not in our sources.",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Suhas.",
    "stub": true,
    "parents": [
     {
@@ -24249,6 +24329,10 @@
    ],
    "about": [
     {
+     "event": "Named as Dr. M. Patricia Braeuning in her father's obituary.",
+     "source": "John A. Braeuning's obituary, Cincinnati Enquirer, 15 Nov 2008, page 30"
+    },
+    {
      "event": "Named as a daughter, with her husband Suhas, in her mother Mary Ann Braeuning's obituary.",
      "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",
      "url": "https://www.legacy.com/obituaries/name/braeuning",
@@ -24274,16 +24358,17 @@
   {
    "id": "marylee-braeuning",
    "name": {
-    "full": "Marylee Braeuning",
-    "display": "Missy Braeuning",
+    "full": "Marylee Braeuning Vennemeyer",
+    "display": "Missy Vennemeyer",
     "given": "Marylee",
-    "birth_surname": "Braeuning"
+    "birth_surname": "Braeuning",
+    "married_surname": "Vennemeyer"
    },
    "nicknames": [
     "Missy"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Jim. Her married name is not in our sources.",
+   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Jim.",
    "stub": true,
    "parents": [
     {
@@ -24305,6 +24390,10 @@
    ],
    "parent_family": "f-john-a-braeuning+mary-ann-matuska-braeuning",
    "about": [
+    {
+     "event": "Married Jim Vennemeyer.",
+     "source": "John A. Braeuning's obituary, Cincinnati Enquirer, 15 Nov 2008, page 30"
+    },
     {
      "event": "Named as a daughter, with her husband Jim, in her mother Mary Ann Braeuning's obituary.",
      "source": "Mary Ann Braeuning's obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)",

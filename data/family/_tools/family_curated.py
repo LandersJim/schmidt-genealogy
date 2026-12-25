@@ -639,16 +639,19 @@ p('mary-jo-braeuning', 'Mary Jo', 'Braeuning', sex='F', nick=['Jody'], call='Jod
 p('infant-boy-braeuning-1968', 'Infant boy', 'Braeuning', sex='M',
   born=dict(date='1968-11-15', source=FGM, refs=['fag:193768338']),
   died=dict(date='1968-11-15', place='Cincinnati, OH', source=FGM, refs=['fag:193768338']))
-# Mary Beth's living sisters (Jim, 2026-12-22). The obituary gives first names and husbands' first names only.
+# Mary Beth's living sisters (Jim, 2026-12-22). Married names from their father's obituary (Jim, 2026-12-24);
+# it lists Dr. M. Patricia Braeuning under her own name, with no husband.
 SIS_SRC = 'Mary Ann Braeuning\'s obituary, Cincinnati Enquirer, 17-19 Jul 2020 (Frederick Funeral Home)'
+DAD_SRC = 'John A. Braeuning\'s obituary, Cincinnati Enquirer, 15 Nov 2008, page 30'
 # Full names from Jim, 2026-12-24; "call" is the name each one goes by.
-for _id, _g, _c, _h in [('kay-braeuning', 'Mary Kay', 'Kay', 'Ken'), ('lynn-braeuning', 'Mary Lynn', 'Lynn', 'Charlie'),
-                        ('patty-braeuning', 'Mary Patricia', 'Patty', 'Suhas'), ('marylee-braeuning', 'Marylee', 'Missy', 'Jim')]:
-    p(_id, _g, 'Braeuning', sex='F', call=_c, nick=[_c],
-      note=f'Mary Beth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}. Her married name is not in our sources.')
+for _id, _g, _c, _h, _m in [('kay-braeuning', 'Mary Kay', 'Kay', 'Ken', 'Flanigan'), ('lynn-braeuning', 'Mary Lynn', 'Lynn', 'Charles', 'Wolff'),
+                        ('patty-braeuning', 'Mary Patricia', 'Patty', 'Suhas', None), ('marylee-braeuning', 'Marylee', 'Missy', 'Jim', 'Vennemeyer')]:
+    p(_id, _g, 'Braeuning', married=_m, sex='F', call=_c, nick=[_c],
+      note=f'Mary Beth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}.')
     FACTS_SIS = globals().setdefault('FACTS_SIS', {})
     FACTS_SIS[_id] = [dict(text=f'Named as a daughter, with her husband {_h}, in her mother Mary Ann Braeuning\'s obituary.',
                            source=SIS_SRC, refs=['https://www.legacy.com/obituaries/name/braeuning'])]
+    FACTS_SIS[_id].insert(0, dict(text=f'Married {_h} {_m}.' if _m else 'Named as Dr. M. Patricia Braeuning in her father\'s obituary.', source=DAD_SRC))
 PROB = ('Probably Jack\'s parents: they are buried at St. James, White Oak, with Jack, and Jack\'s late brother Philip '
         '(1925-1976) is there too, but Find a Grave does not link them (research N4)')
 # Jack's sister (Jim, 2026-12-24, finding MB4): sister per her obituary, so her parents are Jack's, with the same "probably"
@@ -992,6 +995,8 @@ JIM_FACTS = {
         dict(date='1972', text='Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.'),
     ],
     'mary-beth-braeuning-schmidt': [
+        dict(date='1972-06-14', text='On the Enquirer\'s list of "Straight A" students, at Summit Country Day.',
+             source='Cincinnati Enquirer, 14 Jun 1972, "Straight A" supplement, page 14'),
         dict(date='1976/1977', text='A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.',
              source='Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36', refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/5452']),
         dict(date='1980-07-12', text='Married Bill Schmidt'),
@@ -1020,7 +1025,11 @@ JIM_FACTS = {
                              source='Doctor.com', refs=['https://www.doctor.com/Dr-Mary-Braeuning'])],
     'barbara-braeuning-moore': [dict(text='Jack Braeuning\'s sister, and the wife of a veterinarian, Dr. John F. Moore.',
                                      source=BOBBI, refs=['https://legacy.com/obituaries/cincinnati/obituary.aspx?pid=163472026'])],
-    'jim-landers': [dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
+    'jim-landers': [
+        dict(date='1995-03-19', text='On the eighth-grade honor roll at Anderson High School, with an "A" average.', source='Cincinnati Enquirer, 19 Mar 1995, page E4'),
+        dict(date='1998-09-24', text='Played tight end for the Anderson High School football team.', source='Cincinnati Post, 24 Sep 1998, page 3C'),
+        dict(date='1999-06-11', text='Honorable mention in the discus, for Anderson High School, on the Enquirer\'s All-Star track and field teams.', source='Cincinnati Enquirer, 11 Jun 1999, page B4'),
+        dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
 }
 for k, v in JIM_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

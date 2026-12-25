@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 conv, fam_path, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 research = Path(sys.argv[4]) if len(sys.argv) > 4 else None
 MAX_W, MAX_H = 1000, 1800
+BIG = {'library-2026-12': (1800, 3300)}   # full newspaper pages, where the names are too small to read at the usual size
 
 fam = json.loads(fam_path.read_text())
 
@@ -136,7 +137,7 @@ for r in csv.DictReader(open(conv / 'manifests/all-images.csv')):
             im = bg
         else:
             im = im.convert('RGB')
-        im.thumbnail((MAX_W, MAX_H), Image.LANCZOS)
+        im.thumbnail(BIG.get(r['doc_slug'], (MAX_W, MAX_H)), Image.LANCZOS)
         im.save(dst, 'JPEG', quality=72, optimize=True, progressive=True)
     w, h = Image.open(dst).size
     paper, date = parse_caption(r['caption'])
