@@ -487,18 +487,24 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .kinchart{margin:28px 0 0}
 .kinmap{position:relative}
 .kinmap svg{position:absolute;inset:0;overflow:visible}
-.kinmap path{fill:none;stroke:var(--muted);stroke-width:2}
+.kinmap path{fill:none;stroke:var(--ink);stroke-width:2.5}
 .kinmap path.wed{stroke:var(--gold);stroke-width:5}
 .kinmap path.guess{stroke-dasharray:6 5}
-.kp{position:absolute;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4px 6px;border-radius:10px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.18;overflow:hidden}
+.kc{position:absolute;border-radius:10px;background:var(--card);border:1.5px solid var(--gold);overflow:hidden}
+.kc.end{border-color:light-dark(#a87710,#f6d58a)}
+.kp{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:3px 6px;background:light-dark(#f6e7c3,#4a3f22);color:var(--ink);text-decoration:none;line-height:1.18}
 .kp b{font-size:15px;font-weight:600;overflow-wrap:anywhere}
-.kp small{font-size:13px;color:var(--muted)}
-.kp.end{background:var(--gold);border-color:var(--gold);color:#1b1f1c}
-.kp.end small{color:#3d3520}
-.kp:hover{border-color:var(--link)}
+.kp small{font-size:13px;color:light-dark(#5d5535,#cfc6a6)}
+.kc.end .kp:first-child{background:var(--gold);color:#1b1f1c}
+.kc.end .kp:first-child small{color:#3d3520}
+.kp.other{position:absolute;inset:auto 0 0;background:var(--card);color:var(--muted);font-size:14px}
+.kp.other small{color:var(--muted)}
+.kp:hover b,.kp:hover span{text-decoration:underline}
 .kinkey{display:flex;flex-wrap:wrap;gap:6px 20px;margin:18px 0 0;font-size:14px;color:var(--muted)}
 .kinkey span{display:flex;align-items:center;gap:8px}
-.kinkey i{width:26px;border-top:2px solid var(--muted)}
+.kinkey i{width:26px;border-top:2.5px solid var(--ink)}
+.kinkey i.on,.kinkey i.off{height:16px;border:1.5px solid var(--gold);border-radius:4px;background:light-dark(#f6e7c3,#4a3f22)}
+.kinkey i.off{background:var(--card)}
 .kinkey i.wed{border-top:5px solid var(--gold)}
 .kinkey i.guess{border-top-style:dashed}
 .kinchart.steps ol{list-style:none;margin:0;padding:0}
@@ -507,10 +513,11 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .kinchart.steps .chip.end small{color:#3d3520}
 .kinchart.steps .by{display:block;margin-left:22px;padding:7px 0 7px 16px;border-left:2px solid var(--muted);font-size:15px;color:var(--muted)}
 .kinchart.steps .by.guess{border-left-style:dashed}
+.kinchart.steps .with{display:block;margin-left:22px;padding:4px 0 0 16px;border-left:2px solid var(--muted);font-size:15px;color:var(--muted)}
 .kintry{margin-top:36px}
 .kinsay+.kintry{margin-top:28px}
 .kintry .chip{padding:8px 16px}
-@media(max-width:700px){.kinpick{grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:14px}.kinbox{grid-column:1}.kinpick .kinbox:first-child{grid-row:1}.kinpick .kinbox:last-child{grid-row:2}#kinswap{grid-column:2;grid-row:1/3;align-self:center;margin:22px 0 0}#kinswap svg{transform:rotate(90deg)}.kp b{font-size:14px}}
+@media(max-width:700px){.kinpick{grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:14px}.kinbox{grid-column:1}.kinpick .kinbox:first-child{grid-row:1}.kinpick .kinbox:last-child{grid-row:2}#kinswap{grid-column:2;grid-row:1/3;align-self:center;margin:22px 0 0}#kinswap svg{transform:rotate(90deg)}.kp b{font-size:14px}.kp.other{font-size:13px}}
 /* timeline entries that open a clipping */
 .evclip{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:3px}
 .evclip:hover{color:var(--link)}

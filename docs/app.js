@@ -1354,7 +1354,14 @@ function kinAnswer(a, b, [na, nb]) {
 }
 const sexWord = id => ({M: 'father', F: 'mother'}[P[id].sex] || 'parent');
 
-// One column per stretch of the path, one row per generation. Married couples and shared ancestors sit side by side.
+// The other parent of the child this step of the path runs through: {id, unsure}, or null
+function kinMate(path, i) {
+  const s = path[i], up = s.by === 'up', next = path[i + 1], fam = up ? s.fam : next?.by === 'down' ? next.fam : null;
+  const id = fam && fam.partners.find(x => x !== s.id && P[x]), kid = up ? path[i - 1].id : next?.id;
+  return id ? {id, unsure: P[id].sex === 'F' && famIndex().child[kid].guess === 'mother'} : null;
+}
+// One column per stretch of the path, one row per generation. Shared ancestors sit side by side. Any other parent on the
+// path is a card for the couple: the one the line runs through on top and highlighted, the other parent plain below.
 function drawKin(box, r) {
   const W = box.clientWidth, spots = [], lines = [], last = r.path.length - 1;
   let col = 0, row = 0;
@@ -1370,31 +1377,33 @@ function drawKin(box, r) {
       const mate = next.fam === s.fam && s.fam.partners.find(x => x !== s.id && P[x]);
       if (mate) spots.push({id: mate, col: col + 1, row}); else spot.col += .5;
       spot.apex = {mate: !!mate};
-    }
+    } else spot.other = kinMate(r.path, i);
     spots.push(spot);
     if (i) lines.push({from: spots.find(x => x.id === prev.id), to: spot, by: s.by, guess: s.guess});
   });
   const cols = Math.max(...spots.map(s => Math.ceil(s.col))) + 1, gap = W < 600 ? 14 : 34, w = Math.min(210, (W - gap * (cols - 1)) / cols);
   if (w < 100) { // too wide for this screen: the same path as a list, one step at a time
     box.className = 'kinchart steps';
-    box.innerHTML = `<ol>${r.path.map((s, i) => `<li>${i ? `<span class="by${s.guess ? ' guess' : ''}">${esc(poss(kinName(r.path[i - 1].id)))} ${s.by === 'marriage' ? ({M: 'husband', F: 'wife'}[P[s.id].sex] || 'spouse') : s.by === 'up' ? sexWord(s.id) : ({M: 'son', F: 'daughter'}[P[s.id].sex] || 'child')}</span>` : ''}${chip(P[s.id]).replace('class="chip"', `class="chip${!i || i === last ? ' end' : ''}"`)}</li>`).join('')}</ol>`;
+    box.innerHTML = `<ol>${r.path.map((s, i) => `<li>${i ? `<span class="by${s.guess ? ' guess' : ''}">${esc(poss(kinName(r.path[i - 1].id)))} ${s.by === 'marriage' ? ({M: 'husband', F: 'wife'}[P[s.id].sex] || 'spouse') : s.by === 'up' ? sexWord(s.id) : ({M: 'son', F: 'daughter'}[P[s.id].sex] || 'child')}</span>` : ''}${chip(P[s.id]).replace('class="chip"', `class="chip${!i || i === last ? ' end' : ''}"`)}${(m => m ? `<span class="with">Other parent: ${m.unsure ? 'probably ' : ''}<a href="#person-${esc(m.id)}">${esc(kinName(m.id))}</a></span>` : '')(kinMate(r.path, i))}</li>`).join('')}</ol>`;
     return;
   }
-  const h = w < 135 ? 92 : 68, vgap = 36, minRow = Math.min(...spots.map(s => s.row)), rows = Math.max(...spots.map(s => s.row)) - minRow + 1;
-  const total = cols * w + (cols - 1) * gap, H = rows * h + (rows - 1) * vgap + 4;
-  const X = s => s.col * (w + gap), Y = s => (s.row - minRow) * (h + vgap) + 2, mid = s => X(s) + w / 2;
+  const slim = w < 135, h = slim ? 84 : 64, h2 = slim ? 66 : 48, vgap = 36, minRow = Math.min(...spots.map(s => s.row)), rows = Math.max(...spots.map(s => s.row)) - minRow + 1;
+  const tall = s => h + (s.other ? h2 : 0), tops = [2]; // each row is as tall as its tallest card
+  for (let i = 0; i < rows; i++) tops.push(tops[i] + Math.max(...spots.filter(s => s.row - minRow === i).map(tall)) + vgap);
+  const total = cols * w + (cols - 1) * gap, H = tops[rows] - vgap + 2;
+  const X = s => s.col * (w + gap), Y = s => tops[s.row - minRow], mid = s => X(s) + w / 2;
   let d = '';
   const seg = (path, cls) => { d += `<path d="${path}" class="${cls}"/>`; };
   spots.filter(s => s.apex?.mate).forEach(s => seg(`M${X(s) + w} ${Y(s) + h / 2}h${gap}`, 'wed'));
   lines.forEach(({from, to, by, guess}) => {
     if (by === 'marriage') return seg(`M${X(from) + w} ${Y(from) + h / 2}H${X(to)}`, 'wed');
     const [par, kid] = by === 'up' ? [to, from] : [from, to];
-    const px = par.apex?.mate ? X(par) + w + gap / 2 : mid(par), py = par.apex?.mate ? Y(par) + h / 2 : Y(par) + h, my = Y(kid) - vgap / 2;
+    const px = par.apex?.mate ? X(par) + w + gap / 2 : mid(par), py = par.apex?.mate ? Y(par) + h / 2 : Y(par) + tall(par), my = Y(kid) - vgap / 2;
     seg(`M${px} ${py}V${my}H${mid(kid)}V${Y(kid)}`, guess ? 'guess' : '');
   });
   box.className = 'kinchart';
-  box.innerHTML = `<div class="kinmap" style="width:${total}px;height:${H}px"><svg width="${total}" height="${H}" aria-hidden="true">${d}</svg>${[...spots].sort((x, y) => x.row - y.row || x.col - y.col).map(s => `<a href="#person-${esc(s.id)}" class="kp${s.end ? ' end' : ''}" style="left:${X(s)}px;top:${Y(s)}px;width:${w}px;height:${h}px"><b>${esc(kinName(s.id))}</b><small>${esc(lifeYears(P[s.id]))}</small></a>`).join('')}</div>
-    <p class="kinkey">${spots.some(s => s.apex?.mate) || lines.some(l => l.by === 'marriage') ? '<span><i class="wed"></i>Married</span>' : ''}<span><i></i>Parent and child</span>${lines.some(l => l.guess) ? '<span><i class="guess"></i>Best guess</span>' : ''}</p>`;
+  box.innerHTML = `<div class="kinmap" style="width:${total}px;height:${H}px"><svg width="${total}" height="${H}" aria-hidden="true">${d}</svg>${[...spots].sort((x, y) => x.row - y.row || x.col - y.col).map(s => `<div class="kc${s.end ? ' end' : ''}" style="left:${X(s)}px;top:${Y(s)}px;width:${w}px;height:${tall(s)}px"><a href="#person-${esc(s.id)}" class="kp" style="height:${h}px"><b>${esc(kinName(s.id))}</b><small>${esc(lifeYears(P[s.id]))}</small></a>${s.other ? `<a href="#person-${esc(s.other.id)}" class="kp other" style="height:${h2}px"><span>${s.other.unsure ? 'and probably' : 'and'} ${esc(kinName(s.other.id))}</span><small>${esc(lifeYears(P[s.other.id]))}</small></a>` : ''}</div>`).join('')}</div>
+    <p class="kinkey">${spots.some(s => s.other) ? '<span><i class="on"></i>The line runs through this person</span><span><i class="off"></i>The other parent</span>' : ''}${spots.some(s => s.apex?.mate) || lines.some(l => l.by === 'marriage') ? '<span><i class="wed"></i>Married</span>' : ''}<span><i></i>Parent and child</span>${lines.some(l => l.guess) ? '<span><i class="guess"></i>Best guess</span>' : ''}</p>`;
 }
 
 function later() {
