@@ -19,7 +19,7 @@
    "with_page": 73,
    "stubs": 148,
    "families": 69,
-   "places": 145
+   "places": 146
   }
  },
  "people": [
@@ -2558,6 +2558,14 @@
      "caption": "1950 census page, J.J. and Elsa Schmidt and Betty, 1577 Elizabeth Place, Cincinnati",
      "source_doc": "23.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -3127,6 +3135,11 @@
      "event": "He and Papa offered 3,000 chocolate-covered ice cream sticks to orphans going to a free show at the Capitol Theater.",
      "date": "1956-12-13",
      "source": "The Cincinnati Enquirer 12/13/1956"
+    },
+    {
+     "event": "Applied for the veteran's gravestone of his uncle, Dr. Theodore Wenning.",
+     "date": "1977-02-15",
+     "source": "Headstone application, 1977"
     }
    ],
    "sources": [
@@ -19352,6 +19365,22 @@
      "caption": "Wilhelm’s son Gustave’s will",
      "source_doc": "Wenning.docx",
      "kind": "probate record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -19577,6 +19606,22 @@
      "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -19769,6 +19814,78 @@
      "caption": "Wilhelm’s son Gustave’s will",
      "source_doc": "Wenning.docx",
      "kind": "probate record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1880 census page, Dr. William and Fannie Wenning, 146 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1920 census page, Dr. William and Fannie Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1930 census page, Dr. William Wenning and his children, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "photo or image (little or no text)"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-23.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Post 4/22/1921",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
     }
    ],
    "residences": [
@@ -19799,8 +19916,8 @@
     },
     {
      "when": "1910",
-     "address": "13A Evans Place",
-     "place_id": "evans-place-13a"
+     "address": "3466 Evans Place",
+     "place_id": "cornell-place-3466"
     },
     {
      "when": "1920",
@@ -19852,10 +19969,10 @@
     {
      "year": 1910,
      "age": "59",
-     "address": "13A Evans Place",
-     "text": "13A Evans Place; owns home, no mortgage; occupation - gynecologist",
+     "address": "3466 Evans Place, now Cornell Place",
+     "text": "3466 Evans Place, now Cornell Place; owns home, no mortgage; occupation - gynecologist",
      "source": "1910 Census",
-     "place_id": "evans-place-13a"
+     "place_id": "cornell-place-3466"
     },
     {
      "year": 1920,
@@ -19946,6 +20063,7 @@
     {
      "id": "fannie-bruhl-wenning",
      "family": "f-william-h-wenning+fannie-bruhl-wenning",
+     "married": "1876-01-20",
      "ended": "1929-01-11 (her death)"
     }
    ],
@@ -19986,6 +20104,13 @@
     "louis-wenning"
    ],
    "parent_family": "f-wilhelm-wenning+elizabeth-goas-wenning",
+   "extra_timeline": [
+    {
+     "event": "St. Mary's Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup.",
+     "date": "1921-04-21",
+     "source": "The Cincinnati Post 4/22/1921"
+    }
+   ],
    "sources": [
     {
      "label": "FamilySearch",
@@ -20047,6 +20172,46 @@
      "caption": "Hamilton County probate record: estate inventory (Frances X. Wenning, continued)",
      "source_doc": "Wenning.docx",
      "kind": "probate record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1880 census page, Dr. William and Fannie Wenning, 146 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1920 census page, Dr. William and Fannie Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "photo or image (little or no text)"
     }
    ],
    "census": [
@@ -20097,6 +20262,7 @@
     {
      "id": "william-h-wenning",
      "family": "f-william-h-wenning+fannie-bruhl-wenning",
+     "married": "1876-01-20",
      "ended": "1929-01-11 (her death)"
     }
    ],
@@ -20151,6 +20317,16 @@
    "page": "people/sylvia-wenning.md",
    "source_tab": "raw inputs/Wenning.xlsx, tab \"Other kids\" (rows 1-7)",
    "timeline_rows": 4,
+   "images": [
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1880 census page, Dr. William and Fannie Wenning, 146 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    }
+   ],
    "census": [
     {
      "year": 1880,
@@ -20248,6 +20424,16 @@
    "page": "people/gustav-bruno-wenning.md",
    "source_tab": "raw inputs/Wenning.xlsx, tab \"Other kids\" (rows 8-14)",
    "timeline_rows": 4,
+   "images": [
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1880 census page, Dr. William and Fannie Wenning, 146 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    }
+   ],
    "census": [
     {
      "year": 1880,
@@ -20374,7 +20560,7 @@
    "family": "Wenning",
    "page": "people/dr-theodore-wenning.md",
    "source_tab": "raw inputs/Wenning.xlsx, tab \"Theodore\"",
-   "timeline_rows": 13,
+   "timeline_rows": 38,
    "images": [
     {
      "file": "images/wenning/wenning-12.png",
@@ -20455,33 +20641,293 @@
      "caption": "Cincinnati Enquirer 10/29/1962",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1920 census page, Dr. William and Fannie Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1930 census page, Dr. William Wenning and his children, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1940 census page, Theodore, Laura and Eleanor Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1950 census page, Dr. Theodore Wenning, 3121 Riddleview Lane, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Hamilton County property card for 3466 Cornell Place, 1940-1990",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Official Roster of Ohio Soldiers, Sailors and Marines in the World War, 1917-18, page 18463: Theodore Henry Wenning",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-12.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Army passenger list of the Leviathan, Brest to Hoboken, 29 June to 5 July 1919: Capt. Theodore Henry Wenning (line 17)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-13.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Certificate of registration of American citizen, Belgrade, Serbia, April 1913: Dr. Theodore H. Wenning",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "photo or image (little or no text)"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-15.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Headstone application for Dr. Theodore H. Wenning, 15 Feb 1977, signed by his nephew Ted Schmidt",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-16.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Post 2/14/1977",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-17.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Enquirer 2/10/1927",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-18.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Post 2/10/1931, page 1",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-20.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Post 12/25/1951",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-21.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "The Cincinnati Enquirer 11/17/1960",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-22.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Passport application of Dr. Theodore H. Wenning, 23 July 1912",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "residences": [
     {
-     "address": "1960 Madison Road",
-     "place_id": "madison-road-1960",
-     "when": "1960/1977",
-     "when_estimated": true,
-     "when_basis": "his last years"
+     "when": "1900",
+     "address": "722 Laurel Street",
+     "place_id": "laurel-street"
+    },
+    {
+     "when": "1910",
+     "address": "3466 Evans Place",
+     "place_id": "cornell-place-3466"
+    },
+    {
+     "when": "1920/1940",
+     "address": "3466 Cornell Place",
+     "place_id": "cornell-place-3466"
+    },
+    {
+     "when": "1941",
+     "address": "1285 Crestwood Ave",
+     "place_id": "crestwood-ave-1285"
+    },
+    {
+     "when": "1950",
+     "address": "3121 Riddleview Lane, Apartment 2",
+     "place_id": "riddleview-lane-3121"
+    },
+    {
+     "when": "1977",
+     "address": "1960 Madison Road (St. Margaret Hall)",
+     "place_id": "madison-road-1960"
+    }
+   ],
+   "census": [
+    {
+     "year": 1900,
+     "age": "15",
+     "address": "722 Laurel Street",
+     "text": "722 Laurel Street; in school",
+     "source": "1900 Census",
+     "place_id": "laurel-street"
+    },
+    {
+     "year": 1910,
+     "age": "25",
+     "address": "3466 Evans Place, now Cornell Place",
+     "text": "3466 Evans Place, now Cornell Place; in school",
+     "source": "1910 Census",
+     "place_id": "cornell-place-3466"
+    },
+    {
+     "year": 1920,
+     "age": "35",
+     "address": "3466 Cornell Place",
+     "text": "3466 Cornell Place; single; occupation - medical doctor, working on own account",
+     "source": "1920 Census",
+     "place_id": "cornell-place-3466"
+    },
+    {
+     "year": 1930,
+     "age": "45",
+     "address": "Cornell Place",
+     "text": "Cornell Place; single; occupation - physician & surgeon; World War veteran",
+     "source": "1930 Census",
+     "place_id": "cornell-place-3466"
+    },
+    {
+     "year": 1940,
+     "age": "55",
+     "address": "3466 Cornell Place",
+     "text": "3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939",
+     "source": "1940 Census",
+     "place_id": "cornell-place-3466"
     }
    ],
    "schools": [
     {
      "date": "1904",
-     "text": "Graduated from XU"
+     "text": "Graduated from St. Xavier College",
+     "source": "The Catholic Telegraph 10/28/1926, page 16",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48"
+      }
+     ]
     },
     {
-     "date": "1910",
-     "text": "Graduated from Johns Hopkins University",
-     "source": "Cincinnati Post 2/14/1977"
+     "date": "1904/1906",
+     "text": "Studied chemical, biological and physical sciences at the University of Cincinnati",
+     "source": "The Catholic Telegraph 10/28/1926, page 16",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48"
+      }
+     ]
+    },
+    {
+     "date": "1906/1910",
+     "text": "Attended Johns Hopkins medical school in Baltimore, graduating in 1910",
+     "source": "The Cincinnati Post 2/14/1977"
+    },
+    {
+     "date": "1926",
+     "text": "Taught biology at the College of the Sacred Heart, Clifton",
+     "source": "The Cincinnati Post 9/22/1926"
+    },
+    {
+     "text": "Taught biology at St. Xavier College",
+     "source": "The Catholic Telegraph 10/28/1926, page 16",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48"
+      }
+     ]
     }
    ],
    "funeral": {
     "place": "Bellarmine Chapel",
+    "source": "The Cincinnati Post 2/14/1977",
+    "date": "1977-02-16",
+    "place_id": "bellarmine-chapel"
+   },
+   "burial": {
+    "place": "St. Mary Cemetery, St. Bernard, OH",
+    "place_was": "St. Mary's Cemetery",
     "date": "1977",
     "date_estimated": "death year",
-    "place_id": "bellarmine-chapel"
+    "source": "Headstone application, 1977",
+    "place_id": "st-marys-cemetery",
+    "url": "https://www.findagrave.com/memorial/181855665",
+    "links": [
+     {
+      "label": "Find a Grave",
+      "url": "https://www.findagrave.com/memorial/181855665"
+     }
+    ]
    },
    "birth": {
     "date": "1885-01-14",
@@ -20499,30 +20945,21 @@
     ]
    },
    "death": {
-    "date": "1977-02",
-    "source": "Cincinnati Post 2/14/1977",
-    "text": "Died",
-    "page_says": "1977",
-    "approx": true,
-    "guess": "Year from the death row; month from its source, Cincinnati Post 2/14/1977"
+    "date": "1977-02-12",
+    "text": "Died at home",
+    "place": "1960 Madison Road, Cincinnati, OH",
+    "source": "The Cincinnati Post 2/14/1977",
+    "basis": "The Post of Monday, February 14 says he \"died Saturday at home\".",
+    "others": [
+     {
+      "date": "1977",
+      "source": "Family tree"
+     }
+    ],
+    "place_id": "madison-road-1960"
    },
    "note": "The family tree calls him \"Theodore H Wenning Jr\", but his father was William H.; the \"Jr\" looks like a quirk of the tree.",
    "stub": false,
-   "burial": {
-    "date": "1977",
-    "date_estimated": "death year",
-    "place": "St. Mary Cemetery, St. Bernard, OH",
-    "probably": true,
-    "source": "Find a Grave",
-    "place_id": "st-marys-cemetery",
-    "url": "https://www.findagrave.com/memorial/181855665",
-    "links": [
-     {
-      "label": "Find a Grave",
-      "url": "https://www.findagrave.com/memorial/181855665"
-     }
-    ]
-   },
    "parents": [
     {
      "id": "william-h-wenning"
@@ -20542,6 +20979,26 @@
     "eleanor-wenning-davies"
    ],
    "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "extra_timeline": [
+    {
+     "event": "Honored by the Cincinnati Academy of Medicine and the Ohio State Medical Association for 50 years as a doctor.",
+     "date": "1960-11-16",
+     "source": "The Cincinnati Enquirer 11/17/1960"
+    }
+   ],
+   "about": [
+    {
+     "event": "Member of several college alumni associations, the Knights of Columbus, the Catholic Knights of Ohio, the Academy of Medicine and the American Medical Association.",
+     "source": "The Catholic Telegraph 10/28/1926, page 16",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48",
+     "links": [
+      {
+       "label": "Catholic News Archive",
+       "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48"
+      }
+     ]
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -20550,6 +21007,10 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/181855665"
+    },
+    {
+     "label": "Catholic News Archive",
+     "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48"
     }
    ]
   },
@@ -20575,6 +21036,22 @@
      "caption": "The Cincinnati Enquirer 2/24/1915",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -20592,7 +21069,7 @@
      "address": "Evans Place",
      "text": "Evans Place; living w/ parents; occupation - none",
      "source": "1910 Census",
-     "place_id": "evans-place-13a"
+     "place_id": "cornell-place-3466"
     }
    ],
    "schools": [
@@ -20761,6 +21238,62 @@
      "caption": "Ohio certificate of death (probably Laura Wenning, 1941)",
      "source_doc": "Wenning.docx",
      "kind": "death certificate"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1920 census page, Dr. William and Fannie Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1930 census page, Dr. William Wenning and his children, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1940 census page, Theodore, Laura and Eleanor Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Hamilton County property card for 3466 Cornell Place, 1940-1990",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "photo or image (little or no text)"
     }
    ],
    "census": [
@@ -20778,7 +21311,7 @@
      "address": "Evans Pl living w/ parents",
      "text": "Evans Pl living w/ parents; no occupation",
      "source": "1910 Census",
-     "place_id": "evans-place-13a"
+     "place_id": "cornell-place-3466"
     },
     {
      "year": 1920,
@@ -20864,6 +21397,13 @@
     "eleanor-wenning-davies"
    ],
    "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "extra_timeline": [
+    {
+     "event": "She, Theodore and Eleanor sold the family house at 3466 Cornell Place.",
+     "date": "1940-11-07",
+     "source": "Hamilton County property card"
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -21136,6 +21676,62 @@
      "caption": "The Cincinnati Enquirer 1/26/1929",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1900 census page, Dr. William and Fannie Wenning, 722 Laurel Street, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1910 census page, Dr. William and Fannie Wenning, 3466 Evans Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1920 census page, Dr. William and Fannie Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1930 census page, Dr. William Wenning and his children, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1940 census page, Theodore, Laura and Eleanor Wenning, 3466 Cornell Place, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "Hamilton County property card for 3466 Cornell Place, 1940-1990",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "photo or image (little or no text)"
     }
    ],
    "census": [
@@ -21153,7 +21749,7 @@
      "address": "Evans Place",
      "text": "Evans Place; in school",
      "source": "1910 Census",
-     "place_id": "evans-place-13a"
+     "place_id": "cornell-place-3466"
     },
     {
      "year": 1920,
@@ -21282,6 +21878,13 @@
     "margarette-wenning"
    ],
    "parent_family": "f-william-h-wenning+fannie-bruhl-wenning",
+   "extra_timeline": [
+    {
+     "event": "She, Theodore and Laura sold the family house at 3466 Cornell Place.",
+     "date": "1940-11-07",
+     "source": "Hamilton County property card"
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -21328,6 +21931,11 @@
      "id": "eleanor-wenning-davies",
      "family": "f-eleanor-wenning-davies+edward-i-davies",
      "married": "1941-05"
+    }
+   ],
+   "about": [
+    {
+     "event": "He died before Eleanor, who died in 1981."
     }
    ]
   },
@@ -21445,6 +22053,14 @@
      "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -21519,6 +22135,22 @@
      "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -21559,6 +22191,24 @@
     "August"
    ],
    "sex": "M",
+   "images": [
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1860 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    }
+   ],
    "birth": {
     "date": "1858"
    },
@@ -21635,6 +22285,16 @@
     "birth_surname": "Wenning"
    },
    "sex": "F",
+   "images": [
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    }
+   ],
    "birth": {
     "date": "1860"
    },
@@ -21676,6 +22336,14 @@
      "caption": "The Catholic Telegraph 8/16/1917",
      "source_doc": "Wenning.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/wenning-2026-12/wenning-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Wenning document; read from the image",
+     "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
+     "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -24812,6 +25480,14 @@
     "place_id": "laurel-street"
    },
    {
+    "id": "dr-theodore-wenning",
+    "age": "15",
+    "address": "722 Laurel Street",
+    "text": "722 Laurel Street; in school",
+    "source": "1900 Census",
+    "place_id": "laurel-street"
+   },
+   {
     "id": "mary-oshaughnessy-tocher",
     "age": "23",
     "address": "835 York St",
@@ -24942,10 +25618,18 @@
    {
     "id": "william-h-wenning",
     "age": "59",
-    "address": "13A Evans Place",
-    "text": "13A Evans Place; owns home, no mortgage; occupation - gynecologist",
+    "address": "3466 Evans Place, now Cornell Place",
+    "text": "3466 Evans Place, now Cornell Place; owns home, no mortgage; occupation - gynecologist",
     "source": "1910 Census",
-    "place_id": "evans-place-13a"
+    "place_id": "cornell-place-3466"
+   },
+   {
+    "id": "dr-theodore-wenning",
+    "age": "25",
+    "address": "3466 Evans Place, now Cornell Place",
+    "text": "3466 Evans Place, now Cornell Place; in school",
+    "source": "1910 Census",
+    "place_id": "cornell-place-3466"
    },
    {
     "id": "jj-schmidt",
@@ -25000,7 +25684,7 @@
     "address": "Evans Pl living w/ parents",
     "text": "Evans Pl living w/ parents; no occupation",
     "source": "1910 Census",
-    "place_id": "evans-place-13a"
+    "place_id": "cornell-place-3466"
    },
    {
     "id": "alma-wenning",
@@ -25008,7 +25692,7 @@
     "address": "Evans Place",
     "text": "Evans Place; living w/ parents; occupation - none",
     "source": "1910 Census",
-    "place_id": "evans-place-13a"
+    "place_id": "cornell-place-3466"
    },
    {
     "id": "eleanor-wenning-davies",
@@ -25016,7 +25700,7 @@
     "address": "Evans Place",
     "text": "Evans Place; in school",
     "source": "1910 Census",
-    "place_id": "evans-place-13a"
+    "place_id": "cornell-place-3466"
    },
    {
     "id": "gerhardt-schmidt",
@@ -25144,6 +25828,14 @@
     "age": "69",
     "address": "3466 Cornell Place",
     "text": "3466 Cornell Place; owns house, no mortgage; occupation - medical doctor",
+    "source": "1920 Census",
+    "place_id": "cornell-place-3466"
+   },
+   {
+    "id": "dr-theodore-wenning",
+    "age": "35",
+    "address": "3466 Cornell Place",
+    "text": "3466 Cornell Place; single; occupation - medical doctor, working on own account",
     "source": "1920 Census",
     "place_id": "cornell-place-3466"
    },
@@ -25416,6 +26108,14 @@
     "place_id": "riddle-road-646"
    },
    {
+    "id": "dr-theodore-wenning",
+    "age": "45",
+    "address": "Cornell Place",
+    "text": "Cornell Place; single; occupation - physician & surgeon; World War veteran",
+    "source": "1930 Census",
+    "place_id": "cornell-place-3466"
+   },
+   {
     "id": "eleanor-wenning-davies",
     "age": "37",
     "address": "Cornell Place",
@@ -25651,6 +26351,14 @@
    }
   ],
   "1940": [
+   {
+    "id": "dr-theodore-wenning",
+    "age": "55",
+    "address": "3466 Cornell Place",
+    "text": "3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939",
+    "source": "1940 Census",
+    "place_id": "cornell-place-3466"
+   },
    {
     "id": "clara-schmidt-kiefer",
     "address": "646 Riddle Road",
@@ -27104,8 +27812,11 @@
      "id": "eleanor-wenning-davies"
     }
    ],
+   "marriage": {
+    "date": "1876-01-20"
+   },
    "ended": "1929-01-11 (her death)",
-   "note": "Marriage date is \"?\" on the tab; before 1877."
+   "note": "Date from Kristen, Dec 2026 (Q14). The 1910 census says married 34 years, which fits."
   },
   {
    "id": "f-eleanor-wenning-davies+edward-i-davies",
@@ -27504,7 +28215,7 @@
     {
      "id": "dr-theodore-wenning",
      "role": "funeral",
-     "when": "1977"
+     "when": "1977-02-16"
     },
     {
      "id": "dr-richard-schmidt",
@@ -27851,17 +28562,32 @@
    "precision": "address",
    "target_precision": "address",
    "geocode_query": "3466 Cornell Pl, Cincinnati, OH",
+   "note": "Evans Place in the 1910 census. \"13A\" in the older notes was the census sheet number, not the house number.",
    "raw_names": [
+    "3466 Evans Place",
     "3466 Cornell Place",
+    "3466 Evans Place, now Cornell Place",
+    "Cornell Place",
+    "Evans Place",
+    "Evans Pl living w/ parents",
     "Cornell Place living w/ parents",
-    "Cornell Place living w/ Theo, Eleanor & a servant",
-    "Cornell Place"
+    "Cornell Place living w/ Theo, Eleanor & a servant"
    ],
    "people": [
     {
      "id": "william-h-wenning",
      "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "william-h-wenning",
+     "role": "residence",
      "when": "1920"
+    },
+    {
+     "id": "william-h-wenning",
+     "role": "census",
+     "when": "1910"
     },
     {
      "id": "william-h-wenning",
@@ -27872,6 +28598,46 @@
      "id": "william-h-wenning",
      "role": "census",
      "when": "1930"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "residence",
+     "when": "1920/1940"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "census",
+     "when": "1910"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "census",
+     "when": "1920"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "census",
+     "when": "1930"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "census",
+     "when": "1940"
+    },
+    {
+     "id": "alma-wenning",
+     "role": "census",
+     "when": "1910"
+    },
+    {
+     "id": "laura-wenning",
+     "role": "census",
+     "when": "1910"
     },
     {
      "id": "laura-wenning",
@@ -27887,6 +28653,11 @@
      "id": "laura-wenning",
      "role": "census",
      "when": "1940"
+    },
+    {
+     "id": "eleanor-wenning-davies",
+     "role": "census",
+     "when": "1910"
     },
     {
      "id": "eleanor-wenning-davies",
@@ -27904,6 +28675,7 @@
      "when": "1940"
     }
    ],
+   "geonote": "The Wennings' home from about 1910 until 1940. The street was called Evans Place in the 1910 census. The house was built in 1900 and still stands.",
    "geocoder": "US Census geocoder",
    "geocoder_match": "3466 CORNELL PL, CINCINNATI, OH, 45220"
   },
@@ -27982,6 +28754,29 @@
    ],
    "geocoder": "US Census geocoder",
    "geocoder_match": "179 S COX ST, MEMPHIS, TN, 38104"
+  },
+  {
+   "id": "crestwood-ave-1285",
+   "name": "1285 Crestwood Ave, Mt. Lookout",
+   "kind": "residence",
+   "area": "Mt. Lookout, Cincinnati, OH",
+   "lat": 39.132918,
+   "lng": -84.419226,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "1285 Crestwood Ave, Cincinnati, OH",
+   "raw_names": [
+    "1285 Crestwood Ave"
+   ],
+   "people": [
+    {
+     "id": "dr-theodore-wenning",
+     "role": "residence",
+     "when": "1941"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "dayton-street-835",
@@ -28188,52 +28983,6 @@
    "geocoder": "OpenStreetMap Nominatim",
    "geocoder_match": "Elm Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 41080, United States",
    "geo": "osm"
-  },
-  {
-   "id": "evans-place-13a",
-   "name": "13A Evans Place, Cincinnati",
-   "kind": "residence",
-   "area": "Cincinnati, OH",
-   "lat": 39.146669,
-   "lng": -84.524414,
-   "precision": "street",
-   "target_precision": "street",
-   "geocode_query": "Evans Pl, Cincinnati, OH",
-   "raw_names": [
-    "13A Evans Place",
-    "Evans Place",
-    "Evans Pl living w/ parents"
-   ],
-   "people": [
-    {
-     "id": "william-h-wenning",
-     "role": "residence",
-     "when": "1910"
-    },
-    {
-     "id": "william-h-wenning",
-     "role": "census",
-     "when": "1910"
-    },
-    {
-     "id": "alma-wenning",
-     "role": "census",
-     "when": "1910"
-    },
-    {
-     "id": "laura-wenning",
-     "role": "census",
-     "when": "1910"
-    },
-    {
-     "id": "eleanor-wenning-davies",
-     "role": "census",
-     "when": "1910"
-    }
-   ],
-   "geonote": "Evans Place was renamed Cornell Place by 1913. The old house number can't be matched to today's.",
-   "geocoder": "US Census geocoder",
-   "geocoder_match": "checked by hand"
   },
   {
    "id": "evanswood-place-621",
@@ -28903,6 +29652,16 @@
      "when": "1885-01-14"
     },
     {
+     "id": "dr-theodore-wenning",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "dr-theodore-wenning",
+     "role": "census",
+     "when": "1900"
+    },
+    {
      "id": "alma-wenning",
      "role": "birth",
      "when": "1887-04-27"
@@ -29012,14 +29771,19 @@
    "target_precision": "address",
    "geocode_query": "1960 Madison Rd, Cincinnati, OH",
    "raw_names": [
-    "1960 Madison Road"
+    "1960 Madison Road, Cincinnati, OH",
+    "1960 Madison Road (St. Margaret Hall)"
    ],
    "people": [
     {
      "id": "dr-theodore-wenning",
+     "role": "death",
+     "when": "1977-02-12"
+    },
+    {
+     "id": "dr-theodore-wenning",
      "role": "residence",
-     "when": "1960/1977",
-     "when_estimated": true
+     "when": "1977"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -30203,6 +30967,30 @@
    ],
    "geocoder": "US Census geocoder",
    "geocoder_match": "656 RIDDLE RD, CINCINNATI, OH, 45220"
+  },
+  {
+   "id": "riddleview-lane-3121",
+   "name": "3121 Riddleview Lane, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.13735,
+   "lng": -84.524597,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "3121 Riddle View Ln, Cincinnati, OH",
+   "raw_names": [
+    "3121 Riddleview Lane, Apartment 2"
+   ],
+   "people": [
+    {
+     "id": "dr-theodore-wenning",
+     "role": "residence",
+     "when": "1950"
+    }
+   ],
+   "geonote": "Today's street name is Riddle View Lane.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "ridge-ave-141",
