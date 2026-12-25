@@ -609,7 +609,7 @@ view.addEventListener('click', e => {
 function clipCard(i) {
   const who = (i.people || []).map(x => P[x.id]).filter(Boolean);
   return `<figure class="clip" data-file="${esc(i.file)}"><img src="${esc(i.src)}" width="${i.w}" height="${i.h}" loading="lazy" alt="${esc(i.caption || 'Clipping')}">
-    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(KINDLABEL[i.kind] || i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.date ? fmtDate(i.date) : '')}${i.link === 'uncertain' ? '<span class="badge uncertain">not certain</span>' : ''}
+    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(KINDLABEL[i.kind] || i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.when || (i.date ? fmtDate(i.date) : ''))}${i.link === 'uncertain' ? '<span class="badge uncertain">not certain</span>' : ''}
     ${i.label ? `<div>${esc(i.label)}</div>` : ''}
     ${i.credit ? `<div class="credit">${i.paper ? esc(i.caption) + '. ' : ''}Photo: ${esc(i.credit)}, ${esc(i.doc)}</div>` : ''}
     ${who.length && !i.link ? `<div class="who">${who.map(x => esc(x.name.display)).join(', ')}</div>` : ''}</figcaption></figure>`;
@@ -623,7 +623,7 @@ function openLB(file) {
   document.getElementById('lb-img').src = i.src;
   const names = ids => ids.filter(x => P[x]).map(x => `<a href="#person-${esc(x)}" style="color:var(--gold)">${esc(P[x].name.display)}</a>`).join(', ');
   const about = (i.people || []).map(x => x.id), who = names(about), also = names((i.named || []).filter(x => !about.includes(x)));
-  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
+  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.when ? ' \u00b7 ' + esc(i.when) : ''}${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
   loadText().then(t => { const d = document.getElementById('lb-text'); if (t[file] && d && !lb.hidden) { d.querySelector('.ocr').textContent = t[file]; d.hidden = false; } });
   lb.hidden = false;
   document.getElementById('lb-close').focus();

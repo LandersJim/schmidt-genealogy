@@ -170,6 +170,7 @@ def web_jpeg(src, dst, size=(MAX_W, MAX_H)):
 
 portraits = {}
 extra_links = {}   # person id -> research image keys
+family_links = {}  # person id -> family photo links
 if research:
     for r in json.loads((ROOT / 'tools/research_photos.json').read_text())['photos']:
         src = research / r['file']
@@ -196,6 +197,21 @@ if research:
             im.save(pd, 'JPEG', quality=80, optimize=True)
             portraits[r['people'][0]] = {'src': str(pd.relative_to(out)), 'caption': f"{r['caption']}. Photo: {r['credit']}", 'from': key}
 
+# ---------- family photos scanned by relatives (tools/family_photos.json) ----------
+if research:
+    for r in json.loads((ROOT / 'tools/family_photos.json').read_text())['photos']:
+        src = research / r['file']
+        if not src.exists():
+            print('missing family photo', r['file']); continue
+        key = 'images/' + r['file']
+        dst = out / 'img' / Path(r['file']).with_suffix('.jpg')
+        im = web_jpeg(src, dst)
+        links = {i.rstrip('?'): 'uncertain' if i.endswith('?') else 'confirmed' for i in r['people']}
+        images[key] = {'src': str(dst.relative_to(out)), 'w': im.width, 'h': im.height, 'caption': r['caption'], 'when': r['when'],
+                       'date': r['date'], 'kind': 'photo', 'people': [{'id': i, 'link': l} for i, l in links.items()]}
+        for pid, link in links.items():
+            family_links.setdefault(pid, []).append({'file': key, 'link': link})
+
 # ---------- portraits (hand-picked crops) ----------
 for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
     if pid.startswith('_') or not (conv / cfg['file']).exists():
@@ -221,6 +237,7 @@ for p in fam['people']:
     q['children'] = [x['id'] if isinstance(x, dict) else x for x in p.get('children', [])]
     q['images'] = [{k: i[k] for k in ('file', 'link', 'why') if i.get(k)} for i in p.get('images', []) if i['file'] in images]
     q['images'] += [{'file': k, 'link': 'confirmed', 'why': 'Photo found online, credited to its contributor'} for k in extra_links.get(p['id'], [])]
+    q['images'] += family_links.get(p['id'], [])
     if p.get('page'):
         q['timeline'] = timeline(p['page'])
     # notes rows replaced by a corrected research row (Jim approved Q82)

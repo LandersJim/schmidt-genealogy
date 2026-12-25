@@ -8,6 +8,8 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 - `tools/row_clips.json`: clippings for timeline entries that the build can't match by paper and date, plus matches to leave out.
 - Sources that are only a person, a note document or the family tree are not shown (`clean_source` in build.py).
 - `tools/build.py`: reads `converted/` + `data/family.json`, writes `dist/` (data/site.json, web-sized JPEGs in img/, copies src/).
+- `tools/family_photos.json`: scanned family photos (files in `patrick-2026-12/` under the research images folder), with caption, date and people.
+- `src/photo-review/`: temporary page where Kristen and Patrick check names. Delete the folder (here and in `docs/`) when they are done.
 - `tools/portraits.json`: hand-picked portrait crops per person (fractions of the source image).
 
 Rebuild from `working/`: `python3 -I site/tools/build.py converted data/family.json site/dist research-images`

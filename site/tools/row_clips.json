@@ -1,6 +1,12 @@
 {
  "_about": "Clippings and records for timeline rows that build.py can't match on its own (it matches a row's cited paper and date, census pages, obituaries and wedding stories). add: [person, date ('' if none), words in the event, [clippings]]. exclude: [person, words in the event, clipping] for a clipping with the right paper and date that is about something else.",
  "add": [
+  ["thomas-j-schmidt", "1943-03-20", "Marriage", ["patrick-2026-12-08", "patrick-2026-12-09"]],
+  ["rosemary-oshaughnessy-schmidt", "1943-03-20", "Marriage", ["patrick-2026-12-08", "patrick-2026-12-09"]],
+  ["rosemary-oshaughnessy-schmidt", "1938", "Graduation", ["patrick-2026-12-04"]],
+  ["thomas-j-schmidt", "1980-07-12", "Bill married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
+  ["william-j-schmidt-ii", "1980-07-12", "Married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
+  ["mary-beth-braeuning-schmidt", "1980-07-12", "Married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
   ["dr-theodore-wenning", "1912-07-23", "passport", ["wenning-2026-12-22"]],
   ["dr-theodore-wenning", "1913-04-03", "Belgrade", ["wenning-2026-12-13"]],
   ["dr-theodore-wenning", "1918-07-27", "Commissioned", ["wenning-2026-12-11"]],
