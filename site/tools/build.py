@@ -214,9 +214,14 @@ if research:
 
 # ---------- portraits (hand-picked crops) ----------
 for pid, cfg in json.loads((ROOT / 'tools/portraits.json').read_text()).items():
-    if pid.startswith('_') or not (conv / cfg['file']).exists():
+    if pid.startswith('_'):
         continue
-    im = Image.open(conv / cfg['file']).convert('RGB')
+    src = conv / cfg['file']
+    if not src.exists() and research:   # a photo from family_photos.json
+        src = research / cfg['file'].removeprefix('images/')
+    if not src.exists():
+        print('missing portrait source', cfg['file']); continue
+    im = Image.open(src).convert('RGB')
     l, t, r, b = cfg['box']
     im = im.crop((int(l * im.width), int(t * im.height), int(r * im.width), int(b * im.height)))
     im.thumbnail((480, 640), Image.LANCZOS)

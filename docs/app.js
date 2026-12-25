@@ -60,6 +60,8 @@ function lifeYears(p) {
   return `${b ? (p.birth.approx ? 'c.' : '') + b : '?'}\u2013${d || (b && b > 1925 ? '' : '?')}`;
 }
 const portrait = p => S.portraits[p.id];
+// everyone with a portrait, the closest family first, then the featured ancestors who don't have one yet
+const facesOfFamily = () => { const l = [...new Set([...FEATURED, ...Object.keys(S.portraits)])].map(id => P[id]).filter(Boolean); return [...l.filter(portrait), ...l.filter(p => !portrait(p))]; };
 const av = (p, cls = 'av') => { const pt = portrait(p); return `<span class="${cls}">${pt ? `<img src="${esc(pt.src)}" alt="" loading="lazy">` : esc(initials(p))}</span>`; };
 const chip = (p, extra = '') => p ? (extra = extra || (nick(p) && !p.name.display.startsWith(nick(p) + ' ') ? `\u201c${nick(p)}\u201d` : ''), `<a class="chip" href="#person-${esc(p.id)}">${av(p)}<span>${esc(p.name.display)}<small>${esc([lifeYears(p), extra].filter(Boolean).join(' \u00b7 '))}</small></span></a>`) : '';
 const nick = p => (p.nicknames || [])[0];
@@ -206,7 +208,7 @@ function home() {
   </div></section>
   <section class="band alt"><div class="wrap">
     <div class="sechead"><h2>Faces of the family</h2></div>
-    <div class="faces">${FEATURED.map(id => P[id]).filter(Boolean).map(p => `<a class="face" href="#person-${esc(p.id)}">${av(p)}<b>${esc(p.name.display)}</b><span>${esc(nick(p) ? `\u201c${nick(p)}\u201d ` : '')}${esc(lifeYears(p))}</span></a>`).join('')}</div>
+    <div class="faces">${facesOfFamily().map(p => `<a class="face" href="#person-${esc(p.id)}">${av(p)}<b>${esc(p.name.display)}</b><span>${esc(nick(p) ? `\u201c${nick(p)}\u201d ` : '')}${esc(lifeYears(p))}</span></a>`).join('')}</div>
   </div></section>
 `;
   const f1 = document.getElementById('homefan');
