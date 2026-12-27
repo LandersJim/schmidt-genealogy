@@ -123,7 +123,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1971 |  |  | Brought fetal monitoring to GSH | The Cincinnati Enquirer 8/25/2007; The Journal News 9/22/1971 |
 | 1974 |  | 56 | Started high-risk OB unit at GSH | The Cincinnati Enquirer 8/25/2007 |
 | 1975 |  |  | Sent a telegram to NBC protesting the show "Medical Story." "If you plan to devote the coming television season to the slander of a generally honorable profession, you might at least bring the proceedings up to the intellectural and emotional level of the average soap opera." | The Cincinnati Post 9/10/1975 |
-| 1976 |  | 58 | Elected president of the 18,000 member of the American College of Obstetrics and Gynecology | The Cincinnati Post 6/14/1976 |
+| 1976 |  | 58 | Chosen president-elect of the 18,000-member American College of Obstetricians and Gynecologists. He took office as president in spring 1977. | The Cincinnati Post 6/14/1976; The Cincinnati Enquirer 6/8/1977 |
 | 1984-10-28 |  | 66 | Wife died |  |
 | 1993 |  | 75 | Honree at the Academy of Medicne of Cincinnati & Ohio State Medical Association along with 28 other local physicians for 50 yrs of service in medicine. | The Cincinnati Enquirer 10/20/1993 |
 |  |  |  | Member of the National Right to Life Society |  |
