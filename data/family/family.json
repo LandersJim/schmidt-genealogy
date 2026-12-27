@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "description": "Structured family data for the William J Schmidt II genealogy site.",
   "built_from": "working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth for relationships), and hand-curated relationships (family_curated.py)",
   "conventions": {
@@ -6660,7 +6660,7 @@
     },
     {
      "event": "Juliane marries",
-     "date": "2009-06"
+     "date": "2009-06-20"
     }
    ],
    "sources": [
@@ -7301,9 +7301,10 @@
   {
    "id": "juliane-schmidt",
    "name": {
-    "full": "Juliane Schmidt Brown",
+    "full": "Juliane Rose Schmidt Brown",
     "display": "Juliane Brown",
     "given": "Juliane",
+    "middle": "Rose",
     "birth_surname": "Schmidt",
     "married_surname": "Brown"
    },
@@ -7324,7 +7325,7 @@
     {
      "id": "larry-brown",
      "family": "f-juliane-schmidt+larry-brown",
-     "married": "2009-06"
+     "married": "2009-06-20"
     }
    ],
    "children": [
@@ -7342,26 +7343,34 @@
     "laura-schmidt",
     "kristen-schmidt"
    ],
-   "parent_family": "f-william-j-schmidt-ii+mary-beth-braeuning-schmidt"
+   "parent_family": "f-william-j-schmidt-ii+mary-beth-braeuning-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Graduated from Xavier University.",
+     "date": "2008"
+    }
+   ]
   },
   {
    "id": "larry-brown",
    "name": {
-    "full": "Lawrence Brown",
-    "display": "Larry Brown",
-    "given": "Lawrence",
-    "birth_surname": "Brown"
+    "full": "Larry Alan Brown Jr.",
+    "display": "Larry Brown Jr.",
+    "given": "Larry",
+    "middle": "Alan",
+    "birth_surname": "Brown",
+    "suffix": "Jr."
    },
-   "nicknames": [
-    "Larry"
-   ],
    "sex": "M",
+   "birth": {
+    "date": "1981-01-28"
+   },
    "stub": true,
    "spouses": [
     {
      "id": "juliane-schmidt",
      "family": "f-juliane-schmidt+larry-brown",
-     "married": "2009-06"
+     "married": "2009-06-20"
     }
    ],
    "children": [
@@ -7374,17 +7383,27 @@
     {
      "id": "elliot-brown"
     }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Graduated from the University of Kentucky.",
+     "date": "2004"
+    }
    ]
   },
   {
    "id": "connor-brown",
    "name": {
-    "full": "Connor Brown",
+    "full": "Connor Lawrence Brown",
     "display": "Connor Brown",
     "given": "Connor",
+    "middle": "Lawrence",
     "birth_surname": "Brown"
    },
    "sex": "M",
+   "birth": {
+    "date": "2013"
+   },
    "stub": true,
    "parents": [
     {
@@ -7403,12 +7422,16 @@
   {
    "id": "hannah-brown",
    "name": {
-    "full": "Hannah Brown",
+    "full": "Hannah Rose Brown",
     "display": "Hannah Brown",
     "given": "Hannah",
+    "middle": "Rose",
     "birth_surname": "Brown"
    },
    "sex": "F",
+   "birth": {
+    "date": "2015"
+   },
    "stub": true,
    "parents": [
     {
@@ -7434,6 +7457,9 @@
     "birth_surname": "Brown"
    },
    "sex": "M",
+   "birth": {
+    "date": "2017"
+   },
    "stub": true,
    "parents": [
     {
@@ -27239,8 +27265,7 @@
     }
    ],
    "marriage": {
-    "date": "2009-06",
-    "source": "Jim Landers, 2026-12-22"
+    "date": "2009-06-20"
    }
   },
   {

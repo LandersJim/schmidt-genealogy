@@ -32,5 +32,10 @@
   "margaret-ott-uihlein": {"file": "images/uihlein/uihlein-17.png", "box": [0.24, 0.36, 0.68, 0.68], "caption": "The Cincinnati Post, May 7, 1963"},
   "elizabeth-b-schuch-uihlein": {"file": "images/uihlein/uihlein-21.png", "box": [0.15, 0.01, 0.95, 0.205], "caption": "The Cincinnati Enquirer, May 19, 1957"},
   "john-wetterer": {"file": "images/wetterer/wetterer-01.png", "box": [0.07, 0.21, 0.87, 0.435], "caption": "The Kentucky Post, November 7, 1911"},
-  "eleanor-wenning-davies": {"file": "images/wenning/wenning-27.png", "box": [0.03, 0.02, 0.95, 0.64], "caption": "The Cincinnati Enquirer, November 6, 1932"}
+  "eleanor-wenning-davies": {"file": "images/wenning/wenning-27.png", "box": [0.03, 0.02, 0.95, 0.64], "caption": "The Cincinnati Enquirer, November 6, 1932"},
+  "larry-brown": {"file": "images/brown-family-2026-12/brown-family-2026-12-larry.png", "box": [0.26, 0.2, 0.72, 0.95], "caption": "Larry Brown"},
+  "juliane-schmidt": {"file": "images/brown-family-2026-12/brown-family-2026-12-juliane.png", "box": [0.05, 0.0, 0.75, 0.72], "caption": "Juliane Brown"},
+  "connor-brown": {"file": "images/brown-family-2026-12/brown-family-2026-12-connor.png", "box": [0.08, 0.05, 0.92, 0.95], "caption": "Connor's school portrait"},
+  "hannah-brown": {"file": "images/brown-family-2026-12/brown-family-2026-12-hannah.png", "box": [0.08, 0.05, 0.92, 0.95], "caption": "Hannah's school portrait"},
+  "elliot-brown": {"file": "images/brown-family-2026-12/brown-family-2026-12-elliot.png", "box": [0.08, 0.05, 0.92, 0.88], "caption": "Elliot's school portrait"}
 }

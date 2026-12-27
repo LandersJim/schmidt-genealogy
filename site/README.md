@@ -9,6 +9,7 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 - Sources that are only a person, a note document or the family tree are not shown (`clean_source` in build.py).
 - `tools/build.py`: reads `converted/` + `data/family.json`, writes `dist/` (data/site.json, web-sized JPEGs in img/, copies src/).
 - `tools/family_photos.json`: scanned family photos (files in `patrick-2026-12/` under the research images folder), with caption, date and people.
+- `brown-family-2026-12/` in the same folder: Juliane and Larry's family photos, listed in the same file. The children show birth years only (`BIRTH_YEAR_ONLY` in build.py).
 - `src/photo-review/`: temporary page where Kristen and Patrick check names. Delete the folder (here and in `docs/`) when they are done.
 - `tools/portraits.json`: hand-picked portrait crops per person (fractions of the source image).
 
