@@ -7077,7 +7077,21 @@
     "kristen-schmidt",
     "juliane-schmidt"
    ],
-   "parent_family": "f-william-j-schmidt-ii+mary-beth-braeuning-schmidt"
+   "parent_family": "f-william-j-schmidt-ii+mary-beth-braeuning-schmidt",
+   "extra_timeline": [
+    {
+     "event": "Graduated from Xavier University with a BA in Music and a BS in Early Childhood Education.",
+     "date": "2004"
+    },
+    {
+     "event": "Graduated from Harvard University with an M.Ed. in Mind, Brain, and Education.",
+     "date": "2008"
+    },
+    {
+     "event": "Graduated from the University of Wisconsin–Madison with an MS in Education Policy and Leadership Analysis.",
+     "date": "2012"
+    }
+   ]
   },
   {
    "id": "jim-landers",
@@ -7155,7 +7169,7 @@
      "source": "Cincinnati Enquirer, 11 Jun 1999, page B4"
     },
     {
-     "event": "Graduated from the University of Cincinnati.",
+     "event": "Graduated from the University of Cincinnati with a BS in Biomedical Engineering.",
      "date": "2004-06"
     }
    ]
