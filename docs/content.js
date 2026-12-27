@@ -325,7 +325,7 @@ window.STORIES = [
         'In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.']},
     ]},
 
-  {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl, physician and poet', years: '1826\u20131903',
+  {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl: physician, poet and world traveler', years: '1826\u20131903',
     dek: 'Bill\u2019s great-great-grandfather meant to settle in St. Louis. Low water on the Ohio River kept him in Cincinnati, where he fought cholera, helped found a hospital, wrote poetry under a secret name and set off to study the ancient Americas.',
     people: ['gustavus-bruhl', 'magdalena-reis-bruhl', 'fannie-bruhl-wenning', 'william-h-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'dr-theodore-wenning'],
     // who the story is really about, with the line shown at the top of their page
