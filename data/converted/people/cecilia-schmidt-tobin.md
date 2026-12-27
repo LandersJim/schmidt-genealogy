@@ -47,7 +47,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1915-10-25 |  | 26 | Married George J. Tobin |  |
 | 1916 |  | 27 | Daughter, Eleanore Angela is born |  |
 | 1916-06-10 |  |  | Riddle Road; living w/ parents, husband & daughter |  |
-| 1920 |  | 31 |  | 1920 Census |
+| 1920 |  | 31 | Riddle Road; living w/ parents, sister, husband & daughter | 1920 Census |
 | 1922-02-23 |  | 33 | Husband died |  |
 | 1923-01-27 |  |  | Death of father |  |
 | 1928 |  | 39 | Member of Little Flower Mother's Club of Dead Mute Ladies |  |
@@ -88,4 +88,4 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/schmidt/schmidt-16.jpg) <br>`images/schmidt/schmidt-16.jpg` | Cincinnati Enquirer 12/10/1922 | Schmidt.docx | likely | named in the image text (given name): "Mr. and Mrs. Frederick Bruning. \| (Cecilia Tobin), who were married on November 25 at St. " |
 | ![](../images/schmidt/schmidt-18.jpg) <br>`images/schmidt/schmidt-18.jpg` | Cincinnati Enquirer 11/25/1931 pg 7 | Schmidt.docx | likely | named in the image text (given name): "man Waives Examination —Is Held To Grand Jury. Mrs. Cecilia Tobin, 35 years old. widow, 65" |
 | ![](../images/schmidt/schmidt-20.png) <br>`images/schmidt/schmidt-20.png` | The Cincinnati Enquirer 11/10/1931 | Schmidt.docx | likely | named in the image text (given name): "Woman Accused Of Shooting—Mrs. Cecilia Tobin, 35 years old, 650 Riddle Road, was arrested " |
-| ![](../images/schmidt/schmidt-21.png) <br>`images/schmidt/schmidt-21.png` | https://www.familysearch.org/ark:/61903/3:1:3QS7-L9X7-GSHG?view=fullText&keywords=Cecilia+Tobin&searchForm=simple&lang=en | Schmidt.docx | likely | named in the image text (given name): "SS $ "set Off by the waorrnignes for ths support of Ceetlia Tobin Bie effos, and Fleanera " |
+| ![](../images/schmidt/schmidt-21.png) <br>`images/schmidt/schmidt-21.png` | Hamilton County probate record: inventory of the estate of George J. Tobin, 25 April 1922 | Schmidt.docx | likely | named in the image text (given name): "SS $ "set Off by the waorrnignes for ths support of Ceetlia Tobin Bie effos, and Fleanera " |

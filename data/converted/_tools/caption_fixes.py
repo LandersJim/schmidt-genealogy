@@ -122,3 +122,27 @@ SUBJECTS = {
     ('william-p-oshaughnessy-and-marie-uihlein', 6): [('marie-agatha-uihlein-oshaughnessy', 'confirmed')],
     ('william-p-oshaughnessy-and-marie-uihlein', 8): [('marie-agatha-uihlein-oshaughnessy', 'confirmed')],
 }
+
+# Captions that were missing, or only a web address or an abbreviation (Jim, 2026-12-27). Each was written from the
+# image itself. Applied by tidy_text_2026_12.py, and by build.py through CAPTION_FIXES.
+TIDY_CAPTIONS = {
+    ('st-marys-hospital', 1): ('St. Mary\'s Hospital, Cincinnati (postcard, "Betts Street Hospital")', 'printed on the card'),
+    ('st-marys-hospital', 2): ('St. Mary\'s Hospital, Betts and Linn Streets, Cincinnati', 'same building as image 1; streets from the document\'s text'),
+    ('st-x-church-and-college', 1): ('St. Xavier\'s Church and College, Sycamore Street, Cincinnati (postcard, 1910)', 'printed on the card'),
+    ('uihlein', 18): ('Cincinnati Enquirer 7/1/1944 (the will of Julius Uihlein)', 'the caption was a stray backslash; paper and date were its label'),
+    ('uihlein', 28): ('Death notice of Rose Uihlein Eckert, November 1970 (paper not shown)', 'text: "Sunday, November 29, 1970"'),
+    ('wwi', 1): ('Army passenger list of the Venezia, Marseille to Brooklyn, March 1919 (Eugene O\'Shaughnessy, line 4)', 'read from the form'),
+    ('wwi', 2): ('WWI draft registration card of Eugene O\'Shaughnessy, 5 June 1917', 'read from the card; date from image 3'),
+    ('wwi', 3): ('WWI draft registration card of Eugene O\'Shaughnessy, 5 June 1917 (back)', 'registrar\'s report, dated June 5 1917'),
+    ('celeste', 1): ('Professor Celeste O\'Shaughnessy, 1956 (Thomas More University Archives)', 'printed under the photo'),
+    ('celeste', 21): ('The Lawrenceburg Press 6/21/1956 (Miss O\'Shaughnessy enrolls at Notre Dame)', 'TLP = The Lawrenceburg Press; headline'),
+    ('jj-schmidt', 4): ('Butter, Cheese & Egg Journal, 19 May 1926, page 16 (J.J. Schmidt to speak on ice cream)', 'page header and text'),
+    ('rosemary-schmidt', 1): ('The Mother Seton Journal, April 1932, page 7 (Rosemary\'s poem "Nature")', 'page header and text'),
+    ('rosemary-schmidt', 2): ('The Mother Seton Journal, February 1932, page 7 (Rosemary\'s "Do You Follow This Plan?")', 'page header and text'),
+    ('schmidt', 9): ('Cincinnati Catholic Cemetery Society interment record: Mary (Mayme) Schmidt Meyer, 1 October 1957', 'read from the form; the caption was only "Family Search"'),
+    ('schmidt', 21): ('Hamilton County probate record: inventory of the estate of George J. Tobin, 25 April 1922', 'read from the form'),
+    ('oshaughnessy-girls', 5): ('The Washington Post, February 1907 (Celeste O\'Shaughnessy to become a nun)', 'text: "Special to The Washington Post ... Jan 31", about a Saturday ceremony; the caption was cut off at "The Ci"'),
+}
+CAPTION_FIXES.update(TIDY_CAPTIONS)
+TIDY_KINDS = {('wwi', 2): 'military record', ('wwi', 3): 'military record', ('schmidt', 21): 'probate record',
+              ('st-x-church-and-college', 1): 'photo or image (little or no text)'}

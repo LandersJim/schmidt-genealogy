@@ -86,7 +86,7 @@ p('hannah-brown', 'Hannah', 'Brown', middle='Rose', sex='F', born=dict(date='201
 p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M', born=dict(date='2017'))
 p('heinrich-nadermann', 'Heinrich', 'Nadermann', sex='M')
 p('mary-dames-nadermann', 'Mary', 'Dames', married='Nadermann', sex='F')
-p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. No other record has turned up; the child most likely died within days of birth.',
+p('schmidt-child-unknown', 'Infant', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. No other record has turned up; the child most likely died within days of birth.',
   guess='Implied by the 1900 census only')
 p('joseph-j-schrand', 'Joseph', 'Schrand', middle='J.', sex='M')
 p('mary-tillan-schrand', 'Mary', 'Tillan', married='Schrand', sex='F')
