@@ -879,7 +879,7 @@ function familyOf() {
 function famSection() {
   const {kids} = familyOf();
   return `<section class="band"><div class="wrap">
-    <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren so far.</p>
+    <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren.</p>
     <h2>Their daughters</h2>
     <div class="branches">    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
       <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
