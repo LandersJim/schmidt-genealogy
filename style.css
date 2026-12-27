@@ -275,6 +275,12 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 .story .chapter{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,4vw,44px);padding:10px 0 26px;border-bottom:1px solid var(--line);margin-bottom:22px}
 .story .chapter:last-of-type{border-bottom:0}
 .story .prose p{font-family:'Libre Caslon Text',Georgia,serif;font-size:18px;line-height:1.7;max-width:38em}
+.storymaps{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px}
+.storymaps figure{margin:0}
+.storymaps img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
+.storymaps figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.tournote{font-size:14px;color:var(--muted);margin:10px 0 24px}
+@media(max-width:900px){.storymaps{grid-template-columns:minmax(0,1fr)}}
 .story .figs{display:flex;flex-direction:column;gap:16px}
 .storyfig{margin:0;cursor:zoom-in}
 .storyfig img{width:100%;height:auto;max-height:520px;object-fit:contain;object-position:top;background:var(--card);border:1px solid var(--line);border-radius:8px}
