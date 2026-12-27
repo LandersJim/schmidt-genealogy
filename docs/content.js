@@ -579,7 +579,7 @@ window.STORIES = [
 ];
 // The order on the Stories page, best first. A story not listed here goes at the end.
 {
-  const order = ['papa-and-rosemary', 'wars', 'mother-celeste', 'distillers', 'ice-cream', 'gustav-bruhl', 'grand-tours', 'dr-dick', 'philosopher-and-builder', 'celeste-art-teacher'];
+  const order = ['papa-and-rosemary', 'wars', 'mother-celeste', 'ice-cream', 'distillers', 'gustav-bruhl', 'grand-tours', 'dr-dick', 'philosopher-and-builder', 'celeste-art-teacher'];
   const at = st => order.includes(st.id) ? order.indexOf(st.id) : order.length;
   window.STORIES.sort((a, b) => at(a) - at(b));
 }
