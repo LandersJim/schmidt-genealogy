@@ -7173,6 +7173,9 @@
     "Jack"
    ],
    "sex": "M",
+   "birth": {
+    "date": "2009"
+   },
    "stub": true,
    "parents": [
     {
@@ -7197,6 +7200,9 @@
     "birth_surname": "Landers"
    },
    "sex": "M",
+   "birth": {
+    "date": "2012"
+   },
    "stub": true,
    "parents": [
     {

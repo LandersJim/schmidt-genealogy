@@ -68,7 +68,7 @@ These are in the data now. Tell me only if any is wrong.
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
 - **Q45 (rest).** Larry is **Larry Alan Brown Jr.** (not Lawrence), born 28 January 1981. *(Juliane and Larry, December 2026)*
-- **Q16.** Juliane and Larry Brown married on **June 20, 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** Jack's and Quincy's birth years stay off the site and out of the published data *(Jim, 2026-12-22)*; Connor, Hannah and Elliot show the year only *(Jim, 2026-12-27)*.
+- **Q16.** Juliane and Larry Brown married on **June 20, 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** All five grandchildren show their birth year only, never the full date *(Jim, 2026-12-27)*.
 - **Q94.** Bill served in Vietnam from 1968 to 1972 (1928 was a typo). His June 1969 Xavier graduation stays. *(Jim, 2026-12-24)*
 - **Q96.** Mary Beth graduated from the College of Mount St. Joseph in 1977. *(Jim, 2026-12-24)*
 - **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*

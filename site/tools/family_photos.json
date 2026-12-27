@@ -60,6 +60,11 @@
   {"file": "brown-family-2026-12/brown-family-2026-12-juliane.png", "caption": "Juliane Brown", "when": "About 2026 (estimate)", "date": "2026", "people": ["juliane-schmidt"]},
   {"file": "brown-family-2026-12/brown-family-2026-12-connor.png", "caption": "Connor's school portrait", "when": "About 2026 (estimate)", "date": "2026", "people": ["connor-brown"]},
   {"file": "brown-family-2026-12/brown-family-2026-12-hannah.png", "caption": "Hannah's school portrait", "when": "2026-27 school year", "date": "2026", "people": ["hannah-brown"]},
-  {"file": "brown-family-2026-12/brown-family-2026-12-elliot.png", "caption": "Elliot's school portrait", "when": "About 2026 (estimate)", "date": "2026", "people": ["elliot-brown"]}
+  {"file": "brown-family-2026-12/brown-family-2026-12-elliot.png", "caption": "Elliot's school portrait", "when": "About 2026 (estimate)", "date": "2026", "people": ["elliot-brown"]},
+  {"file": "landers-family-2026-12/landers-family-2026-12-family.jpg", "caption": "Jim, Laura, Quincy and Jack Landers", "when": "September 2026", "date": "2026-09", "people": ["jim-landers", "laura-schmidt", "quincy-landers", "jack-landers"]},
+  {"file": "landers-family-2026-12/landers-family-2026-12-jim.jpg", "caption": "Jim Landers in the woods", "when": "Date unknown", "date": "", "people": ["jim-landers"]},
+  {"file": "landers-family-2026-12/landers-family-2026-12-laura.jpg", "caption": "Laura Landers under the cherry blossoms", "when": "March 2026", "date": "2026-03", "people": ["laura-schmidt"]},
+  {"file": "landers-family-2026-12/landers-family-2026-12-quincy.jpg", "caption": "Quincy's school portrait", "when": "2026-27 school year", "date": "2026-09", "people": ["quincy-landers"]},
+  {"file": "landers-family-2026-12/landers-family-2026-12-jack.jpg", "caption": "Jack Landers", "when": "October 2026", "date": "2026-10", "people": ["jack-landers"]}
  ]
 }

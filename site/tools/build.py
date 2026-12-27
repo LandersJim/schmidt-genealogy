@@ -257,8 +257,8 @@ for p in fam['people']:
     people.append(q)
 
 # Jim (2026-12-22): keep Bill's grandchildren's birth dates off the site and out of the published data.
-# Jim (2026-12-27): Juliane and Larry's children show their birth year, never the full date.
-BIRTH_YEAR_ONLY = {'connor-brown', 'hannah-brown', 'elliot-brown'}
+# Jim (2026-12-27): all five show their birth year, never the full date.
+BIRTH_YEAR_ONLY = {'jack-landers', 'quincy-landers', 'connor-brown', 'hannah-brown', 'elliot-brown'}
 BILL = 'william-j-schmidt-ii'
 byid = {q['id']: q for q in people}
 GRANDKIDS = {g for k in byid[BILL].get('children', []) for g in byid.get(k, {}).get('children', [])}
