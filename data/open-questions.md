@@ -19,7 +19,6 @@ The same layout: background, what we have, what the site shows, and my guess.
 
 - **Q39. Arthur Bruhl's mother.** Arthur G. Bruhl was born 5 Sep 1880 to Charles W. Bruhl. The family tree shows his mother as Kittie Deepe, but Charles married Kittie only in 1885. His first wife, Phillie (Philomena) Feldman, died in 1884, and Arthur's city birth record names his mother as Philomena Feldman. *The site follows the tree (Arthur under Kittie), with a note about the record.* **Guess:** Phillie was his birth mother and Kittie raised him.
 - **Q57 / Q76. Family photos.** Most people on the site have no photo, so they appear as initials. Portraits were cropped from clippings for Papa, Rosemary, Peter O'Shaughnessy and Dr. William H. Wenning, and in December 2026 from Kristen's yearbook pages and an obituary for Ted, Dr. Richard and Mike Schmidt; gravestone photos come from Find a Grave. The Summit Country Day page has one entry (Mom, class of 1973) and looks thin. **Question:** are there family photos (portraits, weddings, houses) to scan, and any Summit yearbook pages for Mom?
-- **Q45 (rest). Larry's full name.** The site has Lawrence "Larry" Brown. **Question:** his middle name, and birth year if he'd like it shown. (Pat's is answered.)
 - **Q85 / Q8. William P. O'Shaughnessy Jr.'s first marriage.** In 1945, while in England during the war, he married a Marion: the papers call her Marion Green of Aldershot (May 1945) and Marion Haggart, born in County Cork (Nov 1945). He married Ruth Klein in 1949. Ruth's 2011 obituary lists all six of his children as hers. *The site shows both marriages and all six children under Ruth; the wars story leaves Marion out.* **Question:** what happened to the 1945 marriage?
 - **Q64. Who was "Margaret O'Shaughnessy"?** The Post of 8/29/1906 says "Miss Margaret O'Shaughnessy will hereafter be known as Sister M. Cecilia." No Margaret of that generation is in the trees; Peter and Emma's known daughters are Mary, Rita, Celeste and Rosalia, and Celeste entered the Sisters of Divine Providence in 1906-07. *The clipping isn't linked to anyone.* **Guess:** a cousin, or a slip for one of Peter's daughters.
 - **Q34. Two unlabeled clippings.** Book Pages images 10 and 11 come from the Lawrenceburg Register of 3/7/1946 and have no label. *They're on the newspaper wall but not linked to anyone.* **Question:** who are they about?
@@ -68,7 +67,8 @@ These are in the data now. Tell me only if any is wrong.
 - **Q86.** Julius Uihlein III's 1943 court-martial (Cincinnati Post, 3 and 4 May 1944) may go in the Wars story. *(Jim, 2026-12-22)*
 - **Q58.** Names on the site use the first name each person went by plus their birth surname (for example "Elsa Wenning"). *(Jim, 2026-12-22)*
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
-- **Q16.** Juliane and Larry Brown married in **June 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** The grandchildren's birth years stay off the site and out of the published data, Jack's and Quincy's included. *(Jim, 2026-12-22)*
+- **Q45 (rest).** Larry is **Larry Alan Brown Jr.** (not Lawrence), born 28 January 1981. *(Juliane and Larry, December 2026)*
+- **Q16.** Juliane and Larry Brown married on **June 20, 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** Jack's and Quincy's birth years stay off the site and out of the published data *(Jim, 2026-12-22)*; Connor, Hannah and Elliot show the year only *(Jim, 2026-12-27)*.
 - **Q94.** Bill served in Vietnam from 1968 to 1972 (1928 was a typo). His June 1969 Xavier graduation stays. *(Jim, 2026-12-24)*
 - **Q96.** Mary Beth graduated from the College of Mount St. Joseph in 1977. *(Jim, 2026-12-24)*
 - **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*
@@ -138,7 +138,7 @@ These are in the data now. Tell me only if any is wrong.
 - **Q53.** Site look: deep green and gold, newspaper serif, sepia photos. Keep it. *(Jim, 2026-12-19)*
 - **Q54.** iPhone navigation: bottom tab bar (Home, Fan, People, Clippings, More). Keep it. *(Jim, 2026-12-19)*
 - **Q55.** Fan chart default: 3 generations on phone, 5 on desktop. *(Jim, 2026-12-19)*
-- **Q1.** Laura (now Landers) married James David "Jim" Landers (born 1981-04-22) in 2008. Their children are Jackson Robert "Jack" Landers and Quincy James Landers. Kristen (now Oelrich) married Patrick Oelrich in 2007. Kristen is the one who sent the trees. Juliane (now Brown) married Lawrence "Larry" Brown. Their children are Connor, Hannah and Elliot William Brown. *(Jim, 2026-12-19)*
+- **Q1.** Laura (now Landers) married James David "Jim" Landers (born 1981-04-22) in 2008. Their children are Jackson Robert "Jack" Landers and Quincy James Landers. Kristen (now Oelrich) married Patrick Oelrich in 2007. Kristen is the one who sent the trees. Juliane (now Brown) married Larry Alan Brown Jr.. Their children are Connor, Hannah and Elliot William Brown. *(Jim, 2026-12-19)*
 - Laura and Jim married on 2008-07-12. *(Jim, 2026-12-19)*
 - **A2.** Marie Agatha Uihlein is the daughter of Julius Uihlein Sr and Euphronia, and a sister (not daughter) of Julius Jr. *(O'Shaughnessy tree)*
 - **Q3.** Tom is Thomas J. Schmidt II (born 1945), married to Linda Diane Crider (born 1950). *(Both trees)*

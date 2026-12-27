@@ -256,15 +256,20 @@ for p in fam['people']:
             tl.insert(at, r)
     people.append(q)
 
-# Jim (2026-12-22): keep Bill's grandchildren's birth dates off the site and out of the published data
+# Jim (2026-12-22): keep Bill's grandchildren's birth dates off the site and out of the published data.
+# Jim (2026-12-27): Juliane and Larry's children show their birth year, never the full date.
+BIRTH_YEAR_ONLY = {'connor-brown', 'hannah-brown', 'elliot-brown'}
 BILL = 'william-j-schmidt-ii'
 byid = {q['id']: q for q in people}
 GRANDKIDS = {g for k in byid[BILL].get('children', []) for g in byid.get(k, {}).get('children', [])}
 for g in GRANDKIDS:
     q = byid.get(g)
     if not q: continue
+    born = (q.get('birth') or {}).get('date')
     for f in ('birth', 'baptism'):
         q.pop(f, None)
+    if g in BIRTH_YEAR_ONLY and born:
+        q['birth'] = {'date': born[:4]}
     for f in ('timeline', 'census', 'schools', 'extra_timeline'):
         q.pop(f, None)
 for pl in fam['places']:

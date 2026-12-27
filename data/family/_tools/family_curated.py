@@ -78,11 +78,12 @@ p('jack-landers', 'Jackson', 'Landers', middle='Robert', call='Jack', sex='M', n
 p('quincy-landers', 'Quincy', 'Landers', middle='James', sex='M')  # birth year kept off the site (Jim, 2026-12-22)
 p('kristen-schmidt', 'Kristen', 'Schmidt', middle='Elizabeth', married='Oelrich', sex='F', born=dict(date='1984-11-30'))
 p('patrick-oelrich', 'Patrick', 'Oelrich', middle='Ray', sex='M', born=dict(date='1984-08-23'))
-p('juliane-schmidt', 'Juliane', 'Schmidt', married='Brown', sex='F', born=dict(date='1986-02-12'))
-p('larry-brown', 'Lawrence', 'Brown', call='Larry', sex='M', nick=['Larry'])
-p('connor-brown', 'Connor', 'Brown', sex='M')
-p('hannah-brown', 'Hannah', 'Brown', sex='F')
-p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M')
+p('juliane-schmidt', 'Juliane', 'Schmidt', middle='Rose', married='Brown', sex='F', born=dict(date='1986-02-12'))
+p('larry-brown', 'Larry', 'Brown', middle='Alan', suffix='Jr.', sex='M', born=dict(date='1981-01-28'))
+# birth years only for these three, here and on the site (Jim, 2026-12-27)
+p('connor-brown', 'Connor', 'Brown', middle='Lawrence', sex='M', born=dict(date='2013'))
+p('hannah-brown', 'Hannah', 'Brown', middle='Rose', sex='F', born=dict(date='2015'))
+p('elliot-brown', 'Elliot', 'Brown', middle='William', sex='M', born=dict(date='2017'))
 p('heinrich-nadermann', 'Heinrich', 'Nadermann', sex='M')
 p('mary-dames-nadermann', 'Mary', 'Dames', married='Nadermann', sex='F')
 p('schmidt-child-unknown', '(unknown)', 'Schmidt', note='Sixth child implied by the 1900 census (6 births, 5 living) for Angela. No other record has turned up; the child most likely died within days of birth.',
@@ -366,7 +367,7 @@ u('william-j-schmidt-ii', 'mary-beth-braeuning-schmidt', ['laura-schmidt', 'kris
 u('laura-schmidt', 'jim-landers', ['jack-landers', 'quincy-landers'], married='2008-07-12', source=JIM,
   note='Date confirmed by Jim.')
 u('kristen-schmidt', 'patrick-oelrich', married='2007-08-11', source=JIM, note='No children (Jim, 2026-12-22).')
-u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-brown'], married='2009-06', source='Jim Landers, 2026-12-22')
+u('juliane-schmidt', 'larry-brown', ['connor-brown', 'hannah-brown', 'elliot-brown'], married='2009-06-20')
 
 # O'Shaughnessy
 u('hugh-oshaughnessy', 'bridgett-mcdermott', ['peter-oshaughnessy', 'esther-spain'])
@@ -1009,7 +1010,7 @@ JIM_FACTS = {
              source='Cincinnati Enquirer, 8 May 1991, page A-7'),
         dict(date='2007-08-11', text='Kristen marries'),
         dict(date='2008-07-12', text='Laura marries'),
-        dict(date='2009-06', text='Juliane marries'),
+        dict(date='2009-06-20', text='Juliane marries'),
     ],
     'thomas-j-schmidt': [dict(date='1980-07-12', text='Bill married Mary Beth Braeuning')],
     # from the alumnae magazine (Mountings 1971, "Mary Ann Schmidt Benedict '70") and the wedding story
@@ -1061,4 +1062,14 @@ WENNING_FACTS = {
     'ted-schmidt': [dict(date='1977-02-15', text='Applied for the veteran\'s gravestone of his uncle, Dr. Theodore Wenning.', source='Headstone application, 1977')],
 }
 for k, v in WENNING_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# Juliane and Larry's own document, December 2026. Jim: it wins over anything we had.
+# ---------------------------------------------------------------------------
+BROWN_FACTS = {
+    'juliane-schmidt': [dict(date='2008', text='Graduated from Xavier University.')],
+    'larry-brown': [dict(date='2004', text='Graduated from the University of Kentucky.')],
+}
+for k, v in BROWN_FACTS.items():
     FACTS.setdefault(k, []).extend(v)
