@@ -259,8 +259,7 @@ function personCard(card, id, btns) {
     ${p.death?.date ? `<dt>Died</dt><dd>${esc(fmtDate(p.death.date))}${p.death.place ? ', ' + esc(p.death.place) : ''}</dd>` : ''}
     ${sp.length ? `<dt>Married</dt><dd>${sp.map(s => esc(s.name.display)).join(', ')}</dd>` : ''}
     ${kids ? `<dt>Children</dt><dd>${kids} in the records</dd>` : ''}
-    ${p.pet ? '' : `<dt>Clippings</dt><dd>${clips || 'None yet'}</dd>`}</dl>${p.pet ? `<p>${esc(p.pet.note)}</p>` : ''}
-    ${p.stub ? '<p class="muted" style="font-size:15px">No research page yet.</p>' : ''}
+    ${p.pet || !clips ? '' : `<dt>Clippings</dt><dd>${clips}</dd>`}</dl>${p.pet ? `<p>${esc(p.pet.note)}</p>` : ''}
     ${p.pet ? '' : `<div class="btns"><a class="btn solid" href="#person-${esc(id)}">Open page</a>${btns}</div>`}`;
 }
 
@@ -319,7 +318,7 @@ async function treeTab(host, focusId) {
       <div class="treebox" id="treebox"><div class="treeworld" id="treeworld"></div></div>
       <div class="gens treetools"><button id="tin" aria-label="Zoom in">+</button><button id="tout" aria-label="Zoom out">\u2212</button><button id="tfit">Fit all</button><button id="tall" aria-pressed="false">Open every branch</button></div>
     </div><aside class="fancard" id="treecard" aria-live="polite">${pickHint}</aside>
-    <div class="treefoot"><input id="tfind" list="tnames" type="search" placeholder="Find a person" aria-label="Find a person"><datalist id="tnames">${S.people.filter(p => !p.name.display.startsWith('(')).map(p => `<option value="${esc(label(p))}">`).join('')}</datalist></div>
+    <div class="treefoot"><input id="tfind" list="tnames" type="search" placeholder="Find a person" aria-label="Find a person"><datalist id="tnames">${S.people.map(p => `<option value="${esc(label(p))}">`).join('')}</datalist></div>
       <div class="legend"><span><i class="lg-direct"></i>Bill\u2019s direct line</span>${lineLegend(ROOT_ID)}<span><i class="lg-guess"></i>Not certain</span></div></div></div>
   </div></section>`;
   const box = document.getElementById('treebox'), world = document.getElementById('treeworld'), card = document.getElementById('treecard');
@@ -565,8 +564,8 @@ function lifeTab(host, p) {
       ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && (srcFor(e) || e.clips)).map(([k, e]) => `${k}: ${[srcFor(e), clipLinks(e)].filter(Boolean).join(' \u00b7 ')}`))}
       ${p.bio ? `<div class="bio"><h3>${esc(p.bio.title)}</h3>${p.bio.text.map(x => `<p>${esc(x)}</p>`).join('')}<p class="biosrc">${esc(p.bio.note)}</p></div>` : ''}
-      ${p.stub ? `<p class="muted">${esc(fullName(p))} has no research page yet. ${p.note ? esc(p.note) : ''}</p>` : ''}
-      ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : (!p.stub ? '<p class="muted">No timeline rows yet.</p>' : '')}
+      ${p.stub && p.note ? `<p class="muted">${esc(p.note)}</p>` : ''}
+      ${rows.length ? `<label class="tlctl"><input type="checkbox" id="worldtoggle" checked> Show world events</label><ol class="tl" id="tl">${tl}</ol>` : ''}
       ${(p.about || []).length ? `<h3 style="margin-top:24px">More about ${esc(p.name.display.split(' ')[0])}</h3><ul class="about">${p.about.map(x => `<li>${evText(x)}${evMark(x)}${srcLine(x)}</li>`).join('')}</ul>` : ''}
       ${sourceList((p.sources || []).map(x => Array.isArray(x) ? x : [x.label || x.title, x.url]))}
     </div>
@@ -582,6 +581,9 @@ function lifeTab(host, p) {
       ${censusCards(p)}
     </div>
   </div></div></section>`;
+  // people known only from the family tree have nothing on the left: let the family fill the row
+  const left = host.querySelector('.pgrid > div');
+  if (!left.textContent.trim()) { left.parentNode.classList.add('solo'); left.remove(); }
   const t = document.getElementById('worldtoggle');
   if (t) t.onchange = () => document.querySelectorAll('#tl .world').forEach(li => li.hidden = !t.checked);
 }
@@ -611,7 +613,7 @@ view.addEventListener('click', e => {
 function clipCard(i) {
   const who = (i.people || []).map(x => P[x.id]).filter(Boolean);
   return `<figure class="clip" data-file="${esc(i.file)}"><img src="${esc(i.src)}" width="${i.w}" height="${i.h}" loading="lazy" alt="${esc(i.caption || 'Clipping')}">
-    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(KINDLABEL[i.kind] || i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || 'No caption')}</b>${esc(i.when || (i.date ? fmtDate(i.date) : ''))}${i.link === 'uncertain' ? '<span class="badge uncertain">not certain</span>' : ''}
+    <figcaption>${i.kind && i.kind !== 'clipping' ? `<span class="kind">${esc(KINDLABEL[i.kind] || i.kind)}</span>` : ''}<b>${esc(i.paper || i.caption || i.topic || '')}</b>${esc(i.when || (i.date ? fmtDate(i.date) : ''))}${i.link === 'uncertain' ? '<span class="badge uncertain">not certain</span>' : ''}
     ${i.label ? `<div>${esc(i.label)}</div>` : ''}
     ${i.credit ? `<div class="credit">${i.paper ? esc(i.caption) + '. ' : ''}Photo: ${esc(i.credit)}, ${esc(i.doc)}</div>` : ''}
     ${who.length && !i.link ? `<div class="who">${who.map(x => esc(x.name.display)).join(', ')}</div>` : ''}</figcaption></figure>`;
@@ -625,7 +627,7 @@ function openLB(file) {
   document.getElementById('lb-img').src = i.src;
   const names = ids => ids.filter(x => P[x]).map(x => `<a href="#person-${esc(x)}" style="color:var(--gold)">${esc(P[x].name.display)}</a>`).join(', ');
   const about = (i.people || []).map(x => x.id), who = names(about), also = names((i.named || []).filter(x => !about.includes(x)));
-  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || 'No caption')}</b>${i.when ? ' \u00b7 ' + esc(i.when) : ''}${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
+  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || i.topic || '')}</b>${i.when ? ' \u00b7 ' + esc(i.when) : ''}${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}${i.url ? `<br><span style="opacity:.8">Source: <a href="${esc(i.url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(host(i.url))}</a></span>` : ''}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
   loadText().then(t => { const d = document.getElementById('lb-text'); if (t[file] && d && !lb.hidden) { d.querySelector('.ocr').textContent = t[file]; d.hidden = false; } });
   lb.hidden = false;
   document.getElementById('lb-close').focus();
@@ -777,7 +779,7 @@ async function inst(id) {
       <p style="color:var(--gold);font-weight:600">${new Set(rows.map(r => r.p)).size} people, ${rows.length} record${rows.length === 1 ? '' : 's'} so far.</p>${ins.sources ? `<p class="lifesrc">History from ${ins.sources.map(([t, u]) => lnk(u, t)).join(', ')}.</p>` : ''}</div>
       ${img ? `<div class="soonpic" style="background-image:url('${esc(img)}')" role="img" aria-label="${esc(ins.name)}"></div>` : ''}</div></section>
   <section class="band"><div class="wrap pgrid">
-    <div><h2>Through the years</h2>${rows.length ? body : '<p class="muted">Nothing here yet.</p>'}</div>
+    <div><h2>Through the years</h2>${rows.length ? body : ''}</div>
     <div class="fam">
       ${storyLinks(sts)}
       ${rows.length ? `<div><h3>Family here</h3><div class="chips">${peopleChips(rows)}</div></div>` : ''}
@@ -1263,7 +1265,7 @@ const KIN_FIRST = [ROOT_ID, 'mary-beth-braeuning-schmidt', 'laura-schmidt', 'jim
   'juliane-schmidt', 'larry-brown', 'connor-brown', 'hannah-brown', 'elliot-brown', 'thomas-j-schmidt', 'rosemary-oshaughnessy-schmidt'];
 const KIN_TRY = [['jack-landers', 'connor-brown'], ['laura-schmidt', 'gustavus-bruhl'], [ROOT_ID, 'eleanore-tobin-bender'], ['jim-landers', 'mother-celeste-oshaughnessy'], ['mary-ann-matuska-braeuning', 'thomas-j-schmidt']];
 let KINSHIP = null;
-const kinName = id => id === ROOT_ID ? 'Bill Schmidt' : /^\(unknown\)/.test(P[id].name.display) ? 'The unnamed Schmidt child' : P[id].name.display;
+const kinName = id => id === ROOT_ID ? 'Bill Schmidt' : P[id].name.display;
 const poss = s => s + (/s$/i.test(s) ? '\u2019' : '\u2019s');
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f\u2019'.]/g, '').toLowerCase();
 const kinHash = (a, b) => `#related-${a || ''}${b ? '--' + b : ''}`;
@@ -1310,7 +1312,7 @@ function bindKinBox(n, id, done) {
   const show = q => {
     const want = norm(q).split(/\s+/).filter(Boolean);
     hits = all.filter(x => want.every(w => x.words.some(v => v.startsWith(w)))).map(x => x.p);
-    list.innerHTML = hits.map((p, i) => `<li role="option" id="kin${n}-${i}" data-i="${i}">${av(p)}<span>${esc(p.id === ROOT_ID ? 'Bill (William J.) Schmidt II' : /^\(unknown/.test(p.name.display) ? kinName(p.id) : fullName(p))}<small>${esc(kinHint(p))}</small></span></li>`).join('') || '<li class="none">No one by that name</li>';
+    list.innerHTML = hits.map((p, i) => `<li role="option" id="kin${n}-${i}" data-i="${i}">${av(p)}<span>${esc(p.id === ROOT_ID ? 'Bill (William J.) Schmidt II' : fullName(p))}<small>${esc(kinHint(p))}</small></span></li>`).join('') || '<li class="none">No one by that name</li>';
     list.hidden = false; list.scrollTop = 0; input.setAttribute('aria-expanded', 'true');
     mark(want.length && hits.length ? 0 : -1);
   };

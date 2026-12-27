@@ -66,6 +66,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1919 |  |  | Son, Theo, deployed WWI |  |
 | 1920 |  | 69 | 3466 Cornell Place; owns house, no mortgage; occupation - medical doctor | 1920 Census |
 | 1926 |  |  | 3466 Cornell house fire discovered by William. Home was saved. Overheated electric iron | Cincinnati Post, 13 May 1926 |
+| 1926-10-28 |  |  | The Catholic Telegraph profiles his son, Dr. Theodore Wenning | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |
 | 1929 |  |  | Wife Died | Catholic Telegraph 1/17/1929 |
 | 1930 |  | 79 | 3466 Cornell Place; owns home, no mortgage, home value $15,000; owns a radio set; occupation - physician surgeon; 3 kids at home (Theo, Laura, Elenor) + 1 servant | 1930 Census |
 | 1935-12-25 |  | 84 | Death from arterial sclerosis & coronary insufficiency | https://www.familysearch.org/ark:/61903/3:1:3QS7-99QP-27TT?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AW67W-NKN2&cc=2061540&lang=en |
@@ -77,7 +78,6 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Former professor of medicine at Miami Medical College (gynecology), Women's Medical College (obstretrics), Cincinnati Medical College |  |
 |  |  |  | Former president of staff at St. Mary Hospital | Cincinnati Enquirer, 10 Jan 1936 |
 |  |  |  | Staff at St. Mary's for 64 years | Cincinnati Post 1/9/1936 |
-|  |  |  |  | https://www.thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48&e=-------en-20--1--txt-txIN-%22wenning%22--------TCT19261028%252D01 |
 
 ## Other notes from the tab
 

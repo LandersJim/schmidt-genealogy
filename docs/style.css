@@ -445,6 +445,7 @@ svg.fan .center circle{fill:var(--gold);stroke:var(--green);stroke-width:2;curso
 @media(max-width:600px){.ptabs>div{justify-content:space-between;gap:0}.ptabs a{padding:0 8px;font-size:16px}.ptabs a:first-child{margin-left:-8px}.ptabs a:last-child{margin-right:-8px}}
 #ptab .fanpage{padding-top:22px}
 #ptab .treeintro{margin-top:0}
+.pgrid.solo{grid-template-columns:minmax(0,1fr)}
 .pgrid .span{background:var(--line);margin-top:4px}.pgrid .span+.ticks{color:var(--muted);margin-bottom:14px}
 .pgrid .lifesrc{color:var(--muted);margin:0 0 14px}.pgrid .lifesrc a{color:var(--link)}
 .branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}

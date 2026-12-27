@@ -78,6 +78,8 @@ for l in (conv / 'context/historical-timeline.md').read_text().splitlines():
 PAPERS = [
     # kinds of record and yearbooks, matched on how the caption starts, so they come before the newspapers
     (r'^(ww(i|ii) draft|marriage licen|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
+    # a postcard, and two journals whose names the general rules below would cut short
+    (r'\(postcard', 'Postcard'), (r'^butter, cheese', 'Butter, Cheese & Egg Journal'), (r'mother seton journal', 'Mother Seton Journal'),
     (r'^athens high', 'Athens High School yearbook'), (r'^university of cincinnati yearbook', 'UC yearbook'),
     (r'^obituary of', 'Obituary'), (r'google maps', 'Google Maps'), (r'^photo of', 'Family photos'),
     (r'enqu', 'Cincinnati Enquirer'), (r'cincinnati post|^(the )?post\b', 'Cincinnati Post'),
@@ -152,6 +154,7 @@ for r in csv.DictReader(open(conv / 'manifests/all-images.csv')):
     images[f] = {k: v for k, v in {
         'src': str(dst.relative_to(out)), 'w': w, 'h': h,
         'caption': r['caption'] or None, 'label': r['label'] or None,
+        'url': (r.get('caption_links') or '').split()[0] if r.get('caption_links') else None,
         'paper': paper, 'date': date, 'topic': r['topic'] or None,
         'doc': r['source_doc'], 'people': people_by_img.get(f), 'kind': kind,
         'named': [n.strip() for n in named if n.strip()] or None}.items() if v}
@@ -369,7 +372,7 @@ for f, i in images.items():
     for text in (i.get('caption'), i.get('label')):
         p, d = parse_caption(text or '')
         if p and d and p not in ('Records', 'Web'): by_cite.setdefault((p, d), []).append(f)
-    m = re.search(r'/collection/\w+/id/\d+', i.get('caption') or '')
+    m = re.search(r'/collection/\w+/id/\d+', i.get('url') or i.get('caption') or '')
     if m: by_url.setdefault(m[0], []).append(f)
 subjects = {f: [x['id'] for x in i.get('people', [])] for f, i in images.items()}
 

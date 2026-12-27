@@ -35,7 +35,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |---|---|---|---|---|
 | 1849 |  |  | Born in Hannover, Germany to Heinrich Nadermann & Mary Dames | Death Certificate |
 | 1870 |  | 21 | Emmegrated to NY on ship Hansa | https://www.statueofliberty.org/arrival-details/?id=QVPV-VRM8 |
-| 1869/1872 | 1869-1872 |  | Emmigration? |  |
+| 1869/1872 | 1869-1872 |  | Left Germany for America, sometime between 1869 and 1872 (estimate) |  |
 | 1874 |  | 25 | Married, Gerhardt Schmidt |  |
 | 1876 |  | 27 | Birth of son, John J |  |
 | 1876 |  |  | Naturalized | 1920 Census |
@@ -70,4 +70,4 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/gerhardt-schmidt/gerhardt-schmidt-06.png) <br>`images/gerhardt-schmidt/gerhardt-schmidt-06.png` | Cincinnati Enquirer, January 1923 (death notice of Gerhard Schmidt) | Gerhardt Schmidt.docx | likely | named in the image text (given name): "BCHMIDT—Gerhard Schmidt, beloved husband of Angela Schmidt (nee Naderman), Saturday, Janua" |
 | ![](../images/schmidt/schmidt-02.png) <br>`images/schmidt/schmidt-02.png` | Cincinnati Enquirer 11/18/1930 | Schmidt.docx | likely | named in the image text (given name): "BOMMINT—Lillian Schmidt, beloved daugh- \| ( ter of Angela Schmidt (nee Nadermann) and the " |
 | ![](../images/schmidt/schmidt-03.png) <br>`images/schmidt/schmidt-03.png` | Cincinnati Enquirer 12/25/1932 | Schmidt.docx | likely | named in the image text (given name): "Loving Memory: Of Our Beloved Mother and Sister, MRS ANGELA SCHMIDT, December 18, 1930; MI" |
-| ![](../images/schmidt/schmidt-09.png) <br>`images/schmidt/schmidt-09.png` | Family Search | Schmidt.docx | likely | named in the image text (given name): "nati, ohio “\| Occupation of Parents Gerhardt Schmidt Angela Nadermann S'ate Conse os of De" |
+| ![](../images/schmidt/schmidt-09.png) <br>`images/schmidt/schmidt-09.png` | Cincinnati Catholic Cemetery Society interment record: Mary (Mayme) Schmidt Meyer, 1 October 1957 | Schmidt.docx | likely | named in the image text (given name): "nati, ohio “\| Occupation of Parents Gerhardt Schmidt Angela Nadermann S'ate Conse os of De" |

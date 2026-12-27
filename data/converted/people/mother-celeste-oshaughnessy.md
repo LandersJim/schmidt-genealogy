@@ -47,7 +47,6 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1906-06-20 |  | 24 | Graduated from The Academy of Notre Dame of Providence (Newport) - French course | The Kentucky Post 5/30/1906; The Catholic Telegraph 6/14/1906, pg 5 |
 | 1906-08-15 |  | 24 | Enters Mount St. Martin's Convent (Newport) - fluent in 4 languages, finished musician | The Boston Globe 8/17/1906; The Washington Post 7/25/1906; The Scranton Times 8/17/1906; The Kansas City Star 8/17/1906 |
 | 1907-02 ~ | 1907-02-01 | 25 | Ordained | The Catholic Columbian Vol 32 No 6; https://www.thecatholicnewsarchive.org/?a=d&d=CC19070209-01.2.50&srpos=1&e=-------en-20--1--txt-txIN-celeste+o%27shaughnessy-------- |
-| 1908-11-20 |  | 26 |  | The Catholic Telegraph LXXVI No 6; https://www.thecatholicnewsarchive.org/?a=d&d=TCT19070207-01.2.61&srpos=1&e=-------en-20--1--txt-txIN-celeste+o%27shaughnessy--------TCT19070207%252D01 |
 | 1908 |  |  | Father donated 73 acres to The Sisters of the Divine Providence | Kentucky Irish American 11/21/1908 |
 | 1909-03-13 |  | 27 | Made first profession as a religious |  |
 | 1920 |  | 38 | Living in Melbourne, KY; occupation - sister, industry - Catholic | 1920 Census |
