@@ -1,7 +1,7 @@
 {
   "_note": "Portrait crops: person id -> source image (under converted/, or the research images folder for the photos in family_photos.json) and crop box as fractions [left, top, right, bottom].",
   "thomas-j-schmidt": {"file": "images/papa/papa-02.png", "box": [0, 0, 1, 0.86], "caption": "Xavier yearbook, 1935"},
-  "rosemary-oshaughnessy-schmidt": {"file": "images/photos/photos-09.png", "box": [0.31, 0.16, 0.67, 0.53], "caption": "Atlantic City, Press-Union photo"},
+  "rosemary-oshaughnessy-schmidt": {"file": "images/patrick-2026-12/patrick-2026-12-05.jpg", "box": [0.35, 0.1186, 0.64, 0.3478], "caption": "On a rocky beach, about 1936 to 1942"},
   "peter-oshaughnessy": {"file": "images/peter-oshaughnessy/peter-oshaughnessy-02.png", "box": [0.675, 0.22, 0.98, 0.375], "caption": "Courtesy of St. Anne Convent"},
   "william-h-wenning": {"file": "images/wenning/wenning-10.png", "box": [0.04, 0.25, 0.98, 0.63], "caption": "Obituary portrait"},
   "dr-theodore-wenning": {"file": "images/wenning-2026-12/wenning-2026-12-21.png", "box": [0.775, 0.118, 0.995, 0.40], "caption": "The Cincinnati Enquirer, November 1960"},
