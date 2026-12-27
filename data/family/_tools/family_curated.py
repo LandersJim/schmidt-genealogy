@@ -1031,7 +1031,13 @@ JIM_FACTS = {
         dict(date='1995-03-19', text='On the eighth-grade honor roll at Anderson High School, with an "A" average.', source='Cincinnati Enquirer, 19 Mar 1995, page E4'),
         dict(date='1998-09-24', text='Played tight end for the Anderson High School football team.', source='Cincinnati Post, 24 Sep 1998, page 3C'),
         dict(date='1999-06-11', text='Honorable mention in the discus, for Anderson High School, on the Enquirer\'s All-Star track and field teams.', source='Cincinnati Enquirer, 11 Jun 1999, page B4'),
-        dict(date='2004-06', text='Graduated from the University of Cincinnati.')],
+        dict(date='2004-06', text='Graduated from the University of Cincinnati with a BS in Biomedical Engineering.')],
+    # Laura's degrees, from Jim 2026-12-27
+    'laura-schmidt': [
+        dict(date='2004', text='Graduated from Xavier University with a BA in Music and a BS in Early Childhood Education.'),
+        dict(date='2008', text='Graduated from Harvard University with an M.Ed. in Mind, Brain, and Education.'),
+        dict(date='2012', text='Graduated from the University of Wisconsin–Madison with an MS in Education Policy and Leadership Analysis.'),
+    ],
 }
 for k, v in JIM_FACTS.items():
     FACTS.setdefault(k, []).extend(v)
