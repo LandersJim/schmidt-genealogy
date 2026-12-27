@@ -27,6 +27,7 @@
   ["gerhardt-schmidt", "", "death certificate names his father", ["kristen-2026-12-22"]],
   ["jj-schmidt", "1906-08-10", "license", ["kristen-2026-12-01"]],
   ["jj-schmidt", "1918-09-12", "draft", ["kristen-2026-12-02"]],
+  ["gustavus-bruhl", "1903-03-14", "Obituary", ["gustav-bruhl-findagrave-104597860-6"]],
   ["jj-schmidt", "", "Cincinnati Pure Milk Co", ["jj-schmidt-04"]],
   ["jj-schmidt", "", "International Association of Ice Cream", ["jj-schmidt-01"]],
   ["jj-schmidt", "", "National Dairy Council", ["jj-schmidt-01"]],
@@ -81,6 +82,10 @@
   ["jj-schmidt", "1930/1933", "Cooperators", ["gerhardt-schmidt-18"]]
  ],
  "exclude": [
+  ["william-h-wenning", "profiles his son", "jj-schmidt-13"],
+  ["william-h-wenning", "profiles his son", "wenning-2026-12-19"],
+  ["william-h-wenning", "profiles his son", "wenning-2026-12-24"],
+  ["julius-uihlein-i", "Died", "uihlein-18"],
   ["dr-theodore-wenning", "", "jj-schmidt-13"],
   ["dr-theodore-wenning", "St. Xavier College", "wenning-2026-12-19"],
   ["dr-theodore-wenning", "Studied chemical", "wenning-2026-12-19"],

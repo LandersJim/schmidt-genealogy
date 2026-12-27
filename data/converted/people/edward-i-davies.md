@@ -25,7 +25,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
-| 1936 |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas |  | The Economist 10/7/1936 |
+| 1936 |  |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas | The Economist 10/7/1936 |
 
 ## Images
 

@@ -68,6 +68,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1897-12-06 | 12/6/1897 |  | Gave a lecture an evening at St. Xavier College "Athens: The Eye of Hellas" in German | The Cincinnati Post 11/22/1897 |
 | 1900 |  | 74 | Living at 1301 John Street with Theo; owns home, no mortgage; occupation - physician; 1 housekeeper | 1900 Census |
 | 1903-02-06 |  | 77 | Died from cerebral hemorrhage at Theodore's house | Directory of Deceased American Physicians |
+| 1903-03-14 |  |  | Obituary in a medical journal, The Cincinnati Lancet-Clinic | The Cincinnati Lancet - Clinic; 14 March 1903, pg 284 - 286   https://images.findagrave.com/photos/2026/215/104597860_27856a54-8bd3-4c63-96ee-f3590428c952.jpeg |
 |  |  |  | Funeral: St. Edward's Church | The Cincinnati Post 2/18/1903 |
 |  |  |  | Obituary only list his children as sons Theo & Charles, and Mrs. Wm Wenning | The CIncinnati Post 2/17/1903 |
 |  |  |  | "Best work done along archaeological, anthropological, and ethological lines of investigation" | 1785 - 1909 Daniel Drake and His Followers |
@@ -76,11 +77,9 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Physican at St. Mary's Hospital | Appleton's Cyclopedia of American Biography 1600 - 1889 |
 |  |  |  | Returned to Vienna & Prague to study laryngology; Lecturer on Laryngoscopy at Miami Medical College | Appleton's Cyclopedia of American Biography 1600 - 1889 |
 |  |  |  | Founder & 1st President of Peter Claver Society for the education of colored children | Appleton's Cyclopedia of American Biography 1600 - 1889 |
-|  |  |  |  | https://mki.wisc.edu/gustav-bruhl-1826-1903/ |
 |  |  |  | Spent many years studing in Central America investigating remnants of prehistoric races & civilations | 1785 - 1909 Daniel Drake and His Followers |
 |  |  |  | "Was a word- painter of great skill and power" | 1785 - 1909 Daniel Drake and His Followers |
 |  |  |  | Published 5 volumes of poetry under num de plume of "Kara Giorg" (Black George in Serbian): "Charlotte", "Die Held in des Amazon", "Poesieen des Urwalds", "Abendglocken", "Skanderbeg" | 1785 - 1909 Daniel Drake and His Followers |
-|  |  |  |  | The Cincinnati Lancet - Clinic; 14 March 1903, pg 284 - 286   https://images.findagrave.com/photos/2026/215/104597860_27856a54-8bd3-4c63-96ee-f3590428c952.jpeg |
 |  |  |  | Founder of German Literary Cub | The Cincinnati Lancet - Clinic |
 |  |  |  | Member of the 1st Board of Trustees of McMicken (later Cincinnati University) | The Cincinnati Lancet - Clinic; Cincinnati Enquirer 8/30/1931 |
 

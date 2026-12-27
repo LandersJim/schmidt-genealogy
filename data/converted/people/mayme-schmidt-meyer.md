@@ -45,7 +45,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1900 |  | 16 | Living on Riddle Road; in school | 1900 Census |
 |  |  |  | Educated at Sixth Street Convent School; muscial education at the Oscar Ehrgott School of Voice | Cincinnati Enquirer 9/29/1957 |
 | 1909-07-12 |  | 25 | Marriage to William Meyer; musician | Marriage licence |
-| 1910 |  |  |  | 1910 Census |
+| 1910 |  |  | Listed in the 1910 census | 1910 Census |
 | 1913 |  |  | Birth of son, Paul Gerald |  |
 | 1916-05 ~ | 1916-05-01 | 32 | Son, William A (age 4), died at Christ Hospital of post-operative shock | The Cincinnati Post 5/16/1916; Death certificate |
 | 1918 |  | 34 | Birth of daughter, Mary Virginia |  |
@@ -84,7 +84,7 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | ![](../images/jj-schmidt/jj-schmidt-45.png) <br>`images/jj-schmidt/jj-schmidt-45.png` | The Cincinnati Post 1/11/1905 | JJ Schmidt.docx | likely | named in the image text (given name): "IN CHOIR OF AVONDALE CHURCH t MISS MAYME SCHMIDT, JOUN SCHMIDT, MISS ELSA WENNING, \| Sopra" |
 | ![](../images/schmidt/schmidt-06.png) <br>`images/schmidt/schmidt-06.png` | The Cincinnati Enquirer 4/8/1906 | Schmidt.docx | likely | named in the image text (given name): "t Repose' and Luckstone's “Delight" were sung by Miss Mayme Schmidt. Alice Majoewska playe" |
 | ![](../images/schmidt/schmidt-08.png) <br>`images/schmidt/schmidt-08.png` | The Cincinnati Enquirer 10/3/1960 | Schmidt.docx | likely | named in the image text (given name): "ic Club, lived at 3401 Ferncroft Dr. His wife, Mrs. Mame S. Meyer, died in 1957. He is sur" |
-| ![](../images/schmidt/schmidt-09.png) <br>`images/schmidt/schmidt-09.png` | Family Search | Schmidt.docx | likely | named in the image text (given name): "PT. WHERE INTERMENT IS MADE Name of Deceased (in full) Mary Meyer : s Death _ Sept'.28,195" |
+| ![](../images/schmidt/schmidt-09.png) <br>`images/schmidt/schmidt-09.png` | Cincinnati Catholic Cemetery Society interment record: Mary (Mayme) Schmidt Meyer, 1 October 1957 | Schmidt.docx | likely | named in the image text (given name): "PT. WHERE INTERMENT IS MADE Name of Deceased (in full) Mary Meyer : s Death _ Sept'.28,195" |
 | ![](../images/schmidt/schmidt-10.png) <br>`images/schmidt/schmidt-10.png` | Cincinnati Post and Times Star 7/23/1965 | Schmidt.docx | likely | named in the image text (given name): "ate H. Marcia Kruse, sister of the late Cecelia Tobin Mayme Meyer, Lillian Schmidt and the" |
 | ![](../images/wenning/wenning-18.png) <br>`images/wenning/wenning-18.png` | The Seton Journal 1935 Vol 13 - No 4 pg 1 | Wenning.docx | likely | named in the image text (given name): "st gave a paper on Italy's position in the perlod; Mary Lee Meyer treated the new styles o" |
 | ![](../images/wenning/wenning-32.png) <br>`images/wenning/wenning-32.png` | The Cincinnati Post; 11 Jan 1905 | Wenning.docx | likely | named in the image text (given name): "\| MISS MAYME SCHMIDT, JOHN SCHMIDT, MISS ELSA WENNING, Soprano. Basso. Co" |

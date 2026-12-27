@@ -36,10 +36,10 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Employee of Rossville Co | The Aurora Bullentin 8/19/1921 |
 | 1921-08-16 |  |  | Married Victor O'Shaughnessy |  |
 |  |  |  | Attended and hosted a lot of bridge parties |  |
-| 1930 |  | 33 |  | 1930 Census |
+| 1930 |  | 33 | Living on Ridge Avenue, Lawrenceburg w/ husband, Victor | 1930 Census |
 | 1931 |  |  | Motor trip to Canada | The Lawrenceburg Register 8/15/1946 |
 | 1936 |  |  | Wrote a song parody "Vote Democratic" sung to the tune of "Hallelujiah" | The Lawrenceburg Press 6/16/1936 |
-| 1940 |  | 43 |  | 1940 Census |
+| 1940 |  | 43 | Living on Ridge Avenue, Lawrenceburg w/ husband, Victor | 1940 Census |
 | 1942/1944 | 1942 - 1944 |  | Director of Women's Division of Dearborn County Civillian Defense Council |  |
 | 1946-04 ~ | 1946-04-01 |  | Collecting donations for the American Red Cross | The Lawrenceburg Press 4/4/1946 |
 | 1949-11-14 |  | 53 | Died at home after a 2 yr illness | The Lawrenceburg Press 11/17/1949 |

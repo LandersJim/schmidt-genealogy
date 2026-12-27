@@ -43,4 +43,4 @@ Link strength: **confirmed** = the caption matches a source cited on this page, 
 | Image | Caption | Source doc | Link | Why |
 |---|---|---|---|---|
 | ![](../images/schmidt/schmidt-13.jpg) <br>`images/schmidt/schmidt-13.jpg` | The Cincinnati Enquirer 2/26/1922 | Schmidt.docx | likely | named in the image text (SURNAME, Given): "TOBIN—George J. Tobin, beloved husband of Cecilia Schmidt To" |
-| ![](../images/schmidt/schmidt-21.png) <br>`images/schmidt/schmidt-21.png` | https://www.familysearch.org/ark:/61903/3:1:3QS7-L9X7-GSHG?view=fullText&keywords=Cecilia+Tobin&searchForm=simple&lang=en | Schmidt.docx | likely | named in the image text (given name): "ule of propersz, #to-. belraging to te eetate of Georges 7. Tobin derenses, SS $ "set Off " |
+| ![](../images/schmidt/schmidt-21.png) <br>`images/schmidt/schmidt-21.png` | Hamilton County probate record: inventory of the estate of George J. Tobin, 25 April 1922 | Schmidt.docx | likely | named in the image text (given name): "ule of propersz, #to-. belraging to te eetate of Georges 7. Tobin derenses, SS $ "set Off " |
