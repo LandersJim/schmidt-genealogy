@@ -803,8 +803,8 @@ function storyMd(s) {
 }
 function stories() {
   view.innerHTML = `<section class="band ph"><div class="wrap"><h1>Stories</h1><p>Longer pieces drawn from the clippings and notes. Each one links to the people, places and papers it comes from.</p></div></section>
-  <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(IMG[st.hero]?.src || '')}')${st.heroPos ? `;background-position:${esc(st.heroPos)}` : ''}"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
-  <p class="muted" style="margin-top:24px">More to come: the grand tours, and Celeste the art teacher.</p></div></section>`;
+  <section class="band"><div class="wrap"><div class="views">${STORIES.map(st => `<a class="view" href="#story-${esc(st.id)}"><span class="pic" style="background-image:url('${esc(st.pic || IMG[st.hero]?.src || '')}')${st.heroPos ? `;background-position:${esc(st.heroPos)}` : ''}"></span><div class="t"><h3>${esc(st.title)}</h3><p>${esc(st.dek)}</p><p style="color:var(--link);margin-top:6px">${esc(st.years)}</p></div></a>`).join('')}</div>
+  </div></section>`;
 }
 function sourceList(list) {
   const seen = new Set(), items = list.filter(([t, u]) => (t || u) && !seen.has(u || t) && seen.add(u || t));
@@ -826,6 +826,7 @@ function story(id) {
       <h1>${esc(st.title)}</h1><p class="dek">${esc(st.dek)}</p>
       <div class="chips">${st.people.map(pid => chip(P[pid])).join('')}</div></div></section>
   <section class="band"><div class="wrap story">
+    ${st.maps ? `<div class="storymaps">${st.maps.map(([src, t, alt]) => `<figure><img src="${esc(src)}" alt="${esc(alt)}"><figcaption>${esc(t)}</figcaption></figure>`).join('')}</div>${st.mapNote ? `<p class="muted tournote">${esc(st.mapNote)}</p>` : ''}` : ''}
     ${st.chapters.map(c => `<div class="chapter"><div class="prose"><h2>${esc(c.h)}</h2>${c.text.map(t => `<p>${storyMd(t)}</p>`).join('')}</div><div class="figs">${(c.imgs || []).map(fig).join('')}</div></div>`).join('')}
     <div class="fam" style="margin-top:28px">${st.insts.length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${st.insts.map(i => INSTS.find(x => x.id === i)).filter(Boolean).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
     ${storyLinks(STORIES.filter(s => s !== st))}</div>

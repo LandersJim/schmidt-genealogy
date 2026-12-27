@@ -371,7 +371,212 @@ window.STORIES = [
         'The funeral was at St. Edward\u2019s Church, and he is buried at St. Mary Cemetery in St. Bernard. The city\u2019s German daily, the Volksblatt, wrote that he \u201calways had an open hand for the needy\u201d and \u201cnever made any display of his charities.\u201d',
         'His daughter [[fannie-bruhl-wenning|Fannie]] had married Dr. Wenning. Their daughter [[elsa-wenning-schmidt|Elsa]] married [[jj-schmidt|J.J. Schmidt]], the <<ice-cream|ice cream maker>>, and was Papa\u2019s mother.']},
     ]},
+
+  {id: 'papa-and-rosemary', title: 'Papa and Rosemary', years: '1943\u20131978',
+    dek: 'They married in wartime and had three children in five years. Then polio left Rosemary partly paralyzed at 35, and Papa took care of her for the rest of her life.',
+    people: ['thomas-j-schmidt', 'rosemary-oshaughnessy-schmidt', 'tom-schmidt', 'william-j-schmidt-ii', 'mary-ann-schmidt-benedict', 'dr-richard-schmidt', 'marie-celeste-oshaughnessy'],
+    // who the story is really about, with the line shown at the top of their page
+    about: {
+      'thomas-j-schmidt': 'He cared for Rosemary for 25 years after polio, while raising their three children and running the ice cream company.',
+      'rosemary-oshaughnessy-schmidt': 'A hospital dietitian and mother of three who was struck by polio in 1952 and learned to breathe outside the iron lung.',
+    },
+    insts: ['msj-academy', 'msj', 'st-lawrence', 'st-x', 'xavier', 'good-sam'],
+    hero: 'images/patrick-2026-12/patrick-2026-12-09.jpg', heroPos: '50% 30%',
+    captions: {
+      'images/rosemary-schmidt/rosemary-schmidt-15.png': '\u201cBright Local Girl Graduates June 6,\u201d The Lawrenceburg Press 6/3/1938',
+      'images/rosemary-schmidt/rosemary-schmidt-08.png': 'The wedding, The Lawrenceburg Press 3/26/1943',
+      'images/rosemary-schmidt/rosemary-schmidt-11.png': 'The polio ward at General Hospital. The caption says Rosemary is in the last iron lung, at the rear. The Aurora Journal 1/29/1953',
+      'images/rosemary-schmidt/rosemary-schmidt-14.png': 'News from Good Samaritan, The Lawrenceburg Press 4/9/1953',
+      'images/papa/papa-03.png': 'Papa\u2019s obituary, The Cincinnati Enquirer 10/15/2002',
+      'images/papa/papa-13.png': 'Papa in the St. Xavier High School yearbook, 1931',
+    },
+    more: ['images/papa/papa-09.png', 'images/papa/papa-10.png', 'images/papa/papa-12.png', 'images/papa/papa-16.png', 'images/rosemary-schmidt/rosemary-schmidt-02.png', 'images/rosemary-schmidt/rosemary-schmidt-03.png', 'images/patrick-2026-12/patrick-2026-12-05.jpg', 'images/patrick-2026-12/patrick-2026-12-18.jpg', 'images/patrick-2026-12/patrick-2026-12-22.jpg', 'images/patrick-2026-12/patrick-2026-12-24.jpg', 'images/patrick-2026-12/patrick-2026-12-50.jpg', 'images/kristen-2026-12/kristen-2026-12-12.png', 'images/kristen-2026-12/kristen-2026-12-13.png'],
+    sources: [
+      ['The Mother Seton Journal, February 1932 (Rosemary\u2019s \u201cDo You Follow This Plan?\u201d)', 'https://www.ohiomemory.org/digital/collection/p16007coll85/id/341/rec/2'],
+      ['Mountings, College of Mount St. Joseph, fall 1952 (Rosemary\u2019s illness)', 'https://ohiomemory.org/digital/collection/p16007coll85/id/8503/rec/6'],
+      ['The Lawrenceburg Press 9/18/1952 (Rosemary in the hospital)', ''],
+      ['Rosemary\u2019s death notice, March 1978', ''],
+      ['The Cincinnati Enquirer 1/1/1942 (engagement) and 10/21/1934 (Papa\u2019s offices at Xavier)', ''],
+      ['National Archives, WWII Army enlistment records: Thomas J. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=893&mtch=14&cat=GP23&tf=F&q=thomas+j+schmidt&bc=sl&rpp=10&pg=1&rid=1068988'],
+      ['History.com: polio in the United States in 1952', 'https://www.history.com/this-day-in-history/march-26/salk-announces-polio-vaccine'],
+    ],
+    chapters: [
+      {h: 'The bright local girl', imgs: ['images/patrick-2026-12/patrick-2026-12-04.jpg', 'images/rosemary-schmidt/rosemary-schmidt-15.png', 'images/papa/papa-13.png'], text: [
+        '[[rosemary-oshaughnessy-schmidt|Rosemary O\u2019Shaughnessy]] grew up on Oakey Avenue in Greendale, next to Lawrenceburg, the second child of a <<distillers|distiller\u2019s>> family. As a sophomore at {{msj-academy|Mount St. Joseph Academy}}, she published in the school paper a set of instructions called \u201cDo You Follow This Plan?\u201d It began: \u201cIf you want a day to go badly, follow this plan.\u201d Step one was to stay in bed longer than you should. Skipping breakfast and sulking through the meal came soon after.',
+        'She won a scholarship to the {{msj|College of Mount St. Joseph}}, studied dietetics, and was president of the glee club and the freshman athletic association. When she graduated in 1938 the Lawrenceburg Press ran her picture under the headline \u201cBright Local Girl Graduates June 6.\u201d Her teachers, it said, would find it difficult \u201cto find her equal in willingness to further the interests of the school activities.\u201d She trained at {{good-sam|Good Samaritan Hospital}} and became a dietitian.',
+        '[[thomas-j-schmidt|Tom Schmidt]], the Papa of this site, came from Bond Hill. At {{st-x|St. Xavier High School}} he played football, basketball and tennis, and the yearbook was \u201cquite confident that Tom\u2019s dark eyes and enigmatical glances entice many more than his classmates.\u201d At {{xavier|Xavier}} he was class president three years running and captain of the football team. In 1939 he quit his job to help his father start an <<ice-cream|ice cream company>>.']},
+      {h: 'A wartime wedding', imgs: ['images/patrick-2026-12/patrick-2026-12-08.jpg', 'images/patrick-2026-12/patrick-2026-12-09.jpg', 'images/rosemary-schmidt/rosemary-schmidt-08.png'], text: [
+        'The Enquirer announced their engagement on New Year\u2019s Day 1942, less than four weeks after Pearl Harbor. Three weeks later he enlisted.',
+        'They were married on Saturday, 20 March 1943, at ten in the morning, in Bellarmine Chapel at Xavier. He was a lieutenant by then and wore his uniform. She wore white satin, with a long veil that fell from a coronet of heirloom lace, and carried calla lilies. His brother [[fr-robert-schmidt-sj|Fr. Robert]] performed the ceremony, his brother [[dr-richard-schmidt|Richard]] was best man, and her sister [[marie-celeste-oshaughnessy|Celeste]] was the only attendant, in French blue with a feathered hat to match. After a breakfast at the Netherland Plaza they left for a honeymoon trip through Kentucky.',
+        'The Army moved him from Washington to New Mexico to Dayton. [[tom-schmidt|Tom]] was born in January 1945, in Connecticut, and [[william-j-schmidt-ii|Bill]] in April 1946. That year Papa left the Army and went back to the ice cream company. [[mary-ann-schmidt-benedict|Mary Anne]], whom everyone calls Sam, was born in February 1948.']},
+      {h: 'Hearne Avenue and Kreis Lane', imgs: ['images/patrick-2026-12/patrick-2026-12-12.jpg', 'images/patrick-2026-12/patrick-2026-12-13.jpg', 'images/patrick-2026-12/patrick-2026-12-51.jpg'], text: [
+        'The snapshots from those years are of an ordinary young family. In August 1946, in the yard on Hearne Avenue, Rosemary holds baby Bill over her shoulder in a flowered dress, and Papa kneels on the grass beside both boys. There are picnics at Burnet Woods. In one from about 1949 she sits on the grass in a striped dress with Sam reaching for her hand.',
+        'By 1950 they had a house at 1047 Kreis Lane in Price Hill. The census taker found them there with three children, none older than five, and wrote down that Papa was working 60 hours a week.']},
+      {h: 'September 1952', imgs: ['images/rosemary-schmidt/rosemary-schmidt-11.png', 'images/rosemary-schmidt/rosemary-schmidt-14.png'], text: [
+        'Rosemary fell ill on 15 September 1952. She was 35. At Good Samaritan, where she had once worked, it was first taken for a back injury. It was polio, and on 24 September she was moved to General Hospital. Tom was seven, Bill was six and Sam was four.',
+        'It was an epidemic year, with about 58,000 new cases in the United States. The Aurora Journal later wrote that hers was one of the worst cases in the Cincinnati area, \u201cand for weeks her condition was very critical.\u201d',
+        'She was in an iron lung, the metal cylinder that breathed for patients who could not, almost constantly for months. In January 1953 the Journal printed a photograph of the ward to raise money for the March of Dimes. It shows a row of the machines and nurses in masks. The last one, at the back, is Rosemary\u2019s.',
+        'On 4 March she went back to Good Samaritan for therapy. A month later the Lawrenceburg Press had news of her: \u201cShe is now able to be propped up in a wheel chair for an hour and a half a day.\u201d In time she learned to breathe outside the iron lung.']},
+      {h: 'Twenty-five years', imgs: ['images/papa/papa-03.png', 'images/patrick-2026-12/patrick-2026-12-62.jpg'], text: [
+        'She came home to Price Hill, though the files don\u2019t say when, and she lived partly paralyzed for the rest of her life. Papa took care of her and raised the children, and he and his brother [[ted-schmidt|Ted]] kept the ice cream company going. The records from those years say very little about any of it. What we know comes from what his family said later.',
+        '\u201cThe most remarkable thing about Tom\u2019s life was the loving care he gave Rosemary through the long years of her illness,\u201d his brother Richard told the Enquirer. Tom Jr. said his father did it with \u201cselfless devotion and good humor.\u201d',
+        'She lived to see all three children grown, and two grandchildren. She died at home on 12 March 1978, at 61. The funeral Mass was at St. William Church in Price Hill. The next year Papa and Ted sold the company.',
+        'Papa lived another 24 years. He is in the back row at Bill and Mary Beth\u2019s wedding in 1980, with a white flower in his lapel. When he died in October 2002, at 88, the Enquirer\u2019s headline called him \u201cselfless.\u201d His son Tom described him this way: \u201cDad loved his family deeply, and he was a man of honor and integrity who always did his duty, regardless of the difficulty.\u201d He and Rosemary are buried at St. Mary Cemetery in St. Bernard.']},
+    ]},
+
+  {id: 'celeste-art-teacher', title: 'Celeste the art teacher', years: '1915\u20131968',
+    dek: 'Rosemary\u2019s sister taught art to the children of Lawrenceburg for 18 years, then built up the art department of a college, going back to school every summer until she had the degree for it.',
+    people: ['marie-celeste-oshaughnessy', 'william-peter-oshaughnessy', 'marie-agatha-uihlein-oshaughnessy', 'rosemary-oshaughnessy-schmidt', 'victor-oshaughnessy', 'mother-celeste-oshaughnessy'],
+    about: {
+      'marie-celeste-oshaughnessy': 'She taught art in Lawrenceburg for 18 years, then led the art department at Villa Madonna College.',
+    },
+    insts: ['uc', 'villa-madonna', 'msj-academy', 'st-lawrence', 'good-sam'],
+    hero: 'images/celeste/celeste-20.png', heroPos: '50% 20%',
+    captions: {
+      'images/celeste/celeste-01.png': 'Professor Celeste O\u2019Shaughnessy, 1956 (Thomas More University Archives)',
+      'images/celeste/celeste-04.png': 'Celeste as a junior at the University of Cincinnati, 1936',
+      'images/celeste/celeste-20.png': 'Celeste, standing, center, with her creative crafts class at Villa Madonna. Our Sunday Visitor 10/14/1956',
+      'images/celeste/celeste-22.png': 'Her \u201cFourteenth Station of the Cross,\u201d left. The Cincinnati Enquirer 4/2/1961',
+      'images/celeste/celeste-17.png': 'Her enamel bowl \u201cAutumn,\u201d The Lawrenceburg Press 6/3/1965',
+      'images/celeste/celeste-09.png': 'The memorial fund, The Aurora Journal 3/28/1968',
+      'images/celeste/celeste-18.png': 'Named to a Kentucky state committee, The Dearborn County Register 6/21/1960',
+    },
+    more: ['images/celeste/celeste-23.png', 'images/celeste/celeste-02.png', 'images/celeste/celeste-21.png', 'images/celeste/celeste-19.png', 'images/celeste/celeste-16.png', 'images/celeste/celeste-15.png', 'images/patrick-2026-12/patrick-2026-12-02.jpg'],
+    sources: [
+      ['Northern Kentucky Tribune, January 2023: the fine arts at Villa Madonna College', 'https://nkytribune.com/2023/01/our-rich-history-historical-perspective-and-focus-the-fine-arts-at-villa-madonna-college/'],
+      ['The Lawrenceburg Register 6/17/1937 (her degrees)', ''],
+      ['The Lawrenceburg Press 8/26/1937, 6/30/1938, 8/31/1939, 8/17/1944 and 8/23/1945 (her teaching)', ''],
+      ['The Lawrenceburg Register 5/23/1940, 8/1/1940 and 9/5/1940', ''],
+      ['The Aurora Journal 6/26/1947 (Girl Scout camp)', ''],
+      ['The Dearborn County Register 12/15/1960 (Scholastic Art Awards), 10/6/1966 and 2/15/1968', ''],
+      ['The Kentucky Post 2/12/1968 (obituary)', ''],
+    ],
+    chapters: [
+      {h: 'Two degrees at once', imgs: ['images/celeste/celeste-04.png', 'images/patrick-2026-12/patrick-2026-12-03.jpg'], text: [
+        '[[marie-celeste-oshaughnessy|Marie Celeste O\u2019Shaughnessy]], always called Celeste, was born in November 1915, the oldest child of [[william-peter-oshaughnessy|William Peter]] and [[marie-agatha-uihlein-oshaughnessy|Marie]]. She shared the name with her aunt, <<mother-celeste|Mother Celeste>>, the nun.',
+        'She studied applied arts at the {{uc|University of Cincinnati}} and was in the middle of everything there. She was president of her sorority and of the applied arts honor society, sat on the student Tribunal, played basketball, took up archery and ran the entertainment for the Beaux Arts Ball. In June 1937 she came away with two bachelor\u2019s degrees, one in applied arts and one in art education, and a teacher\u2019s certificate as well.']},
+      {h: 'Eighteen years in Lawrenceburg', imgs: ['images/patrick-2026-12/patrick-2026-12-34.jpg'], text: [
+        'That fall she went to work at home. She taught art at Lawrenceburg Consolidated High School and supervised it in the grade schools of Lawrenceburg, Greendale and Homestead. She taught French too, and later social studies, and she sponsored the French and opera clubs. The 1940 census gives her pay: $1,000 for 40 weeks.',
+        'She did not sit still in the summers. She took courses at Columbia University in New York in 1938 and 1940. In August 1940 she filled in for two weeks as private secretary to her uncle [[victor-oshaughnessy|Victor]] so that his own secretary could have a vacation.',
+        'She started the first Girl Scout troop at {{st-lawrence|St. Lawrence}} parish. In June 1947 she directed a camp for 126 girls from Aurora, Dillsboro and Lawrenceburg. Eleven years later she was still turning up to teach the Scouts block printing, songs and games.']},
+      {h: 'Villa Madonna', imgs: ['images/celeste/celeste-20.png', 'images/celeste/celeste-01.png', 'images/celeste/celeste-18.png'], text: [
+        'In September 1955, at 39, she joined the faculty of {{villa-madonna|Villa Madonna College}} in Covington, now Thomas More University. Art had been a formal field of study there for only two years. Within a year she was acting head of the department.',
+        'The college wanted a chairman with a graduate degree, so she set about earning one. In June 1956 she left for the summer session at Notre Dame, and she kept studying there in the summers until she had her Master of Fine Arts in 1961. She led the department until she died. The Northern Kentucky Tribune, looking back in 2023, called her \u201cthe linchpin\u201d of the young department.',
+        'Through it all she lived with her mother on Oakey Avenue and commuted to Covington. She lectured on French painting, Greek art and the art of China. She judged the regional Scholastic Art Awards year after year, and in 1960 she was named to a Kentucky state committee on the training of art teachers.',
+        'A niece told the Tribune that she was \u201cvery dedicated to students and to teaching.\u201d The article calls her quiet and unassuming, a \u201csweet, good person.\u201d']},
+      {h: 'Her own work', imgs: ['images/celeste/celeste-22.png', 'images/celeste/celeste-17.png'], text: [
+        'Only two of her pieces are described in the family\u2019s files. The first is a \u201cFourteenth Station of the Cross,\u201d the laying of Jesus in the tomb, modeled in terra cotta. The Enquirer photographed it for a feature called \u201cThe New Look of Sacred Art\u201d in April 1961, when it was entered for a show of religious art at the Public Library. Her obituary says she was treasurer of the group behind the show.',
+        'The second is a seven-inch enamel bowl in yellows, yellow green and brown. She called it \u201cAutumn.\u201d It was accepted for the Indiana Crafts 1965 show at the Herron Museum of Art in Indianapolis. That same summer Notre Dame asked her back, this time to teach a six-week course, mostly to graduate students.']},
+      {h: 'The last talk', imgs: ['images/celeste/celeste-09.png'], text: [
+        'In October 1966 she had surgery at {{good-sam|Good Samaritan}}. On 7 December she was in Aurora, showing slides of Chinese art to the local branch of the American Association of University Women and tracing it from the Bronze Age to Mao.',
+        'She died of cancer on 10 February 1968, at 52, still chairman of the department. She is buried at Greendale Cemetery with her father. Her friends in the association, which she had helped found, set up a fellowship fund in her name for the higher education of women. They called it an \u201cappropriate memorial to one whose life was dedicated to education.\u201d To raise money for it, they planned to bring an animal show to Lawrenceburg that April.']},
+    ]},
+
+  {id: 'grand-tours', title: 'The O\u2019Shaughnessy grand tours', years: '1900\u20131948',
+    dek: 'For almost 50 years Rita O\u2019Shaughnessy and her brothers and sisters kept packing their trunks: for England, Cuba, the French Riviera and, when Rita was turning 68, the Caribbean.',
+    people: ['rita-oshaughnessy', 'rosalia-oshaughnessy-bates', 'mary-oshaughnessy-tocher', 'victor-oshaughnessy', 'william-peter-oshaughnessy', 'eugene-oshaughnessy', 'florence-semrad-oshaughnessy', 'robert-paul-oshaughnessy', 'marilee-mcfaul'],
+    about: {
+      'rita-oshaughnessy': 'She was on nearly every trip, from the Wisconsin lakes in 1900 to the Caribbean in 1948.',
+    },
+    insts: ['immaculate-conception', 'st-anne'],
+    pic: 'cards/grand-tours-atlantic.svg',
+    maps: [['cards/grand-tours-atlantic.svg', 'Across the Atlantic: England in 1907 and the French Riviera in 1933', 'Map of the North Atlantic with lines between New York and England, 1907, and between Cannes and New York, 1933'], ['cards/grand-tours-caribbean.svg', 'South by sea: Cuba in 1920, the Canal Zone in 1932 and 1941, and the 1948 cruise', 'Map of the Caribbean with lines from Havana and Cristobal to New Orleans and a loop from New York to Curacao, Venezuela, Colombia and back']],
+    mapNote: 'The lines join the places the records name. They are not the ships\u2019 actual courses.',
+    captions: {
+      'images/oshaughnessy-girls/oshaughnessy-girls-22.png': 'Leaving, The Kentucky Post 6/22/1907',
+      'images/oshaughnessy-girls/oshaughnessy-girls-23.png': 'Home again, The Kentucky Post 9/20/1907',
+      'images/oshaughnessy-girls/oshaughnessy-girls-24.png': 'The Adirondacks and the Thousand Islands, The Kentucky Post 8/4/1908',
+      'images/oshaughnessy-girls/oshaughnessy-girls-25.png': 'The burglary, The Cincinnati Enquirer 3/19/1909',
+      'images/oshaughnessy-girls/oshaughnessy-girls-28.png': 'Rosalia\u2019s wedding, Lexington Herald-Leader 9/25/1909',
+      'images/photos/photos-09.png': 'Rosemary at the Hotel Dennis, Atlantic City Press 8/18/1936',
+    },
+    more: ['images/oshaughnessy-girls/oshaughnessy-girls-27.png', 'images/oshaughnessy-girls/oshaughnessy-girls-14.png'],
+    sources: [
+      ['The Baraboo Republic 7/18/1900 and The Kentucky Post 8/2/1904 (the Wisconsin lakes)', ''],
+      ['Press of Atlantic City 8/15/1910 (Hotel Dennis)', ''],
+      ['The Lexington Herald 9/2/1917 (New England)', ''],
+      ['U.S. passport applications of Rita and Victor O\u2019Shaughnessy, October 1920', ''],
+      ['Ship passenger lists: Havana to New Orleans, 1920; Halifax, 1928; Cristobal to New Orleans, 1932 and 1941; Cannes to New York, 1933; Santa Rosa, New York, 1948', ''],
+      ['The Commercial Appeal 8/20/1936 (Canada) and The Greenwood Commonwealth 4/15/1937 (Malmaison)', ''],
+      ['The Lawrenceburg Register 8/5/1948 (the Caribbean cruise)', ''],
+      ['Baptism register, Immaculate Conception, Newport (Rita\u2019s birth date)', 'https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm'],
+    ],
+    chapters: [
+      {h: 'First the lakes, then England', imgs: ['images/oshaughnessy-girls/oshaughnessy-girls-22.png', 'images/oshaughnessy-girls/oshaughnessy-girls-23.png'], text: [
+        'The children of the <<distillers|distiller>> [[peter-oshaughnessy|Peter O\u2019Shaughnessy]] grew up on York Street in Newport, and the society columns kept track of their comings and goings. In July 1900 five of them were at Devil\u2019s Lake, Wisconsin. In 1904 four of them spent part of the summer at Lake Ripley.',
+        'In June 1907 they went farther. The Kentucky Post reported that \u201cMisses Rita and Rosalia O\u2019Shaughnessy and brothers, William and Eugene,\u201d had left for New York and would sail on Saturday for \u201ca several months\u2019 tour of Europe.\u201d [[rita-oshaughnessy|Rita]] was 26. [[rosalia-oshaughnessy-bates|Rosalia]] was 21 and had just finished at Trinity College in Washington. [[william-peter-oshaughnessy|William]] was 19 and [[eugene-oshaughnessy|Eugene]] had just turned 13. Their sister Celeste had entered the <<mother-celeste|convent>> the summer before.',
+        'They were home by 20 September. The paper now called it \u201ca three months\u2019 tour of England,\u201d so we can\u2019t be sure they ever crossed the Channel.']},
+      {h: 'A burglar, a bride and a boardwalk', imgs: ['images/oshaughnessy-girls/oshaughnessy-girls-24.png', 'images/oshaughnessy-girls/oshaughnessy-girls-25.png', 'images/oshaughnessy-girls/oshaughnessy-girls-28.png', 'images/photos/photos-09.png'], text: [
+        'The same four were off again in 1908, to the Adirondacks and the Thousand Islands. In March 1909 a burglar climbed the porch on York Street, forced a second-floor window and took $138 from Rita and Rosalia. He left their jewelry.',
+        'That September Rosalia married Samuel Bates, a lawyer from Memphis. One paper said they would tour Europe. Another, writing after the wedding, sent them on a month\u2019s trip in the East instead.',
+        'In August 1910 Rita and Eugene were at the Hotel Dennis in Atlantic City. The family remembered the place. In 1936 the Atlantic City Press photographed their niece [[rosemary-oshaughnessy-schmidt|Rosemary]] on the beach there, 19 years old, between two young men who were also staying at the Dennis.',
+        'In September 1917 Rita, Eugene and their sister [[mary-oshaughnessy-tocher|Mary Tocher]] drove through New England with Mary\u2019s daughter Dorothy. By December Eugene was in the <<wars|Army>>.']},
+      {h: 'Pleasure and molasses', text: [
+        'In October 1920 Rita and her oldest brother, [[victor-oshaughnessy|Victor]], applied for passports to Cuba and Mexico. She was 40, and gave her reason as pleasure. He was 45, and his was \u201cto investigate\u201d the molasses situation. Prohibition had begun that January. The brothers had closed the whiskey business and were making industrial alcohol, and molasses was one of the things it could be made from.',
+        'They sailed from Havana on 27 October and landed at New Orleans two days later. If they reached Mexico, the family has not found the record of it.']},
+      {h: 'The Riviera, 1933', text: [
+        'In July 1928 Rita sailed from Halifax, Nova Scotia, with Rosalia, Samuel and their daughter Winona. In August 1932 Eugene, his wife [[florence-semrad-oshaughnessy|Florence]] and their son [[robert-paul-oshaughnessy|Robert]] came back from the Panama Canal Zone.',
+        'The next summer the three of them went to France with Rita. They sailed from Cannes on 24 August 1933 and reached New York on the 31st. Robert was 14, about the age his father had been on the trip to England.',
+        'Mother Celeste had come home from France only weeks before. She sailed from Le Havre on 31 July, on one of her many crossings, and landed in New York on 6 August. In September Eugene and his brothers sold their distillery to Seagram.']},
+      {h: 'One last cruise', text: [
+        'They went by car as well. In August 1936 Rita, Rosalia and Samuel drove through Canada. The next spring Rita, Rosalia and Winona went down from Memphis to Greenwood, Mississippi, to see Malmaison, the old Leflore mansion. In October 1941 Mary and her husband, James, sailed home from the Canal Zone to New Orleans, two months before Pearl Harbor.',
+        'On 23 July 1948 Rita and Mary left New York on the <i>Santa Rosa</i>, with Mary\u2019s granddaughter [[marilee-mcfaul|Marilee]]. They called at the Netherlands West Indies, Venezuela and Colombia, and were back on 5 August. Mary was 70. Rita turned 68 on the way, if the baptism register is right about her birthday.',
+        'It is the last voyage in the files. Rita never married. She was living at the Netherland Plaza hotel in Cincinnati when she fell ill, and she died in March 1956. She is buried at {{st-anne|St. Anne Convent}}, on the land her father gave the sisters. Mary, who had started with the lake in Wisconsin, lived to 101.']},
+    ]},
+
+  {id: 'dr-dick', title: 'Dr. Dick Schmidt', years: '1918\u20132007',
+    dek: 'Papa\u2019s youngest brother went from a glee club solo to an Army hospital in Alaska, ran obstetrics at Good Samaritan for 21 years, and became president of the country\u2019s obstetricians.',
+    people: ['dr-richard-schmidt', 'peg-manchester-schmidt', 'jj-schmidt', 'elsa-wenning-schmidt', 'thomas-j-schmidt', 'fr-william-schmidt-sj', 'gregory-schmidt', 'john-j-schmidt', 'steve-schmidt', 'kristen-schmidt-brady'],
+    about: {
+      'dr-richard-schmidt': 'He ran obstetrics at Good Samaritan for 21 years and was president of the American College of Obstetricians and Gynecologists.',
+      'peg-manchester-schmidt': 'An Army nurse who met the doctor in Alaska and founded Cincinnati\u2019s childbirth classes.',
+    },
+    insts: ['st-x', 'xavier', 'uc', 'good-sam'],
+    hero: 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-34.png', heroPos: '80% 30%',
+    captions: {
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-28.png': 'Richard, center, with two fellow cadets, The Cincinnati Enquirer 4/11/1940',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-27.png': 'Chairman of the junior prom, The Cincinnati Enquirer 12/18/1938',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-39.png': 'Peg and the Action Auction, The Cincinnati Enquirer 10/11/1974',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-34.png': 'Chosen to lead the college, The Cincinnati Post 6/14/1976',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-32.png': 'His telegram to NBC, The Cincinnati Post 9/10/1975',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-33.png': 'Dick and Peg, The Cincinnati Enquirer 11/8/1975',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-24.png': 'His obituary, The Cincinnati Enquirer 8/25/2007',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-23.png': 'The wedding, The Cincinnati Enquirer 6/6/1948',
+      'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-35.png': 'His first speech as president, The Cincinnati Enquirer 6/8/1977',
+    },
+    more: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-25.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-26.png', 'images/kristen-2026-12/kristen-2026-12-20.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-30.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-31.png'],
+    sources: [
+      ['The Cincinnati Enquirer 12/6/1934, 5/1/1938, 11/3/1939, 3/8/1940 and 5/19/1940 (school and college)', ''],
+      ['National Archives, WWII Army enlistment records: Richard T. Schmidt', 'https://aad.archives.gov/aad/record-detail.jsp?dt=929&mtch=1&cat=WR26&tf=F&q=richard+t+schmidt&bc=sl&rpp=10&pg=1&rid=171893'],
+      ['The Cincinnati Post 10/30/1984 and The Cincinnati Enquirer 10/30/1984 (Peg)', ''],
+    ],
+    chapters: [
+      {h: 'The baritone battalion commander', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-28.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-27.png'], text: [
+        '[[dr-richard-schmidt|Richard Schmidt]], called Dick, was born in September 1918, the youngest of the five sons of [[jj-schmidt|J.J.]] and [[elsa-wenning-schmidt|Elsa]]. His mother\u2019s father and grandfather, <<gustav-bruhl|Dr. Wenning and Dr. Bruhl>>, had both been Cincinnati doctors.',
+        'He seems to have joined everything. At {{st-x|St. X}} he edited the school magazine. At {{xavier|Xavier}} he was chairman of the junior prom, president of the honor society, an actor in the Masque Society, and cadet lieutenant colonel in command of the R.O.T.C. battalion. He was president of the glee club as well. At its spring concert in May 1940 he sang three baritone solos, one of them \u201cGive a Man a Horse He Can Ride.\u201d He graduated that year, cum laude.']},
+      {h: 'Alaska, and the moose', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-23.png'], text: [
+        'He went on to the {{uc|University of Cincinnati}} College of Medicine and enlisted in the Army while he was still a student there. In March 1943 he stood up as best man for his brother [[thomas-j-schmidt|Tom]]. The Army made him chief of the women\u2019s division at Halloran General Hospital and then, from 1946 to 1948, chief of obstetrics and gynecology at the 183rd General Hospital at Fort Richardson, Alaska.',
+        'His head nurse there was [[peg-manchester-schmidt|Peg Manchester]] of Minneapolis, who had <<wars|followed the front lines>> through North Africa and Italy. They met in 1947. \u201cThe first thing we delivered,\u201d she liked to say, \u201cwas a baby moose in the snow.\u201d',
+        'They were married on 3 June 1948 in Bellarmine Chapel at Xavier. His brother [[fr-william-schmidt-sj|Fr. William]] performed the ceremony. After a residency in Cleveland they came back to Cincinnati, where he practiced for more than 40 years and they raised a daughter and three sons.']},
+      {h: 'Good Samaritan', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-24.png'], text: [
+        'He directed the training of new obstetricians at {{good-sam|Good Samaritan Hospital}} from 1963 to 1978, and the number of residents grew from six to 32. From 1966 to 1987 he ran the whole department. He also taught at the UC College of Medicine for 25 years.',
+        'Dr. Anant Bhati, who later headed gynecology at the hospital, called him a visionary. In 1971, Bhati said, he brought in fetal monitoring, which tracks a baby\u2019s heartbeat during labor, even though others resisted. In 1974 he started a unit for high-risk pregnancies when almost no one had heard the term. Bhati also remembered him as a great and very disciplined surgical teacher. \u201cHe could probably walk into any city in the United States,\u201d he said, \u201cand find residents trained by him.\u201d',
+        'His son Greg put it more simply: he \u201calways put his patients first.\u201d']},
+      {h: 'A telegram to NBC', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-32.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-34.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-35.png'], text: [
+        'In September 1975 NBC opened a new drama, <i>Medical Story</i>, with an episode about a surgeon whose needless operation kills a young woman. Dick sent the network a telegram, and the Cincinnati Post printed it. \u201cThe technical accuracy and medical insight displayed in the premiere of \u2018Medical Story\u2019 were considerably exceeded by the Pepto-Bismol commercial that immediately followed,\u201d he wrote. If NBC meant to spend the season on slander, it \u201cmight at least bring the proceedings up to the intellectual and emotional level of the average soap opera.\u201d',
+        'The next June he was chosen president-elect of the American College of Obstetricians and Gynecologists, which had 18,000 members. He took office in the spring of 1977. In his first speech as president, in Chicago, he turned on his own profession. Doctors had to rethink their role, he said, and above all face what they cost. \u201cGeneral Motors now pays more for health care than it does to U.S. Steel for steel.\u201d']},
+      {h: 'Dick and Peg', imgs: ['images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-33.png', 'images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-39.png'], text: [
+        'Peg was as busy as he was. She founded the Childbirth Education classes in Cincinnati in 1950 and was still their director in the 1970s. She worked for the May Festival, the symphony and the Fine Arts Fund, and in 1975 she headed the Action Auction for WCET, Channel 48, which she called \u201cthe biggest show in town.\u201d The Enquirer named her a Woman of the Year. He was a trustee of the Cincinnati Music Festival Association. She died in October 1984.',
+        'He retired in 1987 and spent his summers at Les Cheneaux, Michigan, in the islands at the top of Lake Huron. When his brother Tom died in 2002, it was Dick who told the Enquirer that the most remarkable thing about Tom\u2019s life was the care he gave <<papa-and-rosemary|Rosemary>>.',
+        'Dick died at Les Cheneaux on 18 August 2007, at 88, the last of the five brothers. He had devoted his life to bringing life into the world, Greg said. \u201cThat was the focus of his being. He cared passionately about that.\u201d']},
+    ]},
 ];
+// The order on the Stories page, best first. A story not listed here goes at the end.
+{
+  const order = ['papa-and-rosemary', 'wars', 'mother-celeste', 'distillers', 'gustav-bruhl', 'grand-tours', 'ice-cream', 'dr-dick', 'philosopher-and-builder', 'celeste-art-teacher'];
+  const at = st => order.includes(st.id) ? order.indexOf(st.id) : order.length;
+  window.STORIES.sort((a, b) => at(a) - at(b));
+}
 
 /* Pets shown in the lower half of Bill's fan chart (not people, so they have no page) */
 window.PETS = [
