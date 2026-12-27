@@ -41,5 +41,7 @@
   "jim-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-jim-suit.jpg", "box": [0.0, 0.03, 0.68, 0.71], "caption": "Jim Landers"},
   "laura-schmidt": {"file": "images/landers-family-2026-12/landers-family-2026-12-laura.jpg", "box": [0.07, 0.275, 0.5, 0.6749999999999999], "caption": "Laura Landers"},
   "quincy-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-quincy.jpg", "box": [0.17, 0.06, 0.85, 0.75], "caption": "Quincy's school portrait"},
-  "jack-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-jack.jpg", "box": [0.2, 0.13, 0.8, 0.7], "caption": "Jack Landers"}
+  "jack-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-jack.jpg", "box": [0.2, 0.13, 0.8, 0.7], "caption": "Jack Landers"},
+  "kristen-schmidt": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-with-boys.jpg", "box": [0.6276, 0.2715, 0.9271, 0.4961], "caption": "Kristen Oelrich"},
+  "patrick-oelrich": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-patrick.jpg", "box": [0.0977, 0.2002, 0.5794, 0.5615], "caption": "Patrick Oelrich"}
 }

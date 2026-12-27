@@ -65,6 +65,9 @@
   {"file": "landers-family-2026-12/landers-family-2026-12-jim-suit.jpg", "caption": "Jim Landers", "when": "", "date": "", "people": ["jim-landers"]},
   {"file": "landers-family-2026-12/landers-family-2026-12-laura.jpg", "caption": "Laura Landers under the cherry blossoms", "when": "March 2026", "date": "2026-03", "people": ["laura-schmidt"]},
   {"file": "landers-family-2026-12/landers-family-2026-12-quincy.jpg", "caption": "Quincy's school portrait", "when": "2026-27 school year", "date": "2026-09", "people": ["quincy-landers"]},
-  {"file": "landers-family-2026-12/landers-family-2026-12-jack.jpg", "caption": "Jack Landers", "when": "October 2026", "date": "2026-10", "people": ["jack-landers"]}
+  {"file": "landers-family-2026-12/landers-family-2026-12-jack.jpg", "caption": "Jack Landers", "when": "October 2026", "date": "2026-10", "people": ["jack-landers"]},
+  {"file": "oelrich-family-2026-12/oelrich-family-2026-12-with-boys.jpg", "caption": "Kristen and Patrick Oelrich with their nephews, Jack and Quincy Landers", "when": "March 2019", "date": "2019-03", "people": ["kristen-schmidt", "patrick-oelrich", "jack-landers", "quincy-landers"]},
+  {"file": "oelrich-family-2026-12/oelrich-family-2026-12-kristen-patrick.jpg", "caption": "Kristen and Patrick Oelrich", "when": "May 2016", "date": "2016-05", "people": ["kristen-schmidt", "patrick-oelrich"]},
+  {"file": "oelrich-family-2026-12/oelrich-family-2026-12-patrick.jpg", "caption": "Patrick Oelrich with his finisher's medal", "when": "September 9, 2023", "date": "2023-09-09", "people": ["patrick-oelrich"]}
  ]
 }
