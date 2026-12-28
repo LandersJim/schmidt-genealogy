@@ -260,7 +260,7 @@ window.STORIES = [
     people: ['wilhelm-wenning', 'dr-theodore-wenning', 'laura-wenning', 'eugene-oshaughnessy', 'thomas-j-schmidt', 'ted-schmidt', 'dr-richard-schmidt', 'peg-manchester-schmidt', 'william-peter-oshaughnessy-ii', 'lawrence-oshaughnessy', 'julius-p-uihlein-iii', 'agnes-haverscek-oshaughnessy', 'john-a-braeuning', 'william-j-schmidt-ii'],
     // who the story is really about, with the line shown at the top of their page
     about: {
-      'william-j-schmidt-ii': 'A captain who worked in logistics in Vietnam.',
+      'william-j-schmidt-ii': 'An Air Force captain who ran air cargo operations in Vietnam and was awarded the Joint Service Commendation Medal.',
       'wilhelm-wenning': 'He was entered on the Civil War draft rolls in 1863, at about 41.',
       'dr-theodore-wenning': 'A volunteer surgeon with the Serbian army in 1913, then an Army doctor who reached France just after the Armistice.',
       'eugene-oshaughnessy': 'A signalman in France in 1918, whose son was born nine days after the Armistice.',
@@ -328,10 +328,11 @@ window.STORIES = [
         '[[lawrence-oshaughnessy|Lawrence O\u2019Shaughnessy]], William Jr.\u2019s younger brother, took a Navy commission after finishing his engineering degree in 1944. He spent 14 months at sea as a gunnery officer on the destroyer USS <i>Hopewell</i> with the Third Fleet. His ship operated in Japanese waters after the surrender and was back in Washington State that November.',
         'In Lawrenceburg, Victor\u2019s wife [[agnes-haverscek-oshaughnessy|Agnes]] directed the women\u2019s division of the county\u2019s Civilian Defense Council. She recruited drivers, nurses\u2019 aides and emergency food workers.',
         'On Marybeth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
-      // Bill's start date and unit are left out until Jim confirms them
-      {h: 'Bill in Vietnam', imgs: ['images/sam/sam-04.png'], text: [
-        'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, and he served in Vietnam with the Air Force from 1968 to 1972. He worked in logistics and held the rank of captain.',
-        'In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.']},
+      {h: 'Bill in Vietnam', imgs: ['images/bill-service-2026-12/bill-medal-1972.jpg', 'images/bill-service-2026-12/bill-citation-1972.jpg', 'images/sam/sam-04.png'], text: [
+        'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, then served in the Air Force until 1972. In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.',
+        'Bill\u2019s medal citation covers his service in Vietnam from August 1971 to July 1972. By then he was a captain. He was officer in charge of Detachment 8 of the 14th Aerial Port Squadron, which handled air cargo at Phan Rang Air Base, and later chief of the line loading section at Cam Ranh Bay. The citation says the cargo operations at both bases ran \u201cwith efficiency and safety.\u201d',
+        'He was also an adviser to the Vietnamese Air Force, and helped set up an aerial port at Phan Rang that the Vietnamese ran themselves. Then he led the division that shipped out the baggage of Americans stationed around Saigon, more than 2,500 shipments a month.',
+        'On 3 August 1972 he was awarded the Joint Service Commendation Medal. The certificate is signed by Gen. Fred C. Weyand for the Secretary of Defense. The family found it on Bill\u2019s bookshelf in December 2026.']},
     ]},
 
   {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl: physician, poet and world traveler', years: '1826\u20131903',

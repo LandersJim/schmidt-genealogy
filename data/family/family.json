@@ -5316,7 +5316,7 @@
     {
      "file": "images/schmidt-uncles-and-aunt/schmidt-uncles-and-aunt-40.png",
      "link": "confirmed",
-     "why": "caption matches the source cited for 1984-10-28 \"Died at Good Sam Hospital after falling out a 3rd floor window\"",
+     "why": "caption matches the source cited for 1984-10-28 \"Died at Good Samaritan Hospital\"",
      "caption": "The Cincinnati Enquirer 10/29/1984",
      "source_doc": "Schmidt Uncles + Aunt.docx",
      "kind": "clipping or document"
@@ -5400,7 +5400,7 @@
    "death": {
     "date": "1984-10-28",
     "source": "The Cincinnati Enquirer 10/29/1984",
-    "text": "Died at Good Sam Hospital after falling out a 3rd floor window",
+    "text": "Died at Good Samaritan Hospital",
     "place": "Good Samaritan Hospital, Cincinnati, OH",
     "place_id": "good-samaritan-hospital"
    },
@@ -6446,7 +6446,7 @@
     },
     {
      "date": "?",
-     "text": "Grad school"
+     "text": "Went to grad school at the University of Cincinnati"
     }
    ],
    "birth": {
@@ -6488,12 +6488,14 @@
    "parent_family": "f-thomas-j-schmidt+rosemary-oshaughnessy-schmidt",
    "extra_timeline": [
     {
-     "event": "Began his service in Vietnam, which lasted until 1972.",
-     "date": "1968"
+     "event": "Served in Vietnam until July 1972. He was officer in charge of an air cargo detachment at Phan Rang Air Base, then chief of the line loading section at Cam Ranh Bay. He also advised the Vietnamese Air Force, and led the division that shipped the baggage of Americans stationed around Saigon.",
+     "date": "1971-08",
+     "source": "Joint Service Commendation Medal certificate and citation, 1972"
     },
     {
-     "event": "Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.",
-     "date": "1972"
+     "event": "Awarded the Joint Service Commendation Medal for meritorious service in Vietnam.",
+     "date": "1972-08-03",
+     "source": "Joint Service Commendation Medal certificate and citation, 1972"
     }
    ],
    "about": [
@@ -6677,6 +6679,26 @@
     {
      "event": "Juliane marries",
      "date": "2009-06-20"
+    },
+    {
+     "event": "Jack is born",
+     "date": "2009"
+    },
+    {
+     "event": "Quincy is born",
+     "date": "2012"
+    },
+    {
+     "event": "Connor is born",
+     "date": "2013"
+    },
+    {
+     "event": "Hannah is born",
+     "date": "2015"
+    },
+    {
+     "event": "Elliot William is born",
+     "date": "2017"
     }
    ],
    "sources": [
