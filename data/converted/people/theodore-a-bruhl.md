@@ -30,14 +30,15 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1900 |  | 41 | Living at 1301 John Street with father; occupation - lawyer; 1 housekeeper | 1900 Census |
 | 1910 |  | 51 | Living at 1303 John Street with a housekeeper; owns home, no mortgage; occupation - none, living on his own income | 1910 Census |
 | 1920 |  | 61 | 5449 Hamilton Avenue with a housekeeper; home rented; retired | 1920 Census |
-| 1923-06-14 | 6/14/1923 | 64 | Sailed from San Francisco on the ship President Lincoln | Ship manifest |
-| 1923-06-19 | 6/19/1923 | 64 | Arrived in Honolulu, Hawaii | Ship manifest |
+| 1923-03 | March 1923 | 64 | Traveled to Japan |  |
 | 1923-09-19 |  | 64 | Feared lost in the great Japan earthquake of September 1. His relatives had heard nothing for more than two weeks; his last news had come from Yokohama. | The Cincinnati Enquirer 9/19/1923 |
 | 1926-05-06 | 5/6/1926 | 67 | Sailed from Durban, South Africa, on the ship Walmer Castle, which called at East London, Algoa Bay, Cape Town and Madeira | Ship manifest |
 | 1926-05-24 | 5/24/1926 | 67 | Arrived in Southampton, England | Ship manifest |
 | 1926-07-03 | 7/3/1926 | 67 | Sailed from Belfast, Ireland, on the ship Metagama | Ship manifest |
 | 1926-07-11 | 7/11/1926 | 67 | Arrived in Quebec, Canada | Ship manifest |
 | 1929 |  | 70 | President of Friars Board of Trustees | Cincinnati Enquirer 5/14/1929 |
+| 1929-06-14 | 6/14/1923 | 70 | Sailed from San Francisco on the ship President Lincoln | Ship manifest |
+| 1929-06-19 | 6/19/1923 | 70 | Arrived in Honolulu, Hawaii | Ship manifest |
 | 1930-09-03 | 9/3/1930 | 71 | Sailed from Hamburg, Germany, on the ship Cleveland | Ship manifest |
 | 1930-09-15 | 9/15/1930 | 71 | Arrived in New York | Ship manifest |
 | 1935 |  | 77 | Moved in with his niece Clara, Mrs. E. A. Dowling, on North Bend Road, about a year before he died | Cincinnati Enquirer 12/15/1936 |
