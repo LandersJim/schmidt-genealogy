@@ -120,6 +120,9 @@ p('kreis-lane-1047', '1047 Kreis Lane, Cincinnati', 'residence', 'price-hill', '
 p('michael-dr-6524', '6524 Michael Drive, Cincinnati', 'residence', 'cincinnati', '6524 Michael Dr, Cincinnati, OH', 'address')
 p('grandin-road-3640', '3640 Grandin Road, Cincinnati', 'residence', 'hyde-park', '3640 Grandin Rd, Cincinnati, OH', 'address')
 p('earlsview-court-3845', '3845 Earlsview Court, Cincinnati', 'residence', 'cincinnati', '3845 Earlsview Ct, Cincinnati, OH', 'address')
+p('cleinview-ave-2709', '2709 Cleinview Avenue, Cincinnati', 'residence', 'cincinnati', '2709 Cleinview Ave, Cincinnati, OH', 'address')
+p('cleinview-ave-2706', '2706 Cleinview Avenue, Cincinnati', 'residence', 'cincinnati', '2706 Cleinview Ave, Cincinnati, OH', 'address')
+p('moorman-ave-2531', '2531 Moorman Avenue, Cincinnati', 'residence', 'cincinnati', '2531 Moorman Ave, Cincinnati, OH', 'address')
 p('wakefield-dr-704', '704 Wakefield Drive, Cincinnati', 'residence', 'cincinnati', '704 Wakefield Dr, Cincinnati, OH', 'address')
 p('rogers-park-place-6265', '6265 Rogers Park Place, Cincinnati', 'residence', 'cincinnati', '6265 Rogers Park Pl, Cincinnati, OH', 'address')
 p('meriweather-ave-1212', '1212 Meriweather Ave, Mt. Lookout', 'residence', 'mt-lookout', '1212 Meriweather Ave, Cincinnati, OH', 'address')
@@ -136,20 +139,20 @@ p('montgomery-rd-apartment', 'Montgomery Road apartment, Cincinnati', 'residence
 p('york-street-newport', 'York Street, Newport, KY', 'residence', 'newport-ky', 'York St, Newport, KY', 'street',
   note="Peter and Emma O'Shaughnessy's home: 225 York St (1880) and 835 York St (1900-1920, built 1874).")
 p('york-street-835', '835 York Street, Newport, KY', 'residence', 'newport-ky', '835 York St, Newport, KY', 'address')
-p('oakey-ave', 'Oakey Avenue, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', 'Oakey Ave, Lawrenceburg, IN', 'street',
+p('oakey-ave-555', '555 Oakey Avenue, Greendale, IN', 'residence', 'greendale-in', 'Oakey Ave, Lawrenceburg, IN', 'street')
+p('oakey-ave', '55 Oakey Avenue, Greendale, IN', 'residence', 'greendale-in', '55 Oakey Ave, Lawrenceburg, IN', 'address',
   note="William Peter and Marie O'Shaughnessy's home (1920-1940s); Rosemary grew up here. W.P. II lived at 55 Oakey Ave in 1949.")
 p('ridge-ave-lawrenceburg', 'Ridge Avenue, Greendale/Lawrenceburg, IN', 'residence', 'greendale-in', 'Ridge Ave, Greendale, IN', 'street',
   note="Victor (545) and Eugene (141, 703) O'Shaughnessy's homes.")
 p('ridge-ave-545', '545 Ridge Ave, Greendale, IN', 'residence', 'greendale-in', '545 Ridge Ave, Greendale, IN', 'address')
-p('ridge-ave-141', '141 Ridge Ave, Lawrenceburg, IN', 'residence', 'greendale-in', '141 Ridge Ave, Greendale, IN', 'address')
+p('ridge-ave-141', '141 Ridge Ave, Greendale, IN', 'residence', 'greendale-in', '141 Ridge Ave, Greendale, IN', 'address')
+p('ridge-ave-663', '663 Ridge Ave, Greendale, IN', 'residence', 'greendale-in', '663 Ridge Ave, Greendale, IN', 'address')
 p('ridge-ave-703', '703 Ridge Ave, Lawrenceburg, IN', 'residence', 'greendale-in', '703 Ridge Ave, Greendale, IN', 'address')
-p('dedge-ave-663', '663 Dedge Ave, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', None, 'town',
-  note='No "Dedge Ave" found in Lawrenceburg today; may be a misreading of the census.')
 p('mary-street-lawrenceburg', 'Mary Street, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', 'Mary St, Lawrenceburg, IN', 'street')
-p('elm-street-lawrenceburg', 'Elm Street, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', 'Elm St, Lawrenceburg, IN', 'street')
+p('elm-street-lawrenceburg', '132 Elm Street, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', '132 Elm St, Lawrenceburg, IN', 'address')
 p('tebbs-ave-244', '244 Tebbs Ave, Lawrenceburg, IN', 'residence', 'lawrenceburg-in', '244 Tebbs Ave, Lawrenceburg, IN', 'address')
 p('nowlin-ave-168', '168 Nowlin Ave, Greendale, IN', 'residence', 'greendale-in', '168 Nowlin Ave, Greendale, IN', 'address')
-p('fifth-street-lexington', '207 5th Street, Lexington, KY', 'residence', 'lexington-ky', 'E 5th St, Lexington, KY', 'street')
+p('fifth-street-lexington', '207 East 5th Street, Lexington, KY', 'residence', 'lexington-ky', '207 E 5th St, Lexington, KY', 'address')
 p('oak-crest-evanston', 'Oak Crest Apartment Hotel, Evanston, IL', 'residence', 'evanston', 'Oak Crest, Evanston, IL', 'landmark')
 p('cox-ave-179', '179 Cox Ave, Memphis, TN', 'residence', 'memphis', '179 Cox St, Memphis, TN', 'address')
 p('hotel-chisca', 'Hotel Chisca, 272 S. Main St, Memphis, TN', 'residence', 'memphis', 'Hotel Chisca, Memphis, TN', 'landmark')
@@ -240,6 +243,15 @@ for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chic
 # Checked 2026-12-22 with the US Census geocoder, OpenStreetMap, the 1913 Hamilton County street index
 # (recordersoffice.hamilton-co.org) and the parish lists at hamilton.ohgenweb.org and rootsweb ~kycampbe.
 PINS = {
+    'ridge-ave-663': (39.113497, -84.857886, 'address', 'US Census geocoder'),
+    'cleinview-ave-2709': (39.128217, -84.474037, 'address', 'US Census geocoder'),
+    'cleinview-ave-2706': (39.128124, -84.473897, 'address', 'US Census geocoder'),
+    'moorman-ave-2531': (39.125513, -84.476716, 'address', 'US Census geocoder'),
+    'fifth-street-lexington': (38.050824, -84.486582, 'address', 'US Census geocoder'),
+    'elm-street-lawrenceburg': (39.094225, -84.846097, 'address', 'US Census geocoder'),
+    'mary-street-lawrenceburg': (39.091439, -84.849467, 'address', 'US Census geocoder'),
+    'oakey-ave': (39.112231, -84.860283, 'address', 'US Census geocoder'),
+    'oakey-ave-555': (39.112283, -84.863072, 'street', 'US Census geocoder'),
     'hamilton-ave-5449': (39.189208, -84.546283, 'address', 'US Census geocoder'),
     'marshall-ave': (39.132105, -84.530296, 'address', 'US Census geocoder'),  # 2803 Marshall
     'laurel-street': (39.109319, -84.527327, 'street', 'US Census geocoder'),  # 722 Ezzard Charles Dr
@@ -247,7 +259,6 @@ PINS = {
     'crestwood-ave-1285': (39.132918, -84.419226, 'address', 'US Census geocoder'),
     'garfield-place-5': (39.104398, -84.514079, 'address', 'US Census geocoder'),
     'earlsview-court-3845': (39.122407, -84.423554, 'address', 'US Census geocoder'),
-    'fifth-street-lexington': (38.052070, -84.487959, 'street', 'US Census geocoder'),  # midway between 207 E and 207 W
     'oak-crest-evanston': (42.046400, -87.686921, 'landmark', 'US Census geocoder'),  # 1570 Oak Ave
     'morris-ave-athens': (39.333469, -82.094026, 'address', 'US Census geocoder'),
     'st-annes-convent': (39.030154, -84.380717, 'landmark', 'US Census geocoder'),  # 1000 Saint Anne Dr
@@ -272,6 +283,8 @@ NO_PIN = {'harrison-lane-8953'}
 
 # Shown to visitors under the place name on the map.
 GEONOTES = {
+    'mary-street-lawrenceburg': 'Pinned at number 134, Eugene O\'Shaughnessy\'s address in 1917.',
+    'oakey-ave-555': 'Number 555 isn\'t on today\'s maps, so the pin marks the street.',
     'marshall-ave': 'Pinned at 2803 Marshall Avenue, the 1900 census address, at the corner of McMicken Avenue where city directories put the dairy.',
     'laurel-street': 'Laurel Street is now Ezzard Charles Drive. Pinned near 722, the family\'s number from 1900; the earlier numbers (146 and 126) are from before Cincinnati renumbered its streets in the 1890s.',
     'cornell-place-3466': 'The Wennings\' home from about 1910 until 1940. The street was called Evans Place in the 1910 census. The house was built in 1900 and still stands.',
@@ -287,8 +300,6 @@ GEONOTES = {
     'ferncraft-drive-3401': 'Today\'s street name is Ferncroft Drive.',
     'stathem-ave-345': 'No number 345 exists on the street today.',
     'harrison-lane-8953': 'This street could not be found on today\'s maps.',
-    'dedge-ave-663': 'This street could not be found on today\'s maps; the census spelling may be misread.',
-    'fifth-street-lexington': 'The records don\'t say whether this was East or West Fifth Street; pinned between the two.',
     'oak-crest-evanston': 'The Oak Crest building at 1570 Oak Avenue.',
     'st-edward-church': 'Stood at Clark and Mound Streets; closed in 1965.',
     'st-monica-cathedral': 'Now St. Monica-St. George Church, on West McMillan Street.',
@@ -345,6 +356,7 @@ ALIASES = [
     (r'michael dr', 'michael-dr-6524'),
     (r'grandin', 'grandin-road-3640'),
     (r'earlsview', 'earlsview-court-3845'),
+    (r'2709 cleinview', 'cleinview-ave-2709'), (r'2706 cleinview', 'cleinview-ave-2706'), (r'2531 moorman', 'moorman-ave-2531'),
     (r'wakefield', 'wakefield-dr-704'),
     (r'rogers park', 'rogers-park-place-6265'),
     (r'meriweather', 'meriweather-ave-1212'),
@@ -357,11 +369,11 @@ ALIASES = [
     (r'netherland', 'netherland-plaza'),
     (r'835 york', 'york-street-835'),
     (r'york st', 'york-street-newport'),
-    (r'^oake', 'oakey-ave'),
+    (r'^555 oake', 'oakey-ave-555'), (r'oake', 'oakey-ave'),
     (r'^545 ridge', 'ridge-ave-545'), (r'^141 ridge', 'ridge-ave-141'), (r'^703 ridge', 'ridge-ave-703'), (r'^ridge ave$', 'ridge-ave-lawrenceburg'),
-    (r'dedge', 'dedge-ave-663'),
-    (r'^mary street, lawrenceburg', 'mary-street-lawrenceburg'),
-    (r'^elm st, lawrenceburg', 'elm-street-lawrenceburg'),
+    (r'^663 ridge', 'ridge-ave-663'),
+    (r'mary street, lawrenceburg', 'mary-street-lawrenceburg'),
+    (r'elm st, lawrenceburg', 'elm-street-lawrenceburg'),
     (r'tebbs', 'tebbs-ave-244'),
     (r'nowlin', 'nowlin-ave-168'),
     (r'5th st', 'fifth-street-lexington'),

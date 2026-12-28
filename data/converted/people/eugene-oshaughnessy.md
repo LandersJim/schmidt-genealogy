@@ -122,16 +122,16 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1919-04 ~ | 1919-04-01 |  | "Has returned from overseas duty honorably discharged" | The Lawrenceburg Register 4/24/1919 |
 | 1919 |  |  | Chairman National Home Service Fund Campaign Salvation Army | The Lawrenceburg Register 5/22/1919 |
 |  |  |  | Member of the Aurora Veterans of Foreign Wars | The Cincinnati Enquirer 8/21/1961 |
-| 1920 |  | 25 | Living on Dedge Ave, owns house, no mortgage; manfacturing, chemical distilling | 1920 Census |
+| 1920 |  | 25 | Living at 663 Ridge Ave; owns house, no mortgage; manufacturer, distilling and chemicals, working for himself | 1920 Census |
 | 1923 |  |  | Mother, Emma, died |  |
 | 1926 |  | 32 | Father, Peter, died |  |
-| 1930 |  | 35 | Living on Ridge Ave, owns home, no mortgage, home value $25,000, has radio set; acholol distilling; veteran of WW | 1930 Census |
+| 1930 |  | 35 | Living at 141 Ridge Ave; owns home, no mortgage, home value $25,000, has radio set; vice president, alcohol distillery; veteran of the World War | 1930 Census |
 | 1932-08-17 |  |  | Boat trip to Cristobal, Canal Zone to New Orleanes w/ Flo & Robert | Ship Mannifest |
 | 1933-08 ~ | 1933-08-01 | 39 | Boat Trip to Cannes France to NY, NY w/ Rita, Florence, Robert | Ship Mannifest |
 | 1935 |  |  | Toastmaster at XU football dinner | The Cincinnati Enquirer 12/1/1935 |
 | 1937 |  |  | Robert graduated from Georgetown Prep School in Garrett Park, Maryland where he won an award for outstanding scholatic achievement & atheletic record | The Aurora Bulletin 6/5/1941 |
 | 1939 |  |  | Preseident of Friendly Sons of St. Patrick | https://www.friendlysonsofstpatcin.org/Files/2023.pdf |
-| 1940 |  | 46 | Living on Ridge Ave, owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000 | 1940 Census |
+| 1940 |  | 46 | Living at 141 Ridge Ave; owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000 | 1940 Census |
 | 1941 |  |  | Attended graduation exercises at Notre Dame University;  Robert earned a Bachelor of Science prior to attending St. Louis University for medical school | The Aurora Bulletin 6/5/1941 |
 | 1944 |  |  | Appointed president of Dearborn Co Fair Board by American Legion | The Lawrenceburg Register 6/8/1944 |
 | 1947-10 ~ | 1947-10-01 |  | Member of the hospital & bridge comittee of the Chamber of Commerce | The Lawrenceburg Press 10/16/1947 |
@@ -140,7 +140,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Commander of Lawrenceburg Post of American Legion | The Cincinnati Enquirer, 8/21/1961 |
 |  |  |  | Silver Beaver aware Boy Scouts |  |
 |  |  |  | President of XU alumni | The Cincinnati Enquirer, 8/21/1961 |
-| 1950 |  | 55 | Ridge Ave; works 40h/wk, sales manager, distilling | 1950 Census |
+| 1950 |  | 55 | 141 Ridge Ave; works 40h/wk, sales manager, distilling | 1950 Census |
 | 1961-08-20 |  | 67 | Death at Good Sam |  |
 |  |  |  | Burial: Greendale Cemetery | Findagrave |
 
@@ -148,8 +148,9 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 **Residence**
 
+- 1917 · 134 Mary Street, Lawrenceburg
 - 1918 · 4642 Malden St, Chicago, IL
-- 1920 · 663 Dedge Ave, Lawrenceburg
+- 1920 · 663 Ridge Ave, Greendale
 - 1926 · 703 Ridge Ave, Lawrenceburg
 - 1930 · 141 Ridge Ave, Lawrenceburg
 

@@ -106,8 +106,9 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 - 1910 · 179 Cox Ave, Memphis, TN
 - 1920 · Hotel Chisca - 270 S. Main St, Memphis TN
 - 1930 · 1569 Carr Ave, Memphis, TN
-- 1940 · 1569 (No Street listed), Memphis
-- 1950 · 136 Vinton Ave, Memphis
+- 1940 · 1569 Carr Ave, Memphis, TN
+- 1950 · 1569 Carr Ave, Memphis, TN
+- 136 Vinton Ave, Memphis
 - 1971 · 1271 Poplar, Memphis
 
 ## Images

@@ -39,7 +39,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1868 |  | 42 | Birth of son, Louis |  |
 | 1870 |  | 40 | 5 children | 1870 Census |
 | 1877 |  | 51 | Death of daughter, Emma |  |
-| 1880 |  | 54 | 3 children living at home + 1 border from Prussia (apprentice) | 1880 Census |
+| 1880 |  | 54 | 3 children living at home (Charles, Gustave, Louis) + 1 boarder from Prussia (apprentice) | 1880 Census |
 | 1893 |  | 67 | Death of son, Gustave |  |
 | 1900 |  | 73 | Had 7 children; 4 living | 1900 Census |
 | 1907-02-24 |  |  | Husband died |  |

@@ -37,14 +37,14 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1860 |  | 38 | Birth of daughter, Emma |  |
 | 1861 |  |  | William Wenning & Co. soap & candle manufacturer; 46 E. 8th Street | 1861 City Directory |
 | 1862/1873 | 1862 - 1873 |  | Watch, 221 Linn St | 1862, 1873 City Directory |
-| 1863 |  | 42 | Occupation - soapmaker | Civil War Draft Registration |
+| 1863-06-25 | 1863 | 42 | Enrolled for the Civil War draft. The list has him as a soap maker on Laurel Street, 42, married and born in Germany | Civil War draft enrollment list |
 | 1868 |  | 46 | Birth of son, Louis |  |
 | 1870 |  | 48 | 454 8th Ward; occupation - watchmaker; personal value $2000, real estate $15,000 | 1870 Census |
 | 1877 |  | 55 | Death of daughter, Emma |  |
 | 1880 |  | 55 | 221 Trim Street; occupation - jeweler | 1880 Census |
 | 1893 |  |  | John Conners stole 49 gold rings from the store of William Wenning | Cincinnati Enquirer 3/5/1894, Cincinnati Enquirer 2/9/1893 |
 | 1893 |  | 71 | Death of son, Gustave |  |
-| 1900 |  | 77 | 1329 Sinn Street; owns home, no mortgage | 1900 Census |
+| 1900 |  | 77 | 1329 Linn Street; owns home, no mortgage | 1900 Census |
 | 1907-02-24 |  | 85 | Died |  |
 |  |  |  | Buried at St. Josesph Cemetery |  |
 

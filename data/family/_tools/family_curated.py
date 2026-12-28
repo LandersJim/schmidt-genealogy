@@ -422,7 +422,7 @@ u('lawrence-oshaughnessy', 'charlotte-bracke-oshaughnessy',
 # Uihlein
 u('philippus-uihlein', 'mariae-c-thoully-uihlein',
   ['julius-uihlein-i', ('capt-leo-uihlein', 'Not in the family tree. Find a Grave (memorial 129228123) names his parents Philip and Catharine Toully Uihlein, and he lies in the same family lot; research finding H1')],
-  married='1850', source=TREE)
+  married='1850-05-16', place='Dromersheim, Germany', source='Marriage record, Dromersheim')
 u('john-wetterer', 'agatha-reiser-wetterer', ['euphronia-rose-uihlein'], source=TREE)
 u('julius-uihlein-i', 'euphronia-rose-uihlein',
   ['marie-agatha-uihlein-oshaughnessy', 'julius-uihlein-ii', 'h-calmer-uihlein', 'robert-f-uihlein', 'rose-uihlein-eckert'],
@@ -437,7 +437,8 @@ u('capt-leo-uihlein', 'agnes-uihlein',
   married='1881', source='Find a Grave (memorial 129228123)', ended='1915 (her death)')
 
 # Wenning
-u('nicolaus-wenning', 'gertrudis-hillebrand-wenning', ['wilhelm-wenning'])
+u('nicolaus-wenning', 'gertrudis-hillebrand-wenning', ['wilhelm-wenning'],
+  married='1806', place='St. Johannes Church, Altenberge, Westfalen', source='Marriage record, Altenberge')
 u('johann-heinrich-goas', 'margaret-kohrs-goas', ['elizabeth-goas-wenning'])
 u('wilhelm-wenning', 'elizabeth-goas-wenning',
   ['william-h-wenning', 'henriette-wenning-allard', 'charles-c-wenning', 'gustave-h-wenning', 'emma-wenning', 'louis-wenning'],
@@ -868,7 +869,7 @@ MORE_FACTS = {
     'gustave-h-wenning': [dict(date='1893-10-02', text='Died at 221 Linn St., aged 35, unmarried; his brother Dr. W. H. Wenning attended.', source='Cincinnati death record', refs=['uc:a8e77459'])],
     'george-joseph-tobin': [dict(date='1888-05-24', text='Born at Plum and McFarland Streets, son of John Joseph Tobin, a clerk, and Ella (Haslam). He is named on the Haslam family monument at St. Joseph Cemetery with his mother and his wife Cecilia.',
                                  source='Cincinnati birth record; Find a Grave', refs=['uc:02267a38', 'fag:61305091'])],
-    'mariae-c-thoully-uihlein': [dict(date='1897-07-04', text='Died at 2709 Kleine Ave., aged 79, a widow, born in Belgium.', probably=True,
+    'mariae-c-thoully-uihlein': [dict(date='1897-07-04', text='Died at 2709 "Kleine" Ave., aged 79, a widow, born in Belgium. That fits 2709 Cleinview Avenue, where her son Julius and his family were living in the 1900 census.', probably=True,
                                       source='Cincinnati death record', refs=['uc:35e5e4a8'])],
     'capt-leo-uihlein': [
         dict(date='1883', text='A driver, living on Harrison Avenue, when his daughter Agnes was born.', source='Cincinnati birth record', refs=['uc:621f6c2d']),
@@ -1175,4 +1176,70 @@ BRUHL_FACTS['johann-bruhl-bruhlhof'] = [
 BRUHL_FACTS['maria-stahl-bruhl'] = [
     dict(text='Known only from the chart, which names her as the wife of Johann Brühl of the Brühlhof, near Kirchen.', source=CHART)]
 for k, v in BRUHL_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# Kristen's census and records document, "Updates 12_28.docx" (28 Dec 2026). Images: converted/images/updates-2026-12/.
+# ---------------------------------------------------------------------------
+PASS22 = 'Passport application of Celeste O\'Shaughnessy, 1922'
+HEAD61 = 'Headstone application, 1961'
+def cen(year, text, age=None):
+    return dict(date=str(year), text=text, source='%s Census' % year, **({'age': str(age)} if age else {}))
+C1900, C1910, C1920 = ('Living at 2709 Cleinview Avenue, Cincinnati', 'Living at 2531 Moorman Avenue, Cincinnati', 'Living at 2706 Cleinview Avenue, Cincinnati')
+WAKE = 'Living at 704 Wakefield Drive, Cincinnati'
+UPDATES_FACTS = {
+    'nicolaus-wenning': [
+        dict(text='The marriage index spells his wife\'s last name Willebrand. Their son Wilhelm\'s 1822 birth record has it as Hillebrand.', source='Marriage record, Altenberge, 1806; German, Select Births & Baptisms, 1558-1898')],
+    'gertrudis-hillebrand-wenning': [
+        dict(text='Her last name is Hillebrand in her son Wilhelm\'s 1822 birth record and Willebrand in the index of her 1806 marriage.', source='Marriage record, Altenberge, 1806; German, Select Births & Baptisms, 1558-1898')],
+    'peter-oshaughnessy': [
+        dict(date='1868', text='Became a citizen in the Probate Court at Newport, according to his daughter Celeste. She said a flood had destroyed his certificate. The 1920 census gives the year as 1871.', source=PASS22 + '; 1920 census')],
+    'mother-celeste-oshaughnessy': [
+        dict(date='1922-04-26', text='Swore her passport application as "Celeste Marie O\'Shaughnessy, known as Sister Celeste Marie", a teacher at Melbourne. She was going to France on the steamer France. The form gives her birthday as November 29, not November 22.', source=PASS22)],
+    'eugene-oshaughnessy': [
+        dict(date='1917-06-05', text='Registered for the draft at 23. He was single and living at 134 Mary Street, Lawrenceburg, and managed an industrial alcohol distillery for James Walsh & Co. The card describes him as tall, of medium build, with blue eyes and dark brown hair. He asked for an exemption for work in an essential industry ("Industrial Reserve").', source='WWI draft registration'),
+        dict(date='1917-12-11', text='Enlisted in the Army.', source=HEAD61),
+        dict(date='1919-04-08', text='Honorably discharged as a corporal in Company A, 310th Field Signal Battalion, 85th Division. He was later a second lieutenant in the Signal Corps Reserve.', source=HEAD61),
+        dict(date='1961-10-09', text='Florence applied for a military marker for his grave: a flat marble one, for Greendale Cemetery. It was ordered in February 1962.', source=HEAD61)],
+    'marie-celeste-oshaughnessy': [
+        dict(text='Her birth certificate lists her father as a chemist, 28, and her mother as a housewife. She was their first child.', source='Birth certificate')],
+    'philippus-uihlein': [
+        dict(date='1862', text='Served one month as a private in Company K, 6th Regiment, Ohio Infantry (Militia). The index spells the name Philipp Uehlein.', probably=True, source='Civil War militia index'),
+        dict(text='His marriage record names his parents as Paul Uihlein and Anna Maria Scholl.', source='Marriage record, Dromersheim, 1850'),
+        cen(1880, 'Living in Cincinnati with his wife, Kate, and their son Julius')],
+    'mariae-c-thoully-uihlein': [
+        dict(text='Her marriage record gives her name as Maria Catharina Thully. The 1880 census calls her Kate.', source='Marriage record, Dromersheim, 1850; 1880 census'),
+        cen(1880, 'Living in Cincinnati with her husband, Philip, and their son Julius')],
+    'julius-uihlein-i': [
+        cen(1880, 'Living in Cincinnati with his parents; clerk', 22),
+        cen(1900, C1900 + '; rents; agent, steel and iron', 42),
+        cen(1910, C1910 + '; rents; merchant, steel and machinery', 52),
+        cen(1920, C1920 + '; rents; owner of a steel concern', 61),
+        cen(1930, WAKE + '; owns home, home value $35,000, has radio set; steel tools, his own business', 72),
+        cen(1940, WAKE + ', widowed, with his sons Calmer and Robert', 82)],
+    'euphronia-rose-uihlein': [
+        cen(1870, 'Living in Cincinnati with her parents, in school. Listed as "Euphrosina"', 7),
+        cen(1880, 'Living in Cincinnati with her parents. Listed as "Rosa"', 17),
+        cen(1900, C1900 + '; 5 children born, 5 living', 36), cen(1910, C1910, 46), cen(1920, C1920, 56), cen(1930, WAKE, 66)],
+    'julius-uihlein-ii': [cen(1900, C1900 + '', 12), cen(1910, C1910 + '; salesman', 22)],
+    'marie-agatha-uihlein-oshaughnessy': [cen(1900, C1900 + ', with her parents', 9), cen(1910, C1910 + ', with her parents', 19)],
+    'h-calmer-uihlein': [
+        cen(1900, C1900 + '. Listed as "Henry"', 7), cen(1910, C1910 + '', 17),
+        cen(1920, C1920 + ', with his parents; mechanical engineer, milling machines', 27),
+        cen(1930, WAKE + ', with his parents; secretary and treasurer, machine tools; veteran of the World War', 37),
+        cen(1940, WAKE + ', with his father; manager of a steel agency', 46)],
+    'robert-f-uihlein': [
+        cen(1900, C1900 + '', 5), cen(1910, C1910 + '', 15),
+        cen(1920, C1920 + ', with his parents; bookkeeper, steel', 25),
+        cen(1930, WAKE + ', with his parents; sells tool steel', 35),
+        cen(1940, WAKE + ', with his father; assistant manager of a steel agency', 44)],
+    'rose-uihlein-eckert': [cen(1900, C1900 + '', 3), cen(1910, C1910 + '', 12), cen(1920, C1920 + ', with her parents', 22)],
+    'john-wetterer': [
+        cen(1870, 'Kept a malt house in Cincinnati; real estate $10,000, belongings $1,500, born in Ohio', 36),
+        cen(1880, 'Living in Cincinnati with Agatha and eight children; maltster')],
+    'agatha-reiser-wetterer': [
+        cen(1870, 'Living in Cincinnati with John and five children, born in Wurttemberg, Germany. A shoemaker in the same building, Seraphin Reiser, 47, shared her maiden name and birthplace', 34),
+        cen(1880, 'Living in Cincinnati with John and eight children')],
+}
+for k, v in UPDATES_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

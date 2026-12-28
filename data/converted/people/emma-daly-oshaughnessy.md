@@ -40,7 +40,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1874-07-30 | 1874-06-30 | 18 | Married Peter O'Shaughnessy | Campbell Co Marriage Records |
 | 1875-07-22 | 7/22/1875 | 19 | Birth of son, Victor Michael |  |
 | 1877-12-11 | 12/11/1877 | 21 | Birth of daughter, Mary Eleanor |  |
-| 1880 |  | 24 | 2 kids (Victor & Mary), + nurse girl & family cook |  |
+| 1880 |  | 24 | 2 kids (Victor & Mary), + nurse girl & family cook | 1880 Census |
 | 1881-07-29 | 7/29/1881 | 26 | Birth of daughter, Rita Emma |  |
 | 1882-11-22 | 11/22/1882 | 26 | Birth of daughter, Celeste |  |
 | 1885-09-24 | 9/24/1885 | 29 | Birth of daughter, Rosalia |  |

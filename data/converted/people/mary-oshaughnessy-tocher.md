@@ -95,7 +95,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1904-08 ~ | 1904-08-01 | 29 | Summering at Lake Ripley, WI w/ Victor, Rita, & Celeste | The Kentucky Post 8/2/1904 |
 | 1905-10-10 |  | 26 | Married James P. Tocher of Lexington at Immaculate Conception Church, Newport | Marriage Certificate |
 | 1907 |  | 30 | Birth of daughter, Dorothy |  |
-| 1910 |  | 33 | Living on 5th St, Lexington; 1 birth/ 1 living child | 1910 Census |
+| 1910 |  | 33 | Living at 207 E 5th St, Lexington; 1 birth/ 1 living child | 1910 Census |
 | 1917-09 | Sept 1917 |  | Motor trip through New England w/ Rita, Dorothy & Eugene | The Lexington Herald 9/2/1917 |
 | 1920 |  | 43 | Living on E 5th St, Lexington, Ky; Dorothy still at home | 1920 Census |
 | 1923-07-25 |  | 45 | Death of mother, Emma |  |
@@ -117,7 +117,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 **Residence**
 
-- 1910 · 207 5th Street, Lexington
+- 1910/1920 · 207 East 5th Street, Lexington
 - 1930 · Oak Crest Apartment Hotel, Evanston, IL
 
 **Children**

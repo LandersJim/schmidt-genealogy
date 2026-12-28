@@ -34,8 +34,8 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1873 |  | 0 | Birth in Lexington, KY | findagrave |
 | 1905-10-10 |  | 31 | Married Mary Elenor O'Shaughnessy | Marriage Certificate |
 | 1907 |  | 34 | Birth of daughter, Dorothy |  |
-| 1910 |  | 37 | Living on 5th St, Lexington; owns house, no mortgage; occupation - railroad | 1910 Census |
-| 1920 |  | 47 | Living on E 5th St, owns home, no mortgage; occupation - freight agent, railroad | 1920 Census |
+| 1910 |  | 37 | Living at 207 E 5th St, Lexington; owns house, no mortgage; occupation - railroad | 1910 Census |
+| 1920 |  | 47 | Living at 207 E 5th St, Lexington; owns home, no mortgage; occupation - freight agent, railroad | 1920 Census |
 | 1921 |  |  | Promoted to freight agent in Louisville, KY | The Catholic Telegraph 4/14/1921 |
 | 1930 |  | 57 | Living at Oak Crest Apt, rented, home value $175; owns radio; occupation - gen'l freight rep, steam railroad; not a veteran | 1930 Census |
 | 1941-10-01/1941-10-06 | 10/1/1941 - 10/6/1941 | 62 | Sailed from Cristobal, C.Z. to port of New Orleans w/ Mary | Ship Manifest |

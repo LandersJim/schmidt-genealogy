@@ -19,7 +19,7 @@
    "with_page": 73,
    "stubs": 154,
    "families": 72,
-   "places": 148
+   "places": 151
   }
  },
  "people": [
@@ -215,6 +215,14 @@
      "caption": "Hamilton County property card for 650 Riddle Road, 1937-1961",
      "source_doc": "23.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-50.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Photo of the St. Aloysius Orphanage building, from its historical marker",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "photo or image (little or no text)"
     }
    ],
    "residences": [
@@ -9362,6 +9370,38 @@
      "caption": "The Lawrenceburg Press 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Peter and Emma O'Shaughnessy, 225 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -9380,34 +9420,34 @@
     {
      "year": 1880,
      "age": "35",
-     "address": "York St",
-     "text": "York St; occupation - compounder at distillery",
+     "address": "225 York St",
+     "text": "225 York St; occupation - compounder at distillery",
      "source": "1880 Census",
      "place_id": "york-street-newport"
     },
     {
      "year": 1900,
      "age": "57",
-     "address": "York St",
-     "text": "York St, owns house; Distiller at Jas. Walsh & Co.",
+     "address": "835 York St",
+     "text": "835 York St, owns house; Distiller at Jas. Walsh & Co.",
      "source": "1900 US Census, 1900 City Directory",
-     "place_id": "york-street-newport"
+     "place_id": "york-street-835"
     },
     {
      "year": 1910,
      "age": "62",
-     "address": "York St, ownes home, no mortgage",
-     "text": "York St, ownes home, no mortgage; Distiller, employeer",
+     "address": "835 York St",
+     "text": "835 York St, owns home, no mortgage; Distiller, employer",
      "source": "1910 Census",
-     "place_id": "york-street-newport"
+     "place_id": "york-street-835"
     },
     {
      "year": 1920,
      "age": "75",
-     "address": "York St",
-     "text": "York St; unemployeed",
-     "source": "US Census",
-     "place_id": "york-street-newport"
+     "address": "835 York St",
+     "text": "835 York St, owns home, no mortgage; not working. The census gives his age as 73",
+     "source": "1920 Census",
+     "place_id": "york-street-835"
     }
    ],
    "burial": {
@@ -9566,6 +9606,11 @@
        "url": "https://thecatholicnewsarchive.org/?a=d&d=TCT19251112-01.2.82"
       }
      ]
+    },
+    {
+     "event": "Became a citizen in the Probate Court at Newport, according to his daughter Celeste. She said a flood had destroyed his certificate. The 1920 census gives the year as 1871.",
+     "date": "1868",
+     "source": "Passport application of Celeste O'Shaughnessy, 1922; 1920 census"
     }
    ],
    "about": [
@@ -9689,9 +9734,47 @@
      "caption": "The Kentucky Post 6/3/1914",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Peter and Emma O'Shaughnessy, 225 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
+    {
+     "year": 1880,
+     "age": "24",
+     "text": "2 kids (Victor & Mary), + nurse girl & family cook",
+     "source": "1880 Census"
+    },
     {
      "year": 1910,
      "age": "57",
@@ -10028,6 +10111,54 @@
      "caption": "The Lawrenceburg Press 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Peter and Emma O'Shaughnessy, 225 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Victor O'Shaughnessy, 132 Elm Street, Lawrenceburg",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Victor and Agnes O'Shaughnessy, 545 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-12.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Victor and Agnes O'Shaughnessy, 545 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-13.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Victor O'Shaughnessy, 545 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -10060,48 +10191,48 @@
      "age": "5",
      "address": "225 York St",
      "text": "Living at 225 York St",
-     "source": "1800 Census",
+     "source": "1880 Census",
      "place_id": "york-street-newport"
     },
     {
      "year": 1900,
      "age": "24",
-     "address": "York St, compounder at distillery",
-     "text": "York St, compounder at distillery",
+     "address": "835 York St",
+     "text": "835 York St; compounder at distillery",
      "source": "1900 Census",
-     "place_id": "york-street-newport"
+     "place_id": "york-street-835"
     },
     {
      "year": 1910,
      "age": "34",
-     "address": "Elm St, Lawrenceburg",
-     "text": "Boarding on Elm St, Lawrenceburg; manager in distilling",
+     "address": "132 Elm St, Lawrenceburg, the home of Kate Roberts",
+     "text": "Boarding at 132 Elm St, Lawrenceburg, the home of Kate Roberts; manager in distilling",
      "source": "1910 Census",
      "place_id": "elm-street-lawrenceburg"
     },
     {
      "year": 1930,
      "age": "54",
-     "address": "Ridge Ave",
-     "text": "Living on Ridge Ave; owns home, home valve $60,000; has radio set; President alcohol distilling",
+     "address": "545 Ridge Ave",
+     "text": "Living at 545 Ridge Ave; owns home, home value $60,000; has radio set; President alcohol distilling",
      "source": "1930 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-545"
     },
     {
      "year": 1940,
      "age": "64",
-     "address": "Ridge Ave",
-     "text": "Living on Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000",
+     "address": "545 Ridge Ave",
+     "text": "Living at 545 Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000",
      "source": "1940 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-545"
     },
     {
      "year": 1950,
      "age": "74",
-     "address": "Ridge Ave",
-     "text": "Living on Ridge Ave; works 48hr/wk, adminstrator distilled spirits",
+     "address": "545 Ridge Ave",
+     "text": "Living at 545 Ridge Ave; works 48 hours a week, administrator, distilled spirits",
      "source": "1950 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-545"
     }
    ],
    "schools": [
@@ -10252,6 +10383,22 @@
      "caption": "The Lawrenceburg Press 12/25/1942",
      "source_doc": "WWII.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Victor and Agnes O'Shaughnessy, 545 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-12.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Victor and Agnes O'Shaughnessy, 545 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -10575,12 +10722,60 @@
      "why": "named in the image text (given name): \"the late Robd-| erta Marie Eckert dear sister of Mrs. Marie O'Shaughnessy and! H. Calmer u\" (could also be marie-agatha-uihlein-oshaughnessy)",
      "source_doc": "Uilein.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Peter and Emma O'Shaughnessy, 225 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-15.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-16.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, James and Mary Tocher, Oak Crest Apartment Hotel, Evanston",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-17.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, James and Mary Tocher, Oak Crest hotel apartments, Evanston",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
     {
-     "when": "1910",
-     "address": "207 5th Street, Lexington",
+     "when": "1910/1920",
+     "address": "207 East 5th Street, Lexington",
      "place_id": "fifth-street-lexington"
     },
     {
@@ -10786,22 +10981,54 @@
      "caption": "Cincinnati Enquirer 9/23/1909",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-15.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-16.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, James and Mary Tocher, Oak Crest Apartment Hotel, Evanston",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-17.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, James and Mary Tocher, Oak Crest hotel apartments, Evanston",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
     {
      "year": 1910,
      "age": "37",
-     "address": "5th St, Lexington",
-     "text": "Living on 5th St, Lexington; owns house, no mortgage; occupation - railroad",
+     "address": "207 E 5th St, Lexington",
+     "text": "Living at 207 E 5th St, Lexington; owns house, no mortgage; occupation - railroad",
      "source": "1910 Census",
      "place_id": "fifth-street-lexington"
     },
     {
      "year": 1920,
      "age": "47",
-     "address": "E 5th St",
-     "text": "Living on E 5th St, owns home, no mortgage; occupation - freight agent, railroad",
+     "address": "207 E 5th St, Lexington",
+     "text": "Living at 207 E 5th St, Lexington; owns home, no mortgage; occupation - freight agent, railroad",
      "source": "1920 Census",
      "place_id": "fifth-street-lexington"
     },
@@ -11014,6 +11241,38 @@
      "caption": "The Cincinnati Enquirer 2/6/1938",
      "source_doc": "JJ Schmidt.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-18.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Rita O'Shaughnessy, Phelps Apartments, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -11293,6 +11552,46 @@
      "caption": "The Catholic Columbian, 9 Feb 1907, pg 5",
      "source_doc": "O_Shaughnessy Girls.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-19.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Sister Celeste O'Shaughnessy, Melbourne, Kentucky",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-20.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Mother Celeste O'Shaughnessy, St. Anne Convent, Melbourne",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-21.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Mother Celeste O'Shaughnessy, St. Anne Convent, Melbourne",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-22.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Passport application of Celeste Marie O'Shaughnessy (Sister Celeste Marie), 26 April 1922",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -11314,7 +11613,7 @@
      "year": 1930,
      "age": "48",
      "address": "St. Anne's Convent",
-     "text": "Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - Conservation service",
+     "text": "Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - consecrated service",
      "source": "1930 Census",
      "place_id": "st-annes-convent"
     },
@@ -11466,6 +11765,11 @@
        "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1880baptisms.htm"
       }
      ]
+    },
+    {
+     "event": "Swore her passport application as \"Celeste Marie O'Shaughnessy, known as Sister Celeste Marie\", a teacher at Melbourne. She was going to France on the steamer France. The form gives her birthday as November 29, not November 22.",
+     "date": "1922-04-26",
+     "source": "Passport application of Celeste O'Shaughnessy, 1922"
     }
    ],
    "sources": [
@@ -11664,6 +11968,54 @@
      "caption": "The Lawrenceburg Press 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-23.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Samuel and Rosalia Bates, 179 Cox Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-24.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, the Bates family, Hotel Chisca, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-25.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-26.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Judge Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-27.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -11684,11 +12036,15 @@
     },
     {
      "when": "1940",
-     "address": "1569 (No Street listed), Memphis",
+     "address": "1569 Carr Ave, Memphis, TN",
      "place_id": "carr-ave-1569"
     },
     {
      "when": "1950",
+     "address": "1569 Carr Ave, Memphis, TN",
+     "place_id": "carr-ave-1569"
+    },
+    {
      "address": "136 Vinton Ave, Memphis",
      "place_id": "vinton-ave-136"
     },
@@ -11878,6 +12234,46 @@
      "caption": "St. Louis Globe 9/1/1909",
      "source_doc": "O_Shaughnessy Girls.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-23.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Samuel and Rosalia Bates, 179 Cox Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-24.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, the Bates family, Hotel Chisca, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-25.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-26.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Judge Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-27.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Samuel and Rosalia Bates, 1569 Carr Avenue, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -11981,6 +12377,14 @@
      "caption": "Cincinnati Enquirer 3/15/1936",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -12279,6 +12683,54 @@
      "caption": "The Aurora Journal 1/29/1953",
      "source_doc": "Rosemary Schmidt.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-28.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-32.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Birth certificate of Marie Celeste O'Shaughnessy, Greendale, 25 November 1915",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -12293,32 +12745,32 @@
     {
      "year": 1910,
      "age": "23",
-     "address": "York St",
-     "text": "Living on York St; Chemist - distilling",
+     "address": "835 York St",
+     "text": "Living at 835 York St; Chemist - distilling",
      "source": "1910 Census",
-     "place_id": "york-street-newport"
+     "place_id": "york-street-835"
     },
     {
      "year": 1920,
      "age": "32",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave, owns house, no mortgage; castmaker distillery, salary employee",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; owns house, no mortgage; yeast maker at the distillery, salary employee",
      "source": "1920 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1930,
      "age": "42",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave, owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran",
      "source": "1930 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1940,
      "age": "53",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000",
      "source": "1940 Census",
      "place_id": "oakey-ave"
     }
@@ -12456,7 +12908,7 @@
    "family": "O'Shaughnessy / Uihlein",
    "page": "people/marie-agatha-uihlein-oshaughnessy.md",
    "source_tab": "raw inputs/O_Shaughnessy.xlsx, tab \"William Peter\" (spouse columns from F)",
-   "timeline_rows": 15,
+   "timeline_rows": 16,
    "images": [
     {
      "file": "images/book-pages/book-pages-06.png",
@@ -12832,6 +13284,62 @@
      "caption": "The Kentucky Post 11/7/1911",
      "source_doc": "Wetterer.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-28.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-31.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Marie O'Shaughnessy and her daughter Marie Celeste, 555 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-32.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Birth certificate of Marie Celeste O'Shaughnessy, Greendale, 25 November 1915",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -12852,6 +13360,14 @@
      "age": "49",
      "text": "Completed 4 yrs high school; 5 kids at home (Celeste, Rosemary, WP Jr, Lawrence, Donald)",
      "source": "1940 Census"
+    },
+    {
+     "year": 1950,
+     "age": "59",
+     "address": "555 Oakey Ave, Greendale",
+     "text": "Living at 555 Oakey Ave, Greendale; widowed, keeping house with her daughter Marie Celeste",
+     "source": "1950 Census",
+     "place_id": "oakey-ave-555"
     }
    ],
    "schools": [
@@ -12927,6 +13443,32 @@
     {
      "label": "City record (UC Libraries)",
      "url": "https://drc.libraries.uc.edu/items/a0b94255-e4bc-4638-9b14-b461ba77514c"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati, with her parents",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "9"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati, with her parents",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "19"
+    }
+   ],
+   "residences": [
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
     }
    ]
   },
@@ -13253,9 +13795,86 @@
      "caption": "Detroit Free Press 1/29/1930",
      "source_doc": "Eugene O_Shaughnessy.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Peter and Emma O'Shaughnessy, 835 York Street, Newport",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-33.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Eugene and Florence O'Shaughnessy, 663 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-34.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-35.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-36.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-37.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Army passenger list, Eugene O'Shaughnessy, New York, 21 July 1918",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-38.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Headstone application for Eugene O'Shaughnessy, 9 October 1961",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-39.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "WWI draft registration of Eugene O'Shaughnessy, Lawrenceburg, 5 June 1917",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
+    {
+     "when": "1917",
+     "address": "134 Mary Street, Lawrenceburg",
+     "place_id": "mary-street-lawrenceburg"
+    },
     {
      "when": "1918",
      "address": "4642 Malden St, Chicago, IL",
@@ -13263,8 +13882,8 @@
     },
     {
      "when": "1920",
-     "address": "663 Dedge Ave, Lawrenceburg",
-     "place_id": "dedge-ave-663"
+     "address": "663 Ridge Ave, Greendale",
+     "place_id": "ridge-ave-663"
     },
     {
      "when": "1926",
@@ -13297,34 +13916,34 @@
     {
      "year": 1920,
      "age": "25",
-     "address": "Dedge Ave",
-     "text": "Living on Dedge Ave, owns house, no mortgage; manfacturing, chemical distilling",
+     "address": "663 Ridge Ave",
+     "text": "Living at 663 Ridge Ave; owns house, no mortgage; manufacturer, distilling and chemicals, working for himself",
      "source": "1920 Census",
-     "place_id": "dedge-ave-663"
+     "place_id": "ridge-ave-663"
     },
     {
      "year": 1930,
      "age": "35",
-     "address": "Ridge Ave",
-     "text": "Living on Ridge Ave, owns home, no mortgage, home value $25,000, has radio set; acholol distilling; veteran of WW",
+     "address": "141 Ridge Ave",
+     "text": "Living at 141 Ridge Ave; owns home, no mortgage, home value $25,000, has radio set; vice president, alcohol distillery; veteran of the World War",
      "source": "1930 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-141"
     },
     {
      "year": 1940,
      "age": "46",
-     "address": "Ridge Ave",
-     "text": "Living on Ridge Ave, owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000",
+     "address": "141 Ridge Ave",
+     "text": "Living at 141 Ridge Ave; owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000",
      "source": "1940 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-141"
     },
     {
      "year": 1950,
      "age": "55",
-     "address": "Ridge Ave",
-     "text": "Ridge Ave; works 40h/wk, sales manager, distilling",
+     "address": "141 Ridge Ave",
+     "text": "141 Ridge Ave; works 40h/wk, sales manager, distilling",
      "source": "1950 Census",
-     "place_id": "ridge-ave-lawrenceburg"
+     "place_id": "ridge-ave-141"
     }
    ],
    "schools": [
@@ -13415,6 +14034,26 @@
        "url": "https://www.usgenwebsites.org/KYCampbell/immaculate1890baptisms.htm"
       }
      ]
+    },
+    {
+     "event": "Registered for the draft at 23. He was single and living at 134 Mary Street, Lawrenceburg, and managed an industrial alcohol distillery for James Walsh & Co. The card describes him as tall, of medium build, with blue eyes and dark brown hair. He asked for an exemption for work in an essential industry (\"Industrial Reserve\").",
+     "date": "1917-06-05",
+     "source": "WWI draft registration"
+    },
+    {
+     "event": "Enlisted in the Army.",
+     "date": "1917-12-11",
+     "source": "Headstone application, 1961"
+    },
+    {
+     "event": "Honorably discharged as a corporal in Company A, 310th Field Signal Battalion, 85th Division. He was later a second lieutenant in the Signal Corps Reserve.",
+     "date": "1919-04-08",
+     "source": "Headstone application, 1961"
+    },
+    {
+     "event": "Florence applied for a military marker for his grave: a flat marble one, for Greendale Cemetery. It was ordered in February 1962.",
+     "date": "1961-10-09",
+     "source": "Headstone application, 1961"
     }
    ],
    "sources": [
@@ -13458,9 +14097,57 @@
      "caption": "Death notice of Marie O'Shaughnessy, 1971 (paper not shown)",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-33.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Eugene and Florence O'Shaughnessy, 663 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-34.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-35.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-36.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-38.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Headstone application for Eugene O'Shaughnessy, 9 October 1961",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
+    {
+     "year": 1920,
+     "age": "24",
+     "address": "663 Ridge Ave",
+     "text": "Living at 663 Ridge Ave; 1 kid at home (Robert, 1)",
+     "source": "1920 Census",
+     "place_id": "ridge-ave-663"
+    },
     {
      "year": 1930,
      "age": "34",
@@ -13471,7 +14158,7 @@
      "year": 1940,
      "age": "45",
      "address": "Completed 2 yrs of college",
-     "text": "Completed 2 yrs of college; son still at home in college; 2 Negro servants (woman just started, man servant $700 for 49 wks)",
+     "text": "Completed 2 yrs of college; son still at home in college; 2 Negro servants (woman just started, man servant $700 for 35 wks)",
      "source": "1940 Census"
     }
    ],
@@ -13543,7 +14230,7 @@
    "family": "O'Shaughnessy",
    "page": "people/marie-celeste-oshaughnessy.md",
    "source_tab": "raw inputs/O_Shaughnessy.xlsx, tab \"Marie Celeste\"",
-   "timeline_rows": 40,
+   "timeline_rows": 41,
    "images": [
     {
      "file": "images/celeste/celeste-08.png",
@@ -13832,32 +14519,80 @@
      "caption": "Death notice of Marie O'Shaughnessy, 1971 (paper not shown)",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-28.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-31.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1950 census page, Marie O'Shaughnessy and her daughter Marie Celeste, 555 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-32.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Birth certificate of Marie Celeste O'Shaughnessy, Greendale, 25 November 1915",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
     {
      "year": 1920,
      "age": "4",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1920 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1930,
      "age": "14",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1930 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1940,
      "age": "24",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000",
      "source": "1940 Census",
      "place_id": "oakey-ave"
+    },
+    {
+     "year": 1950,
+     "age": "34",
+     "address": "555 Oakey Ave, Greendale, with her mother",
+     "text": "Living at 555 Oakey Ave, Greendale, with her mother; keeping house",
+     "source": "1950 Census",
+     "place_id": "oakey-ave-555"
     }
    ],
    "schools": [
@@ -13933,7 +14668,7 @@
    "birth": {
     "date": "1915-11-25",
     "source": "Birth Certificate",
-    "text": "Born in Indiana",
+    "text": "Born in Greendale, Indiana",
     "place": "Indiana",
     "place_id": "town-indiana"
    },
@@ -13983,6 +14718,12 @@
     {
      "label": "ohiomemory.org",
      "url": "https://ohiomemory.org/digital/collection/p16007coll72/id/7928/rec/3"
+    }
+   ],
+   "about": [
+    {
+     "event": "Her birth certificate lists her father as a chemist, 28, and her mother as a housewife. She was their first child.",
+     "source": "Birth certificate"
     }
    ]
   },
@@ -14286,6 +15027,30 @@
      "caption": "1950 census page, Thomas and Rosemary Schmidt, 1047 Kreis Lane, Cincinnati",
      "source_doc": "23.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-28.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -14315,8 +15080,8 @@
     {
      "year": 1940,
      "age": "23",
-     "address": "Oake7 Ave",
-     "text": "Living on Oake7 Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277",
      "source": "1940 Census",
      "place_id": "oakey-ave"
     },
@@ -14593,6 +15358,30 @@
      "caption": "The Lawrenceburg Register 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-28.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -14606,24 +15395,24 @@
     {
      "year": 1920,
      "age": "<1",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1920 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1930,
      "age": "11",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1930 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1940,
      "age": "21",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave; completed 4 yrs high school, currently in school",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; completed 4 yrs high school, currently in school",
      "source": "1940 Census",
      "place_id": "oakey-ave"
     }
@@ -15041,6 +15830,22 @@
      "caption": "The Lawrenceburg Press 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-29.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-30.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, William Peter and Marie O'Shaughnessy, 55 Oakey Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -15066,16 +15871,16 @@
     {
      "year": 1930,
      "age": "9",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1930 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1940,
      "age": "19",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave; completed 4 yrs high school, currently in school",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave; completed 4 yrs high school, currently in school",
      "source": "1940 Census",
      "place_id": "oakey-ave"
     },
@@ -15464,16 +16269,16 @@
     {
      "year": 1930,
      "age": "16",
-     "address": "Oake Ave",
-     "text": "Living on Oake Ave",
+     "address": "55 Oakey Ave",
+     "text": "Living at 55 Oakey Ave",
      "source": "1930 Census",
      "place_id": "oakey-ave"
     },
     {
      "year": 1940,
      "age": "16",
-     "address": "Oake Ave, completed 2 yrs high school, currently attending school",
-     "text": "Living on Oake Ave, completed 2 yrs high school, currently attending school",
+     "address": "55 Oakey Ave, completed 2 yrs high school, currently attending school",
+     "text": "Living at 55 Oakey Ave, completed 2 yrs high school, currently attending school",
      "source": "1940 Census",
      "place_id": "oakey-ave"
     }
@@ -15984,7 +16789,33 @@
      "id": "james-mcfaul"
     }
    ],
-   "parent_family": "f-james-p-tocher+mary-oshaughnessy-tocher"
+   "parent_family": "f-james-p-tocher+mary-oshaughnessy-tocher",
+   "images": [
+    {
+     "file": "images/updates-2026-12/updates-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-15.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, James and Mary Tocher, 207 East 5th Street, Lexington",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-16.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, James and Mary Tocher, Oak Crest Apartment Hotel, Evanston",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    }
+   ]
   },
   {
    "id": "marilee-mcfaul",
@@ -16134,6 +16965,14 @@
      "caption": "Cincinnati Enquirer 21 Mar 1956",
      "source_doc": "O_Shaughnessy Girls.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-24.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, the Bates family, Hotel Chisca, Memphis",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -16189,6 +17028,30 @@
      "caption": "The Aurora Bulletin 11/18/1948",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-33.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Eugene and Florence O'Shaughnessy, 663 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-34.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-35.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Eugene and Florence O'Shaughnessy, 141 Ridge Avenue, Greendale",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -16885,6 +17748,54 @@
      "caption": "The Cincinnati Enquirer 7/1/1944",
      "source_doc": "Uilein.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-40.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Philip and Kate Uihlein with their son Julius, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-45.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Julius and Rose Uihlein, 2706 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-46.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Julius and Rose Uihlein, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-47.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Julius Uihlein and his sons, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -16967,6 +17878,66 @@
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228128"
     }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living in Cincinnati with his parents; clerk",
+     "date": "1880",
+     "source": "1880 Census",
+     "age": "22"
+    },
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati; rents; agent, steel and iron",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "42"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati; rents; merchant, steel and machinery",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "52"
+    },
+    {
+     "event": "Living at 2706 Cleinview Avenue, Cincinnati; rents; owner of a steel concern",
+     "date": "1920",
+     "source": "1920 Census",
+     "age": "61"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati; owns home, home value $35,000, has radio set; steel tools, his own business",
+     "date": "1930",
+     "source": "1930 Census",
+     "age": "72"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati, widowed, with his sons Calmer and Robert",
+     "date": "1940",
+     "source": "1940 Census",
+     "age": "82"
+    }
+   ],
+   "residences": [
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
+    },
+    {
+     "when": "1920",
+     "address": "2706 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2706"
+    },
+    {
+     "when": "1930/1944",
+     "address": "704 Wakefield Drive, Cincinnati",
+     "place_id": "wakefield-dr-704"
+    }
    ]
   },
   {
@@ -17039,6 +18010,54 @@
      "caption": "The Kentucky Post 6/3/1914",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-45.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Julius and Rose Uihlein, 2706 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-46.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Julius and Rose Uihlein, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-48.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1870 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-49.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -17048,6 +18067,21 @@
      "when": "1930/1934",
      "when_estimated": true,
      "when_basis": "her last years"
+    },
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
+    },
+    {
+     "when": "1920",
+     "address": "2706 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2706"
     }
    ],
    "schools": [
@@ -17138,6 +18172,44 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228116"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living in Cincinnati with her parents, in school. Listed as \"Euphrosina\"",
+     "date": "1870",
+     "source": "1870 Census",
+     "age": "7"
+    },
+    {
+     "event": "Living in Cincinnati with her parents. Listed as \"Rosa\"",
+     "date": "1880",
+     "source": "1880 Census",
+     "age": "17"
+    },
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati; 5 children born, 5 living",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "36"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "46"
+    },
+    {
+     "event": "Living at 2706 Cleinview Avenue, Cincinnati",
+     "date": "1920",
+     "source": "1920 Census",
+     "age": "56"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati",
+     "date": "1930",
+     "source": "1930 Census",
+     "age": "66"
     }
    ]
   },
@@ -17238,6 +18310,22 @@
      "caption": "The Cincinnati Enquirer 7/1/1944",
      "source_doc": "Uilein.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -17247,6 +18335,16 @@
      "when": "1950/1957",
      "when_estimated": true,
      "when_basis": "his last years"
+    },
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
     }
    ],
    "schools": [
@@ -17340,6 +18438,20 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228139"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "12"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati; salesman",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "22"
     }
    ]
   },
@@ -17452,6 +18564,46 @@
      "caption": "Death notice of Marie O'Shaughnessy, 1971 (paper not shown)",
      "source_doc": "William P O_S & Marie U.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-45.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Julius and Rose Uihlein, 2706 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-46.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Julius and Rose Uihlein, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-47.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Julius Uihlein and his sons, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -17461,6 +18613,26 @@
      "when": "1974",
      "when_estimated": true,
      "when_basis": "address in his 1974 obituary"
+    },
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
+    },
+    {
+     "when": "1920",
+     "address": "2706 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2706"
+    },
+    {
+     "when": "1930/1940",
+     "address": "704 Wakefield Drive, Cincinnati",
+     "place_id": "wakefield-dr-704"
     }
    ],
    "schools": [
@@ -17537,6 +18709,38 @@
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228209"
     }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati. Listed as \"Henry\"",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "7"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "17"
+    },
+    {
+     "event": "Living at 2706 Cleinview Avenue, Cincinnati, with his parents; mechanical engineer, milling machines",
+     "date": "1920",
+     "source": "1920 Census",
+     "age": "27"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati, with his parents; secretary and treasurer, machine tools; veteran of the World War",
+     "date": "1930",
+     "source": "1930 Census",
+     "age": "37"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati, with his father; manager of a steel agency",
+     "date": "1940",
+     "source": "1940 Census",
+     "age": "46"
+    }
    ]
   },
   {
@@ -17601,6 +18805,46 @@
      "caption": "Obituary of Mrs. Rose Uihlein, 1934 (paper not shown)",
      "source_doc": "Uilein.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-45.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Julius and Rose Uihlein, 2706 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-46.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1930 census page, Julius and Rose Uihlein, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-47.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1940 census page, Julius Uihlein and his sons, 704 Wakefield Drive, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -17610,6 +18854,26 @@
      "when": "1950/1958",
      "when_estimated": true,
      "when_basis": "his last years"
+    },
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
+    },
+    {
+     "when": "1920",
+     "address": "2706 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2706"
+    },
+    {
+     "when": "1930/1940",
+     "address": "704 Wakefield Drive, Cincinnati",
+     "place_id": "wakefield-dr-704"
     }
    ],
    "birth": {
@@ -17676,6 +18940,38 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228141"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "5"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "15"
+    },
+    {
+     "event": "Living at 2706 Cleinview Avenue, Cincinnati, with his parents; bookkeeper, steel",
+     "date": "1920",
+     "source": "1920 Census",
+     "age": "25"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati, with his parents; sells tool steel",
+     "date": "1930",
+     "source": "1930 Census",
+     "age": "35"
+    },
+    {
+     "event": "Living at 704 Wakefield Drive, Cincinnati, with his father; assistant manager of a steel agency",
+     "date": "1940",
+     "source": "1940 Census",
+     "age": "44"
     }
    ]
   },
@@ -17781,6 +19077,30 @@
      "why": "named in the image text (given name): \"ECKERT q Rose Uihlein. wife of the late, Howard V. Eckert, Sr, devoted) mo\" (could also be euphronia-rose-uihlein, rose-uihlein-goodman)",
      "source_doc": "Uilein.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-43.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Julius and Rose Uihlein, 2709 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-44.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1910 census page, Julius and Rose Uihlein, 2531 Moorman Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-45.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1920 census page, Julius and Rose Uihlein, 2706 Cleinview Avenue, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -17790,6 +19110,21 @@
      "when": "1960/1970",
      "when_estimated": true,
      "when_basis": "her last years"
+    },
+    {
+     "when": "1900",
+     "address": "2709 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2709"
+    },
+    {
+     "when": "1910",
+     "address": "2531 Moorman Avenue, Cincinnati",
+     "place_id": "moorman-ave-2531"
+    },
+    {
+     "when": "1920",
+     "address": "2706 Cleinview Avenue, Cincinnati",
+     "place_id": "cleinview-ave-2706"
     }
    ],
    "birth": {
@@ -17868,6 +19203,26 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/116276108"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living at 2709 Cleinview Avenue, Cincinnati",
+     "date": "1900",
+     "source": "1900 Census",
+     "age": "3"
+    },
+    {
+     "event": "Living at 2531 Moorman Avenue, Cincinnati",
+     "date": "1910",
+     "source": "1910 Census",
+     "age": "12"
+    },
+    {
+     "event": "Living at 2706 Cleinview Avenue, Cincinnati, with her parents",
+     "date": "1920",
+     "source": "1920 Census",
+     "age": "22"
     }
    ]
   },
@@ -19117,7 +20472,7 @@
     {
      "id": "mariae-c-thoully-uihlein",
      "family": "f-philippus-uihlein+mariae-c-thoully-uihlein",
-     "married": "1850"
+     "married": "1850-05-16"
     }
    ],
    "children": [
@@ -19133,6 +20488,51 @@
     {
      "label": "Find a Grave",
      "url": "https://www.findagrave.com/memorial/129228191"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/updates-2026-12/updates-2026-12-40.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Philip and Kate Uihlein with their son Julius, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-41.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Marriage record of Philippus Uihlein and Maria Catharina Thully, Dromersheim, 16 May 1850 (index)",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-42.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Civil War militia index, Philipp Uehlein, 6th Regiment, Ohio Infantry (Militia), 1862",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Served one month as a private in Company K, 6th Regiment, Ohio Infantry (Militia). The index spells the name Philipp Uehlein.",
+     "date": "1862",
+     "probably": true,
+     "source": "Civil War militia index"
+    },
+    {
+     "event": "Living in Cincinnati with his wife, Kate, and their son Julius",
+     "date": "1880",
+     "source": "1880 Census"
+    }
+   ],
+   "about": [
+    {
+     "event": "His marriage record names his parents as Paul Uihlein and Anna Maria Scholl.",
+     "source": "Marriage record, Dromersheim, 1850"
     }
    ]
   },
@@ -19202,7 +20602,7 @@
     {
      "id": "philippus-uihlein",
      "family": "f-philippus-uihlein+mariae-c-thoully-uihlein",
-     "married": "1850"
+     "married": "1850-05-16"
     }
    ],
    "children": [
@@ -19216,7 +20616,7 @@
    ],
    "extra_timeline": [
     {
-     "event": "Died at 2709 Kleine Ave., aged 79, a widow, born in Belgium.",
+     "event": "Died at 2709 \"Kleine\" Ave., aged 79, a widow, born in Belgium. That fits 2709 Cleinview Avenue, where her son Julius and his family were living in the 1900 census.",
      "date": "1897-07-04",
      "probably": true,
      "source": "Cincinnati death record",
@@ -19227,6 +20627,11 @@
        "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f"
       }
      ]
+    },
+    {
+     "event": "Living in Cincinnati with her husband, Philip, and their son Julius",
+     "date": "1880",
+     "source": "1880 Census"
     }
    ],
    "sources": [
@@ -19237,6 +20642,30 @@
     {
      "label": "City record (UC Libraries)",
      "url": "https://drc.libraries.uc.edu/items/35e5e4a8-0a2d-47de-97a1-0d653bd04f0f"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/updates-2026-12/updates-2026-12-40.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Philip and Kate Uihlein with their son Julius, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-41.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Marriage record of Philippus Uihlein and Maria Catharina Thully, Dromersheim, 16 May 1850 (index)",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    }
+   ],
+   "about": [
+    {
+     "event": "Her marriage record gives her name as Maria Catharina Thully. The 1880 census calls her Kate.",
+     "source": "Marriage record, Dromersheim, 1850; 1880 census"
     }
    ]
   },
@@ -19281,6 +20710,22 @@
      "caption": "The Kentucky Post 11/7/1911",
      "source_doc": "Wetterer.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-48.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1870 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-49.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -19324,6 +20769,19 @@
      "label": "City record (UC Libraries)",
      "url": "https://drc.libraries.uc.edu/items/f6ac1361-ad3f-4e49-93ad-b150f2beec70"
     }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Kept a malt house in Cincinnati; real estate $10,000, belongings $1,500, born in Ohio",
+     "date": "1870",
+     "source": "1870 Census",
+     "age": "36"
+    },
+    {
+     "event": "Living in Cincinnati with Agatha and eight children; maltster",
+     "date": "1880",
+     "source": "1880 Census"
+    }
    ]
   },
   {
@@ -19360,6 +20818,22 @@
      "caption": "The Kentucky Post 11/7/1911",
      "source_doc": "Wetterer.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-48.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1870 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-49.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, John and Agatha Wetterer, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -19380,6 +20854,19 @@
    "children": [
     {
      "id": "euphronia-rose-uihlein"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Living in Cincinnati with John and five children, born in Wurttemberg, Germany. A shoemaker in the same building, Seraphin Reiser, 47, shared her maiden name and birthplace",
+     "date": "1870",
+     "source": "1870 Census",
+     "age": "34"
+    },
+    {
+     "event": "Living in Cincinnati with John and eight children",
+     "date": "1880",
+     "source": "1880 Census"
     }
    ]
   },
@@ -19430,6 +20917,38 @@
      "why": "from Kristen's December 2026 Wenning document; read from the image",
      "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
      "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1850 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Wilhelm and Elizabeth Wenning, 221 Trim Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Wilhelm and Elizabeth Wenning, 1329 Linn Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Civil War draft enrollment, William (Wilhelm) Wenning, Cincinnati, 25 June 1863",
+     "source_doc": "Updates 12_28.docx",
      "kind": "record"
     }
    ],
@@ -19488,8 +21007,8 @@
     {
      "year": 1900,
      "age": "77",
-     "address": "1329 Sinn Street",
-     "text": "1329 Sinn Street; owns home, no mortgage",
+     "address": "1329 Linn Street",
+     "text": "1329 Linn Street; owns home, no mortgage",
      "source": "1900 Census",
      "place_id": "linn-street-1329"
     }
@@ -19672,6 +21191,30 @@
      "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
      "source_doc": "Updated Wenning 12_24.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1850 census page, Wilhelm and Elizabeth Wenning, 8th Ward, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Wilhelm and Elizabeth Wenning, 221 Trim Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Wilhelm and Elizabeth Wenning, 1329 Linn Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -19690,7 +21233,7 @@
     {
      "year": 1880,
      "age": "54",
-     "text": "3 children living at home + 1 border from Prussia (apprentice)",
+     "text": "3 children living at home (Charles, Gustave, Louis) + 1 boarder from Prussia (apprentice)",
      "source": "1880 Census"
     },
     {
@@ -22024,12 +23567,29 @@
    "spouses": [
     {
      "id": "gertrudis-hillebrand-wenning",
-     "family": "f-nicolaus-wenning+gertrudis-hillebrand-wenning"
+     "family": "f-nicolaus-wenning+gertrudis-hillebrand-wenning",
+     "married": "1806"
     }
    ],
    "children": [
     {
      "id": "wilhelm-wenning"
+    }
+   ],
+   "about": [
+    {
+     "event": "The marriage index spells his wife's last name Willebrand. Their son Wilhelm's 1822 birth record has it as Hillebrand.",
+     "source": "Marriage record, Altenberge, 1806; German, Select Births & Baptisms, 1558-1898"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/updates-2026-12/updates-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Marriage record of Nicolaus Wenning and Gertrudis Willebrand, Altenberge, 1806 (index)",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ]
   },
@@ -22048,12 +23608,29 @@
    "spouses": [
     {
      "id": "nicolaus-wenning",
-     "family": "f-nicolaus-wenning+gertrudis-hillebrand-wenning"
+     "family": "f-nicolaus-wenning+gertrudis-hillebrand-wenning",
+     "married": "1806"
     }
    ],
    "children": [
     {
      "id": "wilhelm-wenning"
+    }
+   ],
+   "about": [
+    {
+     "event": "Her last name is Hillebrand in her son Wilhelm's 1822 birth record and Willebrand in the index of her 1806 marriage.",
+     "source": "Marriage record, Altenberge, 1806; German, Select Births & Baptisms, 1558-1898"
+    }
+   ],
+   "images": [
+    {
+     "file": "images/updates-2026-12/updates-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "Marriage record of Nicolaus Wenning and Gertrudis Willebrand, Altenberge, 1806 (index)",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ]
   },
@@ -22222,6 +23799,14 @@
      "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
      "source_doc": "Updated Wenning 12_24.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Wilhelm and Elizabeth Wenning, 221 Trim Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
     }
    ],
    "birth": {
@@ -22277,6 +23862,14 @@
      "why": "from Kristen's December 2026 Wenning document; read from the image",
      "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
      "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Wilhelm and Elizabeth Wenning, 221 Trim Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
      "kind": "record"
     }
    ],
@@ -22414,6 +24007,22 @@
      "why": "from Kristen's December 2026 Wenning document; read from the image",
      "caption": "1870 census page, Wilhelm and Elizabeth Wenning, Cincinnati",
      "source_doc": "Updated Wenning 12_24.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1880 census page, Wilhelm and Elizabeth Wenning, 221 Trim Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/updates-2026-12/updates-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 28, 2026 document; read from the image",
+     "caption": "1900 census page, Wilhelm and Elizabeth Wenning, 1329 Linn Street, Cincinnati",
+     "source_doc": "Updates 12_28.docx",
      "kind": "record"
     }
    ],
@@ -26177,11 +27786,19 @@
     "place_id": "trim-street-221"
    },
    {
+    "id": "peter-oshaughnessy",
+    "age": "35",
+    "address": "225 York St",
+    "text": "225 York St; occupation - compounder at distillery",
+    "source": "1880 Census",
+    "place_id": "york-street-newport"
+   },
+   {
     "id": "victor-oshaughnessy",
     "age": "5",
     "address": "225 York St",
     "text": "Living at 225 York St",
-    "source": "1800 Census",
+    "source": "1880 Census",
     "place_id": "york-street-newport"
    },
    {
@@ -26241,23 +27858,21 @@
     "place_id": "marshall-ave"
    },
    {
-    "id": "peter-oshaughnessy",
-    "age": "35",
-    "address": "York St",
-    "text": "York St; occupation - compounder at distillery",
-    "source": "1880 Census",
-    "place_id": "york-street-newport"
-   },
-   {
     "id": "angela-nadermann-schmidt",
     "age": "31",
     "text": "1 child",
     "source": "1880 Census"
    },
    {
+    "id": "emma-daly-oshaughnessy",
+    "age": "24",
+    "text": "2 kids (Victor & Mary), + nurse girl & family cook",
+    "source": "1880 Census"
+   },
+   {
     "id": "elizabeth-goas-wenning",
     "age": "54",
-    "text": "3 children living at home + 1 border from Prussia (apprentice)",
+    "text": "3 children living at home (Charles, Gustave, Louis) + 1 boarder from Prussia (apprentice)",
     "source": "1880 Census"
    },
    {
@@ -26287,8 +27902,8 @@
    {
     "id": "wilhelm-wenning",
     "age": "77",
-    "address": "1329 Sinn Street",
-    "text": "1329 Sinn Street; owns home, no mortgage",
+    "address": "1329 Linn Street",
+    "text": "1329 Linn Street; owns home, no mortgage",
     "source": "1900 Census",
     "place_id": "linn-street-1329"
    },
@@ -26315,6 +27930,22 @@
     "text": "722 Laurel Street; in school",
     "source": "1900 Census",
     "place_id": "laurel-street"
+   },
+   {
+    "id": "peter-oshaughnessy",
+    "age": "57",
+    "address": "835 York St",
+    "text": "835 York St, owns house; Distiller at Jas. Walsh & Co.",
+    "source": "1900 US Census, 1900 City Directory",
+    "place_id": "york-street-835"
+   },
+   {
+    "id": "victor-oshaughnessy",
+    "age": "24",
+    "address": "835 York St",
+    "text": "835 York St; compounder at distillery",
+    "source": "1900 Census",
+    "place_id": "york-street-835"
    },
    {
     "id": "mary-oshaughnessy-tocher",
@@ -26381,14 +28012,6 @@
     "place_id": "riddle-road"
    },
    {
-    "id": "peter-oshaughnessy",
-    "age": "57",
-    "address": "York St",
-    "text": "York St, owns house; Distiller at Jas. Walsh & Co.",
-    "source": "1900 US Census, 1900 City Directory",
-    "place_id": "york-street-newport"
-   },
-   {
     "id": "mother-celeste-oshaughnessy",
     "age": "17",
     "address": "York St",
@@ -26409,14 +28032,6 @@
     "age": "3",
     "address": "York St",
     "text": "Living on York St; in school",
-    "source": "1900 Census",
-    "place_id": "york-street-newport"
-   },
-   {
-    "id": "victor-oshaughnessy",
-    "age": "24",
-    "address": "York St, compounder at distillery",
-    "text": "York St, compounder at distillery",
     "source": "1900 Census",
     "place_id": "york-street-newport"
    },
@@ -26453,6 +28068,22 @@
     "place_id": "john-street-1301"
    },
    {
+    "id": "victor-oshaughnessy",
+    "age": "34",
+    "address": "132 Elm St, Lawrenceburg, the home of Kate Roberts",
+    "text": "Boarding at 132 Elm St, Lawrenceburg, the home of Kate Roberts; manager in distilling",
+    "source": "1910 Census",
+    "place_id": "elm-street-lawrenceburg"
+   },
+   {
+    "id": "james-p-tocher",
+    "age": "37",
+    "address": "207 E 5th St, Lexington",
+    "text": "Living at 207 E 5th St, Lexington; owns house, no mortgage; occupation - railroad",
+    "source": "1910 Census",
+    "place_id": "fifth-street-lexington"
+   },
+   {
     "id": "william-h-wenning",
     "age": "59",
     "address": "3466 Evans Place, now Cornell Place",
@@ -26485,14 +28116,6 @@
     "place_id": "riddle-road-449"
    },
    {
-    "id": "james-p-tocher",
-    "age": "37",
-    "address": "5th St, Lexington",
-    "text": "Living on 5th St, Lexington; owns house, no mortgage; occupation - railroad",
-    "source": "1910 Census",
-    "place_id": "fifth-street-lexington"
-   },
-   {
     "id": "joseph-peter-kiefer",
     "age": "22",
     "address": "646 Riddle Road",
@@ -26508,12 +28131,20 @@
     "place_id": "riddle-road-650"
    },
    {
-    "id": "victor-oshaughnessy",
-    "age": "34",
-    "address": "Elm St, Lawrenceburg",
-    "text": "Boarding on Elm St, Lawrenceburg; manager in distilling",
+    "id": "peter-oshaughnessy",
+    "age": "62",
+    "address": "835 York St",
+    "text": "835 York St, owns home, no mortgage; Distiller, employer",
     "source": "1910 Census",
-    "place_id": "elm-street-lawrenceburg"
+    "place_id": "york-street-835"
+   },
+   {
+    "id": "william-peter-oshaughnessy",
+    "age": "23",
+    "address": "835 York St",
+    "text": "Living at 835 York St; Chemist - distilling",
+    "source": "1910 Census",
+    "place_id": "york-street-835"
    },
    {
     "id": "laura-wenning",
@@ -26588,26 +28219,10 @@
     "place_id": "york-street-newport"
    },
    {
-    "id": "william-peter-oshaughnessy",
-    "age": "23",
-    "address": "York St",
-    "text": "Living on York St; Chemist - distilling",
-    "source": "1910 Census",
-    "place_id": "york-street-newport"
-   },
-   {
     "id": "eugene-oshaughnessy",
     "age": "15",
     "address": "York St",
     "text": "Living on York St; in school",
-    "source": "1910 Census",
-    "place_id": "york-street-newport"
-   },
-   {
-    "id": "peter-oshaughnessy",
-    "age": "62",
-    "address": "York St, ownes home, no mortgage",
-    "text": "York St, ownes home, no mortgage; Distiller, employeer",
     "source": "1910 Census",
     "place_id": "york-street-newport"
    },
@@ -26618,6 +28233,7 @@
    },
    {
     "id": "mayme-schmidt-meyer",
+    "text": "Listed in the 1910 census",
     "source": "1910 Census"
    },
    {
@@ -26661,6 +28277,14 @@
     "place_id": "oxford-ave-110-terrace-park"
    },
    {
+    "id": "james-p-tocher",
+    "age": "47",
+    "address": "207 E 5th St, Lexington",
+    "text": "Living at 207 E 5th St, Lexington; owns home, no mortgage; occupation - freight agent, railroad",
+    "source": "1920 Census",
+    "place_id": "fifth-street-lexington"
+   },
+   {
     "id": "william-h-wenning",
     "age": "69",
     "address": "3466 Cornell Place",
@@ -26683,6 +28307,30 @@
     "text": "5449 Hamilton Avenue with a housekeeper; home rented; retired",
     "source": "1920 Census",
     "place_id": "hamilton-ave-5449"
+   },
+   {
+    "id": "william-peter-oshaughnessy",
+    "age": "32",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; owns house, no mortgage; yeast maker at the distillery, salary employee",
+    "source": "1920 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "marie-celeste-oshaughnessy",
+    "age": "4",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1920 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "william-peter-oshaughnessy-ii",
+    "age": "<1",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1920 Census",
+    "place_id": "oakey-ave"
    },
    {
     "id": "clara-schmidt-kiefer",
@@ -26709,6 +28357,30 @@
     "place_id": "morris-ave-athens"
    },
    {
+    "id": "eugene-oshaughnessy",
+    "age": "25",
+    "address": "663 Ridge Ave",
+    "text": "Living at 663 Ridge Ave; owns house, no mortgage; manufacturer, distilling and chemicals, working for himself",
+    "source": "1920 Census",
+    "place_id": "ridge-ave-663"
+   },
+   {
+    "id": "florence-semrad-oshaughnessy",
+    "age": "24",
+    "address": "663 Ridge Ave",
+    "text": "Living at 663 Ridge Ave; 1 kid at home (Robert, 1)",
+    "source": "1920 Census",
+    "place_id": "ridge-ave-663"
+   },
+   {
+    "id": "peter-oshaughnessy",
+    "age": "75",
+    "address": "835 York St",
+    "text": "835 York St, owns home, no mortgage; not working. The census gives his age as 73",
+    "source": "1920 Census",
+    "place_id": "york-street-835"
+   },
+   {
     "id": "eleanor-wenning-davies",
     "age": "26",
     "address": "Cornell Place",
@@ -26723,22 +28395,6 @@
     "text": "Cornell Place living w/ parents; no occupation",
     "source": "1920 Census",
     "place_id": "cornell-place-3466"
-   },
-   {
-    "id": "eugene-oshaughnessy",
-    "age": "25",
-    "address": "Dedge Ave",
-    "text": "Living on Dedge Ave, owns house, no mortgage; manfacturing, chemical distilling",
-    "source": "1920 Census",
-    "place_id": "dedge-ave-663"
-   },
-   {
-    "id": "james-p-tocher",
-    "age": "47",
-    "address": "E 5th St",
-    "text": "Living on E 5th St, owns home, no mortgage; occupation - freight agent, railroad",
-    "source": "1920 Census",
-    "place_id": "fifth-street-lexington"
    },
    {
     "id": "mary-oshaughnessy-tocher",
@@ -26797,30 +28453,6 @@
     "place_id": "morris-ave-athens"
    },
    {
-    "id": "william-peter-oshaughnessy",
-    "age": "32",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave, owns house, no mortgage; castmaker distillery, salary employee",
-    "source": "1920 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "marie-celeste-oshaughnessy",
-    "age": "4",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1920 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "william-peter-oshaughnessy-ii",
-    "age": "<1",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1920 Census",
-    "place_id": "oakey-ave"
-   },
-   {
     "id": "rosemary-oshaughnessy-schmidt",
     "age": "2",
     "address": "Oakey Ave",
@@ -26833,6 +28465,14 @@
     "age": "79",
     "address": "Riddle Rd w/ wife & Elizabeth + George, Cecelia & Elenora (age 3) Tobin",
     "text": "Riddle Rd w/ wife & Elizabeth + George, Cecelia & Elenora (age 3) Tobin, owns house, free; no occupation",
+    "source": "1920 Census",
+    "place_id": "riddle-road"
+   },
+   {
+    "id": "cecilia-schmidt-tobin",
+    "age": "31",
+    "address": "Riddle Road",
+    "text": "Riddle Road; living w/ parents, sister, husband & daughter",
     "source": "1920 Census",
     "place_id": "riddle-road"
    },
@@ -26852,14 +28492,6 @@
     "place_id": "riddle-road"
    },
    {
-    "id": "peter-oshaughnessy",
-    "age": "75",
-    "address": "York St",
-    "text": "York St; unemployeed",
-    "source": "US Census",
-    "place_id": "york-street-newport"
-   },
-   {
     "id": "rita-oshaughnessy",
     "age": "39",
     "address": "York St",
@@ -26876,11 +28508,6 @@
    {
     "id": "lillian-schmidt",
     "text": "Listed on census as \"Elizabeth\"; living w/ parents, Cecilia & family",
-    "source": "1920 Census"
-   },
-   {
-    "id": "cecilia-schmidt-tobin",
-    "age": "31",
     "source": "1920 Census"
    },
    {
@@ -26922,6 +28549,14 @@
   ],
   "1930": [
    {
+    "id": "eugene-oshaughnessy",
+    "age": "35",
+    "address": "141 Ridge Ave",
+    "text": "Living at 141 Ridge Ave; owns home, no mortgage, home value $25,000, has radio set; vice president, alcohol distillery; veteran of the World War",
+    "source": "1930 Census",
+    "place_id": "ridge-ave-141"
+   },
+   {
     "id": "fr-robert-schmidt-sj",
     "age": "21",
     "address": "1577 Elizabeth Place",
@@ -26936,6 +28571,54 @@
     "text": "3466 Cornell Place; owns home, no mortgage, home value $15,000; owns a radio set; occupation - physician surgeon; 3 kids at home (Theo, Laura, Elenor) + 1 servant",
     "source": "1930 Census",
     "place_id": "cornell-place-3466"
+   },
+   {
+    "id": "victor-oshaughnessy",
+    "age": "54",
+    "address": "545 Ridge Ave",
+    "text": "Living at 545 Ridge Ave; owns home, home value $60,000; has radio set; President alcohol distilling",
+    "source": "1930 Census",
+    "place_id": "ridge-ave-545"
+   },
+   {
+    "id": "william-peter-oshaughnessy",
+    "age": "42",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran",
+    "source": "1930 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "marie-celeste-oshaughnessy",
+    "age": "14",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1930 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "william-peter-oshaughnessy-ii",
+    "age": "11",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1930 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "lawrence-oshaughnessy",
+    "age": "9",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1930 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "donald-oshaughnessy",
+    "age": "16",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave",
+    "source": "1930 Census",
+    "place_id": "oakey-ave"
    },
    {
     "id": "clara-schmidt-kiefer",
@@ -27001,16 +28684,16 @@
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "dr-richard-schmidt",
-    "age": "12",
+    "id": "thomas-j-schmidt",
+    "age": "15",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; in school",
     "source": "1930 Census",
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "thomas-j-schmidt",
-    "age": "15",
+    "id": "dr-richard-schmidt",
+    "age": "12",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; in school",
     "source": "1930 Census",
@@ -27057,46 +28740,6 @@
     "place_id": "oak-crest-evanston"
    },
    {
-    "id": "william-peter-oshaughnessy",
-    "age": "42",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave, owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran",
-    "source": "1930 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "marie-celeste-oshaughnessy",
-    "age": "14",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1930 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "william-peter-oshaughnessy-ii",
-    "age": "11",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1930 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "lawrence-oshaughnessy",
-    "age": "9",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1930 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "donald-oshaughnessy",
-    "age": "16",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave",
-    "source": "1930 Census",
-    "place_id": "oakey-ave"
-   },
-   {
     "id": "rosemary-oshaughnessy-schmidt",
     "age": "13",
     "address": "Oakey Ave",
@@ -27136,26 +28779,17 @@
     "place_id": "riddle-road"
    },
    {
-    "id": "victor-oshaughnessy",
-    "age": "54",
-    "address": "Ridge Ave",
-    "text": "Living on Ridge Ave; owns home, home valve $60,000; has radio set; President alcohol distilling",
-    "source": "1930 Census",
-    "place_id": "ridge-ave-lawrenceburg"
-   },
-   {
-    "id": "eugene-oshaughnessy",
-    "age": "35",
-    "address": "Ridge Ave",
-    "text": "Living on Ridge Ave, owns home, no mortgage, home value $25,000, has radio set; acholol distilling; veteran of WW",
-    "source": "1930 Census",
-    "place_id": "ridge-ave-lawrenceburg"
+    "id": "agnes-haverscek-oshaughnessy",
+    "age": "33",
+    "address": "Ridge Avenue, Lawrenceburg w/ husband, Victor",
+    "text": "Living on Ridge Avenue, Lawrenceburg w/ husband, Victor",
+    "source": "1930 Census"
    },
    {
     "id": "mother-celeste-oshaughnessy",
     "age": "48",
     "address": "St. Anne's Convent",
-    "text": "Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - Conservation service",
+    "text": "Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - consecrated service",
     "source": "1930 Census",
     "place_id": "st-annes-convent"
    },
@@ -27163,11 +28797,6 @@
     "id": "lillian-schmidt",
     "age": "50",
     "text": "Listed as \"Elizabeth\" on census; living w/ mother, Cecilia & neice",
-    "source": "1930 Census"
-   },
-   {
-    "id": "agnes-haverscek-oshaughnessy",
-    "age": "33",
     "source": "1930 Census"
    },
    {
@@ -27197,12 +28826,76 @@
   ],
   "1940": [
    {
+    "id": "eugene-oshaughnessy",
+    "age": "46",
+    "address": "141 Ridge Ave",
+    "text": "Living at 141 Ridge Ave; owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000",
+    "source": "1940 Census",
+    "place_id": "ridge-ave-141"
+   },
+   {
     "id": "dr-theodore-wenning",
     "age": "55",
     "address": "3466 Cornell Place",
-    "text": "3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939",
+    "text": "3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939; no salary, but had other income",
     "source": "1940 Census",
     "place_id": "cornell-place-3466"
+   },
+   {
+    "id": "victor-oshaughnessy",
+    "age": "64",
+    "address": "545 Ridge Ave",
+    "text": "Living at 545 Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000",
+    "source": "1940 Census",
+    "place_id": "ridge-ave-545"
+   },
+   {
+    "id": "william-peter-oshaughnessy",
+    "age": "53",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "marie-celeste-oshaughnessy",
+    "age": "24",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "rosemary-oshaughnessy-schmidt",
+    "age": "23",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "william-peter-oshaughnessy-ii",
+    "age": "21",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; completed 4 yrs high school, currently in school",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "lawrence-oshaughnessy",
+    "age": "19",
+    "address": "55 Oakey Ave",
+    "text": "Living at 55 Oakey Ave; completed 4 yrs high school, currently in school",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
+   },
+   {
+    "id": "donald-oshaughnessy",
+    "age": "16",
+    "address": "55 Oakey Ave, completed 2 yrs high school, currently attending school",
+    "text": "Living at 55 Oakey Ave, completed 2 yrs high school, currently attending school",
+    "source": "1940 Census",
+    "place_id": "oakey-ave"
    },
    {
     "id": "clara-schmidt-kiefer",
@@ -27223,7 +28916,7 @@
     "id": "florence-semrad-oshaughnessy",
     "age": "45",
     "address": "Completed 2 yrs of college",
-    "text": "Completed 2 yrs of college; son still at home in college; 2 Negro servants (woman just started, man servant $700 for 49 wks)",
+    "text": "Completed 2 yrs of college; son still at home in college; 2 Negro servants (woman just started, man servant $700 for 35 wks)",
     "source": "1940 Census"
    },
    {
@@ -27267,18 +28960,18 @@
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "dr-richard-schmidt",
-    "age": "22",
-    "address": "Elizabeth Place",
-    "text": "Elizabeth Place; In school; highest grade completed - college 3yr; no job listed, worked 6 wks in 1939; income $27",
-    "source": "1940 Census",
-    "place_id": "elizabeth-place-1577"
-   },
-   {
     "id": "thomas-j-schmidt",
     "age": "24",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; highest grade completed college 5yr; Executive, Ice Cream Co, Private work, 52 hrs/wk, worked 52 wks in 1939; Income $1,500",
+    "source": "1940 Census",
+    "place_id": "elizabeth-place-1577"
+   },
+   {
+    "id": "dr-richard-schmidt",
+    "age": "22",
+    "address": "Elizabeth Place",
+    "text": "Elizabeth Place; In school; highest grade completed - college 3yr; no job listed, worked 6 wks in 1939; income $27",
     "source": "1940 Census",
     "place_id": "elizabeth-place-1577"
    },
@@ -27298,54 +28991,6 @@
     "source": "1940 Census"
    },
    {
-    "id": "william-peter-oshaughnessy",
-    "age": "53",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "marie-celeste-oshaughnessy",
-    "age": "24",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "william-peter-oshaughnessy-ii",
-    "age": "21",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave; completed 4 yrs high school, currently in school",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "lawrence-oshaughnessy",
-    "age": "19",
-    "address": "Oake Ave",
-    "text": "Living on Oake Ave; completed 4 yrs high school, currently in school",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "donald-oshaughnessy",
-    "age": "16",
-    "address": "Oake Ave, completed 2 yrs high school, currently attending school",
-    "text": "Living on Oake Ave, completed 2 yrs high school, currently attending school",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
-    "id": "rosemary-oshaughnessy-schmidt",
-    "age": "23",
-    "address": "Oake7 Ave",
-    "text": "Living on Oake7 Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277",
-    "source": "1940 Census",
-    "place_id": "oakey-ave"
-   },
-   {
     "id": "william-anthony-meyer",
     "address": "Riddle Road",
     "text": "Living on Riddle Road; home value $7,500; works as an organist, 52 wks/year; income $1,000/yr; highest grade completed - 3yrs college",
@@ -27361,20 +29006,11 @@
     "place_id": "riddle-road"
    },
    {
-    "id": "victor-oshaughnessy",
-    "age": "64",
-    "address": "Ridge Ave",
-    "text": "Living on Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000",
-    "source": "1940 Census",
-    "place_id": "ridge-ave-lawrenceburg"
-   },
-   {
-    "id": "eugene-oshaughnessy",
-    "age": "46",
-    "address": "Ridge Ave",
-    "text": "Living on Ridge Ave, owns home, home value $15,000; completed 4yr college; owner, whisky distilling, salary $5,000",
-    "source": "1940 Census",
-    "place_id": "ridge-ave-lawrenceburg"
+    "id": "agnes-haverscek-oshaughnessy",
+    "age": "43",
+    "address": "Ridge Avenue, Lawrenceburg w/ husband, Victor",
+    "text": "Living on Ridge Avenue, Lawrenceburg w/ husband, Victor",
+    "source": "1940 Census"
    },
    {
     "id": "mother-celeste-oshaughnessy",
@@ -27393,11 +29029,6 @@
     "place_id": "west-baden-college"
    },
    {
-    "id": "agnes-haverscek-oshaughnessy",
-    "age": "43",
-    "source": "1940 Census"
-   },
-   {
     "id": "samuel-ogden-bates",
     "age": "56",
     "text": "Owns home, home value $10,000; highest grade completed - 4y college; employed as Judge - Probate Court; government work, worked 52 wks, pay $5,000",
@@ -27412,6 +29043,14 @@
   ],
   "1950": [
    {
+    "id": "thomas-j-schmidt",
+    "age": "36",
+    "address": "1047 Kries Lane",
+    "text": "1047 Kries Lane; treasurer - Ice cream mfg; working 60h/wk",
+    "source": "1950 Census",
+    "place_id": "kreis-lane-1047"
+   },
+   {
     "id": "rosemary-oshaughnessy-schmidt",
     "age": "32",
     "address": "1047 Kries Lane",
@@ -27420,12 +29059,36 @@
     "place_id": "kreis-lane-1047"
    },
    {
-    "id": "thomas-j-schmidt",
-    "age": "36",
-    "address": "1047 Kries Lane",
-    "text": "1047 Kries Lane; treasurer - Ice cream mfg; working 60h/wk",
+    "id": "eugene-oshaughnessy",
+    "age": "55",
+    "address": "141 Ridge Ave",
+    "text": "141 Ridge Ave; works 40h/wk, sales manager, distilling",
     "source": "1950 Census",
-    "place_id": "kreis-lane-1047"
+    "place_id": "ridge-ave-141"
+   },
+   {
+    "id": "victor-oshaughnessy",
+    "age": "74",
+    "address": "545 Ridge Ave",
+    "text": "Living at 545 Ridge Ave; works 48 hours a week, administrator, distilled spirits",
+    "source": "1950 Census",
+    "place_id": "ridge-ave-545"
+   },
+   {
+    "id": "marie-agatha-uihlein-oshaughnessy",
+    "age": "59",
+    "address": "555 Oakey Ave, Greendale",
+    "text": "Living at 555 Oakey Ave, Greendale; widowed, keeping house with her daughter Marie Celeste",
+    "source": "1950 Census",
+    "place_id": "oakey-ave-555"
+   },
+   {
+    "id": "marie-celeste-oshaughnessy",
+    "age": "34",
+    "address": "555 Oakey Ave, Greendale, with her mother",
+    "text": "Living at 555 Oakey Ave, Greendale, with her mother; keeping house",
+    "source": "1950 Census",
+    "place_id": "oakey-ave-555"
    },
    {
     "id": "clara-schmidt-kiefer",
@@ -27529,22 +29192,6 @@
     "text": "Living on Riddle Road w/ husband & daughter (Mary)",
     "source": "1950 Census",
     "place_id": "riddle-road"
-   },
-   {
-    "id": "victor-oshaughnessy",
-    "age": "74",
-    "address": "Ridge Ave",
-    "text": "Living on Ridge Ave; works 48hr/wk, adminstrator distilled spirits",
-    "source": "1950 Census",
-    "place_id": "ridge-ave-lawrenceburg"
-   },
-   {
-    "id": "eugene-oshaughnessy",
-    "age": "55",
-    "address": "Ridge Ave",
-    "text": "Ridge Ave; works 40h/wk, sales manager, distilling",
-    "source": "1950 Census",
-    "place_id": "ridge-ave-lawrenceburg"
    },
    {
     "id": "mother-celeste-oshaughnessy",
@@ -28414,8 +30061,10 @@
     }
    ],
    "marriage": {
-    "date": "1850",
-    "source": "Family tree (raw inputs, 2026-12-19)",
+    "date": "1850-05-16",
+    "place": "Dromersheim, Germany",
+    "source": "Marriage record, Dromersheim",
+    "place_id": "town-dromersheim",
     "url": "https://www.findagrave.com/memorial/129228123",
     "links": [
      {
@@ -28569,7 +30218,13 @@
     {
      "id": "wilhelm-wenning"
     }
-   ]
+   ],
+   "marriage": {
+    "date": "1806",
+    "place": "St. Johannes Church, Altenberge, Westfalen",
+    "source": "Marriage record, Altenberge",
+    "place_id": "town-altenberge"
+   }
   },
   {
    "id": "f-johann-heinrich-goas+margaret-kohrs-goas",
@@ -29212,8 +30867,7 @@
    "target_precision": "address",
    "geocode_query": "1569 Carr Ave, Memphis, TN",
    "raw_names": [
-    "1569 Carr Ave, Memphis, TN",
-    "1569 (No Street listed), Memphis"
+    "1569 Carr Ave, Memphis, TN"
    ],
    "people": [
     {
@@ -29225,6 +30879,11 @@
      "id": "rosalia-oshaughnessy-bates",
      "role": "residence",
      "when": "1940"
+    },
+    {
+     "id": "rosalia-oshaughnessy-bates",
+     "role": "residence",
+     "when": "1950"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -29441,6 +31100,102 @@
     }
    ],
    "geonote": "The 1850 to 1870 censuses numbered the households, not the street addresses."
+  },
+  {
+   "id": "cleinview-ave-2706",
+   "name": "2706 Cleinview Avenue, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.128124,
+   "lng": -84.473897,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "2706 Cleinview Ave, Cincinnati, OH",
+   "raw_names": [
+    "2706 Cleinview Avenue, Cincinnati"
+   ],
+   "people": [
+    {
+     "id": "julius-uihlein-i",
+     "role": "residence",
+     "when": "1920"
+    },
+    {
+     "id": "euphronia-rose-uihlein",
+     "role": "residence",
+     "when": "1920"
+    },
+    {
+     "id": "h-calmer-uihlein",
+     "role": "residence",
+     "when": "1920"
+    },
+    {
+     "id": "robert-f-uihlein",
+     "role": "residence",
+     "when": "1920"
+    },
+    {
+     "id": "rose-uihlein-eckert",
+     "role": "residence",
+     "when": "1920"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
+  },
+  {
+   "id": "cleinview-ave-2709",
+   "name": "2709 Cleinview Avenue, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.128217,
+   "lng": -84.474037,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "2709 Cleinview Ave, Cincinnati, OH",
+   "raw_names": [
+    "2709 Cleinview Avenue, Cincinnati"
+   ],
+   "people": [
+    {
+     "id": "marie-agatha-uihlein-oshaughnessy",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "julius-uihlein-i",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "euphronia-rose-uihlein",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "julius-uihlein-ii",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "h-calmer-uihlein",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "robert-f-uihlein",
+     "role": "residence",
+     "when": "1900"
+    },
+    {
+     "id": "rose-uihlein-eckert",
+     "role": "residence",
+     "when": "1900"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "cornell-place-3466",
@@ -29692,34 +31447,6 @@
    "geocoder_match": "835 DAYTON ST, CINCINNATI, OH, 45214"
   },
   {
-   "id": "dedge-ave-663",
-   "name": "663 Dedge Ave, Lawrenceburg, IN",
-   "kind": "residence",
-   "area": "Lawrenceburg, IN",
-   "lat": 39.0909,
-   "lng": -84.8499,
-   "precision": "town",
-   "target_precision": "town",
-   "note": "No \"Dedge Ave\" found in Lawrenceburg today; may be a misreading of the census.",
-   "raw_names": [
-    "663 Dedge Ave, Lawrenceburg",
-    "Dedge Ave"
-   ],
-   "people": [
-    {
-     "id": "eugene-oshaughnessy",
-     "role": "residence",
-     "when": "1920"
-    },
-    {
-     "id": "eugene-oshaughnessy",
-     "role": "census",
-     "when": "1920"
-    }
-   ],
-   "geonote": "This street could not be found on today's maps; the census spelling may be misread."
-  },
-  {
    "id": "earlsview-court-3845",
    "name": "3845 Earlsview Court, Cincinnati",
    "kind": "residence",
@@ -29852,16 +31579,16 @@
   },
   {
    "id": "elm-street-lawrenceburg",
-   "name": "Elm Street, Lawrenceburg, IN",
+   "name": "132 Elm Street, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.096174,
-   "lng": -84.848646,
-   "precision": "street",
-   "target_precision": "street",
-   "geocode_query": "Elm St, Lawrenceburg, IN",
+   "lat": 39.094225,
+   "lng": -84.846097,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "132 Elm St, Lawrenceburg, IN",
    "raw_names": [
-    "Elm St, Lawrenceburg"
+    "132 Elm St, Lawrenceburg, the home of Kate Roberts"
    ],
    "people": [
     {
@@ -29870,9 +31597,8 @@
      "when": "1910"
     }
    ],
-   "geocoder": "OpenStreetMap Nominatim",
-   "geocoder_match": "Elm Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 41080, United States",
-   "geo": "osm"
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "evanswood-place-621",
@@ -29923,25 +31649,24 @@
   },
   {
    "id": "fifth-street-lexington",
-   "name": "207 5th Street, Lexington, KY",
+   "name": "207 East 5th Street, Lexington, KY",
    "kind": "residence",
    "area": "Lexington, KY",
-   "lat": 38.05207,
-   "lng": -84.487959,
-   "precision": "street",
-   "target_precision": "street",
-   "geocode_query": "E 5th St, Lexington, KY",
+   "lat": 38.050824,
+   "lng": -84.486582,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "207 E 5th St, Lexington, KY",
    "raw_names": [
-    "207 5th Street, Lexington",
+    "207 East 5th Street, Lexington",
     "E 5th St, Lexington, Ky",
-    "5th St, Lexington",
-    "E 5th St"
+    "207 E 5th St, Lexington"
    ],
    "people": [
     {
      "id": "mary-oshaughnessy-tocher",
      "role": "residence",
-     "when": "1910"
+     "when": "1910/1920"
     },
     {
      "id": "mary-oshaughnessy-tocher",
@@ -29959,7 +31684,6 @@
      "when": "1920"
     }
    ],
-   "geonote": "The records don't say whether this was East or West Fifth Street; pinned between the two.",
    "geocoder": "US Census geocoder",
    "geocoder_match": "checked by hand"
   },
@@ -30634,7 +32358,7 @@
    "raw_names": [
     "1329 Linn St., Cincinnati, OH",
     "1329 Linn Street, CIncinnati",
-    "1329 Sinn Street"
+    "1329 Linn Street"
    ],
    "people": [
     {
@@ -30785,24 +32509,30 @@
    "name": "Mary Street, Lawrenceburg, IN",
    "kind": "residence",
    "area": "Lawrenceburg, IN",
-   "lat": 39.091448,
-   "lng": -84.849574,
-   "precision": "street",
+   "lat": 39.091439,
+   "lng": -84.849467,
+   "precision": "address",
    "target_precision": "street",
    "geocode_query": "Mary St, Lawrenceburg, IN",
    "raw_names": [
-    "Mary Street, Lawrenceburg"
+    "Mary Street, Lawrenceburg",
+    "134 Mary Street, Lawrenceburg"
    ],
    "people": [
     {
      "id": "victor-oshaughnessy",
      "role": "residence",
      "when": "1921"
+    },
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "residence",
+     "when": "1917"
     }
    ],
-   "geocoder": "OpenStreetMap Nominatim",
-   "geocoder_match": "Mary Street, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
-   "geo": "osm"
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand",
+   "geonote": "Pinned at number 134, Eugene O'Shaughnessy's address in 1917."
   },
   {
    "id": "mason-road-5100",
@@ -31060,6 +32790,59 @@
      "when": "1950"
     }
    ]
+  },
+  {
+   "id": "moorman-ave-2531",
+   "name": "2531 Moorman Avenue, Cincinnati",
+   "kind": "residence",
+   "area": "Cincinnati, OH",
+   "lat": 39.125513,
+   "lng": -84.476716,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "2531 Moorman Ave, Cincinnati, OH",
+   "raw_names": [
+    "2531 Moorman Avenue, Cincinnati"
+   ],
+   "people": [
+    {
+     "id": "marie-agatha-uihlein-oshaughnessy",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "julius-uihlein-i",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "euphronia-rose-uihlein",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "julius-uihlein-ii",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "h-calmer-uihlein",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "robert-f-uihlein",
+     "role": "residence",
+     "when": "1910"
+    },
+    {
+     "id": "rose-uihlein-eckert",
+     "role": "residence",
+     "when": "1910"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "morris-ave-athens",
@@ -31326,20 +33109,19 @@
   },
   {
    "id": "oakey-ave",
-   "name": "Oakey Avenue, Lawrenceburg, IN",
+   "name": "55 Oakey Avenue, Greendale, IN",
    "kind": "residence",
-   "area": "Lawrenceburg, IN",
-   "lat": 39.112283,
-   "lng": -84.863072,
-   "precision": "street",
-   "target_precision": "street",
-   "geocode_query": "Oakey Ave, Lawrenceburg, IN",
+   "area": "Greendale, IN",
+   "lat": 39.112231,
+   "lng": -84.860283,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "55 Oakey Ave, Lawrenceburg, IN",
    "note": "William Peter and Marie O'Shaughnessy's home (1920-1940s); Rosemary grew up here. W.P. II lived at 55 Oakey Ave in 1949.",
    "raw_names": [
-    "Oake Ave",
+    "55 Oakey Ave",
     "Oakey Ave",
-    "Oake7 Ave",
-    "Oake Ave, completed 2 yrs high school, currently attending school"
+    "55 Oakey Ave, completed 2 yrs high school, currently attending school"
    ],
    "people": [
     {
@@ -31423,9 +33205,38 @@
      "when": "1940"
     }
    ],
-   "geocoder": "OpenStreetMap Nominatim",
-   "geocoder_match": "Oakey Avenue, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
-   "geo": "osm"
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
+  },
+  {
+   "id": "oakey-ave-555",
+   "name": "555 Oakey Avenue, Greendale, IN",
+   "kind": "residence",
+   "area": "Greendale, IN",
+   "lat": 39.112283,
+   "lng": -84.863072,
+   "precision": "street",
+   "target_precision": "street",
+   "geocode_query": "Oakey Ave, Lawrenceburg, IN",
+   "raw_names": [
+    "555 Oakey Ave, Greendale",
+    "555 Oakey Ave, Greendale, with her mother"
+   ],
+   "people": [
+    {
+     "id": "marie-agatha-uihlein-oshaughnessy",
+     "role": "census",
+     "when": "1950"
+    },
+    {
+     "id": "marie-celeste-oshaughnessy",
+     "role": "census",
+     "when": "1950"
+    }
+   ],
+   "geonote": "Number 555 isn't on today's maps, so the pin marks the street.",
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
   },
   {
    "id": "observatory-ave-3044",
@@ -31924,7 +33735,7 @@
   },
   {
    "id": "ridge-ave-141",
-   "name": "141 Ridge Ave, Lawrenceburg, IN",
+   "name": "141 Ridge Ave, Greendale, IN",
    "kind": "residence",
    "area": "Greendale, IN",
    "lat": 39.103072,
@@ -31933,13 +33744,29 @@
    "target_precision": "address",
    "geocode_query": "141 Ridge Ave, Greendale, IN",
    "raw_names": [
-    "141 Ridge Ave, Lawrenceburg"
+    "141 Ridge Ave, Lawrenceburg",
+    "141 Ridge Ave"
    ],
    "people": [
     {
      "id": "eugene-oshaughnessy",
      "role": "residence",
      "when": "1930"
+    },
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "census",
+     "when": "1930"
+    },
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "census",
+     "when": "1940"
+    },
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "census",
+     "when": "1950"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -31956,13 +33783,29 @@
    "target_precision": "address",
    "geocode_query": "545 Ridge Ave, Greendale, IN",
    "raw_names": [
-    "545 Ridge Ave, Lawrenceburg"
+    "545 Ridge Ave, Lawrenceburg",
+    "545 Ridge Ave"
    ],
    "people": [
     {
      "id": "victor-oshaughnessy",
      "role": "residence",
      "when": "1926"
+    },
+    {
+     "id": "victor-oshaughnessy",
+     "role": "census",
+     "when": "1930"
+    },
+    {
+     "id": "victor-oshaughnessy",
+     "role": "census",
+     "when": "1940"
+    },
+    {
+     "id": "victor-oshaughnessy",
+     "role": "census",
+     "when": "1950"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -31992,6 +33835,40 @@
    "geocoder_match": "6201 RIDGE AVE, CINCINNATI, OH, 45213"
   },
   {
+   "id": "ridge-ave-663",
+   "name": "663 Ridge Ave, Greendale, IN",
+   "kind": "residence",
+   "area": "Greendale, IN",
+   "lat": 39.113497,
+   "lng": -84.857886,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "663 Ridge Ave, Greendale, IN",
+   "raw_names": [
+    "663 Ridge Ave, Greendale",
+    "663 Ridge Ave"
+   ],
+   "people": [
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "residence",
+     "when": "1920"
+    },
+    {
+     "id": "eugene-oshaughnessy",
+     "role": "census",
+     "when": "1920"
+    },
+    {
+     "id": "florence-semrad-oshaughnessy",
+     "role": "census",
+     "when": "1920"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
+  },
+  {
    "id": "ridge-ave-703",
    "name": "703 Ridge Ave, Lawrenceburg, IN",
    "kind": "residence",
@@ -32013,56 +33890,6 @@
    ],
    "geocoder": "US Census geocoder",
    "geocoder_match": "703 RIDGE AVE, GREENDALE, IN, 47025"
-  },
-  {
-   "id": "ridge-ave-lawrenceburg",
-   "name": "Ridge Avenue, Greendale/Lawrenceburg, IN",
-   "kind": "residence",
-   "area": "Greendale, IN",
-   "lat": 39.118979,
-   "lng": -84.855948,
-   "precision": "street",
-   "target_precision": "street",
-   "geocode_query": "Ridge Ave, Greendale, IN",
-   "note": "Victor (545) and Eugene (141, 703) O'Shaughnessy's homes.",
-   "raw_names": [
-    "Ridge Ave"
-   ],
-   "people": [
-    {
-     "id": "victor-oshaughnessy",
-     "role": "census",
-     "when": "1930"
-    },
-    {
-     "id": "victor-oshaughnessy",
-     "role": "census",
-     "when": "1940"
-    },
-    {
-     "id": "victor-oshaughnessy",
-     "role": "census",
-     "when": "1950"
-    },
-    {
-     "id": "eugene-oshaughnessy",
-     "role": "census",
-     "when": "1930"
-    },
-    {
-     "id": "eugene-oshaughnessy",
-     "role": "census",
-     "when": "1940"
-    },
-    {
-     "id": "eugene-oshaughnessy",
-     "role": "census",
-     "when": "1950"
-    }
-   ],
-   "geocoder": "OpenStreetMap Nominatim",
-   "geocoder_match": "Ridge Avenue, Homestead, Greendale, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
-   "geo": "osm"
   },
   {
    "id": "rogers-park-place-6265",
@@ -33026,13 +34853,24 @@
    "precision": "town",
    "target_precision": "town",
    "raw_names": [
-    "Westfalen, Prussia"
+    "Westfalen, Prussia",
+    "St. Johannes Church, Altenberge, Westfalen"
    ],
    "people": [
     {
      "id": "wilhelm-wenning",
      "role": "birth",
      "when": "1822-06-05"
+    },
+    {
+     "id": "nicolaus-wenning",
+     "role": "marriage",
+     "when": "1806"
+    },
+    {
+     "id": "gertrudis-hillebrand-wenning",
+     "role": "marriage",
+     "when": "1806"
     }
    ]
   },
@@ -33278,6 +35116,16 @@
      "id": "capt-leo-uihlein",
      "role": "birth",
      "when": "1853-02-22"
+    },
+    {
+     "id": "philippus-uihlein",
+     "role": "marriage",
+     "when": "1850-05-16"
+    },
+    {
+     "id": "mariae-c-thoully-uihlein",
+     "role": "marriage",
+     "when": "1850-05-16"
     }
    ]
   },
@@ -33822,8 +35670,7 @@
    "people": [
     {
      "id": "rosalia-oshaughnessy-bates",
-     "role": "residence",
-     "when": "1950"
+     "role": "residence"
     }
    ],
    "geocoder": "OpenStreetMap Nominatim",
@@ -33841,14 +35688,30 @@
    "target_precision": "address",
    "geocode_query": "704 Wakefield Dr, Cincinnati, OH",
    "raw_names": [
+    "704 Wakefield Drive, Cincinnati",
     "704 Wakefield Dr"
    ],
    "people": [
+    {
+     "id": "julius-uihlein-i",
+     "role": "residence",
+     "when": "1930/1944"
+    },
     {
      "id": "euphronia-rose-uihlein",
      "role": "residence",
      "when": "1930/1934",
      "when_estimated": true
+    },
+    {
+     "id": "h-calmer-uihlein",
+     "role": "residence",
+     "when": "1930/1940"
+    },
+    {
+     "id": "robert-f-uihlein",
+     "role": "residence",
+     "when": "1930/1940"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -33998,8 +35861,8 @@
    "geocode_query": "835 York St, Newport, KY",
    "raw_names": [
     "835 York Street, Newport KY (built 1874)",
-    "835 York Street, Newport, KY",
-    "835 York St"
+    "835 York St",
+    "835 York Street, Newport, KY"
    ],
    "people": [
     {
@@ -34008,14 +35871,39 @@
      "when": "1900"
     },
     {
+     "id": "peter-oshaughnessy",
+     "role": "census",
+     "when": "1900"
+    },
+    {
+     "id": "peter-oshaughnessy",
+     "role": "census",
+     "when": "1910"
+    },
+    {
+     "id": "peter-oshaughnessy",
+     "role": "census",
+     "when": "1920"
+    },
+    {
      "id": "emma-daly-oshaughnessy",
      "role": "death",
      "when": "1923-07-25"
     },
     {
+     "id": "victor-oshaughnessy",
+     "role": "census",
+     "when": "1900"
+    },
+    {
      "id": "mary-oshaughnessy-tocher",
      "role": "census",
      "when": "1900"
+    },
+    {
+     "id": "william-peter-oshaughnessy",
+     "role": "census",
+     "when": "1910"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -34034,14 +35922,12 @@
    "note": "Peter and Emma O'Shaughnessy's home: 225 York St (1880) and 835 York St (1900-1920, built 1874).",
    "raw_names": [
     "225 York Street, Newport",
-    "York St",
-    "York St, ownes home, no mortgage",
-    "225 York St, Newport",
     "225 York St",
-    "York St, compounder at distillery",
+    "225 York St, Newport",
     "Living 225 York St",
     "York Street",
-    "York St, no longer on school"
+    "York St, no longer on school",
+    "York St"
    ],
    "people": [
     {
@@ -34055,21 +35941,6 @@
      "when": "1880"
     },
     {
-     "id": "peter-oshaughnessy",
-     "role": "census",
-     "when": "1900"
-    },
-    {
-     "id": "peter-oshaughnessy",
-     "role": "census",
-     "when": "1910"
-    },
-    {
-     "id": "peter-oshaughnessy",
-     "role": "census",
-     "when": "1920"
-    },
-    {
      "id": "victor-oshaughnessy",
      "role": "residence",
      "when": "1880"
@@ -34078,11 +35949,6 @@
      "id": "victor-oshaughnessy",
      "role": "census",
      "when": "1880"
-    },
-    {
-     "id": "victor-oshaughnessy",
-     "role": "census",
-     "when": "1900"
     },
     {
      "id": "mary-oshaughnessy-tocher",
@@ -34129,11 +35995,6 @@
      "id": "william-peter-oshaughnessy",
      "role": "census",
      "when": "1900"
-    },
-    {
-     "id": "william-peter-oshaughnessy",
-     "role": "census",
-     "when": "1910"
     },
     {
      "id": "eugene-oshaughnessy",

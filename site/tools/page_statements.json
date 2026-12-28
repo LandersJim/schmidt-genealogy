@@ -8,7 +8,7 @@
     ],
     "source": "The Jesuits\u2019 list, December 2018",
     "fix_rows": [
-      {"date": "1930", "event": "Living on Oake Ave", "set": {"age": null}},
+      {"date": "1930", "event": "Living at 55 Oakey Ave", "set": {"age": null}},
       {"date": "1931-05", "event": "First Communtion", "set": {"event": "First Communion"}},
       {"date": "1942/1947", "event": "Studying at West Baden", "set": {"date": "1946/1949", "source": "The Dearborn County Register 6/9/1955"}}
     ],

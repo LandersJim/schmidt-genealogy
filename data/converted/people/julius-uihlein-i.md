@@ -52,6 +52,13 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 - Maria O'S
 - Rose Eckert
 
+**Residences**
+
+- 1900 · 2709 Cleinview Avenue, Cincinnati
+- 1910 · 2531 Moorman Avenue, Cincinnati
+- 1920 · 2706 Cleinview Avenue, Cincinnati
+- 1930/1944 · 704 Wakefield Drive, Cincinnati
+
 ## Images
 
 Link strength: **confirmed** = the caption matches a source cited on this page, a label names them, or the image text shows the item is about them (checked by hand); **likely** = from a Word doc about this person, or the person is named in the image text; **uncertain** = needs checking (for example the text names someone who shares this name).
