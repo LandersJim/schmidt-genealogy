@@ -447,7 +447,7 @@ u('wilhelm-wenning', 'elizabeth-goas-wenning',
 u('william-h-wenning', 'fannie-bruhl-wenning',
   ['sylvia-wenning', 'gustav-bruno-wenning', 'elsa-wenning-schmidt', 'myra-wenning', 'dr-theodore-wenning',
    'alma-wenning', 'laura-wenning', 'margarette-wenning', 'eleanor-wenning-davies'],
-  married='1876-01-20', ended='1929-01-11 (her death)',
+  married='1876-01-20', source='The Catholic Telegraph', ended='1929-01-11 (her death)',
   note='Date from Kristen, Dec 2026 (Q14). The 1910 census says married 34 years, which fits.')
 u('eleanor-wenning-davies', 'edward-i-davies', married='1941-05', place='Christ the King Church, Cincinnati, OH',
   source='Cincinnati Post 5/29/1941')
@@ -1074,7 +1074,7 @@ WENNING_FACTS = {
              source='The Catholic Telegraph 10/28/1926, page 16', refs=['cna:TCT19261028-01.1.48']),
     ],
     'william-h-wenning': [
-        dict(date='1921-04-21', text='St. Mary\'s Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup.',
+        dict(date='1921-04-21', text='St. Mary\'s Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup. The Post reported that he was the only physician in the country to serve 50 years on a hospital staff, according to the hospital\'s doctors.',
              source='The Cincinnati Post 4/22/1921'),
     ],
     'laura-wenning': [dict(date='1940-11-07', text='She, Theodore and Eleanor sold the family house at 3466 Cornell Place.', source='Hamilton County property card')],
@@ -1243,3 +1243,8 @@ UPDATES_FACTS = {
 }
 for k, v in UPDATES_FACTS.items():
     FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# From Kristen's updated Schmidt spreadsheet in Drive, compared 28 Dec 2026.
+# ---------------------------------------------------------------------------
+FACTS.setdefault('ted-schmidt', []).append(dict(date='1925', text='Graduated from Athens High School.'))

@@ -45,7 +45,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1870 |  | 21? | Physician, living with parents | 1870 Census |
 | 1871 |  |  | Graudated from Miami Medical College, Cincinati |  |
 | 1871/1935 | 1871 - 1935 |  | Doctor at St. Mary's Hospital, on its staff for 64 years | Cincinnati Post 1/9/1936 |
-| 1876-01-20 | 1/20/1876 | 25 | Married Fannie Bruhl |  |
+| 1876-01-20 | 1/20/1876 | 25 | Married Fannie Bruhl | The Catholic Telegraph |
 | 1876 |  |  | Birth of daughter, Sylvia | 1880 Census |
 | 1879 |  |  | Birth of son, Gustave | 1880 Census |
 | 1880 |  | 30 | 146 Laurel Street, occupation - physician | 1880 Census |
