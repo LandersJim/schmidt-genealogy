@@ -11,7 +11,8 @@ Where the records differ from the document, the timeline follows the records:
  - 1920 home: the census margin says Hamilton Ave beside Theodore's name (Groesbeck Road is the street of the households above him).
  - ages are worked out from his birth date, 12 Nov 1858.
  - the San Francisco to Honolulu trip was in June 1929; the document's 1923 was a slip (Jim, 27 Dec 2026).
- - left out until the family confirms it (open question Q102): the August 1923 voyage from Gdynia to Boston. The Enquirer of 19 Sep 1923 says relatives had last heard from him in Yokohama.
+ - the Gdynia to Boston voyage was in August 1929, as the passenger list shows; the document's 1923 was a slip. Jim sent the list on 27 Dec 2026. It isn't
+   in the document, so images/bruhl-2026-12/bruhl-2026-12-15.png must already be in the converted dir.
 """
 import csv, hashlib, io, json, re, sys, zipfile
 from pathlib import Path
@@ -56,6 +57,9 @@ NEW = [
   '1920 census, Cincinnati, Ward 26. Supplemental entries, 10 February 1920. 5449 Hamilton Ave: Bruhl, Theodore Anthony, head, rents, 61, single, retired; Anna Belle Clark, 53, housekeeper.'),
 ]
 assert sorted(n[0] for n in NEW) == list(range(1, 15))
+SENT = 'sent by Jim, 27 Dec 2026'
+NEW.append((None, 'Passenger list of the City of Fairbury, Gdynia to Boston, August 1929', REC, [THEO],
+  'List of United States citizens. First cabin. S.S. City of Fairbury, sailing from Gdynia, Poland, and Copenhagen Roads, 5 and 6 August 1929, arriving at Boston, Mass., 18 August 1929. Line 3: Bruhl, Theodore, 70, male, single, born Cincinnati, Ohio, 11/12/1858; address 2061 Eastern Ave, Cincinnati, Ohio.'))
 
 ENQ23, SHIP, OBIT = 'The Cincinnati Enquirer 9/19/1923', 'Ship manifest', 'Cincinnati Enquirer 12/15/1936'
 THEO_ROWS = [  # date, as written, age, event, source
@@ -78,6 +82,8 @@ THEO_ROWS = [  # date, as written, age, event, source
  ('1929', '', '70', 'President of Friars Board of Trustees', 'Cincinnati Enquirer 5/14/1929'),
  ('1929-06-14', '6/14/1923', '70', 'Sailed from San Francisco on the ship President Lincoln', SHIP),
  ('1929-06-19', '6/19/1923', '70', 'Arrived in Honolulu, Hawaii', SHIP),
+ ('1929-08-05', '8/5/1929', '70', 'Sailed from Gdynia, Poland, on the ship City of Fairbury, in first cabin. He was one of five Americans on this passenger list and gave his address as 2061 Eastern Avenue, Cincinnati.', SHIP),
+ ('1929-08-18', '8/18/1929', '70', 'Arrived in Boston', SHIP),
  ('1930-09-03', '9/3/1930', '71', 'Sailed from Hamburg, Germany, on the ship Cleveland', SHIP),
  ('1930-09-15', '9/15/1930', '71', 'Arrived in New York', SHIP),
  ('1935', '', '77', 'Moved in with his niece Clara, Mrs. E. A. Dowling, on North Bend Road, about a year before he died', OBIT),
@@ -123,13 +129,14 @@ rows = [r for r in rows if r['doc_slug'] != SLUG]
 fresh = []
 for k, (n, cap, kind, people, text) in enumerate(NEW, 1):
     stem = f'{SLUG}/{SLUG}-{k:02d}'
-    data = z.read(f'word/media/image{n}.png')
+    media = f'word/media/image{n}.png' if n else ''
+    data = z.read(media) if n else (CONV / f'images/{stem}.png').read_bytes()
     (CONV / f'images/{stem}.png').write_bytes(data)
     (CONV / f'ocr/{stem}.txt').write_text(text + '\n')
     w, h = Image.open(io.BytesIO(data)).size
-    fresh.append(dict.fromkeys(fields, '') | dict(source_doc=DOC, doc_slug=SLUG, position=k, file=f'images/{stem}.png',
+    fresh.append(dict.fromkeys(fields, '') | dict(source_doc=DOC if n else SENT, doc_slug=SLUG, position=k, file=f'images/{stem}.png',
         duplicate_of_earlier='False', caption=cap, caption_basis='read from the image and its heading in the doc', kind=kind,
-        ocr_text=f'ocr/{stem}.txt', cropped_in_word='False', width=w, height=h, original_media=f'word/media/image{n}.png',
+        ocr_text=f'ocr/{stem}.txt', cropped_in_word='False', width=w, height=h, original_media=media,
         sha256=hashlib.sha256(data).hexdigest(), people='; '.join(p + ' (confirmed)' for p in people)))
 rows += fresh
 write(mpath, rows, fields)
