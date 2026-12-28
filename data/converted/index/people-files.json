@@ -3666,6 +3666,14 @@
     "caption": "1900 census page, Dr. Gustavus Bruhl and his son Theodore, 1301 John Street, Cincinnati",
     "source_doc": "Bruhl Updates.docx",
     "kind": "record"
+   },
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
    }
   ]
  },
@@ -8786,9 +8794,17 @@
    {
     "file": "images/bruhl-2026-12/bruhl-2026-12-15.png",
     "link": "confirmed",
-    "why": "from Kristen's December 2026 Bruhl document; read from the image",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
     "caption": "Passenger list of the City of Fairbury, Gdynia to Boston, August 1929",
-    "source_doc": "Bruhl Updates.docx",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   },
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
     "kind": "record"
    }
   ]
@@ -10463,6 +10479,104 @@
     "why": "from Kristen's December 2026 Bruhl document; read from the image",
     "caption": "1880 census page, Dr. Gustavus and Magdalena Bruhl, 382 John Street, Cincinnati",
     "source_doc": "Bruhl Updates.docx",
+    "kind": "record"
+   }
+  ]
+ },
+ "johann-peter-bruhl": {
+  "name": "johann-peter-bruhl",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "peter-r-bruehl-sr": {
+  "name": "peter-r-bruehl-sr",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "maria-m-roeder": {
+  "name": "maria-m-roeder",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "johann-peter-bruhl-1727": {
+  "name": "johann-peter-bruhl-1727",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "anna-maria-assmann-bruhl": {
+  "name": "anna-maria-assmann-bruhl",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "johann-bruhl-bruhlhof": {
+  "name": "johann-bruhl-bruhlhof",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
+    "kind": "record"
+   }
+  ]
+ },
+ "maria-stahl-bruhl": {
+  "name": "maria-stahl-bruhl",
+  "has_page": false,
+  "files": [
+   {
+    "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+    "link": "confirmed",
+    "why": "Sent by Jim, 27 Dec 2026; read from the image",
+    "caption": "Brühl family chart, handwritten in German, undated",
+    "source_doc": "Sent by Jim, 27 Dec 2026",
     "kind": "record"
    }
   ]

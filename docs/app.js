@@ -529,7 +529,7 @@ function personHead(p) {
   const intro = [
     parents.length ? `${p.sex === 'F' ? 'Daughter' : p.sex === 'M' ? 'Son' : 'Child'} of ${parents.map(fullName).join(' and ')}` : '',
     ...spouses.map(([s, x]) => `married ${fanName(s)}${x.married ? ' in ' + year(x.married) : ''}`),
-  ].filter(Boolean).join(', ');
+  ].filter(Boolean).join(', ').replace(/^m/, 'M');
   return `<section class="phead band" data-id="${esc(p.id)}">
     ${pt ? `<figure class="portrait" style="margin:0"><img src="${esc(pt.src)}" alt="Portrait of ${esc(fullName(p))}" title="${esc(pt.caption || '')}"></figure>` : `<div class="portrait mono" aria-hidden="true">${esc(initials(p))}</div>`}
     <div>
@@ -550,7 +550,7 @@ function clipsTab(host, p) {
 
 function lifeTab(host, p) {
   const id = p.id, b = year(p.birth?.date), d = year(p.death?.date);
-  const MINY = 1800, MAXY = 2025, pct = y => ((Math.max(MINY, Math.min(MAXY, y)) - MINY) / (MAXY - MINY) * 100).toFixed(1);
+  const MINY = b && b < 1800 ? 1700 : 1800, MAXY = 2025, pct = y => ((Math.max(MINY, Math.min(MAXY, y)) - MINY) / (MAXY - MINY) * 100).toFixed(1);
   const living = b && !d && b >= 1925, endY = d || (living ? MAXY : b + 60);
   const parents = (p.parents || []).map(i => P[i]).filter(Boolean);
   const kids = (p.children || []).map(i => P[i]).filter(Boolean).sort((a, c) => (year(a.birth?.date) || 9999) - (year(c.birth?.date) || 9999));
@@ -578,7 +578,7 @@ function lifeTab(host, p) {
     <div class="pgrid">
     <div>
       ${p.statement ? `<div class="statement">${p.statement.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">Source: ${esc(p.statement_source)}</div></div>` : ''}
-      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1800, 1850, 1900, 1950, 2000].map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
+      ${b ? `<div class="span" role="img" aria-label="Lifespan ${b} to ${d || (living ? 'today' : 'unknown')}"><i class="${d || living ? '' : 'open'}" style="left:${pct(b)}%;width:${(pct(endY) - pct(b)).toFixed(1)}%"></i></div><div class="ticks">${[1700, 1750, 1800, 1850, 1900, 1950, 2000].filter(y => y >= MINY).map(y => `<span style="left:${pct(y)}%">${y}</span>`).join('')}</div>` : ''}
       ${(ls => ls.length ? `<div class="lifesrc">Sources: ${ls.join(' \u00b7 ')}</div>` : '')([['Birth', p.birth], ['Death', p.death]].filter(([, e]) => e?.date && (srcFor(e) || e.clips)).map(([k, e]) => `${k}: ${[srcFor(e), clipLinks(e)].filter(Boolean).join(' \u00b7 ')}`))}
       ${p.bio ? `<div class="bio"><h3>${esc(p.bio.title)}</h3>${p.bio.text.map(x => `<p>${esc(x)}</p>`).join('')}<p class="biosrc">${esc(p.bio.note)}</p></div>` : ''}
       ${p.stub && p.note ? `<p class="muted">${esc(p.note)}</p>` : ''}

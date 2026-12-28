@@ -348,6 +348,7 @@ window.STORIES = [
       'images/bruhl-2026-12/bruhl-2026-12-06.png': 'His passport application of December 1895, sworn before his son Theodore',
       'images/bruhl-2026-12/bruhl-2026-12-05.png': 'How low water brought the city his books, The Cincinnati Post 3/17/1943',
       'images/bruhl-2026-12/bruhl-2026-12-02.png': 'The library\u2019s value, The Cincinnati Enquirer 3/14/1906',
+      'images/bruhl-2026-12/bruhl-2026-12-16.png': 'The German family chart: born (*), died (+), married (\u221e)',
       'images/bruhl-2026-12/bruhl-2026-12-01.png': 'No word from Theodore, The Cincinnati Enquirer 9/19/1923',
     },
     more: ['images/bruhl/bruhl-03.png', 'images/bruhl/bruhl-09.png', 'research/gustav-bruhl-findagrave-104597860-4.jpeg', 'research/gustav-bruhl-findagrave-104597860-7.png', 'research/gustav-bruhl-findagrave-104597860-9.jpeg', 'research/gustav-bruhl-findagrave-104597860-3.jpg'],
@@ -363,6 +364,9 @@ window.STORIES = [
       ['Baptism and marriage records, passport application of 1895, ship manifests and census records', ''],
     ],
     chapters: [
+      {h: 'The Br\u00fchls of the Br\u00fchlhof', imgs: ['images/bruhl-2026-12/bruhl-2026-12-16.png'], text: [
+        'A chart written by hand in German takes the family back to the 1720s and the generation before. Nobody has signed or dated it, and it doesn\u2019t say where its facts come from. At the top are [[johann-bruhl-bruhlhof|Johann Br\u00fchl]] and [[maria-stahl-bruhl|Maria Stahl]] of the Br\u00fchlhof, the Br\u00fchl farm, near the town of Kirchen on the Sieg river.',
+        'Their son [[johann-peter-bruhl-1727|Johann Peter]], born in 1727, married [[anna-maria-assmann-bruhl|Anna Maria Assmann]] of Herdorf, a few miles away. The next generation was [[peter-r-bruehl-sr|Peter Regulatus]], who lived to 88 or 93, depending on the source, and then another [[johann-peter-bruhl|Johann Peter]], Gustav\u2019s father. The chart gives Gustav\u2019s pen name and names one of his children, Theo, but has only a question mark for his wife. Whoever wrote it seems to have known the German side of the family best.']},
       {h: 'Stopped by low water', imgs: ['research/gustav-bruhl-portrait-wikimedia.jpg'], text: [
         '[[gustavus-bruhl|Gustav Bruhl]] was born on 31 May 1826 in Herdorf, in Rhenish Prussia, where his father owned a mining and smelting business. He wrote his first poem at nine. He studied medicine in Munich, Halle and Berlin, but Germany had more doctors than it needed, and in June 1848 he sailed from Antwerp. He was bound for Missouri, where his uncle Johann Gerlach Bruhl had settled. He never got there. The Ohio River was too low to travel on, and a relative in Cincinnati talked him into staying.',
         'He opened an office at Laurel and Linn Streets and lived there too. It was in the West End, a part of town so far from the business center that people called it \u201cTexas.\u201d According to his granddaughter [[eleanor-wenning-davies|Eleanor Davies]], he fell in love with the girl next door, [[magdalena-reis-bruhl|Magdalena Reis]], who was 15. They married on 31 January 1850. They had five children: Leo, Fannie, Charles, Theodore and Oscar, who died of typhoid at six. In 1870 the family moved to a \u201cspacious house\u201d at John and Hopkins Streets, still in the West End, and he lived there for the rest of his life.']},

@@ -15,11 +15,11 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 223,
+   "people": 227,
    "with_page": 73,
-   "stubs": 150,
-   "families": 70,
-   "places": 147
+   "stubs": 154,
+   "families": 72,
+   "places": 148
   }
  },
  "people": [
@@ -22596,6 +22596,14 @@
      "caption": "1900 census page, Dr. Gustavus Bruhl and his son Theodore, 1301 John Street, Cincinnati",
      "source_doc": "Bruhl Updates.docx",
      "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -23645,9 +23653,17 @@
     {
      "file": "images/bruhl-2026-12/bruhl-2026-12-15.png",
      "link": "confirmed",
-     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
      "caption": "Passenger list of the City of Fairbury, Gdynia to Boston, August 1929",
-     "source_doc": "Bruhl Updates.docx",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
      "kind": "record"
     }
    ],
@@ -23918,13 +23934,26 @@
     "Johann P Brühl"
    ],
    "sex": "M",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
    "birth": {
     "date": "1793",
     "source": "Family tree (raw inputs, 2026-12-19)"
    },
    "death": {
-    "date": "1861",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1861-07-10",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "basis": "Same year as the family tree.",
+    "place_id": "town-herdorf"
    },
    "stub": true,
    "parents": [
@@ -23953,72 +23982,366 @@
      "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
     },
     {
-     "event": "A 1977 thesis says he married twice and names his second wife as Marianne Weitz. It calls her Gustav's mother, but his baptism record names Maria Margareta Catharina Bender.",
-     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977; Baptism record"
+     "event": "Married twice: first to Maria Margareta Catharina Bender, then to Marianne Weitz. A 1977 thesis calls Marianne Gustav's mother, but his baptism record names Maria Bender.",
+     "source": "Handwritten Brühl family chart, in German, undated; Baptism record; C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "His birth year isn't certain. The family tree has 1793 and the German chart has 1795.",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    },
+    {
+     "event": "The chart gives him a half-brother, Dr. Peter Brühl (1812-1906) of Siegburg, and a daughter, Helene (1842-1906), who was probably born to his second wife.",
+     "source": "Handwritten Brühl family chart, in German, undated"
     }
    ]
   },
   {
    "id": "peter-r-bruehl-sr",
    "name": {
-    "full": "Peter R. Bruehl Sr.",
-    "display": "Peter R. Bruehl",
-    "given": "Peter R.",
-    "birth_surname": "Bruehl",
-    "suffix": "Sr."
+    "full": "Peter Regulatus Bruhl",
+    "display": "Peter Regulatus Bruhl",
+    "given": "Peter Regulatus",
+    "birth_surname": "Bruhl"
    },
+   "also_known_as": [
+    "Peter R. Bruehl Sr.",
+    "Peter Regulatus Brühl"
+   ],
    "sex": "M",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
    "birth": {
-    "date": "1765",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1765-02-10",
+    "place": "Kirchen (Sieg), Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "basis": "Same year as the family tree.",
+    "place_id": "town-kirchen"
    },
    "death": {
-    "date": "1853",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1858-10-20",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "basis": "The chart gives a full date; the tree only a year, on a couple it marked \"Potential\".",
+    "others": [
+     {
+      "date": "1853",
+      "source": "Family tree"
+     }
+    ]
    },
-   "guess": "Marked \"Potential\" (unconfirmed match) in the tree",
    "stub": true,
+   "parents": [
+    {
+     "id": "johann-peter-bruhl-1727"
+    },
+    {
+     "id": "anna-maria-assmann-bruhl"
+    }
+   ],
    "spouses": [
     {
      "id": "maria-m-roeder",
-     "family": "f-peter-r-bruehl-sr+maria-m-roeder"
+     "family": "f-peter-r-bruehl-sr+maria-m-roeder",
+     "married": "1791-09-21"
     }
    ],
    "children": [
     {
      "id": "johann-peter-bruhl"
+    }
+   ],
+   "parent_family": "f-johann-peter-bruhl-1727+anna-maria-assmann-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Married Maria Margarete Röder.",
+     "date": "1791-09-21",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ],
+   "about": [
+    {
+     "event": "Married a second time, to Veronika Adams.",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    },
+    {
+     "event": "The year he died isn't certain. The German chart has 20 October 1858 and the family tree has 1853.",
+     "source": "Handwritten Brühl family chart, in German, undated"
     }
    ]
   },
   {
    "id": "maria-m-roeder",
    "name": {
-    "full": "Maria M. Roeder Bruehl",
-    "display": "Maria M. Bruehl",
-    "given": "Maria M.",
+    "full": "Maria Margarete Roeder Bruhl",
+    "display": "Maria Margarete Bruhl",
+    "given": "Maria Margarete",
     "birth_surname": "Roeder",
-    "married_surname": "Bruehl"
+    "married_surname": "Bruhl"
    },
+   "also_known_as": [
+    "Maria M. Roeder",
+    "Maria Marg. Röder",
+    "Röderin"
+   ],
    "sex": "F",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
    "birth": {
-    "date": "1771",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1771-03-05",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "basis": "Same year as the family tree.",
+    "place_id": "town-herdorf"
    },
    "death": {
-    "date": "1807",
-    "source": "Family tree (raw inputs, 2026-12-19)"
+    "date": "1807-10-24",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "basis": "Same year as the family tree.",
+    "place_id": "town-herdorf"
    },
-   "guess": "Marked \"Potential\" (unconfirmed match) in the tree",
    "stub": true,
    "spouses": [
     {
      "id": "peter-r-bruehl-sr",
-     "family": "f-peter-r-bruehl-sr+maria-m-roeder"
+     "family": "f-peter-r-bruehl-sr+maria-m-roeder",
+     "married": "1791-09-21"
     }
    ],
    "children": [
     {
      "id": "johann-peter-bruhl"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Married Peter Regulatus Brühl.",
+     "date": "1791-09-21",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ],
+   "about": [
+    {
+     "event": "The chart writes her name \"Röderin\", an old way of writing a woman's surname. The family name is Röder, or Roeder.",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ]
+  },
+  {
+   "id": "johann-peter-bruhl-1727",
+   "name": {
+    "full": "Johann Peter Bruhl",
+    "display": "Johann Peter Bruhl",
+    "given": "Johann Peter",
+    "birth_surname": "Bruhl"
+   },
+   "also_known_as": [
+    "Johann Peter Brühl"
+   ],
+   "sex": "M",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
+   "birth": {
+    "date": "1727-11-16",
+    "place": "Kirchen (Sieg), Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "place_id": "town-kirchen"
+   },
+   "death": {
+    "date": "1778-03-26",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "place_id": "town-herdorf"
+   },
+   "stub": true,
+   "parents": [
+    {
+     "id": "johann-bruhl-bruhlhof"
+    },
+    {
+     "id": "maria-stahl-bruhl"
+    }
+   ],
+   "spouses": [
+    {
+     "id": "anna-maria-assmann-bruhl",
+     "family": "f-johann-peter-bruhl-1727+anna-maria-assmann-bruhl",
+     "married": "1764-02-20"
+    }
+   ],
+   "children": [
+    {
+     "id": "peter-r-bruehl-sr"
+    }
+   ],
+   "parent_family": "f-johann-bruhl-bruhlhof+maria-stahl-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Married Anna Maria Assmann.",
+     "date": "1764-02-20",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ],
+   "about": [
+    {
+     "event": "The chart lists three children: Peter Regulatus, Johann Peter (born 1771) and Margarete.",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ]
+  },
+  {
+   "id": "anna-maria-assmann-bruhl",
+   "name": {
+    "full": "Anna Maria Assmann Bruhl",
+    "display": "Anna Maria Bruhl",
+    "given": "Anna Maria",
+    "birth_surname": "Assmann",
+    "married_surname": "Bruhl"
+   },
+   "sex": "F",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
+   "birth": {
+    "date": "1741-08-06",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "place_id": "town-herdorf"
+   },
+   "death": {
+    "date": "1796-09-10",
+    "place": "Herdorf, Germany",
+    "source": "Handwritten Brühl family chart, in German, undated",
+    "place_id": "town-herdorf"
+   },
+   "stub": true,
+   "spouses": [
+    {
+     "id": "johann-peter-bruhl-1727",
+     "family": "f-johann-peter-bruhl-1727+anna-maria-assmann-bruhl",
+     "married": "1764-02-20"
+    }
+   ],
+   "children": [
+    {
+     "id": "peter-r-bruehl-sr"
+    }
+   ],
+   "extra_timeline": [
+    {
+     "event": "Married Johann Peter Brühl.",
+     "date": "1764-02-20",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ]
+  },
+  {
+   "id": "johann-bruhl-bruhlhof",
+   "name": {
+    "full": "Johann Bruhl",
+    "display": "Johann Bruhl",
+    "given": "Johann",
+    "birth_surname": "Bruhl"
+   },
+   "also_known_as": [
+    "Johann Brühl"
+   ],
+   "sex": "M",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
+   "stub": true,
+   "spouses": [
+    {
+     "id": "maria-stahl-bruhl",
+     "family": "f-johann-bruhl-bruhlhof+maria-stahl-bruhl"
+    }
+   ],
+   "children": [
+    {
+     "id": "johann-peter-bruhl-1727"
+    }
+   ],
+   "about": [
+    {
+     "event": "Lived at the Brühlhof, or Brühl farm, near Kirchen on the Sieg river. He and Maria are the oldest Brühls we know of. The chart gives no dates for them, but their son was born in 1727.",
+     "source": "Handwritten Brühl family chart, in German, undated"
+    }
+   ]
+  },
+  {
+   "id": "maria-stahl-bruhl",
+   "name": {
+    "full": "Maria Stahl Bruhl",
+    "display": "Maria Bruhl",
+    "given": "Maria",
+    "birth_surname": "Stahl",
+    "married_surname": "Bruhl"
+   },
+   "sex": "F",
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-16.png",
+     "link": "confirmed",
+     "why": "Sent by Jim, 27 Dec 2026; read from the image",
+     "caption": "Brühl family chart, handwritten in German, undated",
+     "source_doc": "Sent by Jim, 27 Dec 2026",
+     "kind": "record"
+    }
+   ],
+   "stub": true,
+   "spouses": [
+    {
+     "id": "johann-bruhl-bruhlhof",
+     "family": "f-johann-bruhl-bruhlhof+maria-stahl-bruhl"
+    }
+   ],
+   "children": [
+    {
+     "id": "johann-peter-bruhl-1727"
+    }
+   ],
+   "about": [
+    {
+     "event": "Known only from the chart, which names her as the wife of Johann Brühl of the Brühlhof, near Kirchen.",
+     "source": "Handwritten Brühl family chart, in German, undated"
     }
    ]
   },
@@ -28365,7 +28688,38 @@
      "id": "johann-peter-bruhl"
     }
    ],
-   "guess": "Marked \"Potential\" in the tree"
+   "marriage": {
+    "date": "1791-09-21",
+    "source": "Handwritten Brühl family chart, in German, undated"
+   }
+  },
+  {
+   "id": "f-johann-peter-bruhl-1727+anna-maria-assmann-bruhl",
+   "partners": [
+    "johann-peter-bruhl-1727",
+    "anna-maria-assmann-bruhl"
+   ],
+   "children": [
+    {
+     "id": "peter-r-bruehl-sr"
+    }
+   ],
+   "marriage": {
+    "date": "1764-02-20",
+    "source": "Handwritten Brühl family chart, in German, undated"
+   }
+  },
+  {
+   "id": "f-johann-bruhl-bruhlhof+maria-stahl-bruhl",
+   "partners": [
+    "johann-bruhl-bruhlhof",
+    "maria-stahl-bruhl"
+   ],
+   "children": [
+    {
+     "id": "johann-peter-bruhl-1727"
+    }
+   ]
   },
   {
    "id": "f-johannes-h-bender+anna-maria-strueder",
@@ -33032,13 +33386,44 @@
    "precision": "town",
    "target_precision": "town",
    "raw_names": [
-    "Herdorf, Prussia"
+    "Herdorf, Prussia",
+    "Herdorf, Germany"
    ],
    "people": [
     {
      "id": "gustavus-bruhl",
      "role": "birth",
      "when": "1826-05-31"
+    },
+    {
+     "id": "johann-peter-bruhl",
+     "role": "death",
+     "when": "1861-07-10"
+    },
+    {
+     "id": "maria-m-roeder",
+     "role": "birth",
+     "when": "1771-03-05"
+    },
+    {
+     "id": "maria-m-roeder",
+     "role": "death",
+     "when": "1807-10-24"
+    },
+    {
+     "id": "johann-peter-bruhl-1727",
+     "role": "death",
+     "when": "1778-03-26"
+    },
+    {
+     "id": "anna-maria-assmann-bruhl",
+     "role": "birth",
+     "when": "1741-08-06"
+    },
+    {
+     "id": "anna-maria-assmann-bruhl",
+     "role": "death",
+     "when": "1796-09-10"
     }
    ]
   },
@@ -33064,6 +33449,31 @@
      "id": "lawrence-oshaughnessy",
      "role": "birth",
      "when": "1921-01-21"
+    }
+   ]
+  },
+  {
+   "id": "town-kirchen",
+   "name": "Kirchen (Sieg), Germany",
+   "kind": "area",
+   "area": "Kirchen (Sieg), Germany",
+   "lat": 50.808,
+   "lng": 7.884,
+   "precision": "town",
+   "target_precision": "town",
+   "raw_names": [
+    "Kirchen (Sieg), Germany"
+   ],
+   "people": [
+    {
+     "id": "peter-r-bruehl-sr",
+     "role": "birth",
+     "when": "1765-02-10"
+    },
+    {
+     "id": "johann-peter-bruhl-1727",
+     "role": "birth",
+     "when": "1727-11-16"
     }
    ]
   },
