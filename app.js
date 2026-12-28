@@ -604,6 +604,23 @@ function lifeTab(host, p) {
   if (!left.textContent.trim()) { left.parentNode.classList.add('solo'); left.remove(); }
   const t = document.getElementById('worldtoggle');
   if (t) t.onchange = () => document.querySelectorAll('#tl .world').forEach(li => li.hidden = !t.checked);
+  openQs(host, p);
+}
+
+// "Still being checked": open items from the family review page (review/items.json) that link to this person.
+let REVIEW;
+async function openQs(host, p) {
+  try { REVIEW ||= await (await fetch('review/items.json', {cache: 'no-cache'})).json(); } catch { REVIEW = {items: []}; }
+  const qs = REVIEW.items.filter(i => i.links.some(l => l.href === '#person-' + p.id));
+  const fam = host.querySelector('.fam');
+  if (!qs.length || !fam || !host.isConnected || fam.querySelector('.oq')) return;
+  const R = 'review/', who = encodeURIComponent(p.id);
+  const box = document.createElement('div');
+  box.className = 'oq';
+  box.innerHTML = `<h3>Still being checked</h3><p>These are on the family review page. If you know the answer, tap one to reply.</p><ul>${qs.map(i => `<li><b>${esc(i.id.replace(/-.*/, ''))}</b><a href="${R}#${esc(i.id)}">${esc(i.short || i.title)}</a></li>`).join('')}</ul><a class="all" href="${R}#person-${who}">${qs.length > 1 ? `All ${qs.length} on the review page` : 'Open the review page'} \u2192</a>`;
+  fam.prepend(box);
+  const intro = document.querySelector(`.phead[data-id="${CSS.escape(p.id)}"] .intro`);
+  if (intro && !intro.querySelector('.oqchip')) intro.insertAdjacentHTML('beforeend', ` <a class="oqchip" href="${R}#person-${who}">${qs.length} open question${qs.length > 1 ? 's' : ''}</a>`);
 }
 
 function placesOf(id) {
