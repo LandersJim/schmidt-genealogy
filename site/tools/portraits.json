@@ -43,5 +43,6 @@
   "quincy-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-quincy.jpg", "box": [0.17, 0.06, 0.85, 0.75], "caption": "Quincy's school portrait"},
   "jack-landers": {"file": "images/landers-family-2026-12/landers-family-2026-12-jack.jpg", "box": [0.2, 0.13, 0.8, 0.7], "caption": "Jack Landers"},
   "kristen-schmidt": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-with-boys.jpg", "box": [0.5677, 0.2559, 0.9219, 0.5215], "caption": "Kristen Oelrich"},
-  "patrick-oelrich": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-patrick.jpg", "box": [0.0052, 0.127, 0.6719, 0.627], "caption": "Patrick Oelrich"}
+  "patrick-oelrich": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-patrick.jpg", "box": [0.0052, 0.127, 0.6719, 0.627], "caption": "Patrick Oelrich"},
+  "pet-molly": {"file": "images/oelrich-family-2026-12/oelrich-family-2026-12-molly.jpg", "box": [0.1298, 0.305, 0.7066, 0.705], "caption": "Molly"}
 }
