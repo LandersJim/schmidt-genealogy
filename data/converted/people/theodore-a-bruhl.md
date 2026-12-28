@@ -39,6 +39,8 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1929 |  | 70 | President of Friars Board of Trustees | Cincinnati Enquirer 5/14/1929 |
 | 1929-06-14 | 6/14/1923 | 70 | Sailed from San Francisco on the ship President Lincoln | Ship manifest |
 | 1929-06-19 | 6/19/1923 | 70 | Arrived in Honolulu, Hawaii | Ship manifest |
+| 1929-08-05 | 8/5/1929 | 70 | Sailed from Gdynia, Poland, on the ship City of Fairbury, in first cabin. He was one of five Americans on this passenger list and gave his address as 2061 Eastern Avenue, Cincinnati. | Ship manifest |
+| 1929-08-18 | 8/18/1929 | 70 | Arrived in Boston | Ship manifest |
 | 1930-09-03 | 9/3/1930 | 71 | Sailed from Hamburg, Germany, on the ship Cleveland | Ship manifest |
 | 1930-09-15 | 9/15/1930 | 71 | Arrived in New York | Ship manifest |
 | 1935 |  | 77 | Moved in with his niece Clara, Mrs. E. A. Dowling, on North Bend Road, about a year before he died | Cincinnati Enquirer 12/15/1936 |
