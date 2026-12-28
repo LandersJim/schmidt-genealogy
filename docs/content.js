@@ -584,7 +584,7 @@ window.STORIES = [
   window.STORIES.sort((a, b) => at(a) - at(b));
 }
 
-/* Pets shown in the lower half of Bill's fan chart (not people, so they have no page) */
+/* Pets shown on Bill's family page and the family tree. Each has a small page of its own (#person-<id>), but is not counted as a person */
 window.PETS = [
   {id: 'pet-molly', name: 'Molly', kind: 'dog', owner: 'kristen-schmidt', note: 'Kristen and Pat\u2019s dog'},
 ];
