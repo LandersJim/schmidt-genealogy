@@ -537,7 +537,7 @@ function personHead(p) {
       ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
       <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
     </div>
-    <p class="intro">${intro ? esc(intro).replace(/\.$/, '') + '.' : ''} ${p.statement ? '' : `<a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a>`}</p>
+    <p class="intro">${intro ? esc(intro).replace(/\.$/, '') + '.' : ''} ${p.statement ? '' : `<a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a>`} ${p.statement ? '' : fbLink('Person', fullName(p), 'person-' + p.id, `Know something about ${p.name.display.split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Sister|Baby|Infant)/.test(p.name.display) ? p.name.display.split(' ')[0] : p.name.display}?`, pt?.src)}</p>
   </section>`;
 }
 
@@ -640,12 +640,15 @@ function bindClips() {
   view.querySelectorAll('.clip').forEach(f => f.onclick = () => openLB(f.dataset.file));
 }
 const lb = document.getElementById('lb');
+// feedback.js draws the link; a browser holding an older saved index.html may not have loaded it yet
+const fbLink = (...a) => window.Fb ? window.Fb.link(...a) : '';
+const kindName = i => ({photo: 'Photo', yearbook: 'Yearbook page', record: 'Record', grave: 'Gravestone'}[i.kind] || 'Clipping');
 function openLB(file) {
   const i = IMG[file];
   document.getElementById('lb-img').src = i.src;
   const names = ids => ids.filter(x => P[x]).map(x => `<a href="#person-${esc(x)}" style="color:var(--gold)">${esc(P[x].name.display)}</a>`).join(', ');
   const about = (i.people || []).map(x => x.id), who = names(about), also = names((i.named || []).filter(x => !about.includes(x)));
-  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || i.topic || '')}</b>${i.when ? ' \u00b7 ' + esc(i.when) : ''}${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}${i.url ? `<br><span style="opacity:.8">Source: <a href="${esc(i.url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(host(i.url))}</a></span>` : ''}<details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
+  document.getElementById('lb-cap').innerHTML = `<b>${esc(i.caption || i.topic || '')}</b>${i.when ? ' \u00b7 ' + esc(i.when) : ''}${i.label ? ' \u00b7 ' + esc(i.label) : ''}${who ? '<br>About: ' + who : ''}${also ? `<br>${who ? 'Also named' : 'Names'}: ${also}` : ''}${i.credit ? `<br><span style="opacity:.8">Photo: ${esc(i.credit)}, via <a href="${esc(i.credit_url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(i.doc)}</a>${/findagrave/.test(i.credit_url) ? ' (the contributor keeps the copyright)' : ''}</span>` : ''}${i.url ? `<br><span style="opacity:.8">Source: <a href="${esc(i.url)}" rel="noopener" target="_blank" style="color:var(--gold)">${esc(host(i.url))}</a></span>` : ''}<div>${fbLink(kindName(i), i.caption || i.topic || '', 'clip-' + file.split('/').pop().replace(/\.\w+$/, ''), `Know something about this ${kindName(i).toLowerCase()}?`, i.src)}</div><details id="lb-text" hidden><summary>Read the text</summary><p class="ocr"></p><p style="opacity:.6;font-size:14px">Machine-read from the image, so expect some errors.</p></details>`;
   loadText().then(t => { const d = document.getElementById('lb-text'); if (t[file] && d && !lb.hidden) { d.querySelector('.ocr').textContent = t[file]; d.hidden = false; } });
   lb.hidden = false;
   document.getElementById('lb-close').focus();
@@ -848,6 +851,7 @@ function story(id) {
   <section class="band"><div class="wrap story">
     ${st.maps ? `<div class="storymaps">${st.maps.map(([src, t, alt]) => `<figure><img src="${esc(src)}" alt="${esc(alt)}"><figcaption>${esc(t)}</figcaption></figure>`).join('')}</div>${st.mapNote ? `<p class="muted tournote">${esc(st.mapNote)}</p>` : ''}` : ''}
     ${st.chapters.map(c => `<div class="chapter"><div class="prose"><h2>${esc(c.h)}</h2>${c.text.map(t => `<p>${storyMd(t)}</p>`).join('')}</div><div class="figs">${(c.imgs || []).map(fig).join('')}</div></div>`).join('')}
+    <div class="storyend"><p>Did someone in your family tell this differently?</p>${fbLink('Story', st.title, 'story-' + st.id, 'Know something about this story?', IMG[st.hero]?.src)}</div>
     <div class="fam" style="margin-top:28px">${st.insts.length ? `<div><h3>Schools, parishes and more</h3><div class="chips">${st.insts.map(i => INSTS.find(x => x.id === i)).filter(Boolean).map(i => `<a class="chip" style="padding-left:14px" href="#inst-${esc(i.id)}"><span>${esc(i.name)}<small>${esc(i.where)}</small></span></a>`).join('')}</div></div>` : ''}
     ${storyLinks(STORIES.filter(s => s !== st))}</div>
     ${sourceList([...new Set(st.chapters.flatMap(c => c.imgs || []))].filter(f => IMG[f]).map(f => [f, IMG[f]]).map(([f, i]) => [cap(f) || [i.paper, i.date].filter(Boolean).join(' '), i.credit_url]).concat(st.sources || []))}
@@ -1504,7 +1508,7 @@ async function checkForUpdate() {
     const live = head.ok && Date.parse(head.headers.get('Last-Modified')) || 0;
     if (live > LOADED && sessionStorage.getItem('updated') !== String(live)) {
       // refresh the browser's saved copies first, or the reload could bring the old ones back
-      const got = await Promise.all(['./', 'index.html', 'style.css', 'content.js', 'census.js', 'kin.js', 'app.js', 'data/site.json'].map(f => fetch(f, {cache: 'reload'}).then(async r => (await r.arrayBuffer(), r.ok))));
+      const got = await Promise.all(['./', 'index.html', 'style.css', 'content.js', 'census.js', 'kin.js', 'feedback.js', 'feedback.css', 'app.js', 'data/site.json'].map(f => fetch(f, {cache: 'reload'}).then(async r => (await r.arrayBuffer(), r.ok))));
       if (got.every(Boolean)) { sessionStorage.setItem('updated', live); location.reload(); return; } // once per version, so it can never loop
     }
   } catch { /* offline or storage blocked: keep showing this copy */ }
