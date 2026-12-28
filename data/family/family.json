@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "description": "Structured family data for the William J Schmidt II genealogy site.",
   "built_from": "working/converted/people/*.md, the two family-tree PDFs (converted/sources/family-trees.md, source of truth for relationships), and hand-curated relationships (family_curated.py)",
   "conventions": {
@@ -15,11 +15,11 @@
    "places": "One entry per real place (raw spellings under raw_names). precision = how exact lat/lng is now: address, street, landmark, neighborhood, town, county, state, region. target_precision = what a geocoder lookup should reach. Records in people[] carry place_id."
   },
   "counts": {
-   "people": 221,
+   "people": 223,
    "with_page": 73,
-   "stubs": 148,
-   "families": 69,
-   "places": 146
+   "stubs": 150,
+   "families": 70,
+   "places": 147
   }
  },
  "people": [
@@ -4734,7 +4734,7 @@
      "source": "The Cincinnati Enquirer 10/15/2002"
     },
     {
-     "event": "Bill married Mary Beth Braeuning",
+     "event": "Bill married Marybeth Braeuning",
      "date": "1980-07-12"
     }
    ],
@@ -5802,6 +5802,11 @@
        "url": "https://www.legacy.com/us/obituaries/cincinnati/name/mary-schoettinger-obituary?id=48053027"
       }
      ]
+    },
+    {
+     "event": "Interviewed for a thesis about her great-grandfather, Dr. Gustav Bruhl.",
+     "date": "1977",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
     }
    ],
    "sources": [
@@ -6489,19 +6494,18 @@
   {
    "id": "mary-beth-braeuning-schmidt",
    "name": {
-    "full": "Mary Beth Braeuning Schmidt",
-    "display": "Mary Beth Schmidt",
-    "given": "Mary Beth",
+    "full": "Marybeth Braeuning Schmidt",
+    "display": "Marybeth Schmidt",
+    "given": "Marybeth",
     "birth_surname": "Braeuning",
     "married_surname": "Schmidt"
    },
    "nicknames": [
     "Mom",
-    "Beth",
-    "Marybeth"
+    "Beth"
    ],
    "also_known_as": [
-    "Marybeth Braeuning",
+    "Mary Beth Braeuning",
     "Beth Braeuning"
    ],
    "sex": "F",
@@ -6630,7 +6634,7 @@
      ]
     },
     {
-     "event": "Married Bill Schmidt",
+     "event": "Married Bill Schmidt in the Mater Dei Chapel at the College of Mount St. Joseph",
      "date": "1980-07-12"
     },
     {
@@ -6661,6 +6665,11 @@
     {
      "event": "Juliane marries",
      "date": "2009-06-20"
+    }
+   ],
+   "about": [
+    {
+     "event": "She made her name one word, Marybeth, because she didn't want to be called \"Mary\" like the other five women in her house."
     }
    ],
    "sources": [
@@ -20258,6 +20267,22 @@
      "caption": "3466 Cornell Place, Cincinnati, the Wennings' house, as it looks now (Google Maps, 2026)",
      "source_doc": "Updated Wenning 12_24.docx",
      "kind": "photo or image (little or no text)"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, the Bruhl children, 8th Ward, Cincinnati (next page)",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
     }
    ],
    "census": [
@@ -21929,6 +21954,11 @@
      "event": "She, Theodore and Laura sold the family house at 3466 Cornell Place.",
      "date": "1940-11-07",
      "source": "Hamilton County property card"
+    },
+    {
+     "event": "Shared her memories of her grandfather, Dr. Gustav Bruhl, for a thesis about him.",
+     "date": "1977",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
     }
    ],
    "sources": [
@@ -22434,7 +22464,7 @@
    "family": "Bruhl",
    "page": "people/gustavus-bruhl.md",
    "source_tab": "raw inputs/Bruhl.xlsx, tab \"Gustavus\"",
-   "timeline_rows": 48,
+   "timeline_rows": 46,
    "images": [
     {
      "file": "images/bruhl/bruhl-08.png",
@@ -22491,6 +22521,86 @@
      "caption": "The Cincinnati Enquirer 2/17/1903",
      "source_doc": "Bruhl.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "The Cincinnati Enquirer 3/14/1906",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-03.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "Baptism record of Gustavus Bruehl, Herdorf, 3 June 1826 (Ancestry index)",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "Marriage record of Gustav Bruhl and Magdalena Reis, Hamilton County, 31 January 1850",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-05.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "The Cincinnati Post 3/17/1943",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-06.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "Passport application of Dr. Gustav Bruhl, 27 December 1895",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1850 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1880 census page, Dr. Gustavus and Magdalena Bruhl, 382 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-12.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1900 census page, Dr. Gustavus Bruhl and his son Theodore, 1301 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -22532,7 +22642,7 @@
      "year": 1860,
      "age": "34",
      "address": "709 Cincinnati Ward 8",
-     "text": "Living at 709 Cincinnati Ward 8; Occupation - doctor, Real estate valve $8,000, Personal estate valve $1,000",
+     "text": "Living at 709 Cincinnati Ward 8; Occupation - doctor, real estate value $8,000, personal estate value $1,000",
      "source": "1860 Census",
      "place_id": "cincinnati-ward-8"
     },
@@ -22540,7 +22650,7 @@
      "year": 1870,
      "age": "44",
      "address": "510 Cincinnati Ward 8",
-     "text": "Living at 510 Cincinnati Ward 8; Occupation - physician, Real estate valve $75,000, Personal estate valve $5,000",
+     "text": "Living at 510 Cincinnati Ward 8; Occupation - physician, real estate value $75,000, personal estate value $5,000",
      "source": "1870 Census",
      "place_id": "cincinnati-ward-8"
     },
@@ -22573,7 +22683,7 @@
     },
     {
      "date": "1897-12-06",
-     "text": "Gave a lecture an evening at St. Xavier College \"Athens: The Eye of Hellas\" in German",
+     "text": "Gave an evening lecture at St. Xavier College \"Athens: The Eye of Hellas\" in German",
      "source": "The Cincinnati Post 11/22/1897"
     },
     {
@@ -22594,13 +22704,14 @@
    },
    "birth": {
     "date": "1826-05-31",
-    "text": "Birth in Herdof, Prussia to parents Johanni Petro Bruhl & Maria Magareta Catharina Bender",
+    "source": "Baptism record",
+    "text": "Born in Herdorf, Prussia, to Johann Peter Bruhl and Maria Margareta Catharina Bender",
     "place": "Herdorf, Prussia",
     "place_id": "town-herdorf"
    },
    "death": {
     "date": "1903-02-16",
-    "text": "Died from cerebral hemorrhage at Theodore's house",
+    "text": "Died from cerebral hemorrhage at the house he shared with Theodore",
     "place": "Theodore's house, 1301 John Street, Cincinnati, OH",
     "source": "City death record; Wikipedia; Max Kade Institute; Find a Grave",
     "basis": "The death record says 16 Feb 1903, and his obituary (Post 2/17) and funeral notice (2/18) only fit the 16th.",
@@ -22682,6 +22793,48 @@
     }
    ],
    "parent_family": "f-johann-peter-bruhl+maria-bender-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Opened his office at Laurel and Linn Streets in the West End, and lived there too. It was the worst year of the cholera epidemic, which killed about 5% of the city's 115,000 people.",
+     "date": "1849",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Moved to a \"spacious house on John and Hopkins streets\" in the West End, his home for the rest of his life.",
+     "date": "1870",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Joined the Literary Club of Cincinnati. He was its vice president in 1874 and 1875.",
+     "date": "1873",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Founded the Deutsche Literarische Klub, to keep German writing alive in Cincinnati.",
+     "date": "1877",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977; The Cincinnati Lancet - Clinic"
+    },
+    {
+     "event": "Elected president of the Cincinnati Medical Society.",
+     "date": "1881",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "His son Theodore gave his library to the University of Cincinnati: 1,330 volumes and 1,136 pamphlets.",
+     "date": "1904-11-02",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "The Enquirer valued the collection at $30,000 and ranked it third of its kind in America.",
+     "date": "1906-03-14",
+     "source": "The Cincinnati Enquirer 3/14/1906"
+    },
+    {
+     "event": "The university put pieces from his collection on display.",
+     "date": "1943-03-17",
+     "source": "The Cincinnati Post 3/17/1943"
+    }
+   ],
    "about": [
     {
      "event": "Physician, author and poet. He has entries in Wikipedia, the Max Kade Institute's biographies and the Neue Deutsche Biographie.",
@@ -22694,13 +22847,37 @@
       },
       {
        "label": "Max Kade Institute",
-       "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903/"
+       "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903-published-also-as-kara-giorg/"
       },
       {
        "label": "deutsche-biographie.de",
        "url": "https://www.deutsche-biographie.de/search?name=Br%C3%BChl"
       }
      ]
+    },
+    {
+     "event": "Wrote his first poem at the age of nine.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Took his pen name from a drama he had written about Kara Giorg, the first Serbian prince, and used it for his poetry for the rest of his life.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Left Germany because it had too many doctors. He was on his way to Missouri, where his uncle Johann Gerlach Bruhl had settled, when low water on the Ohio stopped him in Cincinnati.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "At first the only doctor at St. Mary's Hospital on Betts Street, founded by the Sisters of the Poor of St. Francis, whom Archbishop Purcell had brought to the city.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Wrote 20 articles and poems and many editorials for Der Deutsche Pionier while he was its editor.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "Family lore says many of his travels had a second purpose: to find his son Leo.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
     }
    ],
    "sources": [
@@ -22718,7 +22895,7 @@
     },
     {
      "label": "Max Kade Institute",
-     "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903/"
+     "url": "https://mki.wisc.edu/gustav-bruhl-1826-1903-published-also-as-kara-giorg/"
     },
     {
      "label": "deutsche-biographie.de",
@@ -22743,6 +22920,48 @@
    "page": "people/magdalena-reis-bruhl.md",
    "source_tab": "raw inputs/Bruhl.xlsx, tab \"Gustavus\" (spouse columns from F)",
    "timeline_rows": 13,
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-04.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "Marriage record of Gustav Bruhl and Magdalena Reis, Hamilton County, 31 January 1850",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-07.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1850 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1880 census page, Dr. Gustavus and Magdalena Bruhl, 382 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    }
+   ],
    "census": [
     {
      "year": 1850,
@@ -22852,6 +23071,12 @@
      ]
     }
    ],
+   "about": [
+    {
+     "event": "She was the girl next door, and 15 when Gustav fell in love with her, according to their granddaughter Eleanor Davies.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    }
+   ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
@@ -22873,6 +23098,24 @@
    "page": "people/leo-p-bruhl.md",
    "source_tab": "raw inputs/Bruhl.xlsx, tab \"Leo\"",
    "timeline_rows": 6,
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-08.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    }
+   ],
    "census": [
     {
      "year": 1860,
@@ -22924,7 +23167,13 @@
     "theodore-a-bruhl",
     "oscar-bruhl"
    ],
-   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl"
+   "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl",
+   "about": [
+    {
+     "event": "Remembered as the \"black sheep\" of the family. He joined the merchant marine and was never heard of again. Family lore says his father looked for him on his travels.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    }
+   ]
   },
   {
    "id": "charles-w-bruhl",
@@ -22988,6 +23237,22 @@
      "caption": "Cincinnati Daily Star 11/3/1879",
      "source_doc": "Bruhl.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, the Bruhl children, 8th Ward, Cincinnati (next page)",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -23115,8 +23380,7 @@
    ],
    "children": [
     {
-     "id": "arthur-gustav-bruhl",
-     "guess": "The tree shows him as Kittie's son, but he was born in 1880, during Charles's first marriage (to Phillie Feldman)"
+     "id": "arthur-gustav-bruhl"
     },
     {
      "id": "clara-bruhl-dowling"
@@ -23209,6 +23473,14 @@
     "text": "Died"
    },
    "stub": false,
+   "parents": [
+    {
+     "id": "henrich-anton-deepe"
+    },
+    {
+     "id": "catherine-thieman-deepe"
+    }
+   ],
    "spouses": [
     {
      "id": "charles-w-bruhl",
@@ -23220,10 +23492,6 @@
    ],
    "children": [
     {
-     "id": "arthur-gustav-bruhl",
-     "guess": "The tree shows him as Kittie's son, but he was born in 1880, during Charles's first marriage (to Phillie Feldman)"
-    },
-    {
      "id": "clara-bruhl-dowling"
     },
     {
@@ -23234,6 +23502,58 @@
     },
     {
      "id": "regina-bruhl-stertsman"
+    }
+   ],
+   "parent_family": "f-henrich-anton-deepe+catherine-thieman-deepe",
+   "about": [
+    {
+     "event": "Raised her husband's son Arthur, whose mother died when he was three, along with her own four daughters.",
+     "source": "1900 Census; Cincinnati birth and death records"
+    }
+   ]
+  },
+  {
+   "id": "henrich-anton-deepe",
+   "name": {
+    "full": "Henrich Anton Deepe",
+    "display": "Henrich Anton Deepe",
+    "given": "Henrich Anton",
+    "birth_surname": "Deepe"
+   },
+   "sex": "M",
+   "stub": true,
+   "spouses": [
+    {
+     "id": "catherine-thieman-deepe",
+     "family": "f-henrich-anton-deepe+catherine-thieman-deepe"
+    }
+   ],
+   "children": [
+    {
+     "id": "kittie-deepe-bruhl"
+    }
+   ]
+  },
+  {
+   "id": "catherine-thieman-deepe",
+   "name": {
+    "full": "Catherine Thieman Deepe",
+    "display": "Catherine Deepe",
+    "given": "Catherine",
+    "birth_surname": "Thieman",
+    "married_surname": "Deepe"
+   },
+   "sex": "F",
+   "stub": true,
+   "spouses": [
+    {
+     "id": "henrich-anton-deepe",
+     "family": "f-henrich-anton-deepe+catherine-thieman-deepe"
+    }
+   ],
+   "children": [
+    {
+     "id": "kittie-deepe-bruhl"
     }
    ]
   },
@@ -23253,7 +23573,7 @@
    "family": "Bruhl",
    "page": "people/theodore-a-bruhl.md",
    "source_tab": "raw inputs/Bruhl.xlsx, tab \"Theodore A\"",
-   "timeline_rows": 12,
+   "timeline_rows": 25,
    "images": [
     {
      "file": "images/bruhl/bruhl-01.png",
@@ -23262,6 +23582,70 @@
      "caption": "Cincinnati Enquirer 12/15/1936",
      "source_doc": "Bruhl.docx",
      "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-01.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "The Cincinnati Enquirer 9/19/1923",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-02.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "The Cincinnati Enquirer 3/14/1906",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "clipping or document"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-09.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1860 census page, the Bruhl children, 8th Ward, Cincinnati (next page)",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-10.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1870 census page, Dr. Gustavus and Magdalena Bruhl, 8th Ward, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1880 census page, Dr. Gustavus and Magdalena Bruhl, 382 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-12.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1900 census page, Dr. Gustavus Bruhl and his son Theodore, 1301 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-13.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1910 census page, Theodore Bruhl, 1303 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    },
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-14.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1920 census page, Theodore Bruhl, 5449 Hamilton Avenue, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
     }
    ],
    "residences": [
@@ -23292,8 +23676,8 @@
     {
      "year": 1870,
      "age": "12",
-     "address": "510 Cinicnnati Ward 8",
-     "text": "Living at 510 Cinicnnati Ward 8; in school",
+     "address": "510 Cincinnati Ward 8",
+     "text": "Living at 510 Cincinnati Ward 8; in school",
      "source": "1870 Census",
      "place_id": "cincinnati-ward-8"
     },
@@ -23312,15 +23696,38 @@
      "text": "Living at 1301 John Street with father; occupation - lawyer; 1 housekeeper",
      "source": "1900 Census",
      "place_id": "john-street-1301"
+    },
+    {
+     "year": 1910,
+     "age": "51",
+     "address": "1303 John Street with a housekeeper",
+     "text": "Living at 1303 John Street with a housekeeper; owns home, no mortgage; occupation - none, living on his own income",
+     "source": "1910 Census",
+     "place_id": "john-street-1301"
+    },
+    {
+     "year": 1920,
+     "age": "61",
+     "address": "5449 Hamilton Avenue with a housekeeper",
+     "text": "5449 Hamilton Avenue with a housekeeper; home rented; retired",
+     "source": "1920 Census",
+     "place_id": "hamilton-ave-5449"
     }
    ],
    "schools": [
     {
      "date": "1871",
-     "text": "Student Xavier University"
+     "text": "Student at St. Xavier College"
     },
     {
-     "text": "Graduate of UC College of Law"
+     "date": "1878",
+     "text": "Graduated from St. Xavier College with a Bachelor of Arts degree",
+     "source": "The Cincinnati Daily Star 6/27/1878"
+    },
+    {
+     "date": "1880",
+     "text": "Graduated from the University of Cincinnati College of Law",
+     "source": "The Cincinnati Enquirer 5/28/1880"
     }
    ],
    "funeral": {
@@ -23332,10 +23739,10 @@
    },
    "burial": {
     "place": "St. Mary Cemetery, St. Bernard, OH",
-    "place_was": "St. Mary's Cemetery or St. Joseph Cemetery in Price Hill",
+    "source": "Cincinnati Enquirer 12/15/1936; Find a Grave (Section 1, Lot 102, the Bruhl/Wenning lot)",
+    "place_was": "St. Mary Cemetery, St. Bernard",
     "date": "1936",
     "date_estimated": "death year",
-    "source": "Find a Grave (Section 1, Lot 102, the Bruhl/Wenning lot)",
     "place_id": "st-marys-cemetery",
     "research": "H3",
     "url": "https://www.findagrave.com/memorial/104597870",
@@ -23362,7 +23769,7 @@
    "death": {
     "date": "1936-12-14",
     "source": "Cincinnati Enquirer 12/15/1936",
-    "text": "Died at GSH after a 5 month long illness (chronic myocarditis)",
+    "text": "Died at Good Samaritan Hospital after a 5 month long illness (chronic myocarditis)",
     "place": "Good Samaritan Hospital, Cincinnati, OH",
     "place_id": "good-samaritan-hospital"
    },
@@ -23382,6 +23789,18 @@
     "oscar-bruhl"
    ],
    "parent_family": "f-gustavus-bruhl+magdalena-reis-bruhl",
+   "extra_timeline": [
+    {
+     "event": "Gave his father's library on the early Americas to the University of Cincinnati.",
+     "date": "1904-11-02",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977; The Cincinnati Enquirer 3/14/1906"
+    }
+   ],
+   "about": [
+    {
+     "event": "Never married."
+    }
+   ],
    "sources": [
     {
      "label": "Find a Grave",
@@ -23403,6 +23822,16 @@
    "page": "people/oscar-bruhl.md",
    "source_tab": "raw inputs/Bruhl.xlsx, tab \"Oscar\"",
    "timeline_rows": 4,
+   "images": [
+    {
+     "file": "images/bruhl-2026-12/bruhl-2026-12-11.png",
+     "link": "confirmed",
+     "why": "from Kristen's December 2026 Bruhl document; read from the image",
+     "caption": "1880 census page, Dr. Gustavus and Magdalena Bruhl, 382 John Street, Cincinnati",
+     "source_doc": "Bruhl Updates.docx",
+     "kind": "record"
+    }
+   ],
    "census": [
     {
      "year": 1880,
@@ -23514,7 +23943,17 @@
      "id": "gustavus-bruhl"
     }
    ],
-   "parent_family": "f-peter-r-bruehl-sr+maria-m-roeder"
+   "parent_family": "f-peter-r-bruehl-sr+maria-m-roeder",
+   "about": [
+    {
+     "event": "Owned a mining and smelting business.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+    },
+    {
+     "event": "A 1977 thesis says he married twice and names his second wife as Marianne Weitz. It calls her Gustav's mother, but his baptism record names Maria Margareta Catharina Bender.",
+     "source": "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977; Baptism record"
+    }
+   ]
   },
   {
    "id": "peter-r-bruehl-sr",
@@ -23760,6 +24199,9 @@
     "birth_surname": "Feldman",
     "married_surname": "Bruhl"
    },
+   "also_known_as": [
+    "Philomena Feldman"
+   ],
    "sex": "F",
    "images": [
     {
@@ -23808,6 +24250,11 @@
      "ended": "1884 (her death)"
     }
    ],
+   "children": [
+    {
+     "id": "arthur-gustav-bruhl"
+    }
+   ],
    "extra_timeline": [
     {
      "event": "Died at the Bruhl family home, Hopkins and John Streets, aged 26, of an infection after childbirth.",
@@ -23820,12 +24267,28 @@
        "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969"
       }
      ]
+    },
+    {
+     "event": "Her son Arthur was born.",
+     "date": "1880-09-05",
+     "source": "Cincinnati birth record",
+     "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d",
+     "links": [
+      {
+       "label": "City record (UC Libraries)",
+       "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d"
+      }
+     ]
     }
    ],
    "sources": [
     {
      "label": "City record (UC Libraries)",
      "url": "https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969"
+    },
+    {
+     "label": "City record (UC Libraries)",
+     "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d"
     }
    ]
   },
@@ -23883,21 +24346,13 @@
    "stub": true,
    "parents": [
     {
-     "id": "charles-w-bruhl",
-     "guess": "The tree shows him as Kittie's son, but he was born in 1880, during Charles's first marriage (to Phillie Feldman)"
+     "id": "charles-w-bruhl"
     },
     {
-     "id": "kittie-deepe-bruhl",
-     "guess": "The tree shows him as Kittie's son, but he was born in 1880, during Charles's first marriage (to Phillie Feldman)"
+     "id": "phillie-feldman-bruhl"
     }
    ],
-   "siblings": [
-    "clara-bruhl-dowling",
-    "ida-bruhl-fanger",
-    "ruth-bruhl",
-    "regina-bruhl-stertsman"
-   ],
-   "parent_family": "f-charles-w-bruhl+kittie-deepe-bruhl",
+   "parent_family": "f-charles-w-bruhl+phillie-feldman-bruhl",
    "extra_timeline": [
     {
      "event": "Born at Elder and Pleasant Streets; his grandfather Dr. Bruhl attended. The record names his mother as Philomena Feldman.",
@@ -23910,6 +24365,12 @@
        "url": "https://drc.libraries.uc.edu/items/aee2dd1e-b80f-4021-8028-a39ff25a968d"
       }
      ]
+    }
+   ],
+   "about": [
+    {
+     "event": "His mother, Phillie, died when he was three. His father's second wife, Kittie, raised him with his four half-sisters, Clara, Ida, Ruth and Regina.",
+     "source": "Cincinnati birth and death records; 1900 Census"
     }
    ],
    "sources": [
@@ -23965,7 +24426,6 @@
     }
    ],
    "siblings": [
-    "arthur-gustav-bruhl",
     "ida-bruhl-fanger",
     "ruth-bruhl",
     "regina-bruhl-stertsman"
@@ -24031,7 +24491,6 @@
     }
    ],
    "siblings": [
-    "arthur-gustav-bruhl",
     "clara-bruhl-dowling",
     "ruth-bruhl",
     "regina-bruhl-stertsman"
@@ -24110,7 +24569,6 @@
     }
    ],
    "siblings": [
-    "arthur-gustav-bruhl",
     "clara-bruhl-dowling",
     "ida-bruhl-fanger",
     "ruth-bruhl"
@@ -24162,7 +24620,6 @@
     }
    ],
    "siblings": [
-    "arthur-gustav-bruhl",
     "clara-bruhl-dowling",
     "ida-bruhl-fanger",
     "regina-bruhl-stertsman"
@@ -24891,7 +25348,7 @@
     "Kay"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Ken.",
+   "note": "Marybeth's sister, named in their mother's 2020 obituary with her husband Ken.",
    "stub": true,
    "parents": [
     {
@@ -24949,7 +25406,7 @@
     "Lynn"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Charles.",
+   "note": "Marybeth's sister, named in their mother's 2020 obituary with her husband Charles.",
    "stub": true,
    "parents": [
     {
@@ -25006,7 +25463,7 @@
     "Patty"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Suhas.",
+   "note": "Marybeth's sister, named in their mother's 2020 obituary with her husband Suhas.",
    "stub": true,
    "parents": [
     {
@@ -25082,7 +25539,7 @@
     "Missy"
    ],
    "sex": "F",
-   "note": "Mary Beth's sister, named in their mother's 2020 obituary with her husband Jim.",
+   "note": "Marybeth's sister, named in their mother's 2020 obituary with her husband Jim.",
    "stub": true,
    "parents": [
     {
@@ -25253,7 +25710,7 @@
     "id": "gustavus-bruhl",
     "age": "34",
     "address": "709 Cincinnati Ward 8",
-    "text": "Living at 709 Cincinnati Ward 8; Occupation - doctor, Real estate valve $8,000, Personal estate valve $1,000",
+    "text": "Living at 709 Cincinnati Ward 8; Occupation - doctor, real estate value $8,000, personal estate value $1,000",
     "source": "1860 Census",
     "place_id": "cincinnati-ward-8"
    },
@@ -25329,7 +25786,15 @@
     "id": "gustavus-bruhl",
     "age": "44",
     "address": "510 Cincinnati Ward 8",
-    "text": "Living at 510 Cincinnati Ward 8; Occupation - physician, Real estate valve $75,000, Personal estate valve $5,000",
+    "text": "Living at 510 Cincinnati Ward 8; Occupation - physician, real estate value $75,000, personal estate value $5,000",
+    "source": "1870 Census",
+    "place_id": "cincinnati-ward-8"
+   },
+   {
+    "id": "theodore-a-bruhl",
+    "age": "12",
+    "address": "510 Cincinnati Ward 8",
+    "text": "Living at 510 Cincinnati Ward 8; in school",
     "source": "1870 Census",
     "place_id": "cincinnati-ward-8"
    },
@@ -25344,14 +25809,6 @@
    {
     "id": "charles-w-bruhl",
     "age": "14",
-    "address": "510 Cinicnnati Ward 8",
-    "text": "Living at 510 Cinicnnati Ward 8; in school",
-    "source": "1870 Census",
-    "place_id": "cincinnati-ward-8"
-   },
-   {
-    "id": "theodore-a-bruhl",
-    "age": "12",
     "address": "510 Cinicnnati Ward 8",
     "text": "Living at 510 Cinicnnati Ward 8; in school",
     "source": "1870 Census",
@@ -25662,6 +26119,14 @@
   ],
   "1910": [
    {
+    "id": "theodore-a-bruhl",
+    "age": "51",
+    "address": "1303 John Street with a housekeeper",
+    "text": "Living at 1303 John Street with a housekeeper; owns home, no mortgage; occupation - none, living on his own income",
+    "source": "1910 Census",
+    "place_id": "john-street-1301"
+   },
+   {
     "id": "william-h-wenning",
     "age": "59",
     "address": "3466 Evans Place, now Cornell Place",
@@ -25884,6 +26349,14 @@
     "text": "3466 Cornell Place; single; occupation - medical doctor, working on own account",
     "source": "1920 Census",
     "place_id": "cornell-place-3466"
+   },
+   {
+    "id": "theodore-a-bruhl",
+    "age": "61",
+    "address": "5449 Hamilton Avenue with a housekeeper",
+    "text": "5449 Hamilton Avenue with a housekeeper; home rented; retired",
+    "source": "1920 Census",
+    "place_id": "hamilton-ave-5449"
    },
    {
     "id": "clara-schmidt-kiefer",
@@ -26202,16 +26675,16 @@
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "thomas-j-schmidt",
-    "age": "15",
+    "id": "dr-richard-schmidt",
+    "age": "12",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; in school",
     "source": "1930 Census",
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "dr-richard-schmidt",
-    "age": "12",
+    "id": "thomas-j-schmidt",
+    "age": "15",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; in school",
     "source": "1930 Census",
@@ -26468,18 +26941,18 @@
     "place_id": "elizabeth-place-1577"
    },
    {
-    "id": "thomas-j-schmidt",
-    "age": "24",
-    "address": "Elizabeth Place",
-    "text": "Elizabeth Place; highest grade completed college 5yr; Executive, Ice Cream Co, Private work, 52 hrs/wk, worked 52 wks in 1939; Income $1,500",
-    "source": "1940 Census",
-    "place_id": "elizabeth-place-1577"
-   },
-   {
     "id": "dr-richard-schmidt",
     "age": "22",
     "address": "Elizabeth Place",
     "text": "Elizabeth Place; In school; highest grade completed - college 3yr; no job listed, worked 6 wks in 1939; income $27",
+    "source": "1940 Census",
+    "place_id": "elizabeth-place-1577"
+   },
+   {
+    "id": "thomas-j-schmidt",
+    "age": "24",
+    "address": "Elizabeth Place",
+    "text": "Elizabeth Place; highest grade completed college 5yr; Executive, Ice Cream Co, Private work, 52 hrs/wk, worked 52 wks in 1939; Income $1,500",
     "source": "1940 Census",
     "place_id": "elizabeth-place-1577"
    },
@@ -26613,18 +27086,18 @@
   ],
   "1950": [
    {
-    "id": "thomas-j-schmidt",
-    "age": "36",
-    "address": "1047 Kries Lane",
-    "text": "1047 Kries Lane; treasurer - Ice cream mfg; working 60h/wk",
-    "source": "1950 Census",
-    "place_id": "kreis-lane-1047"
-   },
-   {
     "id": "rosemary-oshaughnessy-schmidt",
     "age": "32",
     "address": "1047 Kries Lane",
     "text": "1047 Kries Lane",
+    "source": "1950 Census",
+    "place_id": "kreis-lane-1047"
+   },
+   {
+    "id": "thomas-j-schmidt",
+    "age": "36",
+    "address": "1047 Kries Lane",
+    "text": "1047 Kries Lane; treasurer - Ice cream mfg; working 60h/wk",
     "source": "1950 Census",
     "place_id": "kreis-lane-1047"
    },
@@ -27232,7 +27705,9 @@
     }
    ],
    "marriage": {
-    "date": "1980-07-12"
+    "date": "1980-07-12",
+    "place": "Mater Dei Chapel, College of Mount St. Joseph, Cincinnati, OH",
+    "place_id": "mater-dei-chapel"
    }
   },
   {
@@ -27969,10 +28444,27 @@
    }
   },
   {
+   "id": "f-henrich-anton-deepe+catherine-thieman-deepe",
+   "partners": [
+    "henrich-anton-deepe",
+    "catherine-thieman-deepe"
+   ],
+   "children": [
+    {
+     "id": "kittie-deepe-bruhl"
+    }
+   ]
+  },
+  {
    "id": "f-charles-w-bruhl+phillie-feldman-bruhl",
    "partners": [
     "charles-w-bruhl",
     "phillie-feldman-bruhl"
+   ],
+   "children": [
+    {
+     "id": "arthur-gustav-bruhl"
+    }
    ],
    "marriage": {
     "date": "1879-11-19",
@@ -27990,10 +28482,6 @@
     "kittie-deepe-bruhl"
    ],
    "children": [
-    {
-     "id": "arthur-gustav-bruhl",
-     "guess": "The tree shows him as Kittie's son, but he was born in 1880, during Charles's first marriage (to Phillie Feldman)"
-    },
     {
      "id": "clara-bruhl-dowling"
     },
@@ -29354,6 +29842,29 @@
    "geocoder_match": "5421 GWYNNE RD, MEMPHIS, TN, 38120"
   },
   {
+   "id": "hamilton-ave-5449",
+   "name": "5449 Hamilton Avenue, College Hill",
+   "kind": "residence",
+   "area": "College Hill, Cincinnati, OH",
+   "lat": 39.189208,
+   "lng": -84.546283,
+   "precision": "address",
+   "target_precision": "address",
+   "geocode_query": "5449 Hamilton Ave, Cincinnati, OH",
+   "raw_names": [
+    "5449 Hamilton Avenue with a housekeeper"
+   ],
+   "people": [
+    {
+     "id": "theodore-a-bruhl",
+     "role": "census",
+     "when": "1920"
+    }
+   ],
+   "geocoder": "US Census geocoder",
+   "geocoder_match": "checked by hand"
+  },
+  {
    "id": "harrison-lane-8953",
    "name": "8953 Harrison Lane, Mt. Carmel",
    "kind": "residence",
@@ -29514,7 +30025,8 @@
     "1301 John Street, Cincinnati",
     "1301 John Street with Theo",
     "John & Clark Streets",
-    "1301 John Street with father"
+    "1301 John Street with father",
+    "1303 John Street with a housekeeper"
    ],
    "people": [
     {
@@ -29542,6 +30054,11 @@
      "id": "theodore-a-bruhl",
      "role": "census",
      "when": "1900"
+    },
+    {
+     "id": "theodore-a-bruhl",
+     "role": "census",
+     "when": "1910"
     }
    ],
    "geocoder": "US Census geocoder",
@@ -29976,6 +30493,16 @@
      "id": "paul-benedict",
      "role": "marriage",
      "when": "1971-05-28"
+    },
+    {
+     "id": "william-j-schmidt-ii",
+     "role": "marriage",
+     "when": "1980-07-12"
+    },
+    {
+     "id": "mary-beth-braeuning-schmidt",
+     "role": "marriage",
+     "when": "1980-07-12"
     }
    ],
    "geonote": "Pinned at the college campus, now Mount St. Joseph University.",

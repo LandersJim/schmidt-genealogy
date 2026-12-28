@@ -66,14 +66,14 @@ window.INST = [
       'Papa lettered in football, basketball and tennis here, and his brother Fr. William came back as its president in 1950. Three O\u2019Shaughnessy boys came in from Lawrenceburg in the 1930s, and Bill graduated in 1964.'],
     hist: /xavier|athen/i},
   {id: 'summit', group: 'school', name: 'The Summit Country Day School', where: 'Hyde Park, Cincinnati',
-    rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Mary Beth Braeuning, graduated from Summit in 1973.', 'The year before, the Enquirer listed her with its \u201cStraight A\u201d students. She is the only Summit connection found so far.']},
+    rx: /summit/i, about: ['Founded in 1890 by the Sisters of Notre Dame de Namur. Mom, Marybeth Braeuning, graduated from Summit in 1973.', 'The year before, the Enquirer listed her with its \u201cStraight A\u201d students. She is the only Summit connection found so far.']},
   {id: 'msj', group: 'school', name: 'College of Mount St. Joseph', where: 'Delhi Township, west of Cincinnati. Now Mount St. Joseph University',
     sources: [['Mount St. Joseph University', 'https://www.msj.edu/about/history-and-heritage/'], ['Wikipedia: Mount St. Joseph University', 'https://en.wikipedia.org/wiki/Mount_St._Joseph_University']],
     test: (t, age) => MSJ.of(t, age).college, places: ['mater-dei-chapel'],
     img: (f, i, text) => /College of Mount St\.? Joseph|Mount St\.? Joseph College|Mater Dei/i.test(text && text[f] || '') || MSJ_COLLEGE_IMG.includes(f),
-    about: ['Five women in the family graduated from here, across three generations: Rosemary O\u2019Shaughnessy in 1938, Papa\u2019s sister Betty in 1949, Rosemary\u2019s daughter Mary Anne (\u201cSam\u201d) in 1970, Bill\u2019s wife Mary Beth in 1977, and their daughter Kristen in 2007.',
+    about: ['Five women in the family graduated from here, across three generations: Rosemary O\u2019Shaughnessy in 1938, Papa\u2019s sister Betty in 1949, Rosemary\u2019s daughter Mary Anne (\u201cSam\u201d) in 1970, Bill\u2019s wife Marybeth in 1977, and their daughter Kristen in 2007.',
       'The Sisters of Charity of Cincinnati opened the college in 1920 with 20 students, beside their <a href="#inst-msj-academy">academy for girls</a> on the hill above the Ohio River. It moved to its own campus nearby in 1962 and took the name Mount St. Joseph University in 2014.',
-      'Sam was married in its Mater Dei Chapel in 1971 by her Jesuit uncles.']},
+      'Sam was married in its Mater Dei Chapel in 1971 by her Jesuit uncles, and Bill and Marybeth were married there in 1980.']},
   {id: 'msj-academy', group: 'school', name: 'Mount St. Joseph Academy', where: 'Delhi Township, west of Cincinnati',
     test: (t, age) => MSJ.of(t, age).academy,
     img: (f, i, text) => /Mount St\.? Joseph Academy/i.test(text && text[f] || '') || MSJ_ACADEMY_IMG.includes(f),
@@ -83,16 +83,17 @@ window.INST = [
     about: ['Several family members went to schools named for Notre Dame: the Sisters of Notre Dame de Namur\u2019s academies in Cincinnati, the Academy of Notre Dame of Providence in Newport, Mount Notre Dame Academy, and the University of Notre Dame in Indiana. The rows below say which one each person attended.']},
   {id: 'uc', group: 'school', name: 'University of Cincinnati', where: 'Clifton, Cincinnati',
     rx: /university of cincinnati|\bUC\b/i, paper: /University of Cincinnati/i,
-    about: ['Medical school, art school and night school for the family: Dr. Richard Schmidt graduated from its College of Medicine and later taught there, Celeste O\u2019Shaughnessy studied applied arts, and Ted Schmidt took evening business courses. In our own time, Jim Landers graduated in biomedical engineering in June 2004 and Patrick Oelrich in 2007, and Patrick finished law school here in 2015.']},
+    about: ['Medical school, art school and night school for the family: Dr. Richard Schmidt graduated from its College of Medicine and later taught there, Celeste O\u2019Shaughnessy studied applied arts, and Ted Schmidt took evening business courses. In our own time, Jim Landers graduated in biomedical engineering in June 2004 and Patrick Oelrich in 2007, and Patrick finished law school here in 2015.',
+      'Dr. Gustav Bruhl sat on its first board. In 1904 his son Theodore, who had finished law school here in 1880, gave it his father\u2019s library of 1,330 books on the early Americas. <a href="#story-gustav-bruhl">Read the story</a>.']},
   {id: 'villa-madonna', group: 'school', name: 'Villa Madonna', where: 'Covington and Villa Hills, Kentucky',
     rx: /villa madonna|thomas mo+re/i, ocr: /Villa Madonna/i,
     about: ['Villa Madonna Academy and Villa Madonna College, which became Thomas More College in 1968. Celeste O\u2019Shaughnessy chaired the college\u2019s art department, and her aunt Mother Celeste was a trustee.']},
   {id: 'harvard', group: 'school', name: 'Harvard University', where: 'Cambridge, Massachusetts',
     rx: /harvard/i,
-    about: ['Laura Landers, Bill and Mary Beth\u2019s daughter, earned her M.Ed. in Mind, Brain, and Education here in 2008.']},
+    about: ['Laura Landers, Bill and Marybeth\u2019s daughter, earned her M.Ed. in Mind, Brain, and Education here in 2008.']},
   {id: 'wisconsin', group: 'school', name: 'University of Wisconsin\u2013Madison', where: 'Madison, Wisconsin',
     rx: /university of wisconsin/i,
-    about: ['Laura Landers, Bill and Mary Beth\u2019s daughter, earned her second master\u2019s degree here in 2012, an MS in Education Policy and Leadership Analysis.']},
+    about: ['Laura Landers, Bill and Marybeth\u2019s daughter, earned her second master\u2019s degree here in 2012, an MS in Education Policy and Leadership Analysis.']},
 
   /* ---- parishes ---- */
   {id: 'sacred-heart', group: 'parish', name: 'Sacred Heart Church', where: 'Marshall Avenue, Camp Washington, Cincinnati',
@@ -324,7 +325,7 @@ window.STORIES = [
       {h: 'At sea and at home', imgs: ['images/oshaughnessy-brothers/oshaughnessy-brothers-10.png', 'images/wwii/wwii-01.png'], text: [
         '[[lawrence-oshaughnessy|Lawrence O\u2019Shaughnessy]], William Jr.\u2019s younger brother, took a Navy commission after finishing his engineering degree in 1944. He spent 14 months at sea as a gunnery officer on the destroyer USS <i>Hopewell</i> with the Third Fleet. His ship operated in Japanese waters after the surrender and was back in Washington State that November.',
         'In Lawrenceburg, Victor\u2019s wife [[agnes-haverscek-oshaughnessy|Agnes]] directed the women\u2019s division of the county\u2019s Civilian Defense Council. She recruited drivers, nurses\u2019 aides and emergency food workers.',
-        'On Mary Beth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
+        'On Marybeth\u2019s side, her father [[john-a-braeuning|Jack Braeuning]] served in Patton\u2019s Third Army in the invasion of Europe, according to his 2008 obituary.']},
       // Bill's start date and unit are left out until Jim confirms them
       {h: 'Bill in Vietnam', imgs: ['images/sam/sam-04.png'], text: [
         'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, and he served in Vietnam with the Air Force from 1968 to 1972. He worked in logistics and held the rank of captain.',
@@ -333,49 +334,63 @@ window.STORIES = [
 
   {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl: physician, poet and world traveler', years: '1826\u20131903',
     dek: 'Bill\u2019s great-great-grandfather meant to settle in St. Louis. Low water on the Ohio River kept him in Cincinnati, where he fought cholera, helped found a hospital, wrote poetry under a secret name and set off to study the ancient Americas.',
-    people: ['gustavus-bruhl', 'magdalena-reis-bruhl', 'fannie-bruhl-wenning', 'william-h-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'dr-theodore-wenning'],
+    people: ['gustavus-bruhl', 'magdalena-reis-bruhl', 'fannie-bruhl-wenning', 'william-h-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'dr-theodore-wenning', 'leo-p-bruhl', 'eleanor-wenning-davies', 'betty-schmidt-schoettinger'],
     // who the story is really about, with the line shown at the top of their page
     about: {
       'gustavus-bruhl': 'He fought cholera, helped found a hospital and wrote poetry under a secret name.',
+      'theodore-a-bruhl': 'He gave his father\u2019s library to the university, then set off to see the world.',
     },
     insts: ['st-marys-hospital', 'uc', 'xavier'],
     hero: 'research/gustav-bruhl-portrait-wikimedia.jpg', heroPos: '50% 38%',
     captions: {
       'research/gustav-bruhl-findagrave-104597860-6.jpeg': 'Obituary in The Cincinnati Lancet-Clinic, 14 March 1903, pages 284\u2013286',
       'images/bruhl/bruhl-08.png': 'His impressions of Brigham Young, The Tennessean 6/9/1871',
+      'images/bruhl-2026-12/bruhl-2026-12-06.png': 'His passport application of December 1895, sworn before his son Theodore',
+      'images/bruhl-2026-12/bruhl-2026-12-05.png': 'How low water brought the city his books, The Cincinnati Post 3/17/1943',
+      'images/bruhl-2026-12/bruhl-2026-12-02.png': 'The library\u2019s value, The Cincinnati Enquirer 3/14/1906',
+      'images/bruhl-2026-12/bruhl-2026-12-01.png': 'No word from Theodore, The Cincinnati Enquirer 9/19/1923',
     },
     more: ['images/bruhl/bruhl-03.png', 'images/bruhl/bruhl-09.png', 'research/gustav-bruhl-findagrave-104597860-4.jpeg', 'research/gustav-bruhl-findagrave-104597860-7.png', 'research/gustav-bruhl-findagrave-104597860-9.jpeg', 'research/gustav-bruhl-findagrave-104597860-3.jpg'],
     sources: [
-      ['Max Kade Institute, University of Wisconsin: Gustav Br\u00fchl', 'https://mki.wisc.edu/gustav-bruhl-1826-1903/'],
+      ['Max Kade Institute, University of Wisconsin: Gustav Br\u00fchl', 'https://mki.wisc.edu/gustav-bruhl-1826-1903-published-also-as-kara-giorg/'],
       ['Wikipedia: Gustav Br\u00fchl', 'https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)'],
       ['Deutsche Biographie: Gustav Br\u00fchl', 'https://www.deutsche-biographie.de/sfz6048.html'],
       ['Score of \u201cWeihe der K\u00fcnste\u201d (IMSLP)', 'https://imslp.org/wiki/Weihe_der_K%C3%BCnste_(Elsenheimer,_Nicholas_J.)'],
       ['City death record, University of Cincinnati', 'https://drc.libraries.uc.edu/items/aa98eac1-0c12-456d-af4c-94382df34bd9'],
       ['Appletons\u2019 Cyclop\u00e6dia of American Biography, 1600\u20131889', ''],
       ['Daniel Drake and His Followers, 1785\u20131909', ''],
-      ['Marriage record, passport applications and census records in the family notes', ''],
+      ['C. Alexander v. Volborth, master\u2019s thesis on Gustav Bruehl, M.D., July 1977, with interviews of Eleanor Davies and Elizabeth Schoettinger', ''],
+      ['Baptism and marriage records, passport application of 1895, ship manifests and census records', ''],
     ],
     chapters: [
       {h: 'Stopped by low water', imgs: ['research/gustav-bruhl-portrait-wikimedia.jpg'], text: [
-        '[[gustavus-bruhl|Gustav Bruhl]] was born on 31 May 1826 in Herdorf, in Rhenish Prussia. He studied medicine in Munich, Halle and Berlin, and in 1848 he sailed from Antwerp to practice in St. Louis. He never got there. The Ohio River was too low to travel on, and a relative in Cincinnati talked him into staying.',
-        'He opened his practice in the West End, a part of town so far from the business center that people called it \u201cTexas.\u201d In January 1850 he married [[magdalena-reis-bruhl|Magdalena Reis]]. They had five children: Leo, Fannie, Charles, Theodore and Oscar, who died of typhoid at six. The Bruhls stayed in the West End for the rest of their lives.']},
+        '[[gustavus-bruhl|Gustav Bruhl]] was born on 31 May 1826 in Herdorf, in Rhenish Prussia, where his father owned a mining and smelting business. He wrote his first poem at nine. He studied medicine in Munich, Halle and Berlin, but Germany had more doctors than it needed, and in June 1848 he sailed from Antwerp. He was bound for Missouri, where his uncle Johann Gerlach Bruhl had settled. He never got there. The Ohio River was too low to travel on, and a relative in Cincinnati talked him into staying.',
+        'He opened an office at Laurel and Linn Streets and lived there too. It was in the West End, a part of town so far from the business center that people called it \u201cTexas.\u201d According to his granddaughter [[eleanor-wenning-davies|Eleanor Davies]], he fell in love with the girl next door, [[magdalena-reis-bruhl|Magdalena Reis]], who was 15. They married on 31 January 1850. They had five children: Leo, Fannie, Charles, Theodore and Oscar, who died of typhoid at six. In 1870 the family moved to a \u201cspacious house\u201d at John and Hopkins Streets, still in the West End, and he lived there for the rest of his life.']},
       {h: 'A hundred visits a day', imgs: ['research/gustav-bruhl-findagrave-104597860-6.jpeg'], text: [
-        'For years he was the only German doctor on the western side of the city. When cholera broke out he worked day and night among the sick, and he came out of it with one of the largest practices in Cincinnati. His obituary in the Lancet-Clinic, a medical journal, says he often made a hundred visits a day, on top of the patients who came to his office.',
-        'In 1858 a group of German nuns from Aachen arrived to found a hospital that would take patients of any creed or nationality. He gave them money and his time, and for a while he was the only doctor they had. It became {{st-marys-hospital|St. Mary\u2019s Hospital}}, on Betts Street. His son-in-law [[william-h-wenning|Dr. William H. Wenning]] and grandson [[dr-theodore-wenning|Dr. Theodore Wenning]] both practiced there after him.',
+        'For years he was the only German doctor on the western side of the city. Cholera was at its worst in 1849, his first full year in Cincinnati, when it killed about one in twenty of the city\u2019s 115,000 people. He worked day and night among the sick, and he came out of it with one of the largest practices in the city. His obituary in the Lancet-Clinic, a medical journal, says he often made a hundred visits a day, on top of the patients who came to his office.',
+        'In 1858 a group of German nuns from Aachen arrived to found a hospital that would take patients of any creed or nationality. He gave them money and his time, and for a while he was the only doctor they had. It became {{st-marys-hospital|St. Mary\u2019s Hospital}}, on Betts Street. His son-in-law [[william-h-wenning|Dr. William H. Wenning]] and grandson [[dr-theodore-wenning|Dr. Theodore Wenning]] both practiced there after him. In 1881 he was elected president of the Cincinnati Medical Society.',
         'He traveled to Prague and Vienna to learn to use the laryngoscope, soon after it was invented, and was the first to bring it to Cincinnati. He taught it at the Miami Medical College. The Ohio Medical College offered him a chair in obstetrics and he turned it down, partly because he was shy of lecturing in English with a heavy accent.']},
       {h: 'The poet called Kara Giorg', text: [
-        'In German he had no such shyness. He published his poems as \u201cKara Giorg,\u201d Serbian for Black George, and many of his close friends did not know for years that he was the author. <i>Poesien des Urwalds</i> (Poems of the Primeval Forest) came out in 1871. The Cincinnati Post later counted him among the six foremost German-American poets.',
+        'In German he had no such shyness. He published his poems as \u201cKara Giorg,\u201d Serbian for Black George. It was the name of the first Serbian prince, the hero of a drama he had written. He used it for his poetry all his life, and many of his close friends did not know for years that he was the author. <i>Poesien des Urwalds</i> (Poems of the Primeval Forest) came out in 1871 and won him readers in Europe. The Cincinnati Post later counted him among the six foremost German-American poets.',
         'His poem \u201cWeihe der K\u00fcnste\u201d (The Glorification of the Arts) became the text of a cantata by N. J. Elsenheimer. It won the Alms prize and was first performed at the great Cincinnati Saengerfest, the German singing festival, in June 1899. The score survives.',
-        'He edited <i>Der Deutsche Pionier</i>, a magazine of German settlers\u2019 history, from 1869 to 1871, and he founded the German Literary Club. He sat on the first board of trustees of what became the {{uc|University of Cincinnati}} and examined teachers for the public schools. He was a founder and the first president of the Peter Claver Society, which worked for the education of Black children. In 1871 the Democrats nominated him for state treasurer.']},
-      {h: 'From Alaska to Patagonia', imgs: ['images/bruhl/bruhl-08.png'], text: [
+        'He edited <i>Der Deutsche Pionier</i>, a magazine of German settlers\u2019 history, from 1869 to 1871, and wrote 20 articles and poems for it himself, along with many of its editorials. He joined the Literary Club of Cincinnati in 1873 and was soon its vice president. In 1877 he founded a German one, the Deutsche Literarische Klub, to keep German writing alive in the city. He sat on the first board of trustees of what became the {{uc|University of Cincinnati}} and examined teachers for the public schools. He was a founder and the first president of the Peter Claver Society, which worked for the education of Black children. In 1871 the Democrats nominated him for state treasurer.']},
+      {h: 'From Alaska to Patagonia', imgs: ['images/bruhl/bruhl-08.png', 'images/bruhl-2026-12/bruhl-2026-12-06.png'], text: [
         'Editing the <i>Pionier</i> turned him toward history, first of the German settlers and then of the people who were here long before them. He traveled the length of the Americas to study their ancient civilizations, and he wrote two large books, <i>Die Culturv\u00f6lker Alt-Amerikas</i> (The Civilized Peoples of Ancient America) and <i>Zwischen Alaska und Feuerland</i> (Between Alaska and Tierra del Fuego), published in 1896.',
         'He did not hide his opinions. In 1871 he stopped in Salt Lake City and called on Brigham Young. He told readers of a Cincinnati German paper, the Volksfreund, that the Mormon leader had \u201ca real boorish appearance,\u201d and that \u201cthe actual moving genius of Mormondom had to be sought elsewhere.\u201d',
-        'In March 1896, at 69, he sailed for Egypt and the Holy Land. He was caught in a furious rainstorm near Jerusalem, and he blamed it for his poor health from then on. The next year he lectured at {{xavier|St. Xavier College}}, in German, on \u201cAthens: The Eye of Hellas.\u201d']},
+        'The family told another story about all this travel. His eldest son, [[leo-p-bruhl|Leo]], was the \u201cblack sheep.\u201d He joined the merchant marine and was never heard of again, and many of his father\u2019s journeys are said to have had a second purpose: to find him.',
+        'In December 1895 he applied for a passport, and his son Theodore, a notary, took his oath. In March 1896, at 69, he sailed for Egypt and the Holy Land. He was caught in a furious rainstorm near Jerusalem, and he blamed it for his poor health from then on. The next year he lectured at {{xavier|St. Xavier College}}, in German, on \u201cAthens: The Eye of Hellas.\u201d']},
       {h: 'Among his books', imgs: ['images/bruhl/bruhl-04.png', 'images/bruhl/bruhl-10.png', 'research/gustav-bruhl-findagrave-104597860-10.jpg'], text: [
         'Magdalena died in April 1891, and he retired soon after. He spent his last years with his library, one of the most valuable private collections on the early Americas. The Post, in an article headed \u201cWidely Known in the German Universities,\u201d said he was better known in Heidelberg than at home. It also called him a woman-hater. When someone toasted women at a banquet, he is supposed to have said: \u201cThe toast was all right, but not the subject.\u201d',
         'On 16 February 1903 he spent the morning with his little granddaughter Regina, who was visiting from Zanesville with her father, [[charles-w-bruhl|Charles]]. After dinner he went to the library to read. A few minutes later she went in to ask him for a story and found him on the floor by the bookcase, its glass door broken. He had had a stroke as he reached for a book. He was 76.',
         'The funeral was at St. Edward\u2019s Church, and he is buried at St. Mary Cemetery in St. Bernard. The city\u2019s German daily, the Volksblatt, wrote that he \u201calways had an open hand for the needy\u201d and \u201cnever made any display of his charities.\u201d',
         'His daughter [[fannie-bruhl-wenning|Fannie]] had married Dr. Wenning. Their daughter [[elsa-wenning-schmidt|Elsa]] married [[jj-schmidt|J.J. Schmidt]], the <<ice-cream|ice cream maker>>, and was Papa\u2019s mother.']},
+      {h: 'What became of the books', imgs: ['images/bruhl-2026-12/bruhl-2026-12-02.png', 'images/bruhl-2026-12/bruhl-2026-12-05.png'], text: [
+        'On 2 November 1904 his son [[theodore-a-bruhl|Theodore]] gave the library to the {{uc|University of Cincinnati}}: 1,330 volumes and 1,136 pamphlets. Some had been printed in Mexico City in the 1500s, among the first books made in the Americas. One manuscript, brought to Mexico by a Spanish monk, was the only copy in existence, and the university lent it to the Mexican government so that it could be reprinted. The Enquirer valued the collection at $30,000 and ranked it third of its kind in the country.',
+        'In 1943 the university put pieces of it on display. \u201cDrop in River Brings City Valuable Collection of Books,\u201d said the Post\u2019s headline. If the Ohio had been a little deeper in 1848, they would have gone to St. Louis.',
+        'In 1977 C. Alexander v. Volborth wrote a master\u2019s thesis about him and interviewed two of his descendants: his granddaughter Eleanor Davies, and his great-granddaughter [[betty-schmidt-schoettinger|Betty Schoettinger]], Papa\u2019s sister. Much of what we know about the family side of this story comes from them.']},
+      {h: 'The son who kept traveling', imgs: ['images/bruhl-2026-12/bruhl-2026-12-01.png'], text: [
+        'Theodore was a lawyer and never married. He lived in his father\u2019s house on John Street until after 1910, and once he had retired he went to see the world. In June 1923, at 64, he sailed from San Francisco by way of Honolulu. On September 1 an earthquake destroyed Yokohama and much of Tokyo, and his last news had come from Yokohama. More than two weeks later the Enquirer ran a short item headed \u201cFriends Still Anxious.\u201d',
+        'He came through it. In 1926 he sailed from Durban, up the coast of Africa to England, and home from Belfast. In 1930, at 71, he crossed the Atlantic from Hamburg. He died in Cincinnati in December 1936, at 78, and is buried with his parents at St. Mary Cemetery.']},
     ]},
 
   {id: 'papa-and-rosemary', title: 'Papa and Rosemary', years: '1943\u20131978',
@@ -427,7 +442,7 @@ window.STORIES = [
         'She came home to Price Hill, though the files don\u2019t say when, and she lived partly paralyzed for the rest of her life. Papa took care of her and raised the children, and he and his brother [[ted-schmidt|Ted]] kept the ice cream company going. The records from those years say very little about any of it. What we know comes from what his family said later.',
         '\u201cThe most remarkable thing about Tom\u2019s life was the loving care he gave Rosemary through the long years of her illness,\u201d his brother Richard told the Enquirer. Tom Jr. said his father did it with \u201cselfless devotion and good humor.\u201d',
         'She lived to see all three children grown, and two grandchildren. She died at home on 12 March 1978, at 61. The funeral Mass was at St. William Church in Price Hill. The next year Papa and Ted sold the company.',
-        'Papa lived another 24 years. He is in the back row at Bill and Mary Beth\u2019s wedding in 1980, with a white flower in his lapel. When he died in October 2002, at 88, the Enquirer\u2019s headline called him \u201cselfless.\u201d His son Tom described him this way: \u201cDad loved his family deeply, and he was a man of honor and integrity who always did his duty, regardless of the difficulty.\u201d He and Rosemary are buried at St. Mary Cemetery in St. Bernard.']},
+        'Papa lived another 24 years. He is in the back row at Bill and Marybeth\u2019s wedding in 1980, with a white flower in his lapel. When he died in October 2002, at 88, the Enquirer\u2019s headline called him \u201cselfless.\u201d His son Tom described him this way: \u201cDad loved his family deeply, and he was a man of honor and integrity who always did his duty, regardless of the difficulty.\u201d He and Rosemary are buried at St. Mary Cemetery in St. Bernard.']},
     ]},
 
   {id: 'celeste-art-teacher', title: 'Celeste the art teacher', years: '1915\u20131968',

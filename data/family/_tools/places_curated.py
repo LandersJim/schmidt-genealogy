@@ -101,6 +101,7 @@ p('john-street-1301', '1301 John Street, Cincinnati', 'residence', 'cincinnati',
   note='Theodore Bruhl\'s house at John and Clark Streets, where Gustavus died in 1903.')
 p('cincinnati-ward-8', "Cincinnati's 8th Ward", 'residence', 'cincinnati-ward-8', None, 'town',
   note='The 1850-1870 census numbers (1633, 709, 510...) are dwelling numbers in the ward, not street addresses.')
+p('hamilton-ave-5449', '5449 Hamilton Avenue, College Hill', 'residence', 'college-hill', '5449 Hamilton Ave, Cincinnati, OH', 'address')
 p('north-bend-road-1573', '1573 North Bend Road, College Hill', 'residence', 'college-hill', '1573 North Bend Rd, Cincinnati, OH', 'address')
 p('madison-road-1960', '1960 Madison Road, Cincinnati', 'residence', 'cincinnati', '1960 Madison Rd, Cincinnati, OH', 'address')
 p('queen-city-ave-2057', '2057 Queen City Ave, Cincinnati', 'residence', 'cincinnati', '2057 Queen City Ave, Cincinnati, OH', 'address')
@@ -238,6 +239,7 @@ for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chic
 # Checked 2026-12-22 with the US Census geocoder, OpenStreetMap, the 1913 Hamilton County street index
 # (recordersoffice.hamilton-co.org) and the parish lists at hamilton.ohgenweb.org and rootsweb ~kycampbe.
 PINS = {
+    'hamilton-ave-5449': (39.189208, -84.546283, 'address', 'US Census geocoder'),
     'marshall-ave': (39.132105, -84.530296, 'address', 'US Census geocoder'),  # 2803 Marshall
     'laurel-street': (39.109319, -84.527327, 'street', 'US Census geocoder'),  # 722 Ezzard Charles Dr
     'riddleview-lane-3121': (39.137350, -84.524597, 'address', 'US Census geocoder'),
@@ -320,9 +322,10 @@ ALIASES = [
     (r'trim street', 'trim-street-221'),
     (r'1329 [ls]inn', 'linn-street-1329'),
     (r'^382 john', 'john-street-382'),
-    (r'1301 john|^john & clark', 'john-street-1301'),
+    (r'130[13] john|^john & clark', 'john-street-1301'),
     (r'^john street$', 'john-street-382'),
     (r'8th ward|ward 8', 'cincinnati-ward-8'),
+    (r'5449 hamilton', 'hamilton-ave-5449'),
     (r'1573 north bend', 'north-bend-road-1573'),
     (r'1960 madison', 'madison-road-1960'),
     (r'2057 queen city', 'queen-city-ave-2057'),
