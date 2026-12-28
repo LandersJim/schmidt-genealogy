@@ -275,6 +275,7 @@ GEONOTES = {
     'marshall-ave': 'Pinned at 2803 Marshall Avenue, the 1900 census address, at the corner of McMicken Avenue where city directories put the dairy.',
     'laurel-street': 'Laurel Street is now Ezzard Charles Drive. Pinned near 722, the family\'s number from 1900; the earlier numbers (146 and 126) are from before Cincinnati renumbered its streets in the 1890s.',
     'cornell-place-3466': 'The Wennings\' home from about 1910 until 1940. The street was called Evans Place in the 1910 census. The house was built in 1900 and still stands.',
+    'madison-road-1960': 'St. Margaret Hall, Dr. Theodore Wenning\'s last home.',
     'riddleview-lane-3121': 'Today\'s street name is Riddle View Lane.',
     'john-street-382': 'An 1880 house number, from before Cincinnati renumbered its streets in the 1890s, so only the street is known.',
     'vine-street-425': 'An 1891 house number, from before Cincinnati renumbered its streets, so only the street is known.',

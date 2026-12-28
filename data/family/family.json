@@ -21012,7 +21012,7 @@
    },
    "death": {
     "date": "1977-02-12",
-    "text": "Died at home",
+    "text": "Died at home, St. Margaret Hall, 1960 Madison Road",
     "place": "1960 Madison Road, Cincinnati, OH",
     "source": "The Cincinnati Post 2/14/1977",
     "basis": "The Post of Monday, February 14 says he \"died Saturday at home\".",
@@ -30705,6 +30705,7 @@
      "when": "1977"
     }
    ],
+   "geonote": "St. Margaret Hall, Dr. Theodore Wenning's last home.",
    "geocoder": "US Census geocoder",
    "geocoder_match": "1960 MADISON RD, CINCINNATI, OH, 45206"
   },

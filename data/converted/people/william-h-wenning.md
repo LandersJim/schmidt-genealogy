@@ -44,6 +44,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1868 |  |  | Graduated from St. Xavier College with AM | Cincinnati Enquirer 12/26/1935, 1875 St. X. College yearbook |
 | 1870 |  | 21? | Physician, living with parents | 1870 Census |
 | 1871 |  |  | Graudated from Miami Medical College, Cincinati |  |
+| 1871/1935 | 1871 - 1935 |  | Doctor at St. Mary's Hospital, on its staff for 64 years | Cincinnati Post 1/9/1936 |
 | 1876-01-20 | 1/20/1876 | 25 | Married Fannie Bruhl |  |
 | 1876 |  |  | Birth of daughter, Sylvia | 1880 Census |
 | 1879 |  |  | Birth of son, Gustave | 1880 Census |
@@ -77,7 +78,6 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 |  |  |  | Knights of Columbus | Cincinnati Enquirer 12/26/1935 |
 |  |  |  | Former professor of medicine at Miami Medical College (gynecology), Women's Medical College (obstretrics), Cincinnati Medical College |  |
 |  |  |  | Former president of staff at St. Mary Hospital | Cincinnati Enquirer, 10 Jan 1936 |
-|  |  |  | Staff at St. Mary's for 64 years | Cincinnati Post 1/9/1936 |
 
 ## Other notes from the tab
 
