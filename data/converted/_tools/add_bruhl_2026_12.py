@@ -13,6 +13,7 @@ Where the records differ from the document, the timeline follows the records:
  - the San Francisco to Honolulu trip was in June 1929; the document's 1923 was a slip (Jim, 27 Dec 2026).
  - the Gdynia to Boston voyage was in August 1929, as the passenger list shows; the document's 1923 was a slip. Jim sent the list on 27 Dec 2026. It isn't
    in the document, so images/bruhl-2026-12/bruhl-2026-12-15.png must already be in the converted dir.
+ - number 16, the German family chart, also came straight from Jim and must be there too.
 """
 import csv, hashlib, io, json, re, sys, zipfile
 from pathlib import Path
@@ -57,9 +58,12 @@ NEW = [
   '1920 census, Cincinnati, Ward 26. Supplemental entries, 10 February 1920. 5449 Hamilton Ave: Bruhl, Theodore Anthony, head, rents, 61, single, retired; Anna Belle Clark, 53, housekeeper.'),
 ]
 assert sorted(n[0] for n in NEW) == list(range(1, 15))
-SENT = 'sent by Jim, 27 Dec 2026'
+SENT = 'Sent by Jim, 27 Dec 2026'
 NEW.append((None, 'Passenger list of the City of Fairbury, Gdynia to Boston, August 1929', REC, [THEO],
   'List of United States citizens. First cabin. S.S. City of Fairbury, sailing from Gdynia, Poland, and Copenhagen Roads, 5 and 6 August 1929, arriving at Boston, Mass., 18 August 1929. Line 3: Bruhl, Theodore, 70, male, single, born Cincinnati, Ohio, 11/12/1858; address 2061 Eastern Ave, Cincinnati, Ohio.'))
+NEW.append((None, 'Brühl family chart, handwritten in German, undated', REC, [GUS, THEO, 'johann-peter-bruhl', 'peter-r-bruehl-sr', 'maria-m-roeder', 'johann-peter-bruhl-1727',
+  'anna-maria-assmann-bruhl', 'johann-bruhl-bruhlhof', 'maria-stahl-bruhl'],
+  'Chart of the Brühl family, handwritten in German. Read and translated for this site. Key: * born; + died; ∞ married; mit = with; 1. Ehe, 2. Ehe = first, second marriage; a square is a son, a circle a daughter; a Roman numeral is the month; ? = not known. Johann Brühl, Brühlhof near Kirchen, and Maria Stahl. Their son Johann Peter Brühl, born 16 Nov 1727 in Kirchen on the Sieg, died 26 Mar 1778 in Herdorf, married 20 Feb 1764 Anna Maria Assmann, born 6 Aug 1741 and died 10 Sep 1796 in Herdorf. Their children: (1) Peter Regulatus Brühl, born 10 Feb 1765 in Kirchen (Herdorf crossed out), died 20 Oct 1858; married first, 21 Sep 1791, Maria Marg. Röder, born 5 Mar 1771 and died 24 Oct 1807 in Herdorf; second, Veronika Adams. (2) Johann Peter Brühl, born 10 Mar 1771 in Kirchen, died in Herdorf, married 12 Apr 1796 Anna Maria Röder, born 25 Apr 1776 in Herdorf. (3) Margarete Brühl. Children of Peter Regulatus: by the first marriage, Johann Peter Brühl II, born 1795 and died 10 Jul 1861 in Herdorf, married first a Bender, second Marianne Weitz; by the second marriage, Dr. Peter Brühl, born 14 Apr 1812 in Herdorf, died 20 Apr 1906 in Siegburg, married 2 Jul 1851 in Siegburg Maria Kath. Strunck, born 9 Aug 1828 in Hennef, died 12 Nov 1909 in Siegburg. Children of Johann Peter Brühl II: Dr. med. Gustav Brühl (Kara Giorg), born 31 May 1826 in Herdorf, died 16 Feb 1903 in Cincinnati, wife not known; his son Theo Brühl, attorney. Helene Brühl, born 13 Mar 1842 and died 1 Jun 1906 in Herdorf, married 29 Nov 1860 Carl Brühl II. Children of Johann Peter Brühl (born 1771): Johann Peter Brühl, born 27 Jan 1802 in Herdorf, died 3 Nov 1863 in Dermbach, married 11 Jan 1826 Kath. Düber, born 4 Dec 1806 and died 4 Feb 1876 in Dermbach; and a son who is not named. Their sons: Carl Brühl II (Hotel), born 1 Nov 1833 in Dermbach, died 7 Dec 1886 in Herdorf, who married Helene Brühl; their daughter Emilie Auguste was born in Herdorf in 1863. Gustav Eugen Brühl, born 28 Jan 1847 in Dermbach, died 4 Oct 1916 in M. Gladbach, married 20 Sep 1879 Therese Soherr, born 20 Feb 1856 in Bingen, died 31 Aug 1910 in M. Gladbach; their son Jak. Hermann was born 20 May 1888 in Bingerbrück.'))
 
 ENQ23, SHIP, OBIT = 'The Cincinnati Enquirer 9/19/1923', 'Ship manifest', 'Cincinnati Enquirer 12/15/1936'
 THEO_ROWS = [  # date, as written, age, event, source
@@ -150,14 +154,14 @@ for e in idx.values():
 for r, (_, _, _, people, _) in zip(fresh, NEW):
     for pid in people:
         idx.setdefault(pid, dict(name=pid, has_page=False, files=[]))['files'].append(dict(
-            file=r['file'], link='confirmed', why=WHY, caption=r['caption'], source_doc=DOC, kind=r['kind']))
+            file=r['file'], link='confirmed', why=WHY if r['original_media'] else SENT + '; read from the image', caption=r['caption'], source_doc=r['source_doc'], kind=r['kind']))
 ip.write_text(json.dumps(idx, indent=1, ensure_ascii=False))
 pf = [dict(person_id=pid, name=e['name'], in_family_json=True, file=x['file'], link=x['link'], kind=x.get('kind', ''),
            caption=x['caption'], source_doc=x['source_doc'], why=x['why']) for pid, e in idx.items() for x in e['files']]
 write(CONV / 'index/people-files.csv', pf, list(pf[0]))
 fpath = CONV / 'index/files-people.csv'
 fp = [r for r in csv.DictReader(open(fpath, newline='')) if f'/{SLUG}/' not in r['file']]
-fp += [dict(file=r['file'], caption=r['caption'], kind=r['kind'], source_docs=DOC, people=r['people'], ocr_text=r['ocr_text']) for r in fresh]
+fp += [dict(file=r['file'], caption=r['caption'], kind=r['kind'], source_docs=r['source_doc'], people=r['people'], ocr_text=r['ocr_text']) for r in fresh]
 write(fpath, fp, list(fp[0]))
 
 # person pages

@@ -57,6 +57,7 @@ TOWNS = {
     'tullamore': ("Tullamore, King's County (Co. Offaly), Ireland", 53.2739, -7.4889, 'town'),
     'hannover': ('Hannover, Germany', 52.3759, 9.7320, 'region'),
     'herdorf': ('Herdorf, Germany (then Prussia)', 50.7767, 7.9542, 'town'),
+    'kirchen': ('Kirchen (Sieg), Germany', 50.8080, 7.8840, 'town'),
     'altenberge': ('Altenberge, Westphalia, Germany (then Prussia)', 52.0453, 7.4650, 'town'),
     'dromersheim': ('Dromersheim (Bingen am Rhein), Rheinhessen, Germany', 49.9280, 7.9900, 'town'),
     'england': ('England', 52.3555, -1.1743, 'region'),
@@ -231,7 +232,7 @@ p('baptist-memorial-memphis', 'Baptist Memorial Hospital, Memphis', 'hospital', 
 # ---------------- Towns, counties, regions (no street lookup) ----------------
 for key in ('cincinnati', 'newport-ky', 'lawrenceburg-in', 'lexington-ky', 'chicago', 'oak-park-il', 'richmond-in', 'memphis', 'ogden-ar',
             'les-cheneaux', 'st-petersburg-fl', 'campbell-county-ky', 'cook-county-il', 'cuyahoga-county-oh', 'hamilton-county-oh',
-            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'altenberge', 'dromersheim', 'england', 'sandusky-oh', 'erie-pa', 'belgium',
+            'ohio', 'indiana', 'connecticut', 'tullamore', 'hannover', 'herdorf', 'kirchen', 'altenberge', 'dromersheim', 'england', 'sandusky-oh', 'erie-pa', 'belgium',
             'price-hill'):
     p('town-' + key, TOWNS[key][0], 'area', key)
 
@@ -426,7 +427,7 @@ ALIASES = [
     (r'^cook county', 'town-cook-county-il'), (r'^cuyahoga county', 'town-cuyahoga-county-oh'),
     (r'^hamilton county', 'town-hamilton-county-oh'), (r'^ohio$', 'town-ohio'), (r'^indiana$', 'town-indiana'),
     (r'^connecticut$', 'town-connecticut'), (r'tullamore', 'town-tullamore'), (r'hannover', 'town-hannover'),
-    (r'herdorf', 'town-herdorf'), (r'westfalen', 'town-altenberge'),
+    (r'herdorf', 'town-herdorf'), (r'^kirchen', 'town-kirchen'), (r'westfalen', 'town-altenberge'),
     (r'dromersheim', 'town-dromersheim'), (r'^england$', 'town-england'), (r'^price hill', 'town-price-hill'),
     (r'^sandusky', 'town-sandusky-oh'), (r'^erie, pa', 'town-erie-pa'),
     # census text that is not a place, or no place at all

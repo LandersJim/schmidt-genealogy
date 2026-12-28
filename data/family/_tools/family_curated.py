@@ -7,6 +7,8 @@ where a tree year differs from the notes, the tree wins and the notes value is k
 """
 TREE = 'Family tree (raw inputs, 2026-12-19)'
 JIM = 'Jim Landers, 2026-12-19'
+# Photo from Jim, 27 Dec 2026 (images/bruhl-2026-12/bruhl-2026-12-16.png); he approved the two older couples on 28 Dec 2026. Writer and date unknown.
+CHART = 'Handwritten Brühl family chart, in German, undated'
 
 # ---------------------------------------------------------------------------
 # People. key = stable id (page ids reused; new ids for people without a page).
@@ -290,8 +292,14 @@ p('theodore-a-bruhl', 'Theodore', 'Bruhl', middle='Anthony', sex='M', nick=['The
 p('oscar-bruhl', 'Oscar', 'Bruhl', middle='Frederic', sex='M')
 # no page
 p('johann-peter-bruhl', 'Johann Peter', 'Bruhl', sex='M', aka=['Johanni Petro Bruhl', 'Johann P Brühl'], born=dict(date='1793', source=TREE), died=dict(date='1861', source=TREE))
-p('peter-r-bruehl-sr', 'Peter R.', 'Bruehl', suffix='Sr.', sex='M', born=dict(date='1765', source=TREE), died=dict(date='1853', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
-p('maria-m-roeder', 'Maria M.', 'Roeder', married='Bruehl', sex='F', born=dict(date='1771', source=TREE), died=dict(date='1807', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
+p('peter-r-bruehl-sr', 'Peter Regulatus', 'Bruhl', sex='M', aka=['Peter R. Bruehl Sr.', 'Peter Regulatus Brühl'], born=dict(date='1765', source=TREE), died=dict(date='1853', source=TREE))
+p('maria-m-roeder', 'Maria Margarete', 'Roeder', married='Bruhl', sex='F', aka=['Maria M. Roeder', 'Maria Marg. Röder', 'Röderin'], born=dict(date='1771', source=TREE), died=dict(date='1807', source=TREE))
+p('johann-peter-bruhl-1727', 'Johann Peter', 'Bruhl', sex='M', aka=['Johann Peter Brühl'], born=dict(date='1727-11-16', place='Kirchen (Sieg), Germany', source=CHART),
+  died=dict(date='1778-03-26', place='Herdorf, Germany', source=CHART))
+p('anna-maria-assmann-bruhl', 'Anna Maria', 'Assmann', married='Bruhl', sex='F', born=dict(date='1741-08-06', place='Herdorf, Germany', source=CHART),
+  died=dict(date='1796-09-10', place='Herdorf, Germany', source=CHART))
+p('johann-bruhl-bruhlhof', 'Johann', 'Bruhl', sex='M', aka=['Johann Brühl'])
+p('maria-stahl-bruhl', 'Maria', 'Stahl', married='Bruhl', sex='F')
 p('johannes-h-bender', 'Johannes H.', 'Bender', sex='M', born=dict(date='1769', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
 p('anna-maria-strueder', 'Anna Maria', 'Strueder', married='Bender', sex='F', born=dict(date='1778', source=TREE), died=dict(date='1817', source=TREE), guess='Marked "Potential" (unconfirmed match) in the tree')
 p('maria-bender-bruhl', 'Maria Margareta Catharina', 'Bender', married='Bruhl', sex='F', born=dict(date='1802', source=TREE), died=dict(date='1836', source=TREE))
@@ -444,7 +452,9 @@ u('eleanor-wenning-davies', 'edward-i-davies', married='1941-05', place='Christ 
   source='Cincinnati Post 5/29/1941')
 
 # Bruhl
-u('peter-r-bruehl-sr', 'maria-m-roeder', ['johann-peter-bruhl'], source=TREE, guess='Marked "Potential" in the tree')
+u('peter-r-bruehl-sr', 'maria-m-roeder', ['johann-peter-bruhl'], married='1791-09-21', source=CHART)
+u('johann-peter-bruhl-1727', 'anna-maria-assmann-bruhl', ['peter-r-bruehl-sr'], married='1764-02-20', source=CHART)
+u('johann-bruhl-bruhlhof', 'maria-stahl-bruhl', ['johann-peter-bruhl-1727'], source=CHART)
 u('johannes-h-bender', 'anna-maria-strueder', ['maria-bender-bruhl'], source=TREE, guess='Marked "Potential" in the tree')
 u('johann-peter-bruhl', 'maria-bender-bruhl', ['gustavus-bruhl'], source=TREE)
 u('johann-georg-reis', 'katharina-fussel-reis', ['magdalena-reis-bruhl'])
@@ -1138,5 +1148,31 @@ BRUHL_FACTS = {
         dict(date='1977', text='Interviewed for a thesis about her great-grandfather, Dr. Gustav Bruhl.', source=THESIS),
     ],
 }
+# The German family chart. Its full dates replace the tree's bare years; where the two disagree the page says so.
+DATES['peter-r-bruehl-sr'] = dict(born=dict(date='1765-02-10', place='Kirchen (Sieg), Germany', source=CHART, basis='Same year as the family tree.'),
+    died=dict(date='1858-10-20', source=CHART, basis='The chart gives a full date; the tree only a year, on a couple it marked "Potential".', others=[('1853', 'Family tree')]))
+DATES['maria-m-roeder'] = dict(born=dict(date='1771-03-05', place='Herdorf, Germany', source=CHART, basis='Same year as the family tree.'),
+    died=dict(date='1807-10-24', place='Herdorf, Germany', source=CHART, basis='Same year as the family tree.'))
+DATES['johann-peter-bruhl'] = dict(died=dict(date='1861-07-10', place='Herdorf, Germany', source=CHART, basis='Same year as the family tree.'))
+BRUHL_FACTS['johann-peter-bruhl'][1:] = [
+    dict(text='Married twice: first to Maria Margareta Catharina Bender, then to Marianne Weitz. A 1977 thesis calls Marianne Gustav\'s mother, but his baptism record names Maria Bender.',
+         source=CHART + '; Baptism record; ' + THESIS),
+    dict(text='His birth year isn\'t certain. The family tree has 1793 and the German chart has 1795.', source=CHART),
+    dict(text='The chart gives him a half-brother, Dr. Peter Brühl (1812-1906) of Siegburg, and a daughter, Helene (1842-1906), who was probably born to his second wife.', source=CHART)]
+BRUHL_FACTS['peter-r-bruehl-sr'] = [
+    dict(date='1791-09-21', text='Married Maria Margarete Röder.', source=CHART),
+    dict(text='Married a second time, to Veronika Adams.', source=CHART),
+    dict(text='The year he died isn\'t certain. The German chart has 20 October 1858 and the family tree has 1853.', source=CHART)]
+BRUHL_FACTS['maria-m-roeder'] = [
+    dict(date='1791-09-21', text='Married Peter Regulatus Brühl.', source=CHART),
+    dict(text='The chart writes her name "Röderin", an old way of writing a woman\'s surname. The family name is Röder, or Roeder.', source=CHART)]
+BRUHL_FACTS['johann-peter-bruhl-1727'] = [
+    dict(date='1764-02-20', text='Married Anna Maria Assmann.', source=CHART),
+    dict(text='The chart lists three children: Peter Regulatus, Johann Peter (born 1771) and Margarete.', source=CHART)]
+BRUHL_FACTS['anna-maria-assmann-bruhl'] = [dict(date='1764-02-20', text='Married Johann Peter Brühl.', source=CHART)]
+BRUHL_FACTS['johann-bruhl-bruhlhof'] = [
+    dict(text='Lived at the Brühlhof, or Brühl farm, near Kirchen on the Sieg river. He and Maria are the oldest Brühls we know of. The chart gives no dates for them, but their son was born in 1727.', source=CHART)]
+BRUHL_FACTS['maria-stahl-bruhl'] = [
+    dict(text='Known only from the chart, which names her as the wife of Johann Brühl of the Brühlhof, near Kirchen.', source=CHART)]
 for k, v in BRUHL_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

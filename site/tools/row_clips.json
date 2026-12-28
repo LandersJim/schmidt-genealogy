@@ -1,6 +1,10 @@
 {
  "_about": "Clippings and records for timeline rows that build.py can't match on its own (it matches a row's cited paper and date, census pages, obituaries and wedding stories). add: [person, date ('' if none), words in the event, [clippings]]. exclude: [person, words in the event, clipping] for a clipping with the right paper and date that is about something else.",
  "add": [
+  ["peter-r-bruehl-sr", "1791-09-21", "Married", ["bruhl-2026-12-16"]],
+  ["maria-m-roeder", "1791-09-21", "Married", ["bruhl-2026-12-16"]],
+  ["johann-peter-bruhl-1727", "1764-02-20", "Married", ["bruhl-2026-12-16"]],
+  ["anna-maria-assmann-bruhl", "1764-02-20", "Married", ["bruhl-2026-12-16"]],
   ["gustavus-bruhl", "1826-05-31", "Born", ["bruhl-2026-12-03"]],
   ["gustavus-bruhl", "1826-06-03", "Baptized", ["bruhl-2026-12-03"]],
   ["gustavus-bruhl", "1853-10-06", "Naturalized", ["bruhl-2026-12-06"]],
