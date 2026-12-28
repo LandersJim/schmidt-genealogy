@@ -59,7 +59,7 @@ window.Fb = (() => {
         [t, n, e].forEach(x => x.removeAttribute('aria-invalid'));
         if (bad) { form.querySelector('#fb-err').textContent = bad[1]; bad[0].setAttribute('aria-invalid', 'true'); bad[0].focus(); return; }
         send(form, {subject: 'Comment: ' + subject(), from_name: 'Schmidt family site', name: n.value.trim(), ...(e.value.trim() && {email: e.value.trim()}),
-          comment: t.value.trim(), page: page.title, link: url(), botcheck: form.querySelector('#fb-trap').checked});
+          comment: t.value.trim(), page: page.title, link: url(), botcheck: form.querySelector('#fb-trap').checked ? 'yes' : ''});
       };
     }
   }
