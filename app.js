@@ -61,7 +61,7 @@ function lifeYears(p) {
 }
 const portrait = p => S.portraits[p.id];
 // everyone with a portrait, the closest family first, then the featured ancestors who don't have one yet
-const facesOfFamily = () => { const l = [...new Set([...FEATURED, ...Object.keys(S.portraits)])].map(id => P[id]).filter(Boolean); return [...l.filter(portrait), ...l.filter(p => !portrait(p))]; };
+const facesOfFamily = () => { const l = [...new Set([...FEATURED, ...Object.keys(S.portraits)])].map(id => P[id]).filter(p => p && !p.pet); return [...l.filter(portrait), ...l.filter(p => !portrait(p))]; };
 const av = (p, cls = 'av') => { const pt = portrait(p); return `<span class="${cls}">${pt ? `<img src="${esc(pt.src)}" alt="" loading="lazy">` : esc(initials(p))}</span>`; };
 const chip = (p, extra = '') => p ? (extra = extra || (nick(p) && !p.name.display.startsWith(nick(p) + ' ') ? `\u201c${nick(p)}\u201d` : ''), `<a class="chip" href="#person-${esc(p.id)}">${av(p)}<span>${esc(p.name.display)}<small>${esc([lifeYears(p), extra].filter(Boolean).join(' \u00b7 '))}</small></span></a>`) : '';
 const nick = p => (p.nicknames || [])[0];
@@ -260,7 +260,7 @@ function personCard(card, id, btns) {
     ${sp.length ? `<dt>Married</dt><dd>${sp.map(s => esc(s.name.display)).join(', ')}</dd>` : ''}
     ${kids ? `<dt>Children</dt><dd>${kids} in the records</dd>` : ''}
     ${p.pet || !clips ? '' : `<dt>Clippings</dt><dd>${clips}</dd>`}</dl>${p.pet ? `<p>${esc(p.pet.note)}</p>` : ''}
-    ${p.pet ? '' : `<div class="btns"><a class="btn solid" href="#person-${esc(id)}">Open page</a>${btns}</div>`}`;
+    <div class="btns"><a class="btn solid" href="#person-${esc(id)}">Open page</a>${p.pet ? '' : btns}</div>`;
 }
 
 /* ---------- family tree ----------
@@ -344,7 +344,7 @@ async function treeTab(host, focusId) {
     const p = P[id], ln = lineOf(id);
     const sub = p.pet ? '\u{1F43E} ' + p.pet.kind : [lifeYears(p), extra].filter(Boolean).join(' \u00b7 ');
     return `<div class="tp ${cls} ${direct.has(id) ? 'direct' : ''} ${id === focusId ? 'focus' : ''} ${id === sel ? 'sel' : ''}" data-id="${esc(id)}" role="button" tabindex="0" style="--ln:${ln ? `var(--l${ln})` : 'transparent'}">
-      ${!p.pet && portrait(p) ? av(p) : ''}<span class="tn"><b>${esc(fanName(p))}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span></div>`;
+      ${portrait(p) ? av(p) : ''}<span class="tn"><b>${esc(fanName(p))}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span></div>`;
   };
   const wed = f => f?.marriage?.date ? 'm. ' + year(f.marriage.date) : '';
 
@@ -491,7 +491,7 @@ function imgsOf(p) {
 }
 // returns true when only the tab changed, so the page can keep its place
 function person(id, tab = 'life') {
-  if (P[id]?.pet) { id = ROOT_ID; tab = 'fan'; }
+  if (P[id]?.pet) return petPage(P[id]);
   const p = P[id];
   if (!p) { view.innerHTML = `<section class="band wrap"><h1>Not found</h1><p><a href="#people">See everyone</a></p></section>`; return; }
   const has = tabsOf(p), same = view.querySelector('.phead')?.dataset.id === id;
@@ -501,6 +501,23 @@ function person(id, tab = 'life') {
   const host = document.getElementById('ptab');
   ({life: () => lifeTab(host, p), fan: () => fanTab(host, id), tree: () => treeTab(host, id), clips: () => clipsTab(host, p)})[tab]();
   return same;
+}
+
+// the owner first, then their husband or wife
+const ownersOf = x => [P[x.owner], ...(P[x.owner]?.spouses || []).map(s => P[s.id])].filter(Boolean);
+const petsOf = id => (window.PETS || []).filter(x => ownersOf(x).some(p => p.id === id)).map(x => P[x.id]);
+function petPage(p) {
+  const pt = portrait(p), clips = Object.entries(IMG).filter(([, i]) => (i.people || []).some(x => x.id === p.id)).map(([file, i]) => ({...i, file, link: 'confirmed'}));
+  view.innerHTML = `<section class="phead band" data-id="${esc(p.id)}">
+    ${pt ? `<figure class="portrait" style="margin:0"><img src="${esc(pt.src)}" alt="Portrait of ${esc(p.name.display)}"></figure>` : '<div class="portrait mono" aria-hidden="true">\u{1F43E}</div>'}
+    <div><h1>${esc(p.name.display)}</h1><div class="life">\u{1F43E} ${esc(p.pet.note)}</div></div>
+    <p class="intro"><a class="kinlink" href="#tree-${esc(p.pet.owner)}">See ${esc(p.name.display)} on the family tree</a></p>
+  </section>
+  <section class="band"><div class="wrap"><div class="pgrid${clips.length ? '' : ' solo'}">
+    ${clips.length ? `<div><h3>Photos</h3><div class="wall">${clips.map(clipCard).join('')}</div></div>` : ''}
+    <div class="fam"><div><h3>Family</h3><div class="chips">${ownersOf(p.pet).map(x => chip(x)).join('')}</div></div></div>
+  </div></div></section>`;
+  bindClips();
 }
 
 function personHead(p) {
@@ -573,6 +590,7 @@ function lifeTab(host, p) {
       ${parents.length ? `<div><h3>Parents</h3><div class="chips">${parents.map(x => chip(x)).join('')}</div></div>` : ''}
       ${spouses.length ? `<div><h3>Married</h3><div class="chips">${spouses.map(([s, x]) => chip(s, x.married ? 'm. ' + fmtDate(x.married) : '')).join('')}</div></div>` : ''}
       ${kids.length ? `<div><h3>Children</h3><div class="chips">${kids.map(x => chip(x)).join('')}</div></div>` : ''}
+      ${(l => l.length ? `<div><h3>Pets</h3><div class="chips">${l.map(x => chip(x, x.pet.kind)).join('')}</div></div>` : '')(petsOf(id))}
       ${sibs.length ? `<div><h3>Brothers and sisters</h3><div class="chips">${sibs.map(x => chip(x)).join('')}</div></div>` : ''}
       ${(p.schools || []).length ? `<div><h3>Schools</h3><div class="cards">${p.schools.map(s => `<div class="card"><div class="k">${esc(s.date ? year(s.date) : '\u2014')}</div><p>${esc(s.text)}${(ins => ins ? ` <a href="#inst-${ins.id}">${esc(ins.name)} page \u2192</a>` : '')(INSTS.find(i => instHit(i, s.text + ' ' + (s.source || ''), year(s.date) && year(p.birth?.date) ? year(s.date) - year(p.birth.date) : null)))}</p>${s.source || srcUrl(s) || s.clips ? `<p class="muted">${[s.source || srcUrl(s) ? srcHtml(s.source, srcUrl(s)) : '', clipLinks(s)].filter(Boolean).join(' \u00b7 ')}</p>` : ''}</div>`).join('')}</div></div>` : ''}
       ${storyLinks(storiesOf(id).filter(st => !st.about?.[id]))}
@@ -883,7 +901,7 @@ function famSection() {
     <h2>Their daughters</h2>
     <div class="branches">    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
       <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
-      <div class="chips">${sp.map(([s]) => chip(s, 'son-in-law')).join('')}${gk.map(c => chip(c)).join('')}${(window.PETS || []).filter(x => x.owner === k.id).map(x => `<span class="chip"><span class="av">\u{1F43E}</span><span>${esc(x.name)}<small>${esc(x.note)}</small></span></span>`).join('')}</div></div>`).join('')}
+      <div class="chips">${sp.map(([s]) => chip(s, 'son-in-law')).join('')}${gk.map(c => chip(c)).join('')}${(window.PETS || []).filter(x => x.owner === k.id).map(x => chip(P[x.id], x.note)).join('')}</div></div>`).join('')}
   </div></div></section>`;
 }
 
