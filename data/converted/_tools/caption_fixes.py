@@ -142,7 +142,21 @@ TIDY_CAPTIONS = {
     ('schmidt', 9): ('Cincinnati Catholic Cemetery Society interment record: Mary (Mayme) Schmidt Meyer, 1 October 1957', 'read from the form; the caption was only "Family Search"'),
     ('schmidt', 21): ('Hamilton County probate record: inventory of the estate of George J. Tobin, 25 April 1922', 'read from the form'),
     ('oshaughnessy-girls', 5): ('The Washington Post, February 1907 (Celeste O\'Shaughnessy to become a nun)', 'text: "Special to The Washington Post ... Jan 31", about a Saturday ceremony; the caption was cut off at "The Ci"'),
+    # the two advertisements: paper and date here, what is advertised in TIDY_LABELS
+    ('wenning-2026-12', 19): ('The Catholic Telegraph 10/28/1926', 'same page as Dr. Wenning\'s profile'),
+    ('wenning-2026-12', 24): ('The Catholic Telegraph 10/28/1926', 'same page as Dr. Wenning\'s profile'),
 }
 CAPTION_FIXES.update(TIDY_CAPTIONS)
+# The headline of a clipping, shown under the paper and date (Jim, 2026-12-28). Applied by tidy_text_2026_12.py.
+TIDY_LABELS = {
+    ('wenning-2026-12', 16): 'Death notice: Dr. Theodore Wenning',
+    ('wenning-2026-12', 17): '“New Officers Installed” at St. Mary’s Hospital',
+    ('wenning-2026-12', 18): '“Mixup in Dressing Blamed for Death”',
+    ('wenning-2026-12', 19): 'Advertisement: College of the Sacred Heart, Clifton',
+    ('wenning-2026-12', 20): '“A Present for an M.D.”, from the Cincinnatus column',
+    ('wenning-2026-12', 21): '“Honor Veteran Doctors”',
+    ('wenning-2026-12', 23): '“Doctor Honored”: St. Mary’s Hospital gives testimonial to Dr. William Wenning',
+    ('wenning-2026-12', 24): 'Advertisement: Mount Notre Dame Academy, Reading',
+}
 TIDY_KINDS = {('wwi', 2): 'military record', ('wwi', 3): 'military record', ('schmidt', 21): 'probate record',
               ('st-x-church-and-college', 1): 'photo or image (little or no text)'}

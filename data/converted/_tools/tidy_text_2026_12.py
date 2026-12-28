@@ -12,12 +12,13 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from caption_fixes import TIDY_CAPTIONS, TIDY_KINDS  # noqa: E402
+from caption_fixes import TIDY_CAPTIONS, TIDY_KINDS, TIDY_LABELS  # noqa: E402
 
 CONV = Path(sys.argv[1])
 name = lambda k: f'images/{k[0]}/{k[0]}-{k[1]:02d}.png'
 CAPS = {name(k): v[0] for k, v in TIDY_CAPTIONS.items()}
 KINDS = {name(k): v for k, v in TIDY_KINDS.items()}
+LABELS = {name(k): v for k, v in TIDY_LABELS.items()}
 
 SETON = 'https://ohiomemory.org/digital/collection/p16007coll85/id/'
 CNA_THEODORE = 'https://www.thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48&e=-------en-20--1--txt-txIN-%22wenning%22--------TCT19261028%252D01'
@@ -50,7 +51,21 @@ ROWS = {
         (f'|  |  |  |  | {SETON}485/rec/10 |', [])],
     'william-h-wenning': [
         (f'|  |  |  |  | {CNA_THEODORE} |',
-         [f'| 1926-10-28 |  |  | The Catholic Telegraph profiles his son, Dr. Theodore Wenning | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |'])],
+         [f'| 1926-10-28 |  |  | The Catholic Telegraph profiles his son, Dr. Theodore Wenning | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |']),
+        ('|  |  |  | Staff at St. Mary\'s for 64 years | Cincinnati Post 1/9/1936 |',
+         ['| 1871/1935 | 1871 - 1935 |  | Doctor at St. Mary\'s Hospital, on its staff for 64 years | Cincinnati Post 1/9/1936 |'])],
+    # details from Kristen's notes that were left out at first (Jim, 2026-12-28)
+    'dr-theodore-wenning': [
+        ('| 1912/1913 | 1912 - 1913 |  | Visited clinics in Scotland, England, Germany and Austria | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |',
+         ['| 1912/1913 | 1912 - 1913 |  | Visited clinics in Scotland, England, Germany (Berlin among them) and Austria | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |']),
+        ('| 1913-04/1913-05 | April & May 1913 | 28 | Volunteer surgeon with the Serbian Medical Corps in the Balkan War, at the military hospital in Kragujevac | The Cincinnati Post 7/25/1918; The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |',
+         ['| 1913-04/1913-05 | April & May 1913 | 28 | Volunteer surgeon with the Serbian Medical Corps in the Balkan War, at the military hospital in Kragujevac. He went to learn the rudiments of primitive wartime surgery. | The Cincinnati Post 7/25/1918; The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |']),
+        ('| 1940 |  | 55 | 3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939 | 1940 Census |',
+         ['| 1940 |  | 55 | 3466 Cornell Place; owns home, home value $7,500; single, living with Laura, Eleanor & a servant; doctor in private practice, works 72hrs/wk, worked 52 wks in 1939; no salary, but had other income | 1940 Census |']),
+        ('| 1950 |  | 65 | 3121 Riddleview Lane; never married, living with a housekeeper; general practice physician, private practice, works 50hrs/wk | 1950 Census |',
+         ['| 1950 |  | 65 | 3121 Riddleview Lane, Apartment 2; never married, living with a housekeeper; general practice physician, private practice, works 50hrs/wk | 1950 Census |']),
+        ('| 1977-02-12 | 1977 | 92 | Died at home | The Cincinnati Post 2/14/1977 |',
+         ['| 1977-02-12 | 1977 | 92 | Died at home, St. Margaret Hall, 1960 Madison Road | The Cincinnati Post 2/14/1977 |'])],
     'edward-i-davies': [
         ('| 1936 |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas |  | The Economist 10/7/1936 |',
          ['| 1936 |  |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas | The Economist 10/7/1936 |'])],
@@ -83,7 +98,7 @@ for pid, fixes in ROWS.items():
 
 # captions
 old_caps = {}
-for path in [CONV / 'manifests/all-images.csv'] + sorted({CONV / 'manifests' / f'{k[0]}.csv' for k in TIDY_CAPTIONS}):
+for path in [CONV / 'manifests/all-images.csv'] + sorted({CONV / 'manifests' / f'{k[0]}.csv' for k in [*TIDY_CAPTIONS, *TIDY_LABELS]}):
     raw = path.read_text(newline='') if sys.version_info >= (3, 13) else open(path, newline='').read()
     rd = csv.DictReader(raw.splitlines(keepends=True))
     rows, fields = list(rd), rd.fieldnames
@@ -93,6 +108,7 @@ for path in [CONV / 'manifests/all-images.csv'] + sorted({CONV / 'manifests' / f
             r['caption'] = CAPS[r['file']]
             r['label'] = ''
             r['kind'] = KINDS.get(r['file'], r['kind'])
+        if r['file'] in LABELS: r['label'] = LABELS[r['file']]
     with open(path, 'w', newline='') as fh:
         w = csv.DictWriter(fh, fields, lineterminator='\r\n' if '\r\n' in raw else '\n')
         w.writeheader(); w.writerows(rows)

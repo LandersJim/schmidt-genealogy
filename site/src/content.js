@@ -79,7 +79,7 @@ window.INST = [
     img: (f, i, text) => /Mount St\.? Joseph Academy/i.test(text && text[f] || '') || MSJ_ACADEMY_IMG.includes(f),
     about: ['The Sisters of Charity\u2019s girls\u2019 school on the hill above the Ohio River. Both O\u2019Shaughnessy sisters came here from Lawrenceburg: Celeste around 1930, and Rosemary, who graduated in 1934 with a scholarship to the <a href="#inst-msj">College of Mount St. Joseph</a> next door.']},
   {id: 'notre-dame', group: 'school', name: 'Notre Dame schools', where: 'Cincinnati, Newport and South Bend',
-    rx: /notre dame/i,
+    rx: /notre dame/i, img: f => f === 'images/wenning-2026-12/wenning-2026-12-24.png', // the academy's 1926 advertisement
     about: ['Several family members went to schools named for Notre Dame: the Sisters of Notre Dame de Namur\u2019s academies in Cincinnati, the Academy of Notre Dame of Providence in Newport, Mount Notre Dame Academy, and the University of Notre Dame in Indiana. The rows below say which one each person attended.']},
   {id: 'uc', group: 'school', name: 'University of Cincinnati', where: 'Clifton, Cincinnati',
     rx: /university of cincinnati|\bUC\b/i, paper: /University of Cincinnati/i,
