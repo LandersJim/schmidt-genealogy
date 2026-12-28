@@ -127,6 +127,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1940 |  | 49 | Completed 4 yrs high school; 5 kids at home (Celeste, Rosemary, WP Jr, Lawrence, Donald) | 1940 Census |
 | 1940-09 | Sept 1940 |  | Returned from a 2 week vacation in Atlantic City | The Lawrenceburg Press 9/13/1940 |
 | 1948-11-16 |  | 57 | Husband died |  |
+| 1950 |  | 59 | Living at 555 Oakey Ave, Greendale; widowed, keeping house with her daughter Marie Celeste | 1950 Census |
 | 1950 |  |  | Visits West Baden College with Celeste to see Don | The Lawrenceburg Register 7/27/1950 |
 | 1968-02-10 |  | 52 | Celeste died |  |
 | 1971 |  |  | Died |  |
@@ -134,6 +135,13 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 ## Pointer tabs
 
 - raw inputs/Uihlein.xlsx, tab "Marie Agatha": Stub: only the fragment "Mai"; her notes are on the O_Shaughnessy.xlsx "William Peter" tab. Cells: A1: Mai
+
+## Other notes from the tab
+
+**Residences**
+
+- 1900 · 2709 Cleinview Avenue, Cincinnati
+- 1910 · 2531 Moorman Avenue, Cincinnati
 
 ## Images
 

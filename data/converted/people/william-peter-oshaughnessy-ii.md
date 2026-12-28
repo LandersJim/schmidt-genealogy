@@ -60,13 +60,13 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
 | 1919-03-14 |  | 0 | Born | WWII draft card |
-| 1920 |  | <1 | Living on Oake Ave | 1920 Census |
-| 1930 |  | 11 | Living on Oake Ave | 1930 Census |
+| 1920 |  | <1 | Living at 55 Oakey Ave | 1920 Census |
+| 1930 |  | 11 | Living at 55 Oakey Ave | 1930 Census |
 | 1933 |  |  | Attending St. Xavier University | The Lawrenceburg Register 9/14/1933 |
 | 1933/1934 | 1933-1934 |  | Active with the Boy Scouts |  |
 | 1937 |  |  | Graduated from St. Xavier High School | The Lawrenceburg Register 6/17/1937 |
 | 1937 ~ | Summer 1937 |  | Took a mathematic course at Purdue | The Lawrenceburg Register 6/17/1937 |
-| 1940 |  | 21 | Living on Oake Ave; completed 4 yrs high school, currently in school | 1940 Census |
+| 1940 |  | 21 | Living at 55 Oakey Ave; completed 4 yrs high school, currently in school | 1940 Census |
 | 1940-10-16 |  |  | Student; 6', 158lb, blond hair, blue eyed | WWII draft card |
 | 1940 |  |  | Attended Xavier University | The Lawrenceburg Press 6/23/1949 |
 | 1942-03-22 |  | 23 | Enlisted in Army at Ft. Thomas/ Newport KY; rank PVT, civilian occupation - machinists; education level - 3ys college | US WWII Army Enlistment Records |

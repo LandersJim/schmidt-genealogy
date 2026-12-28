@@ -1184,7 +1184,7 @@ function showPlace(gr, scroll) {
 
 /* ---------- census snapshots ---------- */
 const HOUSES = window.CENSUS || [], CYEARS = window.CENSUS_YEARS || {};
-const CLINES = ['Schmidt', 'Wenning', 'Bruhl', 'O\u2019Shaughnessy'];
+const CLINES = ['Schmidt', 'Wenning', 'Bruhl', 'O\u2019Shaughnessy', 'Uihlein'];
 let censusLine = '';
 const censusRows = p => (p.timeline || []).filter(r => /^1[89]\d0$/.test(r.date || '') && /census/i.test(r.source || ''));
 // 1920 was counted on January 1, 1910 on April 15, 1930-1950 on April 1, the earlier ones on June 1

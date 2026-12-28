@@ -54,14 +54,14 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
 | 1921-01-21 |  | 0 | Birth in Indiana | Birth Certificate |
-| 1930 |  | 9 | Living on Oake Ave | 1930 Census |
+| 1930 |  | 9 | Living at 55 Oakey Ave | 1930 Census |
 | 1930-05 ~ | 1930-05-01 |  | Graduated for St. Lawrence grade school | The Lawrenceburg Press 5/20/1935 |
 | 1933/1934 | 1933-1934 |  | Active with the Boy Scouts |  |
 | 1936/1938 | 1936-1938 | 17 | On St. X basketball team; became team captain in 1938 | The Cincinnati Post 4/30/1936, The Cincinnati Post 3/1/1938 |
 | 1929 |  | 8 | First Communion St. Lawrence | The Lawrenceburg Regioster 4/25/1929 |
 | 1936/1939 | 1936 -1939 |  | Attending St. Xavier High School | The Lawrenceburg Register 6/17/1937 |
 | 1939-06-08 |  |  | Graduated from St. X HS. Gold medal for highest honors in his class every year for 3 years. Member of Chesterton Club (exclusive English honor society). Perfect (president) of Junior Sodality sophmore year; perfect of Senior Sodality senior year. Member of Acolytical Society. President of Senior Class |  |
-| 1940 |  | 19 | Living on Oake Ave; completed 4 yrs high school, currently in school | 1940 Census |
+| 1940 |  | 19 | Living at 55 Oakey Ave; completed 4 yrs high school, currently in school | 1940 Census |
 | 1940 |  |  | Attended Purdue for a year. Transferred to Detroit University. | The Lawrenceburg Register 9/12/1940 |
 | 1944-06 ~ | 1944-06-01 | 23 | Graduated w/ Bachelor of Mechanical Engineering from the University of Detroit. Member of the Board of Governors of Student Union, President of Chi Sigma Phi, chairman of American Society of Mechanical Engineers | The Lawrenceburg Register 6/8/1944 |
 | 1944-10 ~ | 1944-10-01 |  | Completed 8 week Navy indoctrination course at Princeton University. Leaves 11/3 for Hollywood Beach, FL for training in advanced indoctrination. | The Lawrenceburg Press 10/26/1944 |

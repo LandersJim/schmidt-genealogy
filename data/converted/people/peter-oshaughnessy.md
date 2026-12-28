@@ -83,7 +83,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1875-07-22 | 7/22/1875 | 32 | Birth of son, Victor Michael |  |
 | 1875-12-03 | 12/3/1875 | 32 | Death of father, Hugh O'Shaughnessy |  |
 | 1877-12-11 | 12/11/1877 | 34 | Birth of daughter, Mary Eleanor |  |
-| 1880 |  | 35 | York St; occupation - compounder at distillery | 1880 Census |
+| 1880 |  | 35 | 225 York St; occupation - compounder at distillery | 1880 Census |
 | 1881-07-29 | 7/29/1881 | 39 | Birth of daughter, Rita Emma |  |
 | 1882 |  |  | Manager Walsh & Kellog's s.e.c. Front & Scott | City Directory |
 | 1882-11-22 | 11/22/1882 | 39 | Birth of daughter, Celeste Marie |  |
@@ -95,19 +95,19 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1899 |  | 56 | Building 20 new homes in Newport | The Kentucky Post 8/14/1896 |
 | 1899 |  |  | Buliding 14 brick residences for rental on Maple Ave | The Kentucky Post 11/22/1899 |
 | 1899 |  |  | Appointed to a committee to raise money to purchase $8,000 of land to build the Newport library | The Kentucky Post 11/22/1899 |
-| 1900 |  | 57 | York St, owns house; Distiller at Jas. Walsh & Co. | 1900 US Census, 1900 City Directory |
+| 1900 |  | 57 | 835 York St, owns house; Distiller at Jas. Walsh & Co. | 1900 US Census, 1900 City Directory |
 | 1905-10-11 |  |  | Daughter, Mary married James P Tocher |  |
 | 1906 |  | 63 | Celeste entered convent |  |
 | 1906 |  |  | Employed at Jas. Walsh & Co | 1906 City Directory |
 | 1908-11-09 |  | 65 | Donated 70 acres to Sisters of Divine Providence | The Catholic Universe Vol 35 No 5; https://www.thecatholicnewsarchive.org/?a=d&d=CU19081113-01.2.14&srpos=2&e=-------en-20--1--txt-txIN-celeste+o%27shaughnessy-------- |
 | 1909 |  |  | Rosalia married Samuel Bates |  |
-| 1910 |  | 62 | York St, ownes home, no mortgage; Distiller, employeer | 1910 Census |
+| 1910 |  | 62 | 835 York St, owns home, no mortgage; Distiller, employer | 1910 Census |
 | 1914 |  |  | Distiller | 1915 City Directory |
 | 1916-08 ~ | 1916-08-01 |  | Spent some time at the O'Shaughnessy Farm near Lawrenceburg w/ Rita & her brothers | The Kentucky Post 8/16/1916 |
 | 1917 |  |  | Eugene married Florence Simrad |  |
 | 1918 |  |  | Distiller | 1918 City Directory |
 | 1919 |  |  | St. Ann's convent motherhouse is completed |  |
-| 1920 |  | 75 | York St; unemployeed | US Census |
+| 1920 |  | 75 | 835 York St, owns home, no mortgage; not working. The census gives his age as 73 | 1920 Census |
 | 1921 |  |  | Victor married Agnes Haversiek |  |
 |  |  |  | Retired after Distillery moved to Lawrenceburg | The Catholic Telegraph 5 Aug 1928 |
 | 1922-06 ~ | 1922-06-01 |  | York St home closed for the summer while they spend time at The Farm in Lawrenceburg | The Kentucky Post 6/21/1922 |

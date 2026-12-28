@@ -53,13 +53,13 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
 | 1923-11-06 |  |  | Born | Birth certificate |
-| 1930 |  | 16 | Living on Oake Ave | 1930 Census |
+| 1930 |  | 16 | Living at 55 Oakey Ave | 1930 Census |
 | 1931-05 ~ | 1931-05-01 |  | First Communtion | The Lawrenceburg Register 5/14/1931 |
 | 1936/1937 | 1936 - 1937 |  | Boy scout | The Lawrenceburg Press 5/29/1936 |
 | 1937 |  |  | Graduated from 8th grade - was enrolled at St. Lawrence until the flood then was tutored by Paul Rollins | The Lawrenceburg Register 6/17/1937 |
 | 1937 |  |  | Entered St. Xavier HS | The Lawrenceberg Press 11/16/1937 |
 | 1939-11 ~ | 1939-11-01 |  | Motored to Purdue with mom, dad, & Celeste to visit Bill & Larry | The Lawrenceburg Press 11/10/1939 |
-| 1940 |  | 16 | Living on Oake Ave, completed 2 yrs high school, currently attending school | 1940 Census |
+| 1940 |  | 16 | Living at 55 Oakey Ave, completed 2 yrs high school, currently attending school | 1940 Census |
 | 1942/1947 | 1942-1947 |  | Studying at West Baden |  |
 | 1948 |  | 25 | Father, William, died |  |
 | 1949 |  |  | Teaching at St. Ignatius High School, Cleveland | The Lawrenceburg Press 8/18/1949 |

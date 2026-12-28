@@ -66,14 +66,14 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
 | 1875-07-22 | 7/22/1875 | 0 | Birth - Newport, KY |  |
-| 1880 |  | 5 | Living at 225 York St | 1800 Census |
+| 1880 |  | 5 | Living at 225 York St | 1880 Census |
 | 1892 |  | 17 | Attending St. Xavier College - distinguished in Latin & poetry | St. X Catologue |
 | 1894 |  |  | Graduated from St. Xavier College with a gold medal for first honors of graduating class and a gold medal in elocution | The Kentucky Journal 6/29/1894 |
 | 1896 |  | 21 |  |  |
-| 1900 |  | 24 | York St, compounder at distillery | 1900 Census |
+| 1900 |  | 24 | 835 York St; compounder at distillery | 1900 Census |
 | 1904-08 ~ | 1904-08-01 | 29 | Summering at Lake Ripley, WI w/ Mary, Rita, & Celeste | The Kentucky Post 8/2/1904 |
 | 1906 |  |  | Supt Jas Walsh & Co | 1906 City Directory |
-| 1910 |  | 34 | Boarding on Elm St, Lawrenceburg; manager in distilling | 1910 Census |
+| 1910 |  | 34 | Boarding at 132 Elm St, Lawrenceburg, the home of Kate Roberts; manager in distilling | 1910 Census |
 | 1914 |  |  | Distiller | 1914 City Directory |
 | 1915 |  | 40 | President of the library board which lead to 1st library being built | The Lawrenceburg Press 10/14/1915 |
 | 1917 |  | 43 | Living in Lawrenceburg; manager in alcohol & feed | WWI draft card |
@@ -87,16 +87,16 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1926 |  | 51 | Dad, Peter, died |  |
 | 1926 |  |  | Residing at 545 Ridge Ave; sec treas Rossville Co. | 1926 City Directory |
 | 1929 |  |  | Secretary & Treasurer of The Rossville Co | The Lawrenceburg Register 1/17/1929 |
-| 1930 |  | 54 | Living on Ridge Ave; owns home, home valve $60,000; has radio set; President alcohol distilling | 1930 Census |
+| 1930 |  | 54 | Living at 545 Ridge Ave; owns home, home value $60,000; has radio set; President alcohol distilling | 1930 Census |
 | 1931 |  |  | Motor trip to Canada | The Lawrenceburg Register 8/15/1946 |
 | 1933 |  |  | Sold Rossville Co to Segram; Walsch Co founded - became secretary & treasurer until sale to The Robert Gould |  |
 | 1933 |  |  | Served on city's flood control board leading to the construction of the Ohio River levee | The Courier Journal 12/24/1958; The Lawrenceburg Register 8/31/1933; The Lawrenceburg Press 12/25/1958 |
 | 1936 |  |  | Toastmaster for Democratic fundraiser | The Lawrenceburg Press 6/16/1936 |
-| 1940 |  | 64 | Living on Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000 | 1940 Census |
+| 1940 |  | 64 | Living at 545 Ridge Ave; owns home, home value $16,000; works 48 hrs/wk, co-owner whisky distilling, income $5,000 | 1940 Census |
 | 1947 |  |  | Member of the Excutive board of the Chamber of Commerce | The Lawrenceburg Press 10/16/1947 |
 | 1948-06 | 6/ 1948 |  | Patient at Good Sam | The Lawrenceburg Press 6/16/1948 |
 | 1949-11-14 |  |  | Wife, Agnes, died |  |
-| 1950 |  | 74 | Living on Ridge Ave; works 48hr/wk, adminstrator distilled spirits | 1950 Census |
+| 1950 |  | 74 | Living at 545 Ridge Ave; works 48 hours a week, administrator, distilled spirits | 1950 Census |
 | 1958-12-22 |  | 83 | Death at Good Sam after a several week illness | The Lawrenceburg Press 12/25/1958 |
 |  |  |  | Burial - Greendale, Cemetery |  |
 |  |  |  | Active in Democratic circles | The Courier Journal 12/24/1958; The Lawrenceburg Press 6/16/1939 |

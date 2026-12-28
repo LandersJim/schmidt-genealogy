@@ -56,7 +56,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1923 |  | 41 | Mother, Emma, died |  |
 | 1925 |  | 43 | Named local superior at St. Ann's | The Kentucky Post 8/18/1971 |
 | 1926 |  | 44 | Father, Peter, died |  |
-| 1930 |  | 48 | Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - Conservation service | 1930 Census |
+| 1930 |  | 48 | Living at St. Anne's Convent; assistant to the head; occupation - religious, industry - consecrated service | 1930 Census |
 | 1925 |  | 43 | Graduated with Bachelor of Arts for St. Xavier College | The Cincinnati Post 6/17/1925; The Catholic Telegraph 6/18/1925, pg 5 |
 | 1925-10-17/1925-10-23 | 10/17/1925 - 10/23/1925 |  | Sailing from Cherbourg, France to port of NY | Ship Mannifest |
 | 1929-05-10/1929-05-28 | 5/10/1929 - 5/28/1929 | 47 | Sailing from Le Havre, France to port of NY | Ship Mannifest |

@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 conv, fam_path, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 research = Path(sys.argv[4]) if len(sys.argv) > 4 else None
 MAX_W, MAX_H = 1000, 1800
-BIG = {'library-2026-12': (1800, 3300)}   # full newspaper pages, where the names are too small to read at the usual size
+BIG = {'library-2026-12': (1800, 3300), 'updates-2026-12': (1600, 1600)}   # full newspaper and census pages, where the names are too small to read at the usual size
 
 fam = json.loads(fam_path.read_text())
 
@@ -77,7 +77,7 @@ for l in (conv / 'context/historical-timeline.md').read_text().splitlines():
 # ---------- images ----------
 PAPERS = [
     # kinds of record and yearbooks, matched on how the caption starts, so they come before the newspapers
-    (r'^(ww(i|ii) draft|marriage (licen|record)|baptism record|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
+    (r'^(ww(i|ii) draft|civil war (draft|militia)|birth certif|marriage (licen|record)|baptism record|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
     # a postcard, and two journals whose names the general rules below would cut short
     (r'\(postcard', 'Postcard'), (r'^butter, cheese', 'Butter, Cheese & Egg Journal'), (r'mother seton journal', 'Mother Seton Journal'),
     (r'^athens high', 'Athens High School yearbook'), (r'^university of cincinnati yearbook', 'UC yearbook'),

@@ -136,8 +136,10 @@ window.INST = [
     rx: /st\.? mary'?s hospital|betts/i, places: ['st-marys-hospital'], docs: ['St Mary_s Hospital.docx'],
     about: ['Founded in 1858\u20131859 by the Sisters of the Poor of St. Francis in the West End. Dr. Gustavus Bruhl helped organize it and was one of its physicians. His son-in-law Dr. William H. Wenning joined the staff in 1871 and was honored for 50 years there in 1921. William\u2019s son, Dr. Theodore Wenning, was a surgeon here, vice president of the staff in 1935 and president in 1936.']},
   {id: 'st-aloysius', group: 'care', name: 'St. Aloysius Orphanage', where: 'Cincinnati',
+    pic: 'images/updates-2026-12/updates-2026-12-50.png',
     rx: /aloysius'? ?(orphan|asylum|society)|orphan society|orphanage/i, paper: /Aloysius/i,
-    about: ['A Catholic orphanage that two family lines supported: Gerhardt Schmidt was a trustee, and both J.J. Schmidt and William H. Wenning belonged to its orphan society.']},
+    about: ['A Catholic orphanage that two family lines supported: Gerhardt Schmidt was a trustee, and both J.J. Schmidt and William H. Wenning belonged to its orphan society.',
+      'Father John Henni founded it in 1837 for German-speaking Catholic children, many of them orphaned by the cholera outbreaks of the 1830s. The main building has been its home since 1856, and the other buildings were finished by 1930. Land bought in 1864 let it run its own farm and feed itself. This history comes from Ohio historical marker 82-31.']},
 ];
 
 window.STORIES = [

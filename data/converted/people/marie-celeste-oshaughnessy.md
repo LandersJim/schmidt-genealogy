@@ -90,13 +90,13 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
-| 1915-11-25 |  | 0 | Born in Indiana | Birth Certificate |
-| 1920 |  | 4 | Living on Oake Ave | 1920 Census |
+| 1915-11-25 |  | 0 | Born in Greendale, Indiana | Birth Certificate |
+| 1920 |  | 4 | Living at 55 Oakey Ave | 1920 Census |
 | 1928-05 ~ | 1928-05-01 | 13 | First communion | The Lawrenceburg Register 5/24/1928 |
 | 1929 |  |  | Graduated from St. Lawrence Grade School - active in school theater | The Lawrenceburg Register 5/30/1929 |
 | 1929 |  |  | Plays basketbal | MSJ Academy |
 | 1929-10 ~ | 1929-10-01 |  | Parents visit | MSJ Academy |
-| 1930 |  | 14 | Living on Oake Ave | 1930 Census |
+| 1930 |  | 14 | Living at 55 Oakey Ave | 1930 Census |
 | 1930 |  |  | President of German club | MSJ Academy |
 | 1930 |  |  | Plays basketball senior vs freshman | MSJ Academy - https://ohiomemory.org/digital/collection/p16007coll72/id/7942/rec/3 |
 | 1930 |  |  | MSJ Academy freshman class photo | https://ohiomemory.org/digital/collection/p16007coll72/id/7928/rec/3 |
@@ -114,7 +114,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1938 |  |  | Appendectomy at Good Sam | The Lawrenceburg Press 9/2/1938 |
 | 1939 |  |  | Taught art & French at Lawrenceberg Consoliated High School | The Lawrenceburg Press 8/31/1939 |
 | 1939-11 ~ | 1939-11-01 |  | Motored to Purdue with mom, dad, & Don to visit Bill & Larry | The Lawrenceburg Press 11/10/1939 |
-| 1940 |  | 24 | Living on Oake Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000 | 1940 Census |
+| 1940 |  | 24 | Living at 55 Oakey Ave; completed 4 yrs college; working as French & Art teacher at public school, worked 40 wks in 1939; salary $1,000 | 1940 Census |
 | 1940 |  |  | Taught fine arts & French at LCHS; sponsor of French & Opera Clubs | The Lawrenceburg Register 5/23/1940 |
 | 1940 ~ | Summer 1940 |  | Attened a summer course at Columbia University, NY | The Lawrenceberg Register 9/5/1940 |
 | 1940-08 ~ | 1940-08-01 |  | Filled in as Victor's private secretary for 14 days to allow secretary to go on vacation | The Lawrenceburg Register 8/1/1940 |
@@ -122,6 +122,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1944, 1945 | 1944, 1945 |  | Taught at LCHS French, art, & social studies | The Lawrenceberg Press 8/17/1944; The Lawrenceberg Press 8/23/1945 |
 | 1946 |  |  | Chairman of Lawrenceberg Girl Scouts; National Council of Catgolic Women St. Lawrence Parish | The Lawrenceberg Press 5/1/1947 |
 | 1947 |  |  | Girl Scout camp director - 126 campers from Aurora, Dillsboro & Lawrenceberg | The Aurora Journal 6/26/1947 |
+| 1950 |  | 34 | Living at 555 Oakey Ave, Greendale, with her mother; keeping house | 1950 Census |
 | 1950 |  |  | Visits West Baden College with mom to see Don | The Lawrenceburg Register 7/27/1950 |
 | 1955/1968 | 1955 - 1968 |  | Faculty Villa Madonna College in Covington | The Cincinnati Enquirer 6/11/1959 |
 | 1958 |  |  | Giving a demonstation of block printings, songs & games to Girl Scouts | The Dearborn County Register 6/23/1958 |

@@ -108,7 +108,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1938 |  |  | Graduation from Mount St. Joesph with Bachleors of Science | The Lawrenceberg Press 6/3/1938 |
 | 1938-09 | Sept 1938 |  | Started internship in dietetics at Good Samartian Hospital | The Lawrenceberg Press 9/15/1938 |
 | 1938 |  |  | 10 day vacation in NY w/ mom | The Lawrenceburg Press 6/30/1938 |
-| 1940 |  | 23 | Living on Oake7 Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277 | 1940 Census |
+| 1940 |  | 23 | Living at 55 Oakey Ave; completed 4 yrs college, works as dietitian at a hospital, worked 15 wks in 1939, salary $277 | 1940 Census |
 | 1941 ~ | Summer 1941 | 24 | Dietitian at Ft. Scott Summer Camp at New Baltimore, OH for 10 weeks. Ft. Scott was a Roman Catholic Youth Camp for boys & girls 8-18 | The Cincinnati Post 4/1/1941 |
 | 1942-01 ~ | 1942-01-01 |  | Engagement Announcement | Cincinnati Enquire |
 | 1943-03-20 |  |  | Marriage to Papa | Newspaper clip |

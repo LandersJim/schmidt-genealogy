@@ -89,21 +89,21 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1907-09 | Sept 1907 |  | Returned from Europe | The Kentucky Post 9/20/1907 |
 | 1908 |  | 21 | Graduated from St. Xavier College with Bachelor of Arts | The Lawrenceburg Register 11/18/1948; The Catholic Telegraph 6/25/1908 |
 | 1908-08-04 |  |  | Has returned from a trip to Adirondack Mountains & Thousand Islands with Rosalia, Rita, & Eugene | The Kentucky Post 8/4/1908 |
-| 1910 |  | 23 | Living on York St; Chemist - distilling | 1910 Census |
+| 1910 |  | 23 | Living at 835 York St; Chemist - distilling | 1910 Census |
 | 1914-06-02 |  | 27 | Marriage to Marie Agatha Uihlein at St. Francis de Sales Church | The Kentucky Post 6/3/1914 |
 | 1914 |  |  | Chemist | 1914 City Directory |
 | 1915-11-25 |  | 28 | Marie Celeste is born | Birth Certificate |
 | 1917-02-11 |  |  | Rita Rose Marie is born | Birth Certificate |
-| 1920 |  | 32 | Living on Oake Ave, owns house, no mortgage; castmaker distillery, salary employee | 1920 Census |
+| 1920 |  | 32 | Living at 55 Oakey Ave; owns house, no mortgage; yeast maker at the distillery, salary employee | 1920 Census |
 | 1923-11-06 |  | 36 | Julius is born | Birth Certificate |
 | 1923 |  | 36 | Mother, Emma, died |  |
 | 1926 |  | 39 | Father, Peter, died |  |
 | 1926 |  |  | 55 Oakey; mfg of Alcohol Rossville Dist | 1926 City Directory |
 | 1929 |  | 42 | President of The Rossville Co | The Lawrenceburg Register 1/17/1929 |
-| 1930 |  | 42 | Living on Oake Ave, owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran | 1930 Census |
+| 1930 |  | 42 | Living at 55 Oakey Ave; owns house, home value $5,000; general manager, alcohol distillery, wage earner, not a veteran | 1930 Census |
 | 1932 |  |  | Rossville Dist sold & became Joseph E. Segram & Sons, Inc. | The Lawrenceburg Register 11/18/1948 |
 | 1939-11 ~ | 1939-11-01 |  | Motored to Purdue with Marie, Celeste & Don to visit Bill & Larry | The Lawrenceburg Press 11/10/1939 |
-| 1940 |  | 53 | Living on Oake Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000 | 1940 Census |
+| 1940 |  | 53 | Living at 55 Oakey Ave; completed 4 yrs of college; employed as distiller at whiskey, income $5,000 | 1940 Census |
 | 1940-09 | Sept 1940 |  | Returned from a 2 week vacation in Atlantic City | The Lawrenceburg Press 9/13/1940 |
 | 1948-11-16 |  | 61 | Death from coronary thrombus; Lawrenceburg, IN | Findagrave |
 |  |  |  | Funeral - St. Lawrence Church | The Lawrenceburg Register 11/18/1948; The Aurora Bulletin 11/18/1948 |
