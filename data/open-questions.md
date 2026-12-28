@@ -3,7 +3,7 @@
 A running list for Jim. Answer by number (e.g. "Q3: yes"), and I'll update the data and tick the item off.
 Last updated 2026-12-24 with Kristen's answers. On 2026-12-22 Jim approved three rules: (1) conflicting dates and spellings use the best-supported one and show the source; (2) research findings at 85% or higher go on the site, 60-84% go on marked "probably", lower stay off, and new relatives still need Jim; (3) captions and undated homes: clear ones fixed, the rest marked as estimates. Everything those rules cover is now settled (see "Resolved"); what's left below really needs Jim or Kristen.
 
-Numbers: new questions take the next free number (next: Q104).
+Numbers: new questions take the next free number (next: Q105).
 
 ---
 
@@ -18,6 +18,7 @@ Each question gives the background, what the sources say, what the site shows no
 The same layout: background, what we have, what the site shows, and my guess.
 
 - **Q103. Gustav Bruhl's mother.** The 1977 thesis names Marianne Weitz. The baptism record and the family tree name Maria Margareta Catharina Bender (1802-1836). The handwritten German chart (added 28 Dec 2026) says his father married a Bender first and Marianne Weitz second, which fits the baptism record. *The site shows Maria Bender as his mother and names both wives on Johann Peter's page.* **Question:** does anyone know who made the German chart, and when?
+- **Q104. Kristen's 65 old Bruhl and Wenning photos (added 28 Dec 2026).** 42 are on the site. 23 are only on the review page, with 16 questions there: https://landersjim.github.io/schmidt-genealogy/photo-review/ (photos 63 to 127). The main ones are whether photos 80, 125 and 89 are Wilhelm and Elizabeth Wenning rather than Dr. William and Fannie, and whether 117 and 118 are Theodore Bruhl rather than Theodore Wenning.
 - **Q99. Unnamed people in Patrick's scanned photos.** Kristen and Patrick are being asked on the temporary page https://landersjim.github.io/schmidt-genealogy/photo-review/ (10 questions left, by photo number; Bill in the class photo was answered 27 Dec 2026). *Right now:* the 55 photos with names Jim accepted on 25 Dec 2026 are on the site; the older woman of August 1946 is shown as probably Marie O'Shaughnessy, on Jim's assumption.
 - **Q100. Papa and Rosemary, the years at home.** A story about them is drafted and waiting for Jim's review. The records say almost nothing about 1953 to 1978. **Question (for Kristen, and for Bill, Tom and Sam if they'd like to help):** when did Rosemary come home from the hospital, and is there a memory of those years they would want in the story?
 - **Q101. Celeste's art.** Her terra cotta "Fourteenth Station of the Cross" (1961) and enamel bowl "Autumn" (1965) are known only from newspapers. **Question:** does anyone in the family have these or other pieces of hers?
