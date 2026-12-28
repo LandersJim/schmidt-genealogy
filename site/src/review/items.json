@@ -801,6 +801,7 @@
 "href": "#person-angela-nadermann-schmidt"
 }
 ],
+"short": "Assumed: Lillian and \"Elizabeth\" Schmidt are one person",
 "docs": []
 },
 {
@@ -816,6 +817,7 @@
 "href": "#person-mayme-schmidt-meyer"
 }
 ],
+"short": "Assumed: Mayme's mother is Angela Nadermann",
 "docs": []
 },
 {
@@ -832,6 +834,7 @@
 "href": "#person-rosemary-oshaughnessy-schmidt"
 }
 ],
+"short": "Assumed: Rosemary was named \"Rita Rose Marie\" at birth",
 "docs": []
 },
 {
@@ -847,6 +850,7 @@
 "href": "#person-rosemary-oshaughnessy-schmidt"
 }
 ],
+"short": "Assumed: \"Mom died\" (1978) means Rosemary",
 "docs": []
 },
 {
@@ -862,6 +866,7 @@
 "href": "#person-rita-oshaughnessy"
 }
 ],
+"short": "Assumed: Rita died in 1956, not \"1856\"",
 "docs": []
 },
 {
@@ -877,6 +882,7 @@
 "href": "#person-julius-p-uihlein-iii"
 }
 ],
+"short": "Assumed: Julius III was born about 1920 (estimated)",
 "docs": []
 },
 {
@@ -888,6 +894,7 @@
 ],
 "title": "Spellings used on the site (the pictures keep the original): Nadermann, Gerhardt, Semrad, Haversiek (the notes say Haverscek), Deepe, Goodman, Herdorf (Prussia).",
 "links": [],
+"short": "Assumed: spellings such as Nadermann, Gerhardt and Haversiek",
 "docs": []
 },
 {
@@ -907,6 +914,7 @@
 "href": "#person-marie-celeste-oshaughnessy"
 }
 ],
+"short": "Assumed: Mother Celeste and Marie Celeste are two people",
 "docs": []
 },
 {
@@ -917,6 +925,7 @@
 ],
 "title": "The stray cells pasted far to the right on the Victor, Rita, Celeste and Eugene tabs are duplicates, so the site leaves them out.",
 "links": [],
+"short": "Assumed: stray cells on four O'Shaughnessy tabs are duplicates",
 "docs": []
 },
 {
@@ -935,6 +944,7 @@
 "href": "#map"
 }
 ],
+"short": "Assumed: which churches, hospitals and cemeteries the map pins",
 "docs": []
 },
 {
@@ -952,6 +962,7 @@
 "href": "#map"
 }
 ],
+"short": "Assumed: old census numbers map to the ward or street only",
 "docs": []
 },
 {
@@ -969,6 +980,7 @@
 "href": "#map"
 }
 ],
+"short": "Assumed: old street names match today's (Evans Place, Laurel Street)",
 "docs": []
 },
 {
@@ -985,6 +997,7 @@
 }
 ],
 "note": "Differs from your notes",
+"short": "Assumed: the 1910 home was 3466 Cornell Place, not 3468",
 "docs": []
 },
 {
@@ -1001,6 +1014,7 @@
 }
 ],
 "note": "Differs from your notes",
+"short": "Assumed: Eugene's troop ship left 21 July 1918, not October",
 "docs": [
 {
 "href": "../#clip-updates-2026-12-37",
@@ -1023,6 +1037,7 @@
 }
 ],
 "note": "Differs from your notes",
+"short": "Assumed: Mother Celeste's birthday is November 22, not 29",
 "docs": [
 {
 "href": "../#clip-updates-2026-12-22",
@@ -1045,6 +1060,7 @@
 }
 ],
 "note": "Marked \"probably\"",
+"short": "Assumed: Philippus probably served in the 1862 militia",
 "docs": [
 {
 "href": "../#clip-updates-2026-12-42",
@@ -1067,6 +1083,7 @@
 }
 ],
 "note": "Differs from your notes",
+"short": "Assumed: the 1920 home was 5449 Hamilton Avenue",
 "docs": [
 {
 "href": "../#clip-bruhl-2026-12-14",
@@ -1089,6 +1106,7 @@
 }
 ],
 "note": "Differs from your notes",
+"short": "Assumed: he edited Der Deutsche Pionier 1869 to 1871",
 "docs": []
 },
 {
@@ -1109,6 +1127,7 @@
 "href": "#story-distillers"
 }
 ],
+"short": "Left out: The \"Aromatics\" journal article (Google Books) about Victor, Eugene and Rossville",
 "docs": []
 },
 {
@@ -1129,6 +1148,7 @@
 "href": "#story-distillers"
 }
 ],
+"short": "Left out: The Pre-Pro Whiskey Men blog article on the Walshes, and its 12 pictures",
 "docs": []
 },
 {
@@ -1145,6 +1165,7 @@
 "href": "#census-1880"
 }
 ],
+"short": "Left out: Faint names and jobs on the 1880 Uihlein and Wetterer census pages",
 "docs": [
 {
 "href": "../#clip-updates-2026-12-40",
@@ -1176,6 +1197,7 @@
 "href": "#person-stephen-schmidt"
 }
 ],
+"short": "Left out: Mike Schmidt's grandchildren and Stephen's wife",
 "docs": []
 },
 {
@@ -1192,6 +1214,7 @@
 "href": "#person-gerhardt-schmidt"
 }
 ],
+"short": "Left out: Gerhardt Schmidt's ship \"Union\", 1867 (40% sure)",
 "docs": []
 },
 {
@@ -1208,6 +1231,7 @@
 "href": "#person-peter-oshaughnessy"
 }
 ],
+"short": "Left out: Peter O'Shaughnessy's Irish home (30% sure)",
 "docs": []
 },
 {
@@ -1224,6 +1248,7 @@
 "href": "#person-philippus-uihlein"
 }
 ],
+"short": "Left out: A link to the Milwaukee Uihleins (Schlitz brewery) (15% sure)",
 "docs": []
 },
 {
@@ -1244,6 +1269,7 @@
 "href": "#inst-xavier"
 }
 ],
+"short": "Left out: A \"Thomas Schmidt\" in the 1966 Xavier Musketeer (50% sure)",
 "docs": []
 },
 {
@@ -1264,6 +1290,7 @@
 "href": "#story-mother-celeste"
 }
 ],
+"short": "Left out: Catholic Telegraph, 7 February 1907, about Mother Celeste receiving the habit",
 "docs": []
 },
 {
@@ -1285,6 +1312,7 @@
 "href": "#person-rosemary-oshaughnessy-schmidt"
 }
 ],
+"short": "Left out: Papa's and Rosemary's obituaries",
 "docs": []
 },
 {
@@ -1301,6 +1329,7 @@
 "href": "#inst-xavier"
 }
 ],
+"short": "Left out: Xavier yearbooks online",
 "docs": []
 }
 ]

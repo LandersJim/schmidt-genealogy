@@ -61,7 +61,7 @@ table{border-collapse:collapse;margin-top:12px;width:100%;max-width:820px;font-s
 <p class="lead">Kristen, these are the things I'm not sure about from your research: questions only you might know, assumptions the site makes, and things I left out on purpose. Pick a family line to see just its items. Links open the matching page of the family site in a new tab.</p>
 <p class="nt">Answer as many or as few as you like. Your answers are saved in this browser on this device until you send them, and you can come back later. Tap <b>Send answers</b> at the bottom when you're ready. Anything you've already sent is marked, and the next send only includes what's new. Photo questions are on the <a href="../photo-review/">photo review page</a> instead.</p>
 <p class="nt" id="upd"></p></div></section>
-<div class="flt"><div class="wrap" role="group" aria-label="Show items by family line" id="fl"></div></div>
+<div class="flt"><div class="wrap" role="group" aria-label="Show items by family line" id="fl"></div><div class="wrap" id="pf" hidden style="margin-top:8px"><span id="pfn"></span> <button type="button" id="pfa">Show all</button></div></div>
 <section class="band sec" id="questions"><div class="wrap"><h2>Questions <span class="cnt"></span></h2><p>Type what you know in the box. "I don't know" is a useful answer too.</p><div class="list"></div></div></section>
 <section class="band sec" id="assumptions" style="padding-top:0"><div class="wrap"><h2>Assumptions <span class="cnt"></span></h2><p>The site already shows these. Tap <b>Correct</b> if it's right, so I can take it off this list, or <b>Not right</b> and say what's wrong.</p><div class="list"></div></div></section>
 <section class="band sec" id="leftout" style="padding-top:0"><div class="wrap"><h2>Left out on purpose <span class="cnt"></span></h2><p>Things I found or you sent that aren't on the site, and why. Tap <b>Please add</b> if you think one should go on, or if you can send what's missing.</p><div class="list"></div></div></section>
@@ -77,7 +77,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const link = (href, label) => { const a = el('a', '', label); a.href = href.startsWith('#') ? '../' + href : href; a.target = '_blank'; a.rel = 'noopener'; return a; };
 const CHOICES = {assumption: [['ok', 'Correct'], ['no', 'Not right']], leftout: [['leave', 'Fine to leave out'], ['add', 'Please add']]};
 const WORDS = {ok: 'Correct', no: 'Not right', leave: 'Fine to leave out', add: 'Please add'};
-let A = {}, saved = true, ITEMS = [], line = 'all';
+let A = {}, saved = true, ITEMS = [], line = 'all', who = '';
 try { A = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
 const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(A)); saved = true; } catch (e) { saved = false; } };
 const state = id => { const a = A[id] || {}; return (a.v || '') + '|' + (a.c || '').trim(); };
@@ -85,7 +85,7 @@ const answered = id => state(id) !== '|';
 const unsent = id => answered(id) && A[id].sent !== state(id);
 
 function card(it) {
-  const d = el('article', 'it'); d.id = it.id; d.dataset.lines = it.lines.join(' ');
+  const d = el('article', 'it'); d.id = it.id; d.dataset.lines = it.lines.join(' '); d.dataset.people = it.links.filter(l => l.href.startsWith('#person-')).map(l => l.href.slice(8)).join(' ');
   const top = el('div', 'ihead'); top.append(el('span', 'id', it.id));
   top.append(el('span', 'tag', it.lines.map(l => window.LINES[l]).join(' · ')));
   if (it.note) top.append(el('span', 'tag nt2', it.note));
@@ -138,7 +138,7 @@ function filter() {
   const hide = $('hd').checked;
   document.querySelectorAll('.sec[id]:not(#else)').forEach(s => {
     let shown = 0;
-    s.querySelectorAll('.it').forEach(d => { const show = (line === 'all' || d.dataset.lines.split(' ').includes(line)) && !(hide && answered(d.id) && !unsent(d.id)); d.hidden = !show; shown += show; });
+    s.querySelectorAll('.it').forEach(d => { const show = (who ? d.dataset.people.split(' ').includes(who) : line === 'all' || d.dataset.lines.split(' ').includes(line)) && !(hide && answered(d.id) && !unsent(d.id)); d.hidden = !show; shown += show; });
     s.querySelector('.cnt').textContent = `(${shown})`;
     s.querySelector('.empty')?.remove();
     if (!shown) s.querySelector('.list').append(el('p', 'empty', 'Nothing here for this family line.'));
@@ -180,7 +180,7 @@ async function send() {
 fetch('items.json').then(r => r.json()).then(data => {
   window.LINES = data.lines; ITEMS = data.items;
   $('upd').textContent = `List updated ${new Date(data.updated + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'})}: ${ITEMS.length} items.`;
-  const fl = $('fl'), mk = (k, w) => { const b = el('button', '', w); b.type = 'button'; b.dataset.l = k; b.setAttribute('aria-pressed', k === line); b.onclick = () => { line = k; fl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); filter(); history.replaceState(null, '', k === 'all' ? location.pathname : '#line-' + k); }; fl.append(b); };
+  const fl = $('fl'), mk = (k, w) => { const b = el('button', '', w); b.type = 'button'; b.dataset.l = k; b.setAttribute('aria-pressed', k === line); b.onclick = () => { line = k; who = ''; $('pf').hidden = true; fl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); filter(); history.replaceState(null, '', k === 'all' ? location.pathname : '#line-' + k); }; fl.append(b); };
   mk('all', 'All');
   Object.entries(data.lines).forEach(([k, w]) => { if (ITEMS.some(i => i.lines.includes(k))) mk(k, w); });
   const lab = el('label'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'hd'; cb.onchange = filter; lab.append(cb, 'Hide ones I\u2019ve sent'); fl.append(lab);
@@ -190,11 +190,13 @@ fetch('items.json').then(r => r.json()).then(data => {
   const g = $('gen'); g.value = A.general?.c || ''; g.classList.toggle('has', !!g.value.trim());
   g.oninput = () => { (A.general ||= {}).c = g.value; g.classList.toggle('has', !!g.value.trim()); keep(); count(); };
   const h = location.hash.slice(1);
+  if (h.startsWith('person-')) { who = h.slice(7); const n = ITEMS.filter(i => i.links.some(l => l.href === '#' + h)).length; $('pf').hidden = !n; $('pfn').textContent = `Showing the ${n} item${n === 1 ? '' : 's'} about one person, from their page on the family site.`; fl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', false)); }
   if (h.startsWith('line-')) fl.querySelector(`[data-l="${CSS.escape(h.slice(5))}"]`)?.click();
   filter(); count();
   if ($(h)) $(h).scrollIntoView();
 }).catch(() => { $('upd').textContent = 'The list didn\u2019t load. Please reload the page.'; });
 $('op').onclick = openSend;
+$('pfa').onclick = () => $('fl').querySelector('[data-l="all"]').click();
 $('who').oninput = () => { A.who = $('who').value; keep(); compose(); };
 $('every').onchange = () => { const n = compose(); $('em').hidden = !n; $('cp').hidden = !n; };
 $('em').onclick = send;

@@ -709,7 +709,8 @@
      "href": "#person-angela-nadermann-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Lillian and \"Elizabeth\" Schmidt are one person"
   },
   {
    "id": "A4",
@@ -724,7 +725,8 @@
      "href": "#person-mayme-schmidt-meyer"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Mayme's mother is Angela Nadermann"
   },
   {
    "id": "A5",
@@ -740,7 +742,8 @@
      "href": "#person-rosemary-oshaughnessy-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Rosemary was named \"Rita Rose Marie\" at birth"
   },
   {
    "id": "A6",
@@ -755,7 +758,8 @@
      "href": "#person-rosemary-oshaughnessy-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: \"Mom died\" (1978) means Rosemary"
   },
   {
    "id": "A8",
@@ -770,7 +774,8 @@
      "href": "#person-rita-oshaughnessy"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Rita died in 1956, not \"1856\""
   },
   {
    "id": "A11",
@@ -785,7 +790,8 @@
      "href": "#person-julius-p-uihlein-iii"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Julius III was born about 1920 (estimated)"
   },
   {
    "id": "A12",
@@ -796,7 +802,8 @@
    ],
    "title": "Spellings used on the site (the pictures keep the original): Nadermann, Gerhardt, Semrad, Haversiek (the notes say Haverscek), Deepe, Goodman, Herdorf (Prussia).",
    "links": [],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: spellings such as Nadermann, Gerhardt and Haversiek"
   },
   {
    "id": "A13",
@@ -815,7 +822,8 @@
      "href": "#person-marie-celeste-oshaughnessy"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: Mother Celeste and Marie Celeste are two people"
   },
   {
    "id": "A15",
@@ -825,7 +833,8 @@
    ],
    "title": "The stray cells pasted far to the right on the Victor, Rita, Celeste and Eugene tabs are duplicates, so the site leaves them out.",
    "links": [],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: stray cells on four O'Shaughnessy tabs are duplicates"
   },
   {
    "id": "A17",
@@ -843,7 +852,8 @@
      "href": "#map"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: which churches, hospitals and cemeteries the map pins"
   },
   {
    "id": "A18",
@@ -860,7 +870,8 @@
      "href": "#map"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: old census numbers map to the ward or street only"
   },
   {
    "id": "A19",
@@ -877,7 +888,8 @@
      "href": "#map"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Assumed: old street names match today's (Evans Place, Laurel Street)"
   },
   {
    "id": "A20",
@@ -893,7 +905,8 @@
     }
    ],
    "docs": [],
-   "note": "Differs from your notes"
+   "note": "Differs from your notes",
+   "short": "Assumed: the 1910 home was 3466 Cornell Place, not 3468"
   },
   {
    "id": "A21",
@@ -911,7 +924,8 @@
    "docs": [
     "updates-2026-12-37"
    ],
-   "note": "Differs from your notes"
+   "note": "Differs from your notes",
+   "short": "Assumed: Eugene's troop ship left 21 July 1918, not October"
   },
   {
    "id": "A22",
@@ -929,7 +943,8 @@
    "docs": [
     "updates-2026-12-22"
    ],
-   "note": "Differs from your notes"
+   "note": "Differs from your notes",
+   "short": "Assumed: Mother Celeste's birthday is November 22, not 29"
   },
   {
    "id": "A23",
@@ -947,7 +962,8 @@
    "docs": [
     "updates-2026-12-42"
    ],
-   "note": "Marked \"probably\""
+   "note": "Marked \"probably\"",
+   "short": "Assumed: Philippus probably served in the 1862 militia"
   },
   {
    "id": "A24",
@@ -965,7 +981,8 @@
    "docs": [
     "bruhl-2026-12-14"
    ],
-   "note": "Differs from your notes"
+   "note": "Differs from your notes",
+   "short": "Assumed: the 1920 home was 5449 Hamilton Avenue"
   },
   {
    "id": "A25",
@@ -981,7 +998,8 @@
     }
    ],
    "docs": [],
-   "note": "Differs from your notes"
+   "note": "Differs from your notes",
+   "short": "Assumed: he edited Der Deutsche Pionier 1869 to 1871"
   },
   {
    "id": "L1",
@@ -1001,7 +1019,8 @@
      "href": "#story-distillers"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: The \"Aromatics\" journal article (Google Books) about Victor, Eugene and Rossville"
   },
   {
    "id": "L2",
@@ -1021,7 +1040,8 @@
      "href": "#story-distillers"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: The Pre-Pro Whiskey Men blog article on the Walshes, and its 12 pictures"
   },
   {
    "id": "L3",
@@ -1040,7 +1060,8 @@
    "docs": [
     "updates-2026-12-40",
     "updates-2026-12-49"
-   ]
+   ],
+   "short": "Left out: Faint names and jobs on the 1880 Uihlein and Wetterer census pages"
   },
   {
    "id": "L4",
@@ -1060,7 +1081,8 @@
      "href": "#person-stephen-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Mike Schmidt's grandchildren and Stephen's wife"
   },
   {
    "id": "L5",
@@ -1076,7 +1098,8 @@
      "href": "#person-gerhardt-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Gerhardt Schmidt's ship \"Union\", 1867 (40% sure)"
   },
   {
    "id": "L6",
@@ -1092,7 +1115,8 @@
      "href": "#person-peter-oshaughnessy"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Peter O'Shaughnessy's Irish home (30% sure)"
   },
   {
    "id": "L7",
@@ -1108,7 +1132,8 @@
      "href": "#person-philippus-uihlein"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: A link to the Milwaukee Uihleins (Schlitz brewery) (15% sure)"
   },
   {
    "id": "L8",
@@ -1128,7 +1153,8 @@
      "href": "#inst-xavier"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: A \"Thomas Schmidt\" in the 1966 Xavier Musketeer (50% sure)"
   },
   {
    "id": "L9",
@@ -1148,7 +1174,8 @@
      "href": "#story-mother-celeste"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Catholic Telegraph, 7 February 1907, about Mother Celeste receiving the habit"
   },
   {
    "id": "L10",
@@ -1169,7 +1196,8 @@
      "href": "#person-rosemary-oshaughnessy-schmidt"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Papa's and Rosemary's obituaries"
   },
   {
    "id": "L11",
@@ -1185,7 +1213,8 @@
      "href": "#inst-xavier"
     }
    ],
-   "docs": []
+   "docs": [],
+   "short": "Left out: Xavier yearbooks online"
   }
  ]
 }
