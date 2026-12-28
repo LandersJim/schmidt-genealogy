@@ -25,6 +25,21 @@ CNA_THEODORE = 'https://www.thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.4
 LANCET = 'The Cincinnati Lancet - Clinic; 14 March 1903, pg 284 - 286   https://images.findagrave.com/photos/2026/215/104597860_27856a54-8bd3-4c63-96ee-f3590428c952.jpeg'
 # person -> [(row as the notes have it, its replacements: none = remove)]
 ROWS = {
+    # from Jim, 2026-12-28
+    'william-j-schmidt-ii': [
+        ('| ? | ? |  | Vietnam |  |', ['| 1969 | ? |  | Began his service in the Air Force, which lasted until 1972. He worked in logistics and became a captain |  |']),
+        ('| ? | ? |  | Grad school |  |', ['| ? | ? |  | Went to grad school at the University of Cincinnati |  |']),
+        ('| 2008-07-12 ~ | 7/12/2008? |  | Laura marries |  |', ['| 2008-07-12 | 7/12/2008? |  | Laura marries |  |']),
+        ('|  |  |  | Jack is born |  |', ['| 2009 |  |  | Jack is born |  |']),
+        ('|  |  |  | Juliane marries |  |', ['| 2009-06-20 |  |  | Juliane marries |  |']),
+        ('|  |  |  | Quincy is born |  |', ['| 2012 |  |  | Quincy is born |  |']),
+        ('|  |  |  | Connor is born |  |', ['| 2013 |  |  | Connor is born |  |']),
+        ('|  |  |  | Hannah is born |  |', ['| 2015 |  |  | Hannah is born |  |']),
+        ('|  |  |  | Elliot William is born |  |', ['| 2017 |  |  | Elliot William is born |  |']),
+    ],
+    'peg-manchester-schmidt': [
+        ('| 1984-10-28 |  | 66 | Died at Good Sam Hospital after falling out a 3rd floor window | The Cincinnati Enquirer 10/29/1984 |',
+         ['| 1984-10-28 |  | 66 | Died at Good Samaritan Hospital | The Cincinnati Enquirer 10/29/1984 |'])],
     # from Kristen's updated spreadsheets in Drive, compared 2026-12-28
     'charles-w-bruhl': [
         ('| 1884 |  | 28 | Wife, Phillie, died at age 26 | The Cincinnati Enquirer 6/16/1884 |',

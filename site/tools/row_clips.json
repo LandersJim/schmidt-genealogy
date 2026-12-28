@@ -36,6 +36,8 @@
   ["rosemary-oshaughnessy-schmidt", "1943-03-20", "Marriage", ["patrick-2026-12-08", "patrick-2026-12-09"]],
   ["rosemary-oshaughnessy-schmidt", "1938", "Graduation", ["patrick-2026-12-04"]],
   ["thomas-j-schmidt", "1980-07-12", "Bill married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
+  ["william-j-schmidt-ii", "1971-08", "Served in Vietnam", ["bill-citation-1972"]],
+  ["william-j-schmidt-ii", "1972-08-03", "Commendation Medal", ["bill-medal-1972", "bill-citation-1972"]],
   ["william-j-schmidt-ii", "1980-07-12", "Married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
   ["mary-beth-braeuning-schmidt", "1980-07-12", "Married", ["patrick-2026-12-61", "patrick-2026-12-62"]],
   ["dr-theodore-wenning", "1912-07-23", "passport", ["wenning-2026-12-22"]],

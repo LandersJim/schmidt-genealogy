@@ -117,7 +117,7 @@ Things I found or was sent and decided not to put on the site, and why. Kristen 
 - **Q56.** "In the world" events stay on by default on person pages. *(Jim, 2026-12-22)*
 - **Q45 (rest).** Larry is **Larry Alan Brown Jr.** (not Lawrence), born 28 January 1981. *(Juliane and Larry, December 2026)*
 - **Q16.** Juliane and Larry Brown married on **June 20, 2009**. **Q45 (part).** Kristen and Pat have no children. **Q44.** All five grandchildren show their birth year only, never the full date *(Jim, 2026-12-27)*.
-- **Q94.** Bill served in Vietnam from 1968 to 1972 (1928 was a typo). His June 1969 Xavier graduation stays. *(Jim, 2026-12-24)*
+- **Q94.** Bill served in the Air Force from 1969, after his June graduation from Xavier, to 1972, and in Vietnam from August 1971 to July 1972 (his medal citation). This replaces the 1968 start. *(Jim, 2026-12-28)*
 - **Kristen's Bruhl document, 27 Dec 2026.** 14 images, a full timeline for Theodore Bruhl and notes from a 1977 thesis on Dr. Gustav Bruhl. **Q39:** Arthur Bruhl was Phillie Feldman's son, raised by Kittie (Kittie told the 1900 census she had 4 children). **Q10 (part):** Kittie's parents were Henrich Anton Deepe and Catherine Thieman. Bill's wife spells her name Marybeth. Theodore's 1920 address is 5449 Hamilton Avenue: the census margin says so beside his name, and Groesbeck Road belongs to the households above him.
 - **Q96.** Marybeth graduated from the College of Mount St. Joseph in 1977. *(Jim, 2026-12-24)*
 - **Q93.** Mike Schmidt's children, Stephen and Julia, are on the site, from his 2025 obituary. *(Jim, 2026-12-24)*

@@ -1004,12 +1004,14 @@ for k, v in KRISTEN_FACTS.items():
 # ---------------------------------------------------------------------------
 # Jim's corrections, 2026-12-24. No source is given where the only source is Jim: people and
 # note documents are never shown as sources on the site.
-# Bill's Vietnam service: 1968 to 1972 (Jim confirmed 1968, knowing the June 1969 graduation).
+# Bill's Air Force service: 1969, after his June graduation, to 1972. In Vietnam from August 1971 to July 1972,
+# from his medal citation (Jim, 2026-12-28). The 1969 start is a row on his people page.
 # ---------------------------------------------------------------------------
 JIM_FACTS = {
     'william-j-schmidt-ii': [
-        dict(date='1968', text='Began his service in Vietnam, which lasted until 1972.'),
-        dict(date='1972', text='Finished his service in Vietnam. He was a captain in the Air Force and worked in logistics.'),
+        dict(date='1971-08', text='Served in Vietnam until July 1972. He was officer in charge of an air cargo detachment at Phan Rang Air Base, then chief of the line loading section at Cam Ranh Bay. He also advised the Vietnamese Air Force, and led the division that shipped the baggage of Americans stationed around Saigon.',
+             source='Joint Service Commendation Medal certificate and citation, 1972'),
+        dict(date='1972-08-03', text='Awarded the Joint Service Commendation Medal for meritorious service in Vietnam.', source='Joint Service Commendation Medal certificate and citation, 1972'),
     ],
     'mary-beth-braeuning-schmidt': [
         dict(date='1972-06-14', text='On the Enquirer\'s list of "Straight A" students, at Summit Country Day.',
@@ -1248,3 +1250,6 @@ for k, v in UPDATES_FACTS.items():
 # From Kristen's updated Schmidt spreadsheet in Drive, compared 28 Dec 2026.
 # ---------------------------------------------------------------------------
 FACTS.setdefault('ted-schmidt', []).append(dict(date='1925', text='Graduated from Athens High School.'))
+# Grandchildren on Marybeth's timeline, years only (28 Dec 2026).
+FACTS.setdefault('mary-beth-braeuning-schmidt', []).extend(dict(date=y, text=t) for y, t in [
+    ('2009', 'Jack is born'), ('2012', 'Quincy is born'), ('2013', 'Connor is born'), ('2015', 'Hannah is born'), ('2017', 'Elliot William is born')])

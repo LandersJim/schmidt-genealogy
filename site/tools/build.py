@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 conv, fam_path, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 research = Path(sys.argv[4]) if len(sys.argv) > 4 else None
 MAX_W, MAX_H = 1000, 1800
-BIG = {'library-2026-12': (1800, 3300), 'updates-2026-12': (1600, 1600)}   # full newspaper and census pages, where the names are too small to read at the usual size
+BIG = {'library-2026-12': (1800, 3300), 'updates-2026-12': (1600, 1600), 'bill-service-2026-12': (1600, 1800)}   # full newspaper and census pages, where the names are too small to read at the usual size
 
 fam = json.loads(fam_path.read_text())
 
@@ -208,10 +208,11 @@ if research:
             print('missing family photo', r['file']); continue
         key = 'images/' + r['file']
         dst = out / 'img' / Path(r['file']).with_suffix('.jpg')
-        im = web_jpeg(src, dst)
+        im = web_jpeg(src, dst, BIG.get(Path(r['file']).parts[0], (MAX_W, MAX_H)))
+        if r.get('text'): texts[key] = r['text']
         links = {i.rstrip('?'): 'uncertain' if i.endswith('?') else 'confirmed' for i in r['people']}
         images[key] = {'src': str(dst.relative_to(out)), 'w': im.width, 'h': im.height, 'caption': r['caption'], 'when': r['when'],
-                       'date': r['date'], 'kind': 'photo', 'people': [{'id': i, 'link': l} for i, l in links.items()]}
+                       'date': r['date'], 'kind': r.get('kind', 'photo'), 'people': [{'id': i, 'link': l} for i, l in links.items()]}
         for pid, link in links.items():
             family_links.setdefault(pid, []).append({'file': key, 'link': link})
 

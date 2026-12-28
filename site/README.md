@@ -12,6 +12,7 @@ Static site for GitHub Pages. One page (`index.html`) with views picked by the U
 - `brown-family-2026-12/` in the same folder: Juliane and Larry's family photos, listed in the same file. The children show birth years only (`BIRTH_YEAR_ONLY` in build.py).
 - `landers-family-2026-12/` in the same folder: Jim and Laura's family photos, handled the same way.
 - `oelrich-family-2026-12/` in the same folder: Kristen and Patrick's photos, handled the same way.
+- `bill-service-2026-12/` in the same folder: Bill's 1972 medal certificate and citation. The certificate's private number is covered; never replace it with an uncovered copy.
 - `family-feedback-2026-12/` in the same folder: photos emailed to the family feedback address.
 - `src/feedback.js`, `src/feedback.css`: the "Know something about this?" form on people, stories, clippings and the footer. Comments are emailed by Web3Forms; photos go from the visitor's own mail app.
 - `src/photo-review/`: temporary page where Kristen and Patrick check names. Delete the folder (here and in `docs/`) when they are done.

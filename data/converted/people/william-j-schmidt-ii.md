@@ -40,22 +40,22 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1962 |  |  | Grandmother, Elsa, died |  |
 | 1964 |  | 18 | Graduated from St. X HS | The Cincinnati Post 6/10/1964 |
 | 1969-06-04 | 1968 | 23 | Graduated XU with a B.S. in Business Administration | The Cincinnati Post 6/5/1969 |
-| ? | ? |  | Vietnam |  |
+| 1969 | ? |  | Began his service in the Air Force, which lasted until 1972. He worked in logistics and became a captain |  |
 | 1978-03-12 |  | 32 | Mom died |  |
-| ? | ? |  | Grad school |  |
+| ? | ? |  | Went to grad school at the University of Cincinnati |  |
 | 1980-07-12 |  | 34 | Married Marybeth Braeuning in the Mater Dei Chapel at the College of Mount St. Joseph |  |
 | 1982-06-05 | 1981-06-05 | 36 | Laura born |  |
 | 1984-11-30 |  | 38 | Kristen born |  |
 | 1986-02-12 |  |  | Juliane born |  |
 | 2002 |  |  | Papa died |  |
 | 2007-08-11 |  |  | Kristen marries |  |
-| 2008-07-12 ~ | 7/12/2008? |  | Laura marries |  |
-|  |  |  | Jack is born |  |
-|  |  |  | Juliane marries |  |
-|  |  |  | Quincy is born |  |
-|  |  |  | Connor is born |  |
-|  |  |  | Hannah is born |  |
-|  |  |  | Elliot William is born |  |
+| 2008-07-12 | 7/12/2008? |  | Laura marries |  |
+| 2009 |  |  | Jack is born |  |
+| 2009-06-20 |  |  | Juliane marries |  |
+| 2012 |  |  | Quincy is born |  |
+| 2013 |  |  | Connor is born |  |
+| 2015 |  |  | Hannah is born |  |
+| 2017 |  |  | Elliot William is born |  |
 
 ## Images
 
