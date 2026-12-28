@@ -46,7 +46,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1853-10-06 | 10/6/1853 | 27 | Naturalized citizen | US Passport application |
 | 1853 |  |  | Birth of daughter, Francis Xavier |  |
 | 1856 |  |  | Birth of son, Charles |  |
-| 1858 |  | 32 | Helped organize St. Mary's Hospital (aka Betts Street Hospital) with German nuns from Aix-la-Chapelle (Aachen) | Daniel Drake & His Followers |
+| 1858/1859 | 1858 - 1859 | 32 | Helped organize St. Mary's Hospital (aka Betts Street Hospital) in 1858 and 1859, with German nuns from Aix-la-Chapelle (Aachen) | Daniel Drake & His Followers |
 | 1858 |  |  | Birth of son, Theodore Anthony |  |
 | 1860 |  | 34 | Living at 709 Cincinnati Ward 8; Occupation - doctor, real estate value $8,000, personal estate value $1,000 | 1860 Census |
 | 1869/1871 | 1869 - 1871 |  | Edited "Der Deutsche Pionier" (German Pioneer) | Appleton's Cyclopedia of American Biography 1600 - 1889 |

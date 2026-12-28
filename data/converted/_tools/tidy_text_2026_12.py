@@ -25,6 +25,10 @@ CNA_THEODORE = 'https://www.thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.4
 LANCET = 'The Cincinnati Lancet - Clinic; 14 March 1903, pg 284 - 286   https://images.findagrave.com/photos/2026/215/104597860_27856a54-8bd3-4c63-96ee-f3590428c952.jpeg'
 # person -> [(row as the notes have it, its replacements: none = remove)]
 ROWS = {
+    # from Kristen's updated spreadsheets in Drive, compared 2026-12-28
+    'charles-w-bruhl': [
+        ('| 1884 |  | 28 | Wife, Phillie, died at age 26 | The Cincinnati Enquirer 6/16/1884 |',
+         ['| 1884 |  | 28 | Wife, Phillie, died at age 26 of an infection after childbirth (puerperal endometritis) | The Cincinnati Enquirer 6/16/1884; Cincinnati death record; https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969 |'])],
     'peter-oshaughnessy': [
         ('| 1858/1870 | 1858 - 1870 |  | Immigration???? | Various census |',
          ['| 1858/1870 | 1858 - 1870 |  | Came to America. The census records disagree on the year, from 1858 to 1870 | Various census |'])],
@@ -50,6 +54,9 @@ ROWS = {
           f'| 1932-04 ~ | 1932-04-01 |  | Her poem "Nature" printed in the school paper; played guard for the sophomores in the class basketball tournament | The Mother Seton Journal, April 1932; {SETON}376/rec/1 |']),
         (f'|  |  |  |  | {SETON}485/rec/10 |', [])],
     'william-h-wenning': [
+        # from Kristen's updated Drive spreadsheet, 2026-12-28
+        ('| 1876-01-20 | 1/20/1876 | 25 | Married Fannie Bruhl |  |',
+         ['| 1876-01-20 | 1/20/1876 | 25 | Married Fannie Bruhl | The Catholic Telegraph |']),
         (f'|  |  |  |  | {CNA_THEODORE} |',
          [f'| 1926-10-28 |  |  | The Catholic Telegraph profiles his son, Dr. Theodore Wenning | The Catholic Telegraph 10/28/1926, page 16; https://thecatholicnewsarchive.org/?a=d&d=TCT19261028-01.1.48 |']),
         ('|  |  |  | Staff at St. Mary\'s for 64 years | Cincinnati Post 1/9/1936 |',
@@ -70,6 +77,9 @@ ROWS = {
         ('| 1936 |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas |  | The Economist 10/7/1936 |',
          ['| 1936 |  |  | Working as an eye, ear, nose, & throat doctor in Clay Center, Kansas | The Economist 10/7/1936 |'])],
     'gustavus-bruhl': [
+        # from Kristen's updated Drive spreadsheet, 2026-12-28
+        ("| 1858 |  | 32 | Helped organize St. Mary's Hospital (aka Betts Street Hospital) with German nuns from Aix-la-Chapelle (Aachen) | Daniel Drake & His Followers |",
+         ["| 1858/1859 | 1858 - 1859 | 32 | Helped organize St. Mary's Hospital (aka Betts Street Hospital) in 1858 and 1859, with German nuns from Aix-la-Chapelle (Aachen) | Daniel Drake & His Followers |"]),
         ('|  |  |  |  | https://mki.wisc.edu/gustav-bruhl-1826-1903/ |', []),   # already under his sources
         (f'|  |  |  |  | {LANCET} |', [f'| 1903-03-14 |  |  | Obituary in a medical journal, The Cincinnati Lancet-Clinic | {LANCET} |'])],
 }

@@ -39,7 +39,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1868/1871 | 1868 - 1871 |  | Student at St. Xavier College | St X school catelog |
 | 1879 |  | 23 | Working at the firm of Joseph Brigel & Co of West Third Street | The Cincinnati Daily Star 11/3/1879 |
 | 1879-11-19 | 11/19/1879 | 23 | Married Phillie Feldman at St. John's Church | The Cincinnati Daily Star 11/3/1879 |
-| 1884 |  | 28 | Wife, Phillie, died at age 26 | The Cincinnati Enquirer 6/16/1884 |
+| 1884 |  | 28 | Wife, Phillie, died at age 26 of an infection after childbirth (puerperal endometritis) | The Cincinnati Enquirer 6/16/1884; Cincinnati death record; https://drc.libraries.uc.edu/items/18c3f1a7-7a5d-4539-98a1-1a08a5131969 |
 | 1885-04-16 | 4/16/1885 | 29 | Married Kittie Deppe in Hamilton Co, OH | Marriage Certificate |
 | 1890 |  |  | Leased the large building in the rear of Nye's drug store where he will operate a steam laundry | Zanesville Signal 9/18/1890 |
 | 1892 |  |  | Enters into partnership to create 'Charles W. Bruhl and Co.', operates Star Laundry | Zanesville Daily Signal 1/5/1892 |

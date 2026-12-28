@@ -3135,6 +3135,10 @@
      "source": "Athens High School yearbook, 1925"
     },
     {
+     "event": "Graduated from Athens High School.",
+     "date": "1925"
+    },
+    {
      "event": "Registered for the draft at 33 in Scranton, Pennsylvania, while working for G.P. Gundlach of Norwood. The card says 5 feet 9, 165 pounds, blue eyes, brown hair.",
      "date": "1940-10-16",
      "source": "WWII draft card"
@@ -21699,7 +21703,7 @@
    "parent_family": "f-wilhelm-wenning+elizabeth-goas-wenning",
    "extra_timeline": [
     {
-     "event": "St. Mary's Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup.",
+     "event": "St. Mary's Hospital gave a surprise banquet for his 50 years on its staff. The sisters presented a bronze tablet with his picture, and the staff doctors a silver loving cup. The Post reported that he was the only physician in the country to serve 50 years on a hospital staff, according to the hospital's doctors.",
      "date": "1921-04-21",
      "source": "The Cincinnati Post 4/22/1921"
     }
@@ -30314,7 +30318,8 @@
     }
    ],
    "marriage": {
-    "date": "1876-01-20"
+    "date": "1876-01-20",
+    "source": "The Catholic Telegraph"
    },
    "ended": "1929-01-11 (her death)",
    "note": "Date from Kristen, Dec 2026 (Q14). The 1910 census says married 34 years, which fits."
