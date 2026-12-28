@@ -49,7 +49,7 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 | 1903 |  |  | Sells Star Laundry; needs to manage fathers estate | Zanesville Times Recorder 3/31/1903 |
 | 1903 |  |  | Lumbar salesman |  |
 | 1904 |  |  | Relocates family from Zanesville to a stock farm in Milford, OH | The Zanesville Signal 1/13/1904 |
-| 1909 |  |  | Daughter, Ida, marries John Farger, Jr |  |
+| 1909 |  |  | Daughter Ida marries John C. Fanger |  |
 | 1910 |  | 54 | Living in Miami Township, Clermont Co; owns farm, mortgage; occupation - farmer, industry - general farm | 1910 Census |
 | 1911 |  |  | Sold Milford farm for $8,000 (10 room house + 53 acres) | The Cincinnati Enquirer 11/27/1911 |
 | 1912 |  |  | Purchased lots 7, 8 and part of lot 9 in Terrace Park for $1 | The Cincinnati Enquirer 1/10/1912 |

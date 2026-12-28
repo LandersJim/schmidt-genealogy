@@ -62,7 +62,7 @@ p('joseph-peter-kiefer', 'Joseph', 'Kiefer', middle='Peter', sex='M', died=dict(
 p('george-joseph-tobin', 'George', 'Tobin', middle='Joseph', sex='M', born=dict(place='Ohio'))
 p('william-j-schmidt-ii', 'William', 'Schmidt', middle='John', suffix='II', sex='M', nick=['Dad', 'Bill'],
   note='Grandchildren: Jack and Quincy Landers; Connor, Hannah and Elliot William Brown.')
-p('mary-beth-braeuning-schmidt', 'Mary Beth', 'Braeuning', married='Schmidt', sex='F', nick=['Mom', 'Beth', 'Marybeth'], aka=['Marybeth Braeuning', 'Beth Braeuning'],
+p('mary-beth-braeuning-schmidt', 'Marybeth', 'Braeuning', married='Schmidt', sex='F', nick=['Mom', 'Beth'], aka=['Mary Beth Braeuning', 'Beth Braeuning'],
   born=dict(date='1956', source=TREE))
 p('mary-ann-schmidt-benedict', 'Mary Anne', 'Schmidt', aka=['Mary Ann'], married='Benedict', sex='F', nick=['Sam'],
   born=dict(date='1948-02-07', source='The Cincinnati Post 2/12/1948'))
@@ -283,6 +283,9 @@ p('magdalena-reis-bruhl', 'Magdalena', 'Reis', married='Bruhl', sex='F', nick=['
 p('leo-p-bruhl', 'Leo', 'Bruhl', middle='P.', sex='M')
 p('charles-w-bruhl', 'Charles', 'Bruhl', middle='W.', sex='M')
 p('kittie-deepe-bruhl', 'Catherine', 'Deepe', middle='Elizabeth', married='Bruhl', sex='F', nick=['Kittie'], aka=['Kittie Deppe'])
+# Kittie's parents, from Kristen's Bruhl document, December 2026
+p('henrich-anton-deepe', 'Henrich Anton', 'Deepe', sex='M')
+p('catherine-thieman-deepe', 'Catherine', 'Thieman', married='Deepe', sex='F')
 p('theodore-a-bruhl', 'Theodore', 'Bruhl', middle='Anthony', sex='M', nick=['Theo'], died=dict(place=H))
 p('oscar-bruhl', 'Oscar', 'Bruhl', middle='Frederic', sex='M')
 # no page
@@ -296,7 +299,7 @@ p('johann-georg-reis', 'Johann Georg', 'Reis', sex='M', aka=['Reiss'])
 p('katharina-fussel-reis', 'Katharina', 'Fussel', married='Reis', sex='F')
 p('alma-bour-bruhl', 'Anna', 'Bour', middle='C. L.', married='Bruhl', sex='F', aka=['Alma C.L. Bour'],
   note='The tree says Anna C L Bour; the marriage row on Leo\'s tab says Alma.')
-p('phillie-feldman-bruhl', 'Phillie', 'Feldman', married='Bruhl', sex='F', died=dict(date='1884', note='Age 26'))
+p('phillie-feldman-bruhl', 'Phillie', 'Feldman', married='Bruhl', sex='F', aka=['Philomena Feldman'], died=dict(date='1884', note='Age 26'))
 p('arthur-gustav-bruhl', 'Arthur', 'Bruhl', middle='Gustav', sex='M', born=dict(date='1880'), died=dict(date='1958'))
 p('clara-bruhl-dowling', 'Clara', 'Bruhl', middle='Marie', married='Dowling', sex='F', aka=['Mrs. E.A. Dowling'],
   born=dict(date='1887'), died=dict(date='1938'))
@@ -363,7 +366,7 @@ u('thomas-j-schmidt', 'rosemary-oshaughnessy-schmidt', ['tom-schmidt', 'william-
   married='1943-03-20', source='Newspaper clip; The Lawrenceburg Press 3/19/1943', ended='1978-03-12 (her death)')
 u('mary-ann-schmidt-benedict', 'paul-benedict', married='1971-05-28', place="Mater Dei Chapel, College of Mount St. Joseph, Cincinnati, OH")
 u('william-j-schmidt-ii', 'mary-beth-braeuning-schmidt', ['laura-schmidt', 'kristen-schmidt', 'juliane-schmidt'],
-  married='1980-07-12')
+  married='1980-07-12', place="Mater Dei Chapel, College of Mount St. Joseph, Cincinnati, OH")
 u('laura-schmidt', 'jim-landers', ['jack-landers', 'quincy-landers'], married='2008-07-12', source=JIM,
   note='Date confirmed by Jim.')
 u('kristen-schmidt', 'patrick-oelrich', married='2007-08-11', source=JIM, note='No children (Jim, 2026-12-22).')
@@ -449,11 +452,12 @@ u('gustavus-bruhl', 'magdalena-reis-bruhl',
   ['leo-p-bruhl', 'fannie-bruhl-wenning', 'charles-w-bruhl', 'theodore-a-bruhl', 'oscar-bruhl'],
   married='1850-01-31', source='Marriage Record', ended='1891 (her death)')
 u('leo-p-bruhl', 'alma-bour-bruhl', married='1887-08-02', place='Cuyahoga County, OH', source='Marriage Record')
-u('charles-w-bruhl', 'phillie-feldman-bruhl', [],
+u('henrich-anton-deepe', 'catherine-thieman-deepe', ['kittie-deepe-bruhl'])
+# Arthur is Phillie's son (Kristen, December 2026, Q39): his birth record names her, and Kittie told the 1900 census she had 4 children, not 5
+u('charles-w-bruhl', 'phillie-feldman-bruhl', ['arthur-gustav-bruhl'],
   married='1879-11-19', place="St. John's Church", order=1, source='The Cincinnati Daily Star 11/3/1879', ended='1884 (her death)')
 u('charles-w-bruhl', 'kittie-deepe-bruhl',
-  [('arthur-gustav-bruhl', 'The tree shows him as Kittie\'s son, but he was born in 1880, during Charles\'s first marriage (to Phillie Feldman)'),
-   'clara-bruhl-dowling', 'ida-bruhl-fanger', 'ruth-bruhl', 'regina-bruhl-stertsman'],
+  ['clara-bruhl-dowling', 'ida-bruhl-fanger', 'ruth-bruhl', 'regina-bruhl-stertsman'],
   married='1885-04-16', place='Hamilton County, OH', order=2, source='Marriage Certificate', ended='1925-05-27 (his death)')
 u('ida-bruhl-fanger', 'john-fanger-jr', married='1909')
 
@@ -649,7 +653,7 @@ DAD_SRC = 'John A. Braeuning\'s obituary, Cincinnati Enquirer, 15 Nov 2008, page
 for _id, _g, _c, _h, _m in [('kay-braeuning', 'Mary Kay', 'Kay', 'Ken', 'Flanigan'), ('lynn-braeuning', 'Mary Lynn', 'Lynn', 'Charles', 'Wolff'),
                         ('patty-braeuning', 'Mary Patricia', 'Patty', 'Suhas', None), ('marylee-braeuning', 'Marylee', 'Missy', 'Jim', 'Vennemeyer')]:
     p(_id, _g, 'Braeuning', married=_m, sex='F', call=_c, nick=[_c],
-      note=f'Mary Beth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}.')
+      note=f'Marybeth\'s sister, named in their mother\'s 2020 obituary with her husband {_h}.')
     FACTS_SIS = globals().setdefault('FACTS_SIS', {})
     FACTS_SIS[_id] = [dict(text=f'Named as a daughter, with her husband {_h}, in her mother Mary Ann Braeuning\'s obituary.',
                            source=SIS_SRC, refs=['https://www.legacy.com/obituaries/name/braeuning'])]
@@ -838,7 +842,7 @@ MORE_FACTS = {
     'gustavus-bruhl': [
         dict(text='Physician, author and poet. He has entries in Wikipedia, the Max Kade Institute\'s biographies and the Neue Deutsche Biographie.',
              source='Wikipedia; Max Kade Institute; Neue Deutsche Biographie',
-             refs=['https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)', 'https://mki.wisc.edu/gustav-bruhl-1826-1903/',
+             refs=['https://en.wikipedia.org/wiki/Gustav_Br%C3%BChl_(author)', 'https://mki.wisc.edu/gustav-bruhl-1826-1903-published-also-as-kara-giorg/',
                    'https://www.deutsche-biographie.de/search?name=Br%C3%BChl']),
     ],
     'magdalena-reis-bruhl': [dict(date='1891-04-06', text='Died of chronic Bright\'s disease at the family home, Hopkins and John Streets, aged 57.',
@@ -1001,7 +1005,7 @@ JIM_FACTS = {
              source='Cincinnati Enquirer, 14 Jun 1972, "Straight A" supplement, page 14'),
         dict(date='1976/1977', text='A nursing major at the College of Mount St. Joseph, listed with the seniors in the 1976-77 yearbook.',
              source='Esprit, College of Mount St. Joseph yearbook, 1976-77, page 36', refs=['https://ohiomemory.org/digital/collection/p16007coll85/id/5452']),
-        dict(date='1980-07-12', text='Married Bill Schmidt'),
+        dict(date='1980-07-12', text='Married Bill Schmidt in the Mater Dei Chapel at the College of Mount St. Joseph'),
         dict(date='1982-06-05', text='Laura born'),
         dict(date='1984-11-30', text='Kristen born'),
         dict(date='1986-02-12', text='Juliane born'),
@@ -1012,7 +1016,7 @@ JIM_FACTS = {
         dict(date='2008-07-12', text='Laura marries'),
         dict(date='2009-06-20', text='Juliane marries'),
     ],
-    'thomas-j-schmidt': [dict(date='1980-07-12', text='Bill married Mary Beth Braeuning')],
+    'thomas-j-schmidt': [dict(date='1980-07-12', text='Bill married Marybeth Braeuning')],
     # from the alumnae magazine (Mountings 1971, "Mary Ann Schmidt Benedict '70") and the wedding story
     'mary-ann-schmidt-benedict': [
         dict(date='1970', text='Graduated from the College of Mount St. Joseph with a degree in art.', source='Mountings 1971; Cincinnati Enquirer 5/29/1971'),
@@ -1078,4 +1082,64 @@ BROWN_FACTS = {
     'larry-brown': [dict(date='2004', text='Graduated from the University of Kentucky.')],
 }
 for k, v in BROWN_FACTS.items():
+    FACTS.setdefault(k, []).extend(v)
+
+# ---------------------------------------------------------------------------
+# Kristen's Bruhl document, 27 Dec 2026 (images: converted/images/bruhl-2026-12).
+# Theodore's own timeline is on his person page (converted/_tools/add_bruhl_2026_12.py says what was left out of it and why).
+# The thesis calls Gustav's mother Marianne Weitz, his father's second wife. His baptism record names Maria Bender, so she stays (Q103).
+# Its "1869-1970" for Der Deutsche Pionier is a slip for the 1869 to 1871 in the printed biographies.
+# ---------------------------------------------------------------------------
+THESIS = "C. Alexander v. Volborth, master's thesis on Gustav Bruehl, M.D., July 1977"
+BRUHL_FACTS = {
+    'gustavus-bruhl': [
+        dict(date='1849', text='Opened his office at Laurel and Linn Streets in the West End, and lived there too. It was the worst year of the cholera epidemic, which killed about 5% of the city\'s 115,000 people.', source=THESIS),
+        dict(date='1870', text='Moved to a "spacious house on John and Hopkins streets" in the West End, his home for the rest of his life.', source=THESIS),
+        dict(date='1873', text='Joined the Literary Club of Cincinnati. He was its vice president in 1874 and 1875.', source=THESIS),
+        dict(date='1877', text='Founded the Deutsche Literarische Klub, to keep German writing alive in Cincinnati.', source=THESIS + '; The Cincinnati Lancet - Clinic'),
+        dict(date='1881', text='Elected president of the Cincinnati Medical Society.', source=THESIS),
+        dict(date='1904-11-02', text='His son Theodore gave his library to the University of Cincinnati: 1,330 volumes and 1,136 pamphlets.', source=THESIS),
+        dict(date='1906-03-14', text='The Enquirer valued the collection at $30,000 and ranked it third of its kind in America.', source='The Cincinnati Enquirer 3/14/1906'),
+        dict(date='1943-03-17', text='The university put pieces from his collection on display.', source='The Cincinnati Post 3/17/1943'),
+        dict(text='Wrote his first poem at the age of nine.', source=THESIS),
+        dict(text='Took his pen name from a drama he had written about Kara Giorg, the first Serbian prince, and used it for his poetry for the rest of his life.', source=THESIS),
+        dict(text='Left Germany because it had too many doctors. He was on his way to Missouri, where his uncle Johann Gerlach Bruhl had settled, when low water on the Ohio stopped him in Cincinnati.', source=THESIS),
+        dict(text='At first the only doctor at St. Mary\'s Hospital on Betts Street, founded by the Sisters of the Poor of St. Francis, whom Archbishop Purcell had brought to the city.', source=THESIS),
+        dict(text='Wrote 20 articles and poems and many editorials for Der Deutsche Pionier while he was its editor.', source=THESIS),
+        dict(text='Family lore says many of his travels had a second purpose: to find his son Leo.', source=THESIS),
+    ],
+    'magdalena-reis-bruhl': [
+        dict(text='She was the girl next door, and 15 when Gustav fell in love with her, according to their granddaughter Eleanor Davies.', source=THESIS),
+    ],
+    'leo-p-bruhl': [
+        dict(text='Remembered as the "black sheep" of the family. He joined the merchant marine and was never heard of again. Family lore says his father looked for him on his travels.', source=THESIS),
+    ],
+    'johann-peter-bruhl': [
+        dict(text='Owned a mining and smelting business.', source=THESIS),
+        dict(text='A 1977 thesis says he married twice and names his second wife as Marianne Weitz. It calls her Gustav\'s mother, but his baptism record names Maria Margareta Catharina Bender.', source=THESIS + '; Baptism record'),
+    ],
+    'arthur-gustav-bruhl': [
+        dict(text='His mother, Phillie, died when he was three. His father\'s second wife, Kittie, raised him with his four half-sisters, Clara, Ida, Ruth and Regina.', source='Cincinnati birth and death records; 1900 Census'),
+    ],
+    'phillie-feldman-bruhl': [
+        dict(date='1880-09-05', text='Her son Arthur was born.', source='Cincinnati birth record', refs=['uc:aee2dd1e']),
+    ],
+    'kittie-deepe-bruhl': [
+        dict(text='Raised her husband\'s son Arthur, whose mother died when he was three, along with her own four daughters.', source='1900 Census; Cincinnati birth and death records'),
+    ],
+    'theodore-a-bruhl': [
+        dict(date='1904-11-02', text='Gave his father\'s library on the early Americas to the University of Cincinnati.', source=THESIS + '; The Cincinnati Enquirer 3/14/1906'),
+        dict(text='Never married.'),
+    ],
+    'eleanor-wenning-davies': [
+        dict(date='1977', text='Shared her memories of her grandfather, Dr. Gustav Bruhl, for a thesis about him.', source=THESIS),
+    ],
+    'betty-schmidt-schoettinger': [
+        dict(date='1977', text='Interviewed for a thesis about her great-grandfather, Dr. Gustav Bruhl.', source=THESIS),
+    ],
+    'mary-beth-braeuning-schmidt': [
+        dict(text='She made her name one word, Marybeth, because she didn\'t want to be called "Mary" like the other five women in her house.'),
+    ],
+}
+for k, v in BRUHL_FACTS.items():
     FACTS.setdefault(k, []).extend(v)

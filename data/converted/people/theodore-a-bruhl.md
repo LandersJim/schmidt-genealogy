@@ -20,17 +20,30 @@ Dates are ISO (YYYY, YYYY-MM or YYYY-MM-DD; ranges as start/end). `~` marks an a
 
 | Date | As written | Age | Event | Source |
 |---|---|---|---|---|
-| 1858 |  |  | Born |  |
+| 1858-11-12 | 1858 |  | Born | Find a Grave |
 | 1860 |  | 1 | Living at 709 Cincinnati Ward 8 | 1860 Census |
-| 1870 |  | 12 | Living at 510 Cinicnnati Ward 8; in school | 1870 Census |
-| 1871 |  |  | Student Xavier University |  |
-|  |  |  | Graduate of UC College of Law |  |
+| 1870 |  | 12 | Living at 510 Cincinnati Ward 8; in school | 1870 Census |
+| 1871 |  | 12 | Student at St. Xavier College |  |
+| 1878 |  | 19 | Graduated from St. Xavier College with a Bachelor of Arts degree | The Cincinnati Daily Star 6/27/1878 |
+| 1880 |  | 21 | Graduated from the University of Cincinnati College of Law | The Cincinnati Enquirer 5/28/1880 |
 | 1880 |  | 21 | Living on John Street, occupation - lawyer | 1880 Census |
 | 1900 |  | 41 | Living at 1301 John Street with father; occupation - lawyer; 1 housekeeper | 1900 Census |
-| 1929 |  |  | President of Friars Board of Trustees | Cincinnati Enquirer 5/14/1929 |
-| 1936-12-14 |  | 78 | Died at GSH after a 5 month long illness (chronic myocarditis) | Cincinnati Enquirer 12/15/1936 |
+| 1910 |  | 51 | Living at 1303 John Street with a housekeeper; owns home, no mortgage; occupation - none, living on his own income | 1910 Census |
+| 1920 |  | 61 | 5449 Hamilton Avenue with a housekeeper; home rented; retired | 1920 Census |
+| 1923-06-14 | 6/14/1923 | 64 | Sailed from San Francisco on the ship President Lincoln | Ship manifest |
+| 1923-06-19 | 6/19/1923 | 64 | Arrived in Honolulu, Hawaii | Ship manifest |
+| 1923-09-19 |  | 64 | Feared lost in the great Japan earthquake of September 1. His relatives had heard nothing for more than two weeks; his last news had come from Yokohama. | The Cincinnati Enquirer 9/19/1923 |
+| 1926-05-06 | 5/6/1926 | 67 | Sailed from Durban, South Africa, on the ship Walmer Castle, which called at East London, Algoa Bay, Cape Town and Madeira | Ship manifest |
+| 1926-05-24 | 5/24/1926 | 67 | Arrived in Southampton, England | Ship manifest |
+| 1926-07-03 | 7/3/1926 | 67 | Sailed from Belfast, Ireland, on the ship Metagama | Ship manifest |
+| 1926-07-11 | 7/11/1926 | 67 | Arrived in Quebec, Canada | Ship manifest |
+| 1929 |  | 70 | President of Friars Board of Trustees | Cincinnati Enquirer 5/14/1929 |
+| 1930-09-03 | 9/3/1930 | 71 | Sailed from Hamburg, Germany, on the ship Cleveland | Ship manifest |
+| 1930-09-15 | 9/15/1930 | 71 | Arrived in New York | Ship manifest |
+| 1935 |  | 77 | Moved in with his niece Clara, Mrs. E. A. Dowling, on North Bend Road, about a year before he died | Cincinnati Enquirer 12/15/1936 |
+| 1936-12-14 |  | 78 | Died at Good Samaritan Hospital after a 5 month long illness (chronic myocarditis) | Cincinnati Enquirer 12/15/1936 |
 |  |  |  | Funeral mass at St. Edward Church | Cincinnati Post 12/15/1936 |
-|  |  | ??? | Burial - St. Mary's Cemetery or St. Joseph Cemetery in Price Hill |  |
+|  |  |  | Burial: St. Mary Cemetery, St. Bernard | Cincinnati Enquirer 12/15/1936 |
 | 1937-01-09 |  |  | Cincinnati Bar holds service for deceased members | Cincinnati Enquirer 1/9/1937 |
 
 ## Other notes from the tab

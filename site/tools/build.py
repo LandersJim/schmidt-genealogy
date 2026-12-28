@@ -77,7 +77,7 @@ for l in (conv / 'context/historical-timeline.md').read_text().splitlines():
 # ---------- images ----------
 PAPERS = [
     # kinds of record and yearbooks, matched on how the caption starts, so they come before the newspapers
-    (r'^(ww(i|ii) draft|marriage licen|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
+    (r'^(ww(i|ii) draft|marriage (licen|record)|baptism record|death certif|passenger list|\d{4} census|hamilton county property|passport appl|certificate of registration|army passenger|official roster|headstone appl)', 'Records'),
     # a postcard, and two journals whose names the general rules below would cut short
     (r'\(postcard', 'Postcard'), (r'^butter, cheese', 'Butter, Cheese & Egg Journal'), (r'mother seton journal', 'Mother Seton Journal'),
     (r'^athens high', 'Athens High School yearbook'), (r'^university of cincinnati yearbook', 'UC yearbook'),
@@ -280,7 +280,7 @@ for pl in fam['places']:
 # Jim (2026-12-22): for now these people show only their name, birth and death dates and family links.
 # Their own clippings leave the site; family clippings that name them stay, without a link to them.
 NAME_ONLY = {'donald-oshaughnessy'}
-NAME_ONLY_CLIPS = {'images/oshaughnessy-brothers/oshaughnessy-brothers-23.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-24.png',
+NAME_ONLY_CLIPS = {'images/oshaughnessy-brothers/oshaughnessy-brothers-22.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-23.png', 'images/oshaughnessy-brothers/oshaughnessy-brothers-24.png',
                    'images/oshaughnessy-brothers/oshaughnessy-brothers-25.png'}
 for pid in NAME_ONLY:
     q = byid.get(pid)

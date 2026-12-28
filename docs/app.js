@@ -231,7 +231,7 @@ function fanTab(host, rootId) {
   let gens = innerWidth < 600 ? 3 : innerWidth < 1000 ? 4 : 5, sel = rootId;
   const dad = rootId === ROOT_ID;
   host.innerHTML = `<section class="fanpage band"><div class="wrap">
-    ${dad ? '<p class="treeintro">His ancestors fan out above like branches. Below, his family with Mary Beth spreads out like roots: their daughters, and their grandchildren.</p>' : ''}
+    ${dad ? '<p class="treeintro">His ancestors fan out above like branches. Below, his family with Marybeth spreads out like roots: their daughters, and their grandchildren.</p>' : ''}
     <div class="gens" role="group" aria-label="Generations shown">Generations
       ${[3, 4, 5].map(n => `<button data-g="${n}" aria-pressed="${n === gens}">${n}</button>`).join('')}</div>
     <div class="fanlayout"><div><svg class="fan" id="bigfan" role="img" aria-label="Fan chart"></svg>${dad ? rootsHtml() : ''}<div class="legend">${lineLegend(rootId)}</div></div>
@@ -268,7 +268,7 @@ function personCard(card, id, btns) {
    brothers and sisters, spouses and descendants hang below. Parents are drawn side by side, everyone
    below them is one stacked card per couple, so no lines ever cross. #tree is Dad, #tree-<id> anyone. */
 const TREE_STARTS = [[ROOT_ID, 'Bill\u2019s family'], ['jj-schmidt', 'Schmidt'], ['william-h-wenning', 'Wenning'], ['fannie-bruhl-wenning', 'Bruhl'],
-  ['william-peter-oshaughnessy', 'O\u2019Shaughnessy'], ['julius-uihlein-i', 'Uihlein'], ['mary-beth-braeuning-schmidt', 'Mary Beth\u2019s side']];
+  ['william-peter-oshaughnessy', 'O\u2019Shaughnessy'], ['julius-uihlein-i', 'Uihlein'], ['mary-beth-braeuning-schmidt', 'Marybeth\u2019s side']];
 const TW = 172, TH = 60, TGAP = 14, TROW = 66; // box width and height, side gap, space between generations
 let FAMOF = null; // child id -> family, partner id -> families
 function famIndex() {
@@ -897,7 +897,7 @@ function familyOf() {
 function famSection() {
   const {kids} = familyOf();
   return `<section class="band"><div class="wrap">
-    <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Mary Beth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren.</p>
+    <p style="max-width:44em">Everything else on this site looks back. This part looks forward: William J. Schmidt II, known as Bill, his wife Marybeth, their three daughters, and the ${kids.reduce((n, b) => n + b.gk.length, 0)} grandchildren.</p>
     <h2>Their daughters</h2>
     <div class="branches">    ${kids.map(({k, sp, gk}) => `<div class="branch"><h3><a href="#person-${esc(k.id)}">${esc(k.name.display)}</a></h3>
       <div class="muted">${esc([k.birth?.date && 'Born ' + fmtDate(k.birth.date), ...sp.map(([s, x]) => `married ${s.name.display}${x.married ? ' in ' + year(x.married) : ''}`)].filter(Boolean).join(' \u00b7 '))}</div>
