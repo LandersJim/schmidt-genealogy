@@ -332,7 +332,7 @@ window.STORIES = [
         'A generation later it was the turn of Papa\u2019s son [[william-j-schmidt-ii|Bill]]. He finished at {{xavier|Xavier}} in June 1969 with a degree in business administration, then served in the Air Force until 1972. In May 1971, when his sister [[mary-ann-schmidt-benedict|Sam]] was married, the Enquirer\u2019s report of the wedding listed both her brothers by rank: Capt. Thomas Joseph Schmidt Jr. and Lt. William John Schmidt II.',
         'Bill\u2019s medal citation covers his service in Vietnam from August 1971 to July 1972. By then he was a captain. He was officer in charge of Detachment 8 of the 14th Aerial Port Squadron, which handled air cargo at Phan Rang Air Base, and later chief of the line loading section at Cam Ranh Bay. The citation says the cargo operations at both bases ran \u201cwith efficiency and safety.\u201d',
         'He was also an adviser to the Vietnamese Air Force, and helped set up an aerial port at Phan Rang that the Vietnamese ran themselves. Then he led the division that shipped out the baggage of Americans stationed around Saigon, more than 2,500 shipments a month.',
-        'On 3 August 1972 he was awarded the Joint Service Commendation Medal. The certificate is signed by Gen. Fred C. Weyand for the Secretary of Defense. The family found it on Bill\u2019s bookshelf in December 2026.']},
+        'On 3 August 1972 he was awarded the Joint Service Commendation Medal. The certificate is signed by Gen. Fred C. Weyand for the Secretary of Defense.']},
     ]},
 
   {id: 'gustav-bruhl', title: 'Dr. Gustav Bruhl: physician, poet and world traveler', years: '1826\u20131903',
