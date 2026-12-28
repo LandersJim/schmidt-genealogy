@@ -59,7 +59,7 @@ def fam(it): return ', '.join(LINES[l] for l in it['lines'])
 md = ['# Open questions and assumptions', '',
       f"Last updated {SRC['updated']}. Generated from `data/review/items.json` by `site/tools/build_review.py`: edit that file, not this one.", '',
       f"**Who answers what (Jim, 2026-12-28):** genealogy questions are for Kristen, on the review page {PAGE} (filters by family line, links to each page and document, buttons to confirm or correct). Only site design questions are for Jim. Photo questions are on the photo review page instead.", '',
-      'Numbers: new questions take the next free number (next: Q106). Next assumption: A26. Next left-out item: L12.', '', '---', '',
+      'Numbers: new questions take the next free number (next: Q108). Next assumption: A26. Next left-out item: L12.', '', '---', '',
       '## For Jim (site design)', '', 'Nothing open right now.', '', '---', '',
       '## For Kristen', '']
 for it in [i for i in open_items if i['type'] == 'question']:

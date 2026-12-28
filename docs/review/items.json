@@ -785,6 +785,52 @@
 ]
 },
 {
+"id": "Q106",
+"type": "question",
+"lines": [
+"schmidt"
+],
+"title": "Dr. Dick's work on family planning",
+"short": "His Planned Parenthood and Right to Life roles: right, and should the story say so?",
+"background": "His notes list two things that pull in different directions. In 1952 he joined the Academy of Medicine's maternal health committee, which served as the medical board of the Planned Parenthood Association (Enquirer 10/17/1952). Later he was a member of the National Right to Life Society (no date or source).",
+"site": "Both are on his timeline as written. His story leaves them out.",
+"ask": "Are both right? Do you know when he joined Right to Life, or how his views changed? Should his story mention either?",
+"links": [
+{
+"label": "Dr. Dick's page",
+"href": "#person-dr-richard-schmidt"
+},
+{
+"label": "Dr. Dick story",
+"href": "#story-dr-dick"
+}
+],
+"docs": []
+},
+{
+"id": "Q107",
+"type": "question",
+"lines": [
+"schmidt"
+],
+"title": "Mike Schmidt's family: add Stephen's wife and children?",
+"short": "Add Stephen's wife and children, named in Mike's 2025 obituary?",
+"background": "Mike's 2025 obituary names his son Stephen's wife and their children, as well as his daughter Julia. They are all living, and I think some of the children are young.",
+"site": "The site shows Mike's wife Judith and their children, Stephen and Julia, and nothing further down. Other grandchildren are shown with birth years only, and only when the family sent them.",
+"ask": "Should Stephen's wife and children be added (birth years only for the children), or left off? Is there anything else about Mike's family the site should have?",
+"links": [
+{
+"label": "Mike's page",
+"href": "#person-michael-richard-schmidt"
+},
+{
+"label": "Stephen's page",
+"href": "#person-stephen-schmidt"
+}
+],
+"docs": []
+},
+{
 "id": "A3",
 "type": "assumption",
 "lines": [
@@ -1178,27 +1224,6 @@
 "caption": "1880 census page, John and Agatha Wetterer, Cincinnati"
 }
 ]
-},
-{
-"id": "L4",
-"type": "leftout",
-"lines": [
-"schmidt"
-],
-"title": "Mike Schmidt's grandchildren and Stephen's wife",
-"background": "His 2025 obituary names them. The site shows Mike's children, Stephen and Julia, but leaves out living people further down that branch.",
-"links": [
-{
-"label": "Mike's page",
-"href": "#person-michael-richard-schmidt"
-},
-{
-"label": "Stephen's page",
-"href": "#person-stephen-schmidt"
-}
-],
-"short": "Left out: Mike Schmidt's grandchildren and Stephen's wife",
-"docs": []
 },
 {
 "id": "L5",

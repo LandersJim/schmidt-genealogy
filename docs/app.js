@@ -500,6 +500,7 @@ function person(id, tab = 'life') {
   view.querySelectorAll('.ptabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const host = document.getElementById('ptab');
   ({life: () => lifeTab(host, p), fan: () => fanTab(host, id), tree: () => treeTab(host, id), clips: () => clipsTab(host, p)})[tab]();
+  personEnd(host, p);
   return same;
 }
 
@@ -537,7 +538,7 @@ function personHead(p) {
       ${nick(p) ? `<div class="nick">\u201c${esc((p.nicknames || []).join('\u201d, \u201c'))}\u201d</div>` : ''}
       <div class="life">${[p.birth?.date && esc(`Born ${fmtDate(p.birth.date)}${p.birth.place ? ' in ' + p.birth.place : ''}`) + evMark(p.birth), p.death?.date && esc(`died ${fmtDate(p.death.date)}${age ? `, age ${age}` : ''}`) + evMark(p.death)].filter(Boolean).join(' \u00b7 ')}</div>
     </div>
-    <p class="intro">${intro ? esc(intro).replace(/\.$/, '') + '.' : ''} ${p.statement ? '' : `<a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a>`} ${p.statement ? '' : fbLink('Person', fullName(p), 'person-' + p.id, `Know something about ${p.name.display.split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Sister|Baby|Infant)/.test(p.name.display) ? p.name.display.split(' ')[0] : p.name.display}?`, pt?.src)}</p>
+    <p class="intro">${intro ? esc(intro).replace(/\.$/, '') + '.' : ''} ${p.statement ? '' : `<a class="kinlink" href="#related-${esc(p.id)}">How is ${esc(kinName(p.id).split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Baby|Infant)/.test(kinName(p.id)) ? kinName(p.id).split(' ')[0] : kinName(p.id))} related to\u2026</a>`} </p>
   </section>`;
 }
 
@@ -607,6 +608,18 @@ function lifeTab(host, p) {
   openQs(host, p);
 }
 
+// Bottom of every person tab: the feedback link and, when there are any, the open review questions.
+async function personEnd(host, p) {
+  if (p.statement) return;
+  const end = document.createElement('section');
+  end.className = 'band pend';
+  end.innerHTML = `<div class="wrap">${fbLink('Person', fullName(p), 'person-' + p.id, `Know something about ${p.name.display.split(' ').length > 1 && !/^(Fr|Dr|Rev|Capt|Mother|Sister|Baby|Infant)/.test(p.name.display) ? p.name.display.split(' ')[0] : p.name.display}?`, portrait(p)?.src)}</div>`;
+  host.append(end);
+  try { REVIEW ||= await (await fetch('review/items.json', {cache: 'no-cache'})).json(); } catch { REVIEW = {items: []}; }
+  const n = REVIEW.items.filter(i => i.links.some(l => l.href === '#person-' + p.id)).length;
+  if (n && end.isConnected) end.firstChild.insertAdjacentHTML('beforeend', ` <a class="oqchip" href="review/#person-${encodeURIComponent(p.id)}">${n} open question${n > 1 ? 's' : ''}</a>`);
+}
+
 // "Still being checked": open items from the family review page (review/items.json) that link to this person.
 let REVIEW;
 async function openQs(host, p) {
@@ -619,8 +632,6 @@ async function openQs(host, p) {
   box.className = 'oq';
   box.innerHTML = `<h3>Still being checked</h3><p>These are on the family review page. If you know the answer, tap one to reply.</p><ul>${qs.map(i => `<li><b>${esc(i.id.replace(/-.*/, ''))}</b><a href="${R}#${esc(i.id)}">${esc(i.short || i.title)}</a></li>`).join('')}</ul><a class="all" href="${R}#person-${who}">${qs.length > 1 ? `All ${qs.length} on the review page` : 'Open the review page'} \u2192</a>`;
   fam.prepend(box);
-  const intro = document.querySelector(`.phead[data-id="${CSS.escape(p.id)}"] .intro`);
-  if (intro && !intro.querySelector('.oqchip')) intro.insertAdjacentHTML('beforeend', ` <a class="oqchip" href="${R}#person-${who}">${qs.length} open question${qs.length > 1 ? 's' : ''}</a>`);
 }
 
 function placesOf(id) {
