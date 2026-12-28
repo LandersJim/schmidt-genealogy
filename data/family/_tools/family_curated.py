@@ -1137,9 +1137,6 @@ BRUHL_FACTS = {
     'betty-schmidt-schoettinger': [
         dict(date='1977', text='Interviewed for a thesis about her great-grandfather, Dr. Gustav Bruhl.', source=THESIS),
     ],
-    'mary-beth-braeuning-schmidt': [
-        dict(text='She made her name one word, Marybeth, because she didn\'t want to be called "Mary" like the other five women in her house.'),
-    ],
 }
 for k, v in BRUHL_FACTS.items():
     FACTS.setdefault(k, []).extend(v)
