@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Review page for Kristen (2026-12-28). Its items come from data/review/items.json, built by site/tools/build_review.py. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family history: questions to check</title>
+<link rel="icon" href="../icons/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+[hidden]{display:none!important}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+html{scroll-padding-top:170px}
+.bar{position:sticky;top:0;z-index:20;background:var(--green);color:var(--on-green);display:flex;flex-wrap:wrap;gap:0 22px;padding:max(6px,env(safe-area-inset-top)) max(5vw,16px) 6px}
+.bar a{color:inherit;font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}.bar a:hover{color:var(--gold)}.bar a:last-child{margin-left:auto}
+.lead{max-width:64ch;font-size:19px}.nt{font-size:17px;color:var(--muted);max-width:64ch}
+.flt{position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:19;background:var(--card);border-block:1px solid var(--line);padding:10px max(5vw,16px)}
+.flt .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flt button{min-height:40px;padding:4px 14px;border:1px solid var(--green);border-radius:999px;background:none;color:inherit;font:600 15px var(--sans);cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--green);color:var(--on-green)}
+.flt label{display:flex;gap:8px;align-items:center;font-weight:600;margin-left:auto;min-height:40px;cursor:pointer}.flt input{width:20px;height:20px;accent-color:var(--green)}
+.sec h2{font-size:30px;margin:0 0 4px}.sec .cnt{color:var(--muted);font:600 17px var(--sans)}.sec>.wrap>p{max-width:64ch;margin:0 0 22px}
+.list{display:grid;gap:22px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 20px;max-width:920px}
+.it.done{border-color:var(--green);border-width:2px}
+.ihead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:6px}
+.id{font:700 15px var(--sans);background:var(--green);color:var(--on-green);border-radius:6px;padding:1px 8px}
+.tag{font:600 14px var(--sans);color:var(--muted)}.tag.nt2{color:var(--link)}
+.it h3{font-size:21px;margin:4px 0 8px;line-height:1.25}.it p{margin:8px 0 0;max-width:68ch}
+.it .now{color:var(--muted)}.it .ask{font-weight:600}
+table{border-collapse:collapse;margin-top:12px;width:100%;max-width:820px;font-size:16px}th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:700}td.pc{white-space:nowrap}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.lk a{display:inline-flex;align-items:center;min-height:36px;padding:3px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.docs{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.docs button{display:block;padding:0;border:1px solid var(--line);border-radius:8px;background:none;cursor:zoom-in;width:132px;min-height:0;overflow:hidden;text-align:left}
+.docs img{display:block;width:132px;height:110px;object-fit:cover;object-position:50% 0}.docs span{display:block;font:14px/1.25 var(--sans);padding:5px 7px;color:var(--ink)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.act button{min-height:44px;padding:6px 16px;font-size:16px}
+.act button[aria-pressed=true]{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.cm{display:block;width:100%;max-width:68ch;box-sizing:border-box;margin-top:10px;min-height:64px;padding:10px 12px;font:16px/1.4 var(--sans);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;resize:vertical}
+.cm.has{border-color:var(--green);border-width:2px}.cm:focus-visible,#txt:focus-visible,#who:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.st{font:600 15px var(--sans);color:var(--link);margin-top:8px}
+.empty{color:var(--muted);font-style:italic}
+.send{position:fixed;inset:auto 0 0 0;z-index:21;background:var(--green);color:var(--on-green);display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom))}
+.send button,#sd .go{min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:var(--gold);color:#1b1f1c;font:700 16px var(--sans);cursor:pointer;white-space:nowrap}
+#sd{border:0;padding:20px;width:min(94vw,640px);max-height:92dvh;overflow:auto;background:var(--card);color:var(--ink);border-radius:14px}
+#sd h2{font-size:26px;margin:0 0 8px}#sd p{margin:0 0 12px}#sd label{display:block;font-weight:600;margin-bottom:12px}#who{display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:44px;font:16px var(--sans);padding:6px 10px}
+#txt{width:100%;box-sizing:border-box;height:min(38dvh,300px);font:16px/1.4 var(--sans);padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+#sd .row{display:flex;flex-wrap:wrap;gap:10px;padding:12px 0 0}#sd .go:disabled{opacity:.6}#sd .all{display:flex;gap:8px;font-weight:400}
+#lb{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0d1512;color:#f3f1e8}#lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#lb div{display:flex;gap:8px;align-items:center;padding:max(10px,env(safe-area-inset-top)) 12px 10px}#lb b{flex:1;line-height:1.25;font-size:16px}#lb a{color:#f3f1e8;font-weight:600}#lb button{padding:8px 14px;color:#f3f1e8}
+#lb img{width:100%;height:100%;object-fit:contain;min-height:0}
+@media(max-width:760px){.bar{flex-wrap:nowrap;gap:0 16px;font-size:16px}.bar a{white-space:nowrap}.flt .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.flt button,.flt label{flex:none}.flt label{margin-left:4px}.send span{font-size:15px;line-height:1.3}.it{padding:14px 14px 16px}.flt button{padding:4px 11px;font-size:14px}html{scroll-padding-top:210px}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="On this page"><a href="#questions">Questions</a><a href="#assumptions">Assumptions</a><a href="#leftout">Left out</a><a href="../">Family site</a></nav>
+<section class="band"><div class="wrap"><h1>Questions to check</h1>
+<p class="lead">Kristen, these are the things I'm not sure about from your research: questions only you might know, assumptions the site makes, and things I left out on purpose. Pick a family line to see just its items. Links open the matching page of the family site in a new tab.</p>
+<p class="nt">Answer as many or as few as you like. Your answers are saved in this browser on this device until you send them, and you can come back later. Tap <b>Send answers</b> at the bottom when you're ready. Anything you've already sent is marked, and the next send only includes what's new. Photo questions are on the <a href="../photo-review/">photo review page</a> instead.</p>
+<p class="nt" id="upd"></p></div></section>
+<div class="flt"><div class="wrap" role="group" aria-label="Show items by family line" id="fl"></div></div>
+<section class="band sec" id="questions"><div class="wrap"><h2>Questions <span class="cnt"></span></h2><p>Type what you know in the box. "I don't know" is a useful answer too.</p><div class="list"></div></div></section>
+<section class="band sec" id="assumptions" style="padding-top:0"><div class="wrap"><h2>Assumptions <span class="cnt"></span></h2><p>The site already shows these. Tap <b>Correct</b> if it's right, so I can take it off this list, or <b>Not right</b> and say what's wrong.</p><div class="list"></div></div></section>
+<section class="band sec" id="leftout" style="padding-top:0"><div class="wrap"><h2>Left out on purpose <span class="cnt"></span></h2><p>Things I found or you sent that aren't on the site, and why. Tap <b>Please add</b> if you think one should go on, or if you can send what's missing.</p><div class="list"></div></div></section>
+<section class="band sec" id="else" style="padding-top:0"><div class="wrap"><h2>Anything else?</h2><div class="list"><div class="it"><textarea class="cm" id="gen" rows="3" placeholder="Anything else about the site or the family" aria-label="Anything else"></textarea></div></div></div></section>
+<div class="send"><span id="ct" aria-live="polite">No answers yet</span><button type="button" id="op">Send answers</button></div>
+<dialog id="sd" aria-labelledby="sh"><h2 id="sh">Send your answers</h2><p id="how"></p><label>Your name<input id="who" autocomplete="name"></label><label class="all"><input type="checkbox" id="every"> Include answers I've already sent</label><textarea id="txt" readonly aria-label="Your answers"></textarea><p id="ok" role="status"></p><div class="row"><button type="button" class="go" id="em">Send now</button><button type="button" class="go" id="sr" hidden>Share</button><button type="button" class="go" id="cp">Copy all</button><button type="button" id="sx">Close</button></div></dialog>
+<dialog id="lb" aria-label="Enlarged document"><div><b id="lt"></b><a id="lo" target="_blank" rel="noopener">Open on the site</a><button type="button" id="cl">Close</button></div><img id="li" alt=""></dialog>
+<script>
+// MAIL_KEY is the Web3Forms access key. It is meant to be public and only lets the page email the family archive inbox.
+const MAIL_KEY = '58828bbe-7838-4aef-831a-cb9188c1b6bf', MAIL_URL = 'https://api.web3forms.com/submit';
+const KEY = 'family-review-answers', $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const link = (href, label) => { const a = el('a', '', label); a.href = href.startsWith('#') ? '../' + href : href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+const CHOICES = {assumption: [['ok', 'Correct'], ['no', 'Not right']], leftout: [['leave', 'Fine to leave out'], ['add', 'Please add']]};
+const WORDS = {ok: 'Correct', no: 'Not right', leave: 'Fine to leave out', add: 'Please add'};
+let A = {}, saved = true, ITEMS = [], line = 'all';
+try { A = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(A)); saved = true; } catch (e) { saved = false; } };
+const state = id => { const a = A[id] || {}; return (a.v || '') + '|' + (a.c || '').trim(); };
+const answered = id => state(id) !== '|';
+const unsent = id => answered(id) && A[id].sent !== state(id);
+
+function card(it) {
+  const d = el('article', 'it'); d.id = it.id; d.dataset.lines = it.lines.join(' ');
+  const top = el('div', 'ihead'); top.append(el('span', 'id', it.id));
+  top.append(el('span', 'tag', it.lines.map(l => window.LINES[l]).join(' · ')));
+  if (it.note) top.append(el('span', 'tag nt2', it.note));
+  d.append(top, el('h3', '', it.title));
+  if (it.type !== 'assumption' && it.background) d.append(el('p', '', it.background));
+  if (it.site) { const p = el('p', 'now'); p.append(el('b', '', 'On the site now: '), it.site); d.append(p); }
+  if (it.table) {
+    const t = el('table'), h = t.insertRow(); ['Person', 'How related', 'How sure', ''].forEach(x => h.append(el('th', '', x)));
+    it.table.forEach(r => { const tr = t.insertRow(); tr.insertCell().textContent = r[0]; tr.insertCell().textContent = r[1]; const c = tr.insertCell(); c.className = 'pc'; c.textContent = r[2]; const s = tr.insertCell(); if (r[3]) s.append(link(r[3], 'Source')); });
+    d.append(t);
+  }
+  if (it.ask) d.append(el('p', 'ask', it.ask));
+  if (it.links.length) { const l = el('div', 'lk'); it.links.forEach(x => l.append(link(x.href, x.label))); d.append(l); }
+  if (it.docs.length) {
+    const g = el('div', 'docs');
+    it.docs.forEach(x => { const b = el('button'); b.type = 'button'; const i = el('img'); i.src = x.src; i.alt = ''; i.loading = 'lazy'; b.append(i, el('span', '', x.caption)); b.onclick = () => { $('li').src = x.src; $('li').alt = x.caption; $('lt').textContent = x.caption; $('lo').href = x.href; $('lb').showModal(); }; g.append(b); });
+    d.append(g);
+  }
+  const a = A[it.id] || {};
+  if (CHOICES[it.type]) {
+    const row = el('div', 'act'), bs = CHOICES[it.type].map(([v, w]) => { const b = el('button', '', w); b.type = 'button'; b.dataset.v = v; b.setAttribute('aria-pressed', a.v === v); row.append(b); return b; });
+    bs.forEach(b => b.onclick = () => { const cur = (A[it.id] ||= {}); cur.v = cur.v === b.dataset.v ? '' : b.dataset.v; bs.forEach(x => x.setAttribute('aria-pressed', cur.v === x.dataset.v)); ta.placeholder = hint(it, cur.v); changed(it.id); });
+    d.append(row);
+  }
+  const ta = el('textarea', 'cm'); ta.rows = 2; ta.value = a.c || ''; ta.placeholder = hint(it, a.v); ta.setAttribute('aria-label', `Your answer: ${it.id}`);
+  ta.classList.toggle('has', !!ta.value.trim());
+  ta.oninput = () => { (A[it.id] ||= {}).c = ta.value; ta.classList.toggle('has', !!ta.value.trim()); changed(it.id); };
+  d.append(ta, el('p', 'st'));
+  return d;
+}
+function hint(it, v) {
+  if (it.type === 'question') return 'Type your answer here';
+  if (v === 'no') return 'What is wrong, and what is right?';
+  if (v === 'add') return 'Anything to add, or how to get it?';
+  return 'Add a comment (optional)';
+}
+function mark(id) {
+  const d = $(id); if (!d) return;
+  d.classList.toggle('done', answered(id));
+  d.querySelector('.st').textContent = !answered(id) ? '' : unsent(id) ? 'Saved on this device, not sent yet' : 'Sent. Thank you!';
+}
+function changed(id) { keep(); mark(id); count(); filter(); }
+function count() {
+  const n = ITEMS.filter(i => unsent(i.id)).length + (unsent('general') ? 1 : 0);
+  const all = ITEMS.filter(i => answered(i.id)).length;
+  $('ct').textContent = !all && !n ? 'No answers yet' : !n ? 'All your answers are sent' : `${n} answer${n === 1 ? '' : 's'} not sent yet` + (saved ? '' : '. This browser can\u2019t save them, so send before you close the page');
+  return n;
+}
+function filter() {
+  const hide = $('hd').checked;
+  document.querySelectorAll('.sec[id]:not(#else)').forEach(s => {
+    let shown = 0;
+    s.querySelectorAll('.it').forEach(d => { const show = (line === 'all' || d.dataset.lines.split(' ').includes(line)) && !(hide && answered(d.id) && !unsent(d.id)); d.hidden = !show; shown += show; });
+    s.querySelector('.cnt').textContent = `(${shown})`;
+    s.querySelector('.empty')?.remove();
+    if (!shown) s.querySelector('.list').append(el('p', 'empty', 'Nothing here for this family line.'));
+  });
+}
+function compose() {
+  const who = (A.who || '').trim(), every = $('every').checked;
+  const pick = id => every ? answered(id) : unsent(id);
+  const lines = ITEMS.filter(i => pick(i.id)).map(i => {
+    const a = A[i.id], c = (a.c || '').trim();
+    return `[${i.id}] ${i.title}\n${a.v ? WORDS[a.v] + (c ? ': ' : '') : (i.type === 'question' ? 'Answer: ' : 'Comment: ')}${c}`;
+  });
+  if (pick('general')) lines.push(`[General] Anything else\n${A.general.c.trim()}`);
+  $('txt').value = `Review answers${who ? ' from ' + who : ''}\nPage: ${location.href.split('#')[0]}\n\n` + lines.join('\n\n');
+  return lines.length;
+}
+function openSend() {
+  const n = compose();
+  $('how').textContent = n ? 'Add your name, then tap Send now. Everything below goes to the family archive inbox in one email.' : 'There\u2019s nothing new to send. Answer an item, or tick the box to send everything again.';
+  $('em').hidden = !n; $('cp').hidden = !n; $('ok').textContent = ''; $('who').value = A.who || ''; $('sd').showModal();
+}
+async function send() {
+  const b = $('em'), who = (A.who || '').trim();
+  b.disabled = true; $('ok').textContent = 'Sending\u2026';
+  try {
+    const res = await fetch(MAIL_URL, {method: 'POST', headers: {'Content-Type': 'application/json', Accept: 'application/json'}, signal: AbortSignal.timeout(20000),
+      body: JSON.stringify({access_key: MAIL_KEY, subject: `Review answers${who ? ' from ' + who : ''}`, from_name: 'Schmidt family review page', name: who || 'Not given', message: $('txt').value, botcheck: ''})});
+    const out = await res.json();
+    if (!res.ok || !out.success) throw new Error(out.message);
+    [...ITEMS.map(i => i.id), 'general'].forEach(id => { if (answered(id)) A[id].sent = state(id); });
+    keep(); ITEMS.forEach(i => mark(i.id)); count(); filter();
+    $('ok').textContent = 'Sent. Thank you! Your answers stay here, and next time only new ones are sent.';
+  } catch (e) {
+    $('ok').textContent = 'That didn\u2019t go through. Your answers are still saved here. Try again, or tap Copy all and paste them into an email.';
+    $('sr').hidden = !navigator.share;
+  }
+  b.disabled = false;
+}
+fetch('items.json').then(r => r.json()).then(data => {
+  window.LINES = data.lines; ITEMS = data.items;
+  $('upd').textContent = `List updated ${new Date(data.updated + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'})}: ${ITEMS.length} items.`;
+  const fl = $('fl'), mk = (k, w) => { const b = el('button', '', w); b.type = 'button'; b.dataset.l = k; b.setAttribute('aria-pressed', k === line); b.onclick = () => { line = k; fl.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); filter(); history.replaceState(null, '', k === 'all' ? location.pathname : '#line-' + k); }; fl.append(b); };
+  mk('all', 'All');
+  Object.entries(data.lines).forEach(([k, w]) => { if (ITEMS.some(i => i.lines.includes(k))) mk(k, w); });
+  const lab = el('label'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'hd'; cb.onchange = filter; lab.append(cb, 'Hide ones I\u2019ve sent'); fl.append(lab);
+  const where = {question: 'questions', assumption: 'assumptions', leftout: 'leftout'};
+  ITEMS.forEach(it => document.querySelector(`#${where[it.type]} .list`).append(card(it)));
+  ITEMS.forEach(i => mark(i.id));
+  const g = $('gen'); g.value = A.general?.c || ''; g.classList.toggle('has', !!g.value.trim());
+  g.oninput = () => { (A.general ||= {}).c = g.value; g.classList.toggle('has', !!g.value.trim()); keep(); count(); };
+  const h = location.hash.slice(1);
+  if (h.startsWith('line-')) fl.querySelector(`[data-l="${CSS.escape(h.slice(5))}"]`)?.click();
+  filter(); count();
+  if ($(h)) $(h).scrollIntoView();
+}).catch(() => { $('upd').textContent = 'The list didn\u2019t load. Please reload the page.'; });
+$('op').onclick = openSend;
+$('who').oninput = () => { A.who = $('who').value; keep(); compose(); };
+$('every').onchange = () => { const n = compose(); $('em').hidden = !n; $('cp').hidden = !n; };
+$('em').onclick = send;
+$('sx').onclick = () => $('sd').close();
+$('cp').onclick = async () => {
+  let done = false;
+  try { await navigator.clipboard.writeText($('txt').value); done = true; } catch (e) { $('txt').focus(); $('txt').select(); try { done = document.execCommand('copy'); } catch (e2) {} }
+  $('ok').textContent = done ? 'Copied. Now paste it into an email to the family archive.' : 'The text is selected. Copy it, then paste it into an email.';
+};
+$('sr').onclick = async () => { try { await navigator.share({title: 'Review answers', text: $('txt').value}); } catch (e) {} };
+$('cl').onclick = $('li').onclick = () => $('lb').close();
+</script>
+</body>
+</html>

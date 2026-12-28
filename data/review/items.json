@@ -1,0 +1,1191 @@
+{
+ "updated": "2026-12-28",
+ "items": [
+  {
+   "id": "Q95",
+   "type": "question",
+   "lines": [
+    "braeuning"
+   ],
+   "title": "Angela Braeuning's name",
+   "background": "Her name comes from Find a Grave (memorial 193768200), not from a birth certificate. The death certificate says only \"Infant\".",
+   "site": "The site shows her as Angela.",
+   "ask": "Was she named Angela? If not, should the site say \"Infant girl\"?",
+   "links": [
+    {
+     "label": "Angela's page",
+     "href": "#person-angela-braeuning"
+    },
+    {
+     "label": "Find a Grave memorial",
+     "href": "https://www.findagrave.com/memorial/193768200"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q81-DALY",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Emma Daly's brothers and sisters: add them?",
+   "background": "Church records in Newport turned up Emma Daly O'Shaughnessy's family. None of them are on the site yet.",
+   "site": "Not on the site.",
+   "ask": "Do you know these people? Should they be added? I'd add the ones at 85% or more, and mark the others \"probably\".",
+   "table": [
+    [
+     "Maria Carolina \"Carrie\" Daly Hearne (b. 29 Aug 1857)",
+     "Emma's sister",
+     "90%",
+     "https://www.usgenwebsites.org/KYCampbell/immaculate1855baptisms.htm"
+    ],
+    [
+     "Joseph Daly (b. 15 Apr 1861)",
+     "Emma's brother",
+     "90%",
+     "https://www.usgenwebsites.org/KYCampbell/immaculate1855baptisms.htm"
+    ],
+    [
+     "John B. Daly (d. 1903)",
+     "Emma's brother",
+     "85%",
+     "https://www.findagrave.com/memorial/92446136"
+    ],
+    [
+     "Aline Daly (about 1840-1894)",
+     "Her father Michael V. Daly's second wife",
+     "80%",
+     "https://www.usgenwebsites.org/KYCampbell/immaculate1886deaths.htm"
+    ],
+    [
+     "Mary Elizabeth Daly Mossett (m. A. J. Mossett, 1877)",
+     "Probably Emma's sister",
+     "70%",
+     "https://www.usgenwebsites.org/KYCampbell/immaculate1869marriages.htm"
+    ],
+    [
+     "Isabella A. Daly Cloud (m. Joseph A. Cloud)",
+     "Probably Emma's sister",
+     "60%",
+     "https://www.usgenwebsites.org/KYCampbell/immaculate1895baptisms.htm"
+    ]
+   ],
+   "links": [
+    {
+     "label": "Emma's page",
+     "href": "#person-emma-daly-oshaughnessy"
+    },
+    {
+     "label": "Michael V. Daly's page",
+     "href": "#person-michael-v-daly"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q81-OSH",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "A possible sister of Peter O'Shaughnessy",
+   "background": "A Newport church death list has a Mary O'Shaughnessy who died 27 May 1870, aged 17, buried at Augusta, Kentucky, near where Peter's family first lived. Nothing else ties her to Peter, so I'm only 45% sure.",
+   "site": "Not on the site.",
+   "ask": "Does the family know of a sister of Peter's named Mary?",
+   "links": [
+    {
+     "label": "Peter's page",
+     "href": "#person-peter-oshaughnessy"
+    },
+    {
+     "label": "1870 death list",
+     "href": "https://www.usgenwebsites.org/KYCampbell/immaculate1870deaths.htm"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q81-WEN",
+   "type": "question",
+   "lines": [
+    "wenning"
+   ],
+   "title": "Henriette and Louis Wenning's families: add them?",
+   "background": "Dr. William H. Wenning's sister Henriette and brother Louis both had families in Cincinnati. City birth and death records (several with Dr. Wenning attending) name them.",
+   "site": "Not on the site.",
+   "ask": "Should these be added, marked \"probably\"?",
+   "table": [
+    [
+     "Herman Allard (1838-1905)",
+     "Henriette Wenning's husband (married 1869)",
+     "75%",
+     "https://www.findagrave.com/memorial/99894626"
+    ],
+    [
+     "Herman W. Allard (d. 1875) and Kattie Allard (d. 1879)",
+     "Henriette's children who died young",
+     "70%",
+     "https://drc.libraries.uc.edu/items/aa3d0548-0cb5-46dd-bf2a-c831cc330982"
+    ],
+    [
+     "Emma Allard (b. 1876) and Henry Wm. Allard (b. 1878)",
+     "Probably Henriette's children",
+     "65%",
+     ""
+    ],
+    [
+     "Rosa Burrichter (Baurichter) Wenning",
+     "Louis Wenning's wife",
+     "75%",
+     "https://drc.libraries.uc.edu/items/336052d6-2f48-4bae-9191-69ec6c439135"
+    ],
+    [
+     "Louis (b. 1897), Edwin H. (b. 1898) and William Joseph (b. 1901) Wenning",
+     "Louis and Rosa's sons",
+     "75%",
+     "https://drc.libraries.uc.edu/items/57f25cef-0683-4fa1-bbbc-9dc245204aa2"
+    ]
+   ],
+   "links": [
+    {
+     "label": "Dr. William H. Wenning's page",
+     "href": "#person-william-h-wenning"
+    },
+    {
+     "label": "Louis Wenning's page",
+     "href": "#person-louis-wenning"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q81-UIH",
+   "type": "question",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Philippus and Catharine Uihlein's parents, and the Wetterer children",
+   "background": "Philippus Uihlein's 1850 marriage record (in your December 28 pages) names his parents as Paul Uihlein and Anna Maria Scholl. His Find a Grave memorial says Paul and Mary. Catharine's memorial names her parents as Frank and Margaret Toully. The 1870 and 1880 census pages show John and Agatha Wetterer's other children, Euphronia's brothers and sisters.",
+   "site": "None of them are on the site.",
+   "ask": "Should Philippus's and Catharine's parents be added? And the Wetterer children, if you can read their names?",
+   "links": [
+    {
+     "label": "Philippus's page",
+     "href": "#person-philippus-uihlein"
+    },
+    {
+     "label": "John Wetterer's page",
+     "href": "#person-john-wetterer"
+    },
+    {
+     "label": "Find a Grave: Philip",
+     "href": "https://www.findagrave.com/memorial/129228191"
+    },
+    {
+     "label": "Find a Grave: Catharine",
+     "href": "https://www.findagrave.com/memorial/129228190"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-41",
+    "updates-2026-12-48",
+    "updates-2026-12-49"
+   ]
+  },
+  {
+   "id": "Q81-BRU",
+   "type": "question",
+   "lines": [
+    "bruhl"
+   ],
+   "title": "Bruhl cousins: add them?",
+   "background": "Cincinnati birth records name children of Ida and Clara Bruhl, and possibly a wife and son of Theodore A. Bruhl.",
+   "site": "Not on the site.",
+   "ask": "Should these be added? The Theodore ones are only 65%, because other Bruhl families lived in Cincinnati too.",
+   "table": [
+    [
+     "John Bruhl Fanger (b. 1911)",
+     "Son of Ida Bruhl and John C. Fanger",
+     "88%",
+     "https://drc.libraries.uc.edu/items/376bc4c7-80ef-482f-bdbf-2541aef63b6e"
+    ],
+    [
+     "Edward Dowling",
+     "Clara Bruhl's husband",
+     "80%",
+     "https://drc.libraries.uc.edu/items/7e833340-5eae-4453-9ec8-773d29f83a7c"
+    ],
+    [
+     "Clara Mary Dowling (b. 8 Jun 1912)",
+     "Clara and Edward's daughter",
+     "80%",
+     "https://drc.libraries.uc.edu/items/7e833340-5eae-4453-9ec8-773d29f83a7c"
+    ],
+    [
+     "Maria (surname unknown)",
+     "Possibly Theodore A. Bruhl's wife",
+     "65%",
+     "https://drc.libraries.uc.edu/items/def544da-63d2-4ecb-8474-692e750a2973"
+    ],
+    [
+     "Leo Bruhl (b. 2 Feb 1886)",
+     "Possibly Theodore's son",
+     "65%",
+     "https://drc.libraries.uc.edu/items/def544da-63d2-4ecb-8474-692e750a2973"
+    ]
+   ],
+   "links": [
+    {
+     "label": "Ida's page",
+     "href": "#person-ida-bruhl-fanger"
+    },
+    {
+     "label": "Clara's page",
+     "href": "#person-clara-bruhl-dowling"
+    },
+    {
+     "label": "Theodore A. Bruhl's page",
+     "href": "#person-theodore-a-bruhl"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q103",
+   "type": "question",
+   "lines": [
+    "bruhl"
+   ],
+   "title": "Who made the German Bruhl chart?",
+   "background": "The 1977 thesis names Gustav Bruhl's mother as Marianne Weitz. The baptism record and the family tree name Maria Margareta Catharina Bender (1802-1836). The handwritten German chart says his father married a Bender first and Marianne Weitz second, which fits the baptism record.",
+   "site": "The site shows Maria Bender as his mother and names both wives on his father's page.",
+   "ask": "Does anyone know who made the German chart, and when?",
+   "links": [
+    {
+     "label": "Gustav's page",
+     "href": "#person-gustavus-bruhl"
+    },
+    {
+     "label": "Maria Bender's page",
+     "href": "#person-maria-bender-bruhl"
+    },
+    {
+     "label": "Gustav Bruhl story",
+     "href": "#story-gustav-bruhl"
+    }
+   ],
+   "docs": [
+    "bruhl-2026-12-16"
+   ]
+  },
+  {
+   "id": "Q105",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "The Bates home in 1950: Carr or Vinton?",
+   "background": "The 1950 census page shows Samuel and Rosalia Bates at 1569 Carr Avenue, Memphis, where they had lived since 1930. The notes gave 136 Vinton Avenue for 1950.",
+   "site": "The site uses Carr for 1950 and lists Vinton without a year.",
+   "ask": "When did they live on Vinton?",
+   "links": [
+    {
+     "label": "Rosalia's page",
+     "href": "#person-rosalia-oshaughnessy-bates"
+    },
+    {
+     "label": "1950 census",
+     "href": "#census-1950"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-27"
+   ]
+  },
+  {
+   "id": "Q100",
+   "type": "question",
+   "lines": [
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Papa and Rosemary, the years at home (1953-1978)",
+   "background": "A story about them is drafted. The records say almost nothing about 1953 to 1978.",
+   "site": "The story is on the site, with that gap.",
+   "ask": "When did Rosemary come home from the hospital? Is there a memory of those years the family would want in the story? (Bill, Tom and Sam may want to help.)",
+   "links": [
+    {
+     "label": "Papa and Rosemary story",
+     "href": "#story-papa-and-rosemary"
+    },
+    {
+     "label": "Papa's page",
+     "href": "#person-thomas-j-schmidt"
+    },
+    {
+     "label": "Rosemary's page",
+     "href": "#person-rosemary-oshaughnessy-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q101",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Does anyone have Celeste's art?",
+   "background": "Marie Celeste O'Shaughnessy's terra cotta \"Fourteenth Station of the Cross\" (1961) and enamel bowl \"Autumn\" (1965) are known only from newspapers.",
+   "site": "The art teacher story mentions them, with no pictures.",
+   "ask": "Does anyone in the family have these or other pieces of hers? A photo would be wonderful.",
+   "links": [
+    {
+     "label": "Celeste's page",
+     "href": "#person-marie-celeste-oshaughnessy"
+    },
+    {
+     "label": "Celeste the art teacher story",
+     "href": "#story-celeste-art-teacher"
+    }
+   ],
+   "docs": [
+    "celeste-22",
+    "celeste-16"
+   ]
+  },
+  {
+   "id": "Q85",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "William P. O'Shaughnessy Jr.'s first marriage (1945)",
+   "background": "In 1945, while in England during the war, he married a Marion. The papers call her Marion Green of Aldershot (May 1945) and Marion Haggart, born in County Cork (Nov 1945). He married Ruth Klein in 1949, and her 2011 obituary lists all six of his children as hers.",
+   "site": "The site shows both marriages and all six children under Ruth. The wars story leaves Marion out.",
+   "ask": "What happened to the 1945 marriage? Should Marion be in the wars story?",
+   "links": [
+    {
+     "label": "His page",
+     "href": "#person-william-peter-oshaughnessy-ii"
+    },
+    {
+     "label": "Marion's page",
+     "href": "#person-marion-green"
+    },
+    {
+     "label": "Ruth's page",
+     "href": "#person-ruth-klein-oshaughnessy"
+    },
+    {
+     "label": "Wars story",
+     "href": "#story-wars"
+    }
+   ],
+   "docs": [
+    "oshaughnessy-brothers-18",
+    "oshaughnessy-brothers-20"
+   ]
+  },
+  {
+   "id": "Q64",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Who was \"Margaret O'Shaughnessy\", Sister M. Cecilia?",
+   "background": "The Post of 8/29/1906 says \"Miss Margaret O'Shaughnessy will hereafter be known as Sister M. Cecilia.\" No Margaret of that generation is in the trees. Peter and Emma's known daughters are Mary, Rita, Celeste and Rosalia, and Celeste entered the Sisters of Divine Providence in 1906-07.",
+   "site": "The clipping isn't linked to anyone.",
+   "ask": "Was she a cousin, or is this a mistake for one of Peter's daughters?",
+   "links": [
+    {
+     "label": "Mother Celeste's page",
+     "href": "#person-mother-celeste-oshaughnessy"
+    }
+   ],
+   "docs": [
+    "oshaughnessy-girls-02"
+   ]
+  },
+  {
+   "id": "Q34",
+   "type": "question",
+   "lines": [
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Two unlabeled clippings from 1946",
+   "background": "Book Pages images 10 and 11 come from the Lawrenceburg Register of 3/7/1946 and have no label. Image 11 seems to be about Victor O'Shaughnessy.",
+   "site": "They're on the newspaper wall. Image 10 isn't linked to anyone.",
+   "ask": "Who are they about?",
+   "docs": [
+    "book-pages-10",
+    "book-pages-11"
+   ],
+   "links": []
+  },
+  {
+   "id": "Q5",
+   "type": "question",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Two empty tabs: \"Maria\" and \"Julius H\"",
+   "background": "The Uihlein spreadsheet has empty tabs named \"Maria\" and \"Julius H\". (The \"Kate\" tab turned out to be Catharine Toully Uihlein.)",
+   "site": "Nothing on the site.",
+   "ask": "Who were Maria and Julius H meant to be?",
+   "links": [],
+   "docs": []
+  },
+  {
+   "id": "Q27",
+   "type": "question",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Calmer Uihlein's 1931 engagement",
+   "background": "A 1931 clipping announces the engagement of Calmer Uihlein, \"fellow UC student\", to Mary Helen Layne. The tree shows Henry Calmer Uihlein (1892-1974) married to Margaret Ott (1906-1997). In 1931 he would have been 38.",
+   "site": "The clipping is linked to him as \"uncertain\".",
+   "ask": "Is it the same Calmer, or someone else (a son or cousin)?",
+   "links": [
+    {
+     "label": "Calmer's page",
+     "href": "#person-h-calmer-uihlein"
+    },
+    {
+     "label": "Margaret Ott's page",
+     "href": "#person-margaret-ott-uihlein"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q91",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Emma O'Shaughnessy's child count in 1900",
+   "background": "The 1900 census says Emma had 7 living children, but we know of 8 alive then. John (born 1882) isn't on the 1900 page. The 1910 page also says 7 born and 7 living, though John was at home that year, so the count may just be wrong.",
+   "site": "The census page shows the counts as written.",
+   "ask": "Was John away in 1900? Do you know of a child who died young?",
+   "links": [
+    {
+     "label": "Emma's page",
+     "href": "#person-emma-daly-oshaughnessy"
+    },
+    {
+     "label": "John's page",
+     "href": "#person-john-oshaughnessy"
+    },
+    {
+     "label": "1900 census",
+     "href": "#census-1900"
+    },
+    {
+     "label": "1910 census",
+     "href": "#census-1910"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-07"
+   ]
+  },
+  {
+   "id": "Q97",
+   "type": "question",
+   "lines": [
+    "wenning"
+   ],
+   "title": "When did Dr. Theodore Wenning join the Army?",
+   "background": "Your December 24 timeline says he enlisted on 5/29/1918, with no source. The Official Roster page in your document gives July 27, 1918, as a first lieutenant, and the Post of July 25 says he had just been given a commission.",
+   "site": "The site uses July 27, 1918.",
+   "ask": "Where does 5/29 come from? It may be the entry just below his on the roster page (Charles Wenninger, May 29).",
+   "links": [
+    {
+     "label": "Theodore's page",
+     "href": "#person-dr-theodore-wenning"
+    }
+   ],
+   "docs": [
+    "wenning-2026-12-11",
+    "wenning-12"
+   ]
+  },
+  {
+   "id": "Q98",
+   "type": "question",
+   "lines": [
+    "wenning"
+   ],
+   "title": "Dr. Wenning clippings you cite but didn't send",
+   "background": "Your Wenning document cites the Post 9/22/1926 (teaching biology), the Post 1/9/1936 and Enquirer 1/10/1936 (staff officers at St. Mary's), the Catholic Telegraph 10/28/1926 page 16 (his life story) and the ship Noordam list of 1913.",
+   "site": "The site gives these as sources without a picture.",
+   "ask": "Could you send them?",
+   "links": [
+    {
+     "label": "Theodore's page",
+     "href": "#person-dr-theodore-wenning"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q92",
+   "type": "question",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Two Uihlein addresses the map can't place",
+   "background": "(a) 8953 Harrison Lane, Mt. Carmel (Julius Uihlein II): no such street on today's maps. (b) 345 Stathem Ave, Westwood (Julius Uihlein III): the street exists, but not that number.",
+   "site": "The first is pinned at the town, the other on the street, both marked approximate.",
+   "ask": "Are they spelled right? Do you know the years?",
+   "links": [
+    {
+     "label": "Julius II's page",
+     "href": "#person-julius-uihlein-ii"
+    },
+    {
+     "label": "Julius III's page",
+     "href": "#person-julius-p-uihlein-iii"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q10",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Missing parents of some spouses",
+   "background": "We don't know the parents of Agnes Haversiek, James P. Tocher, Florence Semrad, and Charlotte Bracke. (You've looked for Edward I. Davies's parents already.)",
+   "site": "Their pages show no parents.",
+   "ask": "Only if you know them.",
+   "links": [
+    {
+     "label": "Agnes",
+     "href": "#person-agnes-haverscek-oshaughnessy"
+    },
+    {
+     "label": "James Tocher",
+     "href": "#person-james-p-tocher"
+    },
+    {
+     "label": "Florence",
+     "href": "#person-florence-semrad-oshaughnessy"
+    },
+    {
+     "label": "Charlotte",
+     "href": "#person-charlotte-bracke-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q11",
+   "type": "question",
+   "lines": [
+    "wenning"
+   ],
+   "title": "Wilhelm and Elizabeth Wenning's seventh child",
+   "background": "The 1900 census says Elizabeth had 7 children, but only 6 are named.",
+   "site": "The site shows 6.",
+   "ask": "Do you know who the seventh was?",
+   "links": [
+    {
+     "label": "Wilhelm",
+     "href": "#person-wilhelm-wenning"
+    },
+    {
+     "label": "Elizabeth",
+     "href": "#person-elizabeth-goas-wenning"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q13",
+   "type": "question",
+   "lines": [
+    "uihlein",
+    "oshaughnessy"
+   ],
+   "title": "Marie Agatha O'Shaughnessy's death date",
+   "background": "We only have the year, 1971.",
+   "site": "The site shows 1971.",
+   "ask": "Do you know the day?",
+   "links": [
+    {
+     "label": "Marie Agatha's page",
+     "href": "#person-marie-agatha-uihlein-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q15",
+   "type": "question",
+   "lines": [
+    "wenning",
+    "bruhl",
+    "oshaughnessy"
+   ],
+   "title": "A few missing dates",
+   "background": "Edward I. Davies's birth and death dates (he died before Eleanor, 1981), and the death dates of Leo P. Bruhl and John O'Shaughnessy.",
+   "site": "Left blank.",
+   "ask": "Only if you know them.",
+   "links": [
+    {
+     "label": "Edward Davies",
+     "href": "#person-edward-i-davies"
+    },
+    {
+     "label": "Leo Bruhl",
+     "href": "#person-leo-p-bruhl"
+    },
+    {
+     "label": "John O'Shaughnessy",
+     "href": "#person-john-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q22",
+   "type": "question",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Dorothy Tocher McFaul's birth year",
+   "background": "The sources give 1906 or 1907.",
+   "site": "The site uses 1907.",
+   "ask": "Which is right?",
+   "links": [
+    {
+     "label": "Dorothy's page",
+     "href": "#person-dorothy-tocher"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "Q61",
+   "type": "question",
+   "lines": [
+    "schmidt",
+    "wenning",
+    "oshaughnessy"
+   ],
+   "title": "Records whose names I couldn't read",
+   "background": "A Florida death certificate (Wenning 15), a Kentucky marriage license (Peter O'Shaughnessy 8) and a probate minister's license (Schmidt uncles and aunt 15). Others are linked as best guesses: Lillian (Schmidt 1), Laura Wenning (Wenning 16) and Fannie Wenning's estate (Wenning 35-36).",
+   "site": "The unreadable ones aren't linked to anyone; the guesses say \"probably\".",
+   "ask": "Can you read the names, or do you know who they are?",
+   "docs": [
+    "wenning-15",
+    "peter-oshaughnessy-08",
+    "schmidt-uncles-and-aunt-15",
+    "schmidt-01",
+    "wenning-16",
+    "wenning-35"
+   ],
+   "links": []
+  },
+  {
+   "id": "A3",
+   "type": "assumption",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "Lillian and \"Elizabeth\" Schmidt are one person, Lillian Elizabeth. The censuses call her Elizabeth, and Angela's tab lists both. That leaves one of Angela's 6 births unnamed, so the site shows an \"unknown child\".",
+   "links": [
+    {
+     "label": "Lillian's page",
+     "href": "#person-lillian-schmidt"
+    },
+    {
+     "label": "Angela's page",
+     "href": "#person-angela-nadermann-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A4",
+   "type": "assumption",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "Mayme's mother is Angela Nadermann. Mayme's tab says \"Angela Tobin\", which looks like a slip, because Tobin is Cecilia's married name.",
+   "links": [
+    {
+     "label": "Mayme's page",
+     "href": "#person-mayme-schmidt-meyer"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A5",
+   "type": "assumption",
+   "lines": [
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Rosemary O'Shaughnessy Schmidt was named \"Rita Rose Marie\" at birth. The tree agrees: \"Rita Rose M Oshaughnessy\".",
+   "links": [
+    {
+     "label": "Rosemary's page",
+     "href": "#person-rosemary-oshaughnessy-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A6",
+   "type": "assumption",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "\"Mom died\" (1978) on Dad's tab means his mother Rosemary, not Mary Beth.",
+   "links": [
+    {
+     "label": "Rosemary's page",
+     "href": "#person-rosemary-oshaughnessy-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A8",
+   "type": "assumption",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Rita O'Shaughnessy died in 1956 (the tree agrees). Peter's list says \"(1881 - 1856)\".",
+   "links": [
+    {
+     "label": "Rita's page",
+     "href": "#person-rita-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A11",
+   "type": "assumption",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Julius P. Uihlein III's birth (about 1920) is estimated from his age at death.",
+   "links": [
+    {
+     "label": "Julius III's page",
+     "href": "#person-julius-p-uihlein-iii"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A12",
+   "type": "assumption",
+   "lines": [
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Spellings used on the site (the pictures keep the original): Nadermann, Gerhardt, Semrad, Haversiek (the notes say Haverscek), Deepe, Goodman, Herdorf (Prussia).",
+   "links": [],
+   "docs": []
+  },
+  {
+   "id": "A13",
+   "type": "assumption",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "The two Celestes are separate people: Mother Celeste, SDP (1882-1971), and her niece Marie Celeste (1915-1968).",
+   "links": [
+    {
+     "label": "Mother Celeste",
+     "href": "#person-mother-celeste-oshaughnessy"
+    },
+    {
+     "label": "Marie Celeste",
+     "href": "#person-marie-celeste-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A15",
+   "type": "assumption",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "The stray cells pasted far to the right on the Victor, Rita, Celeste and Eugene tabs are duplicates, so the site leaves them out.",
+   "links": [],
+   "docs": []
+  },
+  {
+   "id": "A17",
+   "type": "assumption",
+   "lines": [
+    "schmidt",
+    "oshaughnessy",
+    "uihlein",
+    "wenning"
+   ],
+   "title": "Map guesses: St. Francis de Sales (the 1914 wedding) is the Walnut Hills church, not Covington's. Blessed Sacrament (Larry and Charlotte's wedding) is in Fort Mitchell. Our Lady of Lourdes (Greg Schmidt's wedding) is in Westwood. \"St. Joseph Cemetery\" is St. Joseph New in Price Hill. St. Luke Hospital (Mother Celeste) is in Fort Thomas. Jewish Hospital (Rose Eckert) is in Cincinnati. \"Westfalen\" is pinned at Altenberge, where Wilhelm Wenning was baptised.",
+   "links": [
+    {
+     "label": "Map",
+     "href": "#map"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A18",
+   "type": "assumption",
+   "lines": [
+    "schmidt",
+    "bruhl",
+    "wenning"
+   ],
+   "title": "The 1850-1870 census numbers such as \"1633 8th Ward\" are dwelling numbers, not addresses, so they map to the ward. Cincinnati house numbers from before 1896 (for example 146 Laurel and 382 John St) map to the street only, because the city renumbered its streets in the 1890s.",
+   "links": [
+    {
+     "label": "Map",
+     "href": "#map"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A19",
+   "type": "assumption",
+   "lines": [
+    "wenning",
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Map pins: the Wennings' 1910 home, 3466 Evans Place, is today's 3466 Cornell Place. Laurel Street is today's Ezzard Charles Drive. The dairy is at 2803 Marshall Avenue (1900 census). The Tochers' Oak Crest in Evanston is the building at 1570 Oak Avenue.",
+   "links": [
+    {
+     "label": "Map",
+     "href": "#map"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "A20",
+   "type": "assumption",
+   "lines": [
+    "wenning"
+   ],
+   "title": "Your Wenning table says 3468 Cornell. The 1910 census says 3466 Evans Place (today's 3466 Cornell Place), so the site uses 3466.",
+   "links": [
+    {
+     "label": "Theodore's page",
+     "href": "#person-dr-theodore-wenning"
+    }
+   ],
+   "docs": [],
+   "note": "Differs from your notes"
+  },
+  {
+   "id": "A21",
+   "type": "assumption",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Eugene O'Shaughnessy's troop ship left New York on 21 July 1918. Your heading said October 1918; the site uses the date on the passenger list.",
+   "links": [
+    {
+     "label": "Eugene's page",
+     "href": "#person-eugene-oshaughnessy"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-37"
+   ],
+   "note": "Differs from your notes"
+  },
+  {
+   "id": "A22",
+   "type": "assumption",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Mother Celeste's birthday stays November 22. Her 1922 passport application says November 29, but the other sources say the 22nd.",
+   "links": [
+    {
+     "label": "Mother Celeste's page",
+     "href": "#person-mother-celeste-oshaughnessy"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-22"
+   ],
+   "note": "Differs from your notes"
+  },
+  {
+   "id": "A23",
+   "type": "assumption",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "The 1862 militia index for \"Philipp Uehlein\" is probably our Philippus, so the site says he \"probably\" served.",
+   "links": [
+    {
+     "label": "Philippus's page",
+     "href": "#person-philippus-uihlein"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-42"
+   ],
+   "note": "Marked \"probably\""
+  },
+  {
+   "id": "A24",
+   "type": "assumption",
+   "lines": [
+    "bruhl"
+   ],
+   "title": "Theodore Bruhl's 1920 home was 5449 Hamilton Avenue (the census page), not Groesbeck Road.",
+   "links": [
+    {
+     "label": "Theodore's page",
+     "href": "#person-theodore-a-bruhl"
+    }
+   ],
+   "docs": [
+    "bruhl-2026-12-14"
+   ],
+   "note": "Differs from your notes"
+  },
+  {
+   "id": "A25",
+   "type": "assumption",
+   "lines": [
+    "bruhl"
+   ],
+   "title": "Gustav Bruhl edited Der Deutsche Pionier from 1869 to 1871 (the printed biographies). The thesis's \"1869-1970\" is a slip.",
+   "links": [
+    {
+     "label": "Gustav's page",
+     "href": "#person-gustavus-bruhl"
+    }
+   ],
+   "docs": [],
+   "note": "Differs from your notes"
+  },
+  {
+   "id": "L1",
+   "type": "leftout",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "The \"Aromatics\" journal article (Google Books) about Victor, Eugene and Rossville",
+   "background": "Google Books blocks automated reading, so I couldn't read it. If you can send a screenshot or a photo of the pages, I'll add what it says.",
+   "links": [
+    {
+     "label": "Victor's page",
+     "href": "#person-victor-oshaughnessy"
+    },
+    {
+     "label": "Distillers story",
+     "href": "#story-distillers"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L2",
+   "type": "leftout",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "The Pre-Pro Whiskey Men blog article on the Walshes, and its 12 pictures",
+   "background": "A 2023 collector's blog with no sources and no photo credits. The 1893 Covington fire it describes checked out in the newspapers, but it is wrong about who bought Rossville (Seagram, 1933, not Schenley). The pictures are the founder James Walsh, engravings of the plants, labels, bottles and the Walsh monument.",
+   "links": [
+    {
+     "label": "The blog article",
+     "href": "https://pre-prowhiskeymen.blogspot.com/2023/02/the-walshes-not-kentucky-whiskey-barons.html"
+    },
+    {
+     "label": "Distillers story",
+     "href": "#story-distillers"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L3",
+   "type": "leftout",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "Faint names and jobs on the 1880 Uihlein and Wetterer census pages",
+   "background": "Some entries are too faint to read with confidence, so the site shows only the ones that are clear.",
+   "links": [
+    {
+     "label": "1880 census",
+     "href": "#census-1880"
+    }
+   ],
+   "docs": [
+    "updates-2026-12-40",
+    "updates-2026-12-49"
+   ]
+  },
+  {
+   "id": "L4",
+   "type": "leftout",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "Mike Schmidt's grandchildren and Stephen's wife",
+   "background": "His 2025 obituary names them. The site shows Mike's children, Stephen and Julia, but leaves out living people further down that branch.",
+   "links": [
+    {
+     "label": "Mike's page",
+     "href": "#person-michael-richard-schmidt"
+    },
+    {
+     "label": "Stephen's page",
+     "href": "#person-stephen-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L5",
+   "type": "leftout",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "Gerhardt Schmidt's ship \"Union\", 1867 (40% sure)",
+   "background": "The only Union I found that year reached New York in October 1867, not March as in our notes. I haven't seen its passenger list.",
+   "links": [
+    {
+     "label": "Gerhardt's page",
+     "href": "#person-gerhardt-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L6",
+   "type": "leftout",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Peter O'Shaughnessy's Irish home (30% sure)",
+   "background": "Griffith's Valuation (King's County, about 1854) has no Hugh O'Shaughnessy. The nearest entries don't clearly match, so nothing is on the site.",
+   "links": [
+    {
+     "label": "Peter's page",
+     "href": "#person-peter-oshaughnessy"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L7",
+   "type": "leftout",
+   "lines": [
+    "uihlein"
+   ],
+   "title": "A link to the Milwaukee Uihleins (Schlitz brewery) (15% sure)",
+   "background": "They descend from Josef Benedikt Uihlein of Wertheim, Baden. I found no link to the Cincinnati Uihleins.",
+   "links": [
+    {
+     "label": "Philippus's page",
+     "href": "#person-philippus-uihlein"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L8",
+   "type": "leftout",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "A \"Thomas Schmidt\" in the 1966 Xavier Musketeer (50% sure)",
+   "background": "Page 189 lists a Thomas Schmidt. It may be Tom (born 1945), but the name is common.",
+   "links": [
+    {
+     "label": "Tom's page",
+     "href": "#person-tom-schmidt"
+    },
+    {
+     "label": "Xavier page",
+     "href": "#inst-xavier"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L9",
+   "type": "leftout",
+   "lines": [
+    "oshaughnessy"
+   ],
+   "title": "Catholic Telegraph, 7 February 1907, about Mother Celeste receiving the habit",
+   "background": "Found in an index but not read yet. The site uses the Catholic Columbian's account of the same ceremony.",
+   "links": [
+    {
+     "label": "Mother Celeste's page",
+     "href": "#person-mother-celeste-oshaughnessy"
+    },
+    {
+     "label": "Mother Celeste story",
+     "href": "#story-mother-celeste"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L10",
+   "type": "leftout",
+   "lines": [
+    "schmidt",
+    "oshaughnessy"
+   ],
+   "title": "Papa's and Rosemary's obituaries",
+   "background": "They'd be in the Enquirer archive, which needs a library login. If you have copies, please send them.",
+   "links": [
+    {
+     "label": "Papa's page",
+     "href": "#person-thomas-j-schmidt"
+    },
+    {
+     "label": "Rosemary's page",
+     "href": "#person-rosemary-oshaughnessy-schmidt"
+    }
+   ],
+   "docs": []
+  },
+  {
+   "id": "L11",
+   "type": "leftout",
+   "lines": [
+    "schmidt"
+   ],
+   "title": "Xavier yearbooks online",
+   "background": "Xavier's yearbook site is offline while it moves, until about March 2027. I'll look again then for family members.",
+   "links": [
+    {
+     "label": "Xavier page",
+     "href": "#inst-xavier"
+    }
+   ],
+   "docs": []
+  }
+ ]
+}
